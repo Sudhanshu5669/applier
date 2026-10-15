@@ -19,7 +19,9 @@ def main():
     jid = sys.argv[1]
     state = json.loads((ROOT / "data" / "state" / "jobs.json").read_text())
     manual = {j["id"]: j for j in json.loads((ROOT / "data" / "manual_jobs.json").read_text())}
-    job = state.get(jid) or manual.get(jid)
+    last_scan = ROOT / "data" / "state" / "last_scan.json"
+    review = {j["id"]: j for j in json.loads(last_scan.read_text()).get("review", [])} if last_scan.exists() else {}
+    job = state.get(jid) or manual.get(jid) or review.get(jid)
     if not job:
         sys.exit(f"unknown job id {jid}")
     companies = {c["id"]: c for c in json.loads((ROOT / "data" / "companies.json").read_text())}

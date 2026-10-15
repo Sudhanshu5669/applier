@@ -4,6 +4,10 @@ A shared job hunt for a small team of 2027 CS graduates in India. One Google She
 every open entry-level role that fits someone on the team; everyone marks what they
 applied to. Each person makes their own tailored resumes on their own machine.
 
+**Start of every session:** read `HANDOFF.md` (shared status, IDs, next steps) and, if it
+exists, `me/NOTES.md` (this machine's person: resume queue, personal rules).
+**Before you finish:** update both with what changed. Keep personal details out of `HANDOFF.md`.
+
 ## Privacy rule (do not break)
 
 - `me/` is this machine's person only: `me/profile.toml`, `me/resume.tex`, `me/resumes/`.
