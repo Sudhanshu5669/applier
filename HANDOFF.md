@@ -4,7 +4,7 @@ Where the project stands, for the next session (yours, a teammate's, or the clou
 Read this first; update it before you finish. Personal resume status lives in `me/NOTES.md`
 on each person's machine, never here.
 
-_Last updated: 2026-10-15 (Sheet layout session)._
+_Last updated: 2026-10-16 (Abhinav onboard session)._
 
 ## IDs
 
@@ -18,9 +18,15 @@ _Last updated: 2026-10-15 (Sheet layout session)._
 ## Status
 
 Working:
-- `scripts/scan.py` scans 70 boards (Greenhouse, Lever, Ashby, SmartRecruiters, Workday, Eightfold,
-  Amazon) in ~1–4 min locally; first full scan found 29 matching roles, plus 5 hand-found ones in
-  `data/manual_jobs.json`. 43 plain-titled roles sit in `last_scan.json` → `review`.
+- `scripts/scan.py` scans 93 boards (Greenhouse, Lever, Ashby, SmartRecruiters, Workday, Eightfold,
+  Amazon) in ~1–4 min locally. Needs Python 3.11+ (`tomllib`): on Abhinav's Mac use `python3.11`
+  (system `python3` is 3.9). Scan 2026-10-16: 58 open roles (53 fit Abhinav), 29 new, 0 closed;
+  Amazon and Microsoft errored (URLError) that run. 61 plain-titled roles in `last_scan.json` → `review`.
+- Abhinav onboarded 2026-10-16: `[[members]]` block in `team.toml` (all India, intern + full-time,
+  ₹12 LPA floor + Backup, startups). His own tracker was imported: 82 roles in
+  `data/manual_jobs.json` (fits `abhinav`, note carries the reported pay), 69 companies in
+  `companies.json` (23 with a board the scanner reads; the rest `ats: null`, checked by hand;
+  Quantbox is on EU Greenhouse, which the scanner's API can't read).
 - Sheet layout is finished (Google Sheets connector works locally and is attached to the routine).
   Tabs: Live (34 rows), Backup (headers only, no backup-tier roles open yet), Watch (94 companies),
   New finds (empty, Approve? dropdown), Changelog (one "Created" row), Guide. Live and Backup have
@@ -35,6 +41,9 @@ Working:
   anything outside `me/`).
 
 Not yet confirmed:
+0. **Sheet sync for the 2026-10-16 import** (~110 new rows, `Resume: Abhinav` column, Fits refresh,
+   Watch tab) was handed to the local session that has the Sheets connector. Check the Live tab
+   has `manual:*` rows with Fits = Abhinav; if not, run step 5 of `/scan-jobs`.
 1. **First watcher run with Sheets attached** is 2026-10-16 08:05 IST. Check its report
    (`RemoteTrigger list_runs` → `get_run_log`) says the Sheet was updated, not "Sheet sync skipped".
    The routine prompt's step 4 (first-time layout) is now inert because `setup_pending = false`.
@@ -56,7 +65,6 @@ Not yet confirmed:
 ## Next steps
 
 1. Check the 2026-10-16 morning watcher run (see "Not yet confirmed" above).
-2. Abhinav: accept the repo invite, clone, `brew install tectonic poppler`, run `/onboard`.
-   That adds his `[[members]]` block; then rescan so `Fits` includes him.
+2. ~~Abhinav onboard~~: done 2026-10-16 (see Status).
 3. Work through the 43 roles in `review` (or let the watcher do 15 per run).
 4. Set up the weekly `/discover` (a second routine, or run it by hand).
