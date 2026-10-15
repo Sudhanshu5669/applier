@@ -50,8 +50,12 @@ Not working yet:
 
 ## Next steps
 
-1. Get the Google Sheets connector showing on claude.ai (customize/connectors); attach it to the
-   routine and restart local Claude Code.
+1. **First thing next session:** the owner says connectors are attached with senpaikazuki5669@gmail.com
+   and restarted Claude Code. Check with ToolSearch for Google Sheets tools (get_values,
+   update_values, update_spreadsheet). If they're there: finish the Sheet layout in place (step 2),
+   then attach the Sheets connector to the routine (RemoteTrigger update → `mcp_connections`; the
+   /schedule skill lists connector uuids). If only Drive tools show, the Sheets connector isn't
+   actually connected; Google Sheets is a separate entry from Google Drive in claude.ai connectors.
 2. When Sheets is connected: finish the Sheet layout (see `scripts/new_sheet.py` for the intended
    design), set `setup_pending = false`.
 3. Abhinav: accept the repo invite, clone, `brew install tectonic poppler`, run `/onboard`.
