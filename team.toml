@@ -5,9 +5,7 @@
 id = "1YsLGpWP9mmmPZ0d5S4ekI-e3frRt91jM-i1iEKGBw0s"
 url = "https://docs.google.com/spreadsheets/d/1YsLGpWP9mmmPZ0d5S4ekI-e3frRt91jM-i1iEKGBw0s/edit"
 owner = "sudhanshu"        # whose Google Drive holds the sheet
-# Tabs still to add once the Google Sheets connector is on (the Drive upload made Live only):
-# Backup, Watch, New finds, Changelog, Guide; Applied by dropdown; colours. See scripts/new_sheet.py.
-setup_pending = true
+setup_pending = false      # tabs, dropdowns and colours were added on 2026-10-15
 people = ["Sudhanshu", "Abhinav"]   # names in "Applied by" and the "Resume: <Name>" columns
 
 # One block per person. These are only search filters; /onboard adds a block.

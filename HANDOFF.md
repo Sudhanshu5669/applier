@@ -4,7 +4,7 @@ Where the project stands, for the next session (yours, a teammate's, or the clou
 Read this first; update it before you finish. Personal resume status lives in `me/NOTES.md`
 on each person's machine, never here.
 
-_Last updated: 2026-10-15 (setup session)._
+_Last updated: 2026-10-15 (Sheet layout session)._
 
 ## IDs
 
@@ -21,18 +21,23 @@ Working:
 - `scripts/scan.py` scans 70 boards (Greenhouse, Lever, Ashby, SmartRecruiters, Workday, Eightfold,
   Amazon) in ~1–4 min locally; first full scan found 29 matching roles, plus 5 hand-found ones in
   `data/manual_jobs.json`. 43 plain-titled roles sit in `last_scan.json` → `review`.
-- Sheet created with the Live tab only (34 rows). Applied by already set for Tower AI/ML intern,
-  Rubrik winter intern, ION LDP, PayPal intern (Sudhanshu, from the old shortlist).
+- Sheet layout is finished (Google Sheets connector works locally and is attached to the routine).
+  Tabs: Live (34 rows), Backup (headers only, no backup-tier roles open yet), Watch (94 companies),
+  New finds (empty, Approve? dropdown), Changelog (one "Created" row), Guide. Live and Backup have
+  the Applied by dropdown (Sudhanshu / Abhinav / Sudhanshu + Abhinav, not strict), the Posting
+  dropdown, grey text for Closed rows, green rows once Applied by is filled, a filter, and a
+  frozen header row and first column. Tab sheetIds: Live 1561982816, Backup 1, Watch 2,
+  New finds 3, Changelog 4, Guide 5. `team.toml` `setup_pending = false`.
+- Applied by is set for Tower AI/ML intern, Rubrik winter intern, ION LDP, PayPal intern
+  (Sudhanshu, from the old shortlist).
 - Resume pipeline: `templates/resume/preamble.tex` (Jake's layout, CMU Serif, fake small caps so
   ATS text extracts cleanly) + `scripts/build_resume.py` (Tectonic, one-page check, refuses
   anything outside `me/`).
 
-Not working yet:
-1. **Google Sheets connector** isn't connected on the owner's claude.ai account (only Drive and
-   Claude Docs show up). Until it is, nothing can edit the Sheet: the first tab is still named
-   "Untitled", and the Backup/Watch/New finds/Changelog/Guide tabs, the Applied by dropdown and
-   colours are missing (`team.toml` `setup_pending = true`). Once connected, attach it to the
-   routine (RemoteTrigger update → `mcp_connections`) and restart local Claude Code.
+Not yet confirmed:
+1. **First watcher run with Sheets attached** is 2026-10-16 08:05 IST. Check its report
+   (`RemoteTrigger list_runs` → `get_run_log`) says the Sheet was updated, not "Sheet sync skipped".
+   The routine prompt's step 4 (first-time layout) is now inert because `setup_pending = false`.
 2. ~~Cloud network~~: fixed. The first watcher run got HTTP 403 from every board; after the owner
    opened network access, the 18:08 UTC run scanned all 70 boards with 0 errors and pushed
    `Scan 2026-10-15: 0 new, 0 closed` to main by itself.
@@ -50,15 +55,8 @@ Not working yet:
 
 ## Next steps
 
-1. **First thing next session:** the owner says connectors are attached with senpaikazuki5669@gmail.com
-   and restarted Claude Code. Check with ToolSearch for Google Sheets tools (get_values,
-   update_values, update_spreadsheet). If they're there: finish the Sheet layout in place (step 2),
-   then attach the Sheets connector to the routine (RemoteTrigger update → `mcp_connections`; the
-   /schedule skill lists connector uuids). If only Drive tools show, the Sheets connector isn't
-   actually connected; Google Sheets is a separate entry from Google Drive in claude.ai connectors.
-2. When Sheets is connected: finish the Sheet layout (see `scripts/new_sheet.py` for the intended
-   design), set `setup_pending = false`.
-3. Abhinav: accept the repo invite, clone, `brew install tectonic poppler`, run `/onboard`.
+1. Check the 2026-10-16 morning watcher run (see "Not yet confirmed" above).
+2. Abhinav: accept the repo invite, clone, `brew install tectonic poppler`, run `/onboard`.
    That adds his `[[members]]` block; then rescan so `Fits` includes him.
-4. Work through the 43 roles in `review` (or let the watcher do 15 per run).
-5. Set up the weekly `/discover` (a second routine, or run it by hand).
+3. Work through the 43 roles in `review` (or let the watcher do 15 per run).
+4. Set up the weekly `/discover` (a second routine, or run it by hand).
