@@ -1,0 +1,26 @@
+# Copy to me/profile.toml (git-ignored). /onboard fills it in.
+id = ""                      # short lowercase id; must match a [[members]] id in team.toml
+
+[person]
+name = ""
+email = ""
+phone = ""
+location = ""                # resume header, e.g. "Pune, India"
+github = ""                  # full URL
+linkedin = ""                # full URL
+graduation = ""              # e.g. "May 2027"
+cgpa = ""
+current_role = ""
+available_from = ""
+interview_language = ""
+
+[resume]
+base = "resume.tex"          # me/resume.tex
+defendable_skills = []       # skills this person can defend in an interview
+never_claim = []             # never put these on a resume
+mention_ppo = false
+
+[drive]
+folder_id = ""
+folder_url = ""
+local_sync_dir = ""          # Google Drive for desktop folder, if installed

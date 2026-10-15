@@ -1,0 +1,7 @@
+# Personal, per machine: contact details, base resume, tailored resumes.
+/me/
+# The original resume PDF that was dropped in the project root.
+/*.pdf
+__pycache__/
+*.pyc
+.DS_Store

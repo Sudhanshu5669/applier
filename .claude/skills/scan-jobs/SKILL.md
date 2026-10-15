@@ -1,0 +1,32 @@
+---
+name: scan-jobs
+description: Scan every company's job board for new entry-level India roles, update the shared Google Sheet (new rows, closed postings, changelog), and commit the scan state. Use for the daily watcher run or whenever someone asks to check for new jobs.
+---
+
+# Scan jobs and update the Sheet
+
+Read `CLAUDE.md` first (privacy rule, Sheet columns). Read the `google-workspace` skill
+and `references/sheets.md` before the first Sheet call.
+
+1. `git pull --rebase` so you have teammates' company additions.
+2. Run `python3 scripts/scan.py`. It prints new, closed and to-review roles and writes
+   `data/state/last_scan.json`.
+3. **Review list** (plain titles whose description gave no level): for up to 15 of them,
+   run `python3 scripts/jd.py <id>` and decide. If it's entry level for a member, add it to
+   `data/manual_jobs.json` with `"fits": {"<member id>": "<reason>"}` and `"status": "open"`.
+4. **Companies without a board** (`unscanned`): check at most 8 per run, rotating by the
+   oldest date in `data/state/web_checks.json` (`{company_id: "YYYY-MM-DD"}`; missing = never).
+   Fetch the careers page (from `data/companies.json`) with WebFetch. Add any open
+   entry-level India role to `data/manual_jobs.json`; mark a manual job `"status": "closed"`
+   when its page is gone. Update `web_checks.json`.
+5. **Sheet sync**: `team.toml` has the sheet id.
+   - `get_values` on `'Live'!A:Z` and `'Backup'!A:Z`; collect the `Job ID` column into a file.
+   - `python3 scripts/sheet_rows.py --existing <file>` gives rows to append, closed ids, and
+     changelog rows.
+   - Append new rows under the last row of each tab (`update_values`), matching the tab's
+     header order. Set `Posting` to `Closed` for closed ids (find the row by Job ID).
+   - Append changelog rows to `Changelog`.
+   - Never touch `Applied by` or any `Resume:` column.
+6. Commit and push: `git add data && git commit -m "Scan <date>: <n> new, <m> closed" && git push`.
+7. Report in 5 lines or fewer: new roles (company, role, who it fits), closed, errors.
+   If a board errored twice in a row, say so; its API settings in `companies.json` may be stale.

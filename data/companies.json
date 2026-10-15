@@ -1,0 +1,1959 @@
+[
+ {
+  "id": "tower-research",
+  "name": "Tower Research Capital",
+  "segment": "main",
+  "tier": 3,
+  "pay": "Not published. HFT firms pay at the top of the market.",
+  "tags": [
+   "GenAI"
+  ],
+  "where": "Gurugram",
+  "careers": "https://job-boards.greenhouse.io/towerresearchcapital",
+  "ats": {
+   "type": "greenhouse",
+   "slug": "towerresearchcapital"
+  },
+  "notes": "Live on Tower's job board, updated 30 Sep",
+  "startup": false
+ },
+ {
+  "id": "rubrik",
+  "name": "Rubrik",
+  "segment": "main",
+  "tier": 3,
+  "pay": "New-grad packages are reported above ₹35 LPA. Intern stipend not published (third-party estimates ₹1–1.85 L a month).",
+  "tags": [
+   "Backend",
+   "Systems"
+  ],
+  "where": "Bengaluru",
+  "careers": "https://job-boards.greenhouse.io/rubrik",
+  "ats": {
+   "type": "greenhouse",
+   "slug": "rubrik"
+  },
+  "notes": "Live on Rubrik's job board, updated 2 Oct",
+  "startup": false
+ },
+ {
+  "id": "ion-group",
+  "name": "ION Group",
+  "segment": "main",
+  "tier": 1,
+  "pay": "Not published. A third-party estimate puts it at ₹14–18 LPA.",
+  "tags": [
+   "Backend",
+   "Fintech"
+  ],
+  "where": "Noida · Pune · Mumbai",
+  "careers": "https://jobs.lever.co/ion",
+  "ats": {
+   "type": "lever",
+   "slug": "ion"
+  },
+  "notes": "Live on ION's job board, posted 30 Sep",
+  "startup": false
+ },
+ {
+  "id": "nvidia",
+  "name": "NVIDIA",
+  "segment": "main",
+  "tier": 2,
+  "pay": "Not published. NVIDIA India new-grad packages are reported at ₹20–35 LPA or more.",
+  "tags": [
+   "Systems"
+  ],
+  "where": "Bengaluru · Pune",
+  "careers": "https://in.linkedin.com/jobs/view/cpu-compiler-intern-2027-at-nvidia-4477940543",
+  "ats": {
+   "type": "workday",
+   "host": "nvidia.wd5.myworkdayjobs.com",
+   "tenant": "nvidia",
+   "site": "NVIDIAExternalCareerSite"
+  },
+  "notes": "Posted on LinkedIn around 13 Oct",
+  "startup": false
+ },
+ {
+  "id": "qualcomm",
+  "name": "Qualcomm",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not published.",
+  "tags": [
+   "Systems"
+  ],
+  "where": "Chennai",
+  "careers": "https://careers.qualcomm.com/careers",
+  "ats": {
+   "type": "eightfold",
+   "host": "careers.qualcomm.com",
+   "domain": "qualcomm.com"
+  },
+  "notes": "Posted on LinkedIn around 11 Oct",
+  "startup": false
+ },
+ {
+  "id": "microsoft",
+  "name": "Microsoft",
+  "segment": "main",
+  "tier": 3,
+  "pay": "New-grad packages are reported above ₹35 LPA.",
+  "tags": [
+   "Backend",
+   "Full-stack"
+  ],
+  "where": "Several India sites, incl. Bengaluru and Noida",
+  "careers": "https://apply.careers.microsoft.com/careers/job/1970393556911730",
+  "ats": {
+   "type": "eightfold",
+   "host": "apply.careers.microsoft.com",
+   "domain": "microsoft.com"
+  },
+  "notes": "Open on a rolling basis, updated 14 Oct",
+  "startup": false
+ },
+ {
+  "id": "hackerrank",
+  "name": "HackerRank",
+  "segment": "main",
+  "tier": 1,
+  "pay": "Not published. One 2022 report puts the full-time SDE-1 offer after the internship at ₹16 L base plus variable.",
+  "tags": [
+   "Backend",
+   "Full-stack"
+  ],
+  "where": "Bengaluru (on site)",
+  "careers": "https://job-boards.greenhouse.io/hackerrank",
+  "ats": {
+   "type": "greenhouse",
+   "slug": "hackerrank"
+  },
+  "notes": "Live on HackerRank's job board, updated 15 Oct",
+  "startup": false
+ },
+ {
+  "id": "stripe",
+  "name": "Stripe",
+  "segment": "main",
+  "tier": 3,
+  "pay": "Not published. Stripe's Bengaluru engineering pay is among the highest in India.",
+  "tags": [
+   "Fintech",
+   "Backend"
+  ],
+  "where": "Bengaluru",
+  "careers": "https://job-boards.greenhouse.io/stripe",
+  "ats": {
+   "type": "greenhouse",
+   "slug": "stripe"
+  },
+  "notes": "Live on Stripe's job board, updated 7 Oct",
+  "startup": false
+ },
+ {
+  "id": "singlestore",
+  "name": "SingleStore",
+  "segment": "main",
+  "tier": 0,
+  "pay": "No new-grad figure is public. Reports put engineers with 2–4 years' experience at around ₹44 LPA.",
+  "tags": [
+   "Systems",
+   "Backend"
+  ],
+  "where": "India; its India office is in Bengaluru",
+  "careers": "https://job-boards.greenhouse.io/singlestore",
+  "ats": {
+   "type": "greenhouse",
+   "slug": "singlestore"
+  },
+  "notes": "Live on SingleStore's job board, updated 17 Sep",
+  "startup": false
+ },
+ {
+  "id": "alphagrep",
+  "name": "AlphaGrep Securities",
+  "segment": "main",
+  "tier": 3,
+  "pay": "Not published. HFT firms pay at the top of the market.",
+  "tags": [
+   "Systems",
+   "Fintech"
+  ],
+  "where": "Bengaluru",
+  "careers": "https://job-boards.greenhouse.io/alphagrepsecurities",
+  "ats": {
+   "type": "greenhouse",
+   "slug": "alphagrepsecurities"
+  },
+  "notes": "Live on AlphaGrep's job board, updated 2 Sep",
+  "startup": false
+ },
+ {
+  "id": "ubs",
+  "name": "UBS",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not published. Confirm it clears ₹12 LPA before you spend time on it.",
+  "tags": [
+   "Fintech",
+   "Backend"
+  ],
+  "where": "Pune",
+  "careers": "https://www.ubs.com/global/en/careers/early-careers.html",
+  "ats": null,
+  "notes": "Reported on a job board this month; not yet confirmed on UBS's site",
+  "startup": false
+ },
+ {
+  "id": "goldman-sachs",
+  "name": "Goldman Sachs",
+  "segment": "main",
+  "tier": 2,
+  "pay": "Engineering analyst packages are reported at ₹20 LPA or more.",
+  "tags": [
+   "Fintech",
+   "Backend"
+  ],
+  "where": "Bengaluru (also Hyderabad)",
+  "careers": "https://higher.gs.com/roles/170478",
+  "ats": null,
+  "notes": "Listed on GS's site, but the posting page failed to load on 14 Oct",
+  "startup": false
+ },
+ {
+  "id": "walmart",
+  "name": "Walmart Global Tech",
+  "segment": "main",
+  "tier": 2,
+  "pay": "New-grad packages are reported at ₹20–35 LPA.",
+  "tags": [
+   "Backend",
+   "GenAI"
+  ],
+  "where": "Bengaluru",
+  "careers": "https://careers.walmart.com/",
+  "ats": null,
+  "notes": "Posted in May 2026; no software intern posting was on Walmart's board on 15 Oct",
+  "startup": false
+ },
+ {
+  "id": "paypal",
+  "name": "PayPal",
+  "segment": "main",
+  "tier": 2,
+  "pay": "New-grad packages are reported at ₹20–35 LPA.",
+  "tags": [
+   "Fintech",
+   "Backend"
+  ],
+  "where": "Bengaluru · Chennai",
+  "careers": "https://careers.pypl.com/home/",
+  "ats": {
+   "type": "eightfold",
+   "host": "paypal.eightfold.ai",
+   "domain": "paypal.com"
+  },
+  "notes": "Seen on Unstop for 2027 graduates; posting date unclear",
+  "startup": false
+ },
+ {
+  "id": "atlassian",
+  "name": "Atlassian",
+  "segment": "main",
+  "tier": 3,
+  "pay": "New-grad packages are reported above ₹35 LPA.",
+  "tags": [
+   "Backend"
+  ],
+  "where": "Bengaluru · remote in India",
+  "careers": "https://www.atlassian.com/company/careers/earlycareers",
+  "ats": null,
+  "notes": "India grad hiring is mostly through campuses; off-campus roles appear on the early-careers page",
+  "startup": false
+ },
+ {
+  "id": "uber",
+  "name": "Uber",
+  "segment": "main",
+  "tier": 3,
+  "pay": "New-grad packages are reported above ₹35 LPA.",
+  "tags": [
+   "Backend",
+   "Systems"
+  ],
+  "where": "Bengaluru",
+  "careers": "https://www.uber.com/us/en/careers/teams/university/",
+  "ats": null,
+  "notes": "Off-campus drives stay open for only a day or two, so check weekly",
+  "startup": false
+ },
+ {
+  "id": "linkedin",
+  "name": "LinkedIn",
+  "segment": "main",
+  "tier": 3,
+  "pay": "New-grad packages are reported above ₹35 LPA.",
+  "tags": [
+   "Backend"
+  ],
+  "where": "Bengaluru",
+  "careers": "https://jobs.lever.co/linkedin",
+  "ats": {
+   "type": "lever",
+   "slug": "linkedin"
+  },
+  "notes": "Student roles are posted on the careers site",
+  "startup": false
+ },
+ {
+  "id": "de-shaw",
+  "name": "D. E. Shaw India",
+  "segment": "main",
+  "tier": 3,
+  "pay": "Reported above ₹35 LPA.",
+  "tags": [
+   "Backend",
+   "Fintech"
+  ],
+  "where": "Gurugram · Bengaluru (also Hyderabad)",
+  "careers": "https://www.deshawindia.com/careers",
+  "ats": null,
+  "notes": "Runs off-campus fresher drives; a referral improves your odds",
+  "startup": false
+ },
+ {
+  "id": "graviton",
+  "name": "Graviton Research Capital",
+  "segment": "main",
+  "tier": 3,
+  "pay": "High-frequency trading; reported well above ₹35 LPA.",
+  "tags": [
+   "Systems"
+  ],
+  "where": "Gurugram",
+  "careers": "https://www.gravitontrading.com/careers.html",
+  "ats": {
+   "type": "greenhouse",
+   "slug": "gravitonresearchcapital"
+  },
+  "notes": "The current intern posting is for 2028 graduates; watch for 2027 new-grad roles",
+  "startup": false
+ },
+ {
+  "id": "rippling",
+  "name": "Rippling",
+  "segment": "main",
+  "tier": 3,
+  "pay": "Reported above ₹35 LPA.",
+  "tags": [
+   "Backend",
+   "Full-stack"
+  ],
+  "where": "Bengaluru",
+  "careers": "https://www.rippling.com/careers",
+  "ats": null,
+  "notes": "Hires in Bengaluru through the year",
+  "startup": false
+ },
+ {
+  "id": "adobe",
+  "name": "Adobe",
+  "segment": "main",
+  "tier": 2,
+  "pay": "Reported at ₹20–35 LPA or more.",
+  "tags": [
+   "Backend",
+   "GenAI"
+  ],
+  "where": "Noida · Bengaluru",
+  "careers": "https://careers.adobe.com/us/en/university",
+  "ats": {
+   "type": "workday",
+   "host": "adobe.wd5.myworkdayjobs.com",
+   "tenant": "adobe",
+   "site": "external_experienced"
+  },
+  "notes": "Six- and twelve-month intern postings appear through the year",
+  "startup": false
+ },
+ {
+  "id": "salesforce",
+  "name": "Salesforce",
+  "segment": "main",
+  "tier": 2,
+  "pay": "Reported at ₹20–35 LPA or more.",
+  "tags": [
+   "Backend",
+   "GenAI"
+  ],
+  "where": "Bengaluru (also Hyderabad)",
+  "careers": "https://www.salesforce.com/company/careers/university/",
+  "ats": {
+   "type": "workday",
+   "host": "salesforce.wd12.myworkdayjobs.com",
+   "tenant": "salesforce",
+   "site": "External_Career_Site"
+  },
+  "notes": "Summer 2027 interns are for 2028 graduates; watch for AMTS new-grad roles",
+  "startup": false
+ },
+ {
+  "id": "intuit",
+  "name": "Intuit",
+  "segment": "main",
+  "tier": 2,
+  "pay": "Reported at ₹20–35 LPA.",
+  "tags": [
+   "Fintech",
+   "GenAI"
+  ],
+  "where": "Bengaluru",
+  "careers": "https://jobs.intuit.com/",
+  "ats": null,
+  "notes": "Its open intern role is for 2028 graduates; watch for 2027 Software Engineer 1 roles",
+  "startup": false
+ },
+ {
+  "id": "nutanix",
+  "name": "Nutanix",
+  "segment": "main",
+  "tier": 2,
+  "pay": "Reported at ₹20–35 LPA.",
+  "tags": [
+   "Backend",
+   "Systems"
+  ],
+  "where": "Bengaluru · Pune",
+  "careers": "https://careers.nutanix.com/",
+  "ats": null,
+  "notes": "Intern postings usually appear between September and November",
+  "startup": false
+ },
+ {
+  "id": "cohesity",
+  "name": "Cohesity",
+  "segment": "main",
+  "tier": 2,
+  "pay": "Reported at ₹20–35 LPA.",
+  "tags": [
+   "Backend",
+   "Systems"
+  ],
+  "where": "Bengaluru · Pune",
+  "careers": "https://www.cohesity.com/company/careers/",
+  "ats": null,
+  "notes": "Has run intern postings open to the 2026 and 2027 batches",
+  "startup": false
+ },
+ {
+  "id": "zscaler",
+  "name": "Zscaler",
+  "segment": "main",
+  "tier": 1,
+  "pay": "Reported at ₹12–20 LPA.",
+  "tags": [
+   "Backend",
+   "Systems"
+  ],
+  "where": "Mohali (Chandigarh) · Bengaluru",
+  "careers": "https://www.zscaler.com/careers",
+  "ats": {
+   "type": "greenhouse",
+   "slug": "zscaler"
+  },
+  "notes": "The programme usually opens in Sep–Oct and closes around December",
+  "startup": false
+ },
+ {
+  "id": "oracle",
+  "name": "Oracle",
+  "segment": "main",
+  "tier": 1,
+  "pay": "Varies by team; reported at ₹12–30 LPA.",
+  "tags": [
+   "Backend"
+  ],
+  "where": "Bengaluru · Noida",
+  "careers": "https://www.oracle.com/careers/students-grads/",
+  "ats": null,
+  "notes": "Grad roles are posted on the students page; the OCI cloud teams pay the most",
+  "startup": false
+ },
+ {
+  "id": "visa",
+  "name": "Visa",
+  "segment": "main",
+  "tier": 2,
+  "pay": "Reported at ₹20–35 LPA.",
+  "tags": [
+   "Fintech",
+   "Backend"
+  ],
+  "where": "Bengaluru",
+  "careers": "https://visa.wd5.myworkdayjobs.com/Visa_Early_Careers",
+  "ats": {
+   "type": "workday",
+   "host": "visa.wd5.myworkdayjobs.com",
+   "tenant": "visa",
+   "site": "Visa"
+  },
+  "notes": "Its 2027 new-grad roles so far are in the US; watch the early-careers portal for Bengaluru",
+  "startup": false
+ },
+ {
+  "id": "mastercard",
+  "name": "Mastercard",
+  "segment": "main",
+  "tier": 1,
+  "pay": "Reported at ₹12–20 LPA.",
+  "tags": [
+   "Fintech",
+   "Backend"
+  ],
+  "where": "Pune · Gurugram",
+  "careers": "https://careers.mastercard.com/",
+  "ats": {
+   "type": "workday",
+   "host": "mastercard.wd1.myworkdayjobs.com",
+   "tenant": "mastercard",
+   "site": "CorporateCareers"
+  },
+  "notes": "Student roles are posted on the careers site",
+  "startup": false
+ },
+ {
+  "id": "amex",
+  "name": "American Express",
+  "segment": "main",
+  "tier": 1,
+  "pay": "Reported at ₹12–20 LPA.",
+  "tags": [
+   "Fintech",
+   "Backend"
+  ],
+  "where": "Gurugram · Bengaluru",
+  "careers": "https://www.americanexpress.com/en-us/careers/",
+  "ats": null,
+  "notes": "Campus and off-campus roles are posted on the careers site",
+  "startup": false
+ },
+ {
+  "id": "jpmorgan",
+  "name": "JPMorgan Chase",
+  "segment": "main",
+  "tier": 1,
+  "pay": "Reported at ₹12–20 LPA.",
+  "tags": [
+   "Fintech",
+   "Backend"
+  ],
+  "where": "Bengaluru · Mumbai",
+  "careers": "https://careers.jpmorgan.com/in/en/students/programs",
+  "ats": null,
+  "notes": "Its summer internships are for 2028 graduates; watch for the 2027 full-time programme",
+  "startup": false
+ },
+ {
+  "id": "morgan-stanley",
+  "name": "Morgan Stanley",
+  "segment": "main",
+  "tier": 1,
+  "pay": "Reported around ₹20 LPA.",
+  "tags": [
+   "Fintech",
+   "Backend"
+  ],
+  "where": "Mumbai · Bengaluru",
+  "careers": "https://www.morganstanley.com/people-opportunities/students-graduates/",
+  "ats": {
+   "type": "workday",
+   "host": "ms.wd5.myworkdayjobs.com",
+   "tenant": "ms",
+   "site": "External"
+  },
+  "notes": "No India 2027 posting found yet; check the students page",
+  "startup": false
+ },
+ {
+  "id": "arcesium",
+  "name": "Arcesium",
+  "segment": "main",
+  "tier": 2,
+  "pay": "Reported at ₹20–35 LPA.",
+  "tags": [
+   "Fintech",
+   "Backend"
+  ],
+  "where": "Bengaluru (also Hyderabad)",
+  "careers": "https://www.arcesium.com/careers",
+  "ats": null,
+  "notes": "Hires interns and graduates through campuses and its careers page",
+  "startup": false
+ },
+ {
+  "id": "media-net",
+  "name": "Media.net",
+  "segment": "main",
+  "tier": 2,
+  "pay": "Reported at ₹20–35 LPA.",
+  "tags": [
+   "Backend"
+  ],
+  "where": "Mumbai · Bengaluru",
+  "careers": "https://careers.media.net/",
+  "ats": null,
+  "notes": "Mostly campus hiring; check the careers site",
+  "startup": false
+ },
+ {
+  "id": "sprinklr",
+  "name": "Sprinklr",
+  "segment": "main",
+  "tier": 2,
+  "pay": "Reported at ₹20–35 LPA.",
+  "tags": [
+   "Backend",
+   "GenAI"
+  ],
+  "where": "Gurugram · Bengaluru",
+  "careers": "https://www.sprinklr.com/careers/",
+  "ats": {
+   "type": "workday",
+   "host": "sprinklr.wd1.myworkdayjobs.com",
+   "tenant": "sprinklr",
+   "site": "careers"
+  },
+  "notes": "Hires freshers for Gurugram through the year, so check often",
+  "startup": false
+ },
+ {
+  "id": "expedia",
+  "name": "Expedia Group",
+  "segment": "main",
+  "tier": 2,
+  "pay": "Reported at ₹20–35 LPA.",
+  "tags": [
+   "Backend"
+  ],
+  "where": "Gurugram · Bengaluru",
+  "careers": "https://careers.expediagroup.com/",
+  "ats": null,
+  "notes": "Some SDE I postings ask for 6 months to 2 years of experience, so read each one",
+  "startup": false
+ },
+ {
+  "id": "makemytrip",
+  "name": "MakeMyTrip",
+  "segment": "main",
+  "tier": 1,
+  "pay": "Reported at ₹12–20 LPA or more.",
+  "tags": [
+   "Backend"
+  ],
+  "where": "Gurugram · Bengaluru",
+  "careers": "https://careers.makemytrip.com/",
+  "ats": null,
+  "notes": "Roles are posted on the careers site",
+  "startup": false
+ },
+ {
+  "id": "eternal",
+  "name": "Eternal (Zomato, Blinkit)",
+  "segment": "main",
+  "tier": 2,
+  "pay": "Reported at ₹20–35 LPA.",
+  "tags": [
+   "Backend"
+  ],
+  "where": "Gurugram",
+  "careers": "https://www.eternal.com/careers/",
+  "ats": null,
+  "notes": "No SDE intern posting found on 15 Oct",
+  "startup": false
+ },
+ {
+  "id": "myntra",
+  "name": "Myntra",
+  "segment": "main",
+  "tier": 2,
+  "pay": "Reported at ₹20–35 LPA.",
+  "tags": [
+   "Backend"
+  ],
+  "where": "Bengaluru",
+  "careers": "https://careers.myntra.com/",
+  "ats": null,
+  "notes": "Roles are posted on the careers site",
+  "startup": false
+ },
+ {
+  "id": "meesho",
+  "name": "Meesho",
+  "segment": "main",
+  "tier": 2,
+  "pay": "Reported at ₹20–35 LPA.",
+  "tags": [
+   "Backend"
+  ],
+  "where": "Bengaluru",
+  "careers": "https://www.meesho.io/jobs",
+  "ats": {
+   "type": "lever",
+   "slug": "meesho"
+  },
+  "notes": "Ran an open SDE-trainee drive in early 2025 with a ₹1 L a month stipend",
+  "startup": false
+ },
+ {
+  "id": "phonepe",
+  "name": "PhonePe",
+  "segment": "main",
+  "tier": 2,
+  "pay": "Reported at ₹20–35 LPA.",
+  "tags": [
+   "Fintech",
+   "Backend"
+  ],
+  "where": "Bengaluru · Pune",
+  "careers": "https://www.phonepe.com/careers/",
+  "ats": null,
+  "notes": "Roles are posted on the careers site",
+  "startup": false
+ },
+ {
+  "id": "razorpay",
+  "name": "Razorpay",
+  "segment": "main",
+  "tier": 2,
+  "pay": "Reported at ₹20–35 LPA.",
+  "tags": [
+   "Fintech",
+   "Backend"
+  ],
+  "where": "Bengaluru",
+  "careers": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited",
+  "ats": {
+   "type": "greenhouse",
+   "slug": "razorpaysoftwareprivatelimited"
+  },
+  "notes": "No intern roles on its job board on 15 Oct",
+  "startup": false
+ },
+ {
+  "id": "cred",
+  "name": "CRED",
+  "segment": "main",
+  "tier": 2,
+  "pay": "Reported at ₹20–35 LPA.",
+  "tags": [
+   "Fintech",
+   "Backend"
+  ],
+  "where": "Bengaluru",
+  "careers": "https://careers.cred.club/",
+  "ats": {
+   "type": "lever",
+   "slug": "cred"
+  },
+  "notes": "No engineering roles on its job board on 15 Oct",
+  "startup": false
+ },
+ {
+  "id": "swiggy",
+  "name": "Swiggy",
+  "segment": "main",
+  "tier": 1,
+  "pay": "Associate SDE reported at ₹12–20 LPA; SDE-1 pays more.",
+  "tags": [
+   "Backend"
+  ],
+  "where": "Bengaluru",
+  "careers": "https://careers.swiggy.com/",
+  "ats": {
+   "type": "smartrecruiters",
+   "slug": "swiggy"
+  },
+  "notes": "Its last associate-SDE drive was for the 2025 and 2026 batches",
+  "startup": false
+ },
+ {
+  "id": "groww",
+  "name": "Groww",
+  "segment": "main",
+  "tier": 2,
+  "pay": "Reported at ₹20–35 LPA.",
+  "tags": [
+   "Fintech",
+   "Backend"
+  ],
+  "where": "Bengaluru",
+  "careers": "https://groww.in/careers",
+  "ats": {
+   "type": "greenhouse",
+   "slug": "groww"
+  },
+  "notes": "Roles are posted on the careers site",
+  "startup": false
+ },
+ {
+  "id": "navi",
+  "name": "Navi",
+  "segment": "main",
+  "tier": 2,
+  "pay": "Reported at ₹20–35 LPA.",
+  "tags": [
+   "Fintech",
+   "Backend"
+  ],
+  "where": "Bengaluru",
+  "careers": "https://www.navi.com/careers",
+  "ats": null,
+  "notes": "Roles are posted on the careers site",
+  "startup": false
+ },
+ {
+  "id": "zepto",
+  "name": "Zepto",
+  "segment": "main",
+  "tier": 2,
+  "pay": "Reported at ₹20–35 LPA.",
+  "tags": [
+   "Backend"
+  ],
+  "where": "Bengaluru · Mumbai",
+  "careers": "https://www.zeptonow.com/careers",
+  "ats": null,
+  "notes": "Roles are posted on the careers site",
+  "startup": false
+ },
+ {
+  "id": "juspay",
+  "name": "Juspay",
+  "segment": "main",
+  "tier": 2,
+  "pay": "Reported at ₹20–35 LPA.",
+  "tags": [
+   "Fintech",
+   "Backend"
+  ],
+  "where": "Bengaluru",
+  "careers": "https://juspay.io/careers",
+  "ats": null,
+  "notes": "Runs a yearly hiring challenge; the last one closed in July 2025",
+  "startup": false
+ },
+ {
+  "id": "browserstack",
+  "name": "BrowserStack",
+  "segment": "main",
+  "tier": 2,
+  "pay": "Reported at ₹20–35 LPA.",
+  "tags": [
+   "Backend",
+   "Systems"
+  ],
+  "where": "Mumbai · Bengaluru",
+  "careers": "https://www.browserstack.com/careers",
+  "ats": null,
+  "notes": "Roles are posted on the careers site",
+  "startup": false
+ },
+ {
+  "id": "postman",
+  "name": "Postman",
+  "segment": "main",
+  "tier": 2,
+  "pay": "Reported at ₹20–35 LPA.",
+  "tags": [
+   "Backend",
+   "Full-stack"
+  ],
+  "where": "Bengaluru",
+  "careers": "https://www.postman.com/company/careers/",
+  "ats": null,
+  "notes": "Roles are posted on the careers site",
+  "startup": false
+ },
+ {
+  "id": "tekion",
+  "name": "Tekion",
+  "segment": "main",
+  "tier": 2,
+  "pay": "Reported at ₹20–35 LPA.",
+  "tags": [
+   "Backend"
+  ],
+  "where": "Bengaluru · Chennai",
+  "careers": "https://tekion.com/careers",
+  "ats": {
+   "type": "ashby",
+   "slug": "tekion"
+  },
+  "notes": "Roles are posted on the careers site",
+  "startup": false
+ },
+ {
+  "id": "urban-company",
+  "name": "Urban Company",
+  "segment": "main",
+  "tier": 2,
+  "pay": "Reported at ₹20–35 LPA.",
+  "tags": [
+   "Backend"
+  ],
+  "where": "Gurugram",
+  "careers": "https://careers.urbancompany.com/",
+  "ats": null,
+  "notes": "Roles are posted on the careers site",
+  "startup": false
+ },
+ {
+  "id": "mongodb",
+  "name": "MongoDB",
+  "segment": "main",
+  "tier": 2,
+  "pay": "Reported at ₹20–35 LPA.",
+  "tags": [
+   "Backend",
+   "Systems"
+  ],
+  "where": "Gurugram · Bengaluru",
+  "careers": "https://www.mongodb.com/company/careers",
+  "ats": {
+   "type": "greenhouse",
+   "slug": "mongodb"
+  },
+  "notes": "Today's entry roles are in support engineering; watch for software engineering",
+  "startup": false
+ },
+ {
+  "id": "druva",
+  "name": "Druva",
+  "segment": "main",
+  "tier": 1,
+  "pay": "Reported at ₹12–20 LPA or more.",
+  "tags": [
+   "Backend"
+  ],
+  "where": "Pune",
+  "careers": "https://www.druva.com/about/careers",
+  "ats": {
+   "type": "greenhouse",
+   "slug": "druva"
+  },
+  "notes": "Roles are posted on the careers site",
+  "startup": false
+ },
+ {
+  "id": "pubmatic",
+  "name": "PubMatic",
+  "segment": "main",
+  "tier": 1,
+  "pay": "Reported at ₹12–20 LPA.",
+  "tags": [
+   "Backend"
+  ],
+  "where": "Pune",
+  "careers": "https://pubmatic.com/careers/",
+  "ats": {
+   "type": "greenhouse",
+   "slug": "pubmatic"
+  },
+  "notes": "Roles are posted on the careers site",
+  "startup": false
+ },
+ {
+  "id": "synopsys",
+  "name": "Synopsys",
+  "segment": "main",
+  "tier": 1,
+  "pay": "Reported at ₹12–20 LPA or more.",
+  "tags": [
+   "Systems"
+  ],
+  "where": "Noida · Bengaluru · Pune",
+  "careers": "https://careers.synopsys.com/",
+  "ats": null,
+  "notes": "Roles are posted on the careers site",
+  "startup": false
+ },
+ {
+  "id": "cadence",
+  "name": "Cadence",
+  "segment": "main",
+  "tier": 1,
+  "pay": "Reported at ₹12–20 LPA or more.",
+  "tags": [
+   "Systems"
+  ],
+  "where": "Noida · Bengaluru · Pune",
+  "careers": "https://www.cadence.com/en_US/home/company/careers.html",
+  "ats": {
+   "type": "workday",
+   "host": "cadence.wd1.myworkdayjobs.com",
+   "tenant": "cadence",
+   "site": "External_Careers"
+  },
+  "notes": "Roles are posted on the careers site",
+  "startup": false
+ },
+ {
+  "id": "samsung-rnd",
+  "name": "Samsung R&D Institute",
+  "segment": "main",
+  "tier": 1,
+  "pay": "Reported at ₹12–20 LPA or more.",
+  "tags": [
+   "Systems",
+   "GenAI"
+  ],
+  "where": "Bengaluru · Noida",
+  "careers": "https://research.samsung.com/careers",
+  "ats": null,
+  "notes": "Mostly campus hiring; off-campus roles appear on Samsung Research's careers page",
+  "startup": false
+ },
+ {
+  "id": "sarvam",
+  "name": "Sarvam AI",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not published.",
+  "tags": [
+   "GenAI"
+  ],
+  "where": "Bengaluru",
+  "careers": "https://www.sarvam.ai/careers",
+  "ats": {
+   "type": "ashby",
+   "slug": "sarvam"
+  },
+  "notes": "An Indian LLM lab; roles are posted on its careers page",
+  "startup": true
+ },
+ {
+  "id": "ukg",
+  "name": "UKG",
+  "segment": "backup",
+  "tier": 0,
+  "pay": "No reliable fresher figure; job-board estimates run from ₹9 to ₹22 LPA. Check it clears ₹12 LPA.",
+  "tags": [
+   "Backend",
+   "GenAI"
+  ],
+  "where": "Noida · Pune · Bengaluru",
+  "careers": "https://apply.ukg.com/careers",
+  "ats": null,
+  "notes": "No intern or new-grad engineering roles on UKG's job board on 15 Oct; its India openings all ask for 2+ years",
+  "startup": false
+ },
+ {
+  "id": "zs",
+  "name": "ZS",
+  "segment": "backup",
+  "tier": 1,
+  "pay": "Reported at ₹10–15 LPA with a large variable part. One fresher offer was ₹15 LPA CTC on ₹10 LPA fixed, so compare the fixed pay with your ₹12 LPA floor.",
+  "tags": [
+   "Backend",
+   "GenAI"
+  ],
+  "where": "Pune · Gurugram · Noida · Bengaluru",
+  "careers": "https://jobs.zs.com/jobs",
+  "ats": null,
+  "notes": "No fresher technology roles on ZS's job board on 15 Oct. One job board reports a fresher drive running until 22 Oct, but ZS's own site doesn't list it.",
+  "startup": false
+ },
+ {
+  "id": "accenture",
+  "name": "Accenture",
+  "segment": "backup",
+  "tier": -1,
+  "pay": "Advanced ASE was reported at ₹6.5 LPA in metros (₹5.9 LPA in smaller cities) for the 2026 batch, about half your Bajaj PPO. ASE pays less.",
+  "tags": [
+   "Backend"
+  ],
+  "where": "Most Indian cities, incl. Bengaluru, Pune, Gurugram, Jaipur",
+  "careers": "https://www.accenture.com/in-en/careers",
+  "ats": null,
+  "notes": "No India fresher posting on Accenture's job board on 15 Oct; drives for each batch are announced on its India careers site",
+  "startup": false
+ },
+ {
+  "id": "cardekho",
+  "name": "CarDekho Group",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not confirmed. Check it clears ₹12 LPA.",
+  "tags": [
+   "Backend"
+  ],
+  "where": "Jaipur · Gurugram",
+  "careers": "https://careers.cardekho.com/",
+  "ats": null,
+  "notes": "The main tech employer in Jaipur",
+  "startup": false
+ },
+ {
+  "id": "google",
+  "name": "Google",
+  "segment": "main",
+  "tier": 3,
+  "pay": "Reported above ₹35 LPA.",
+  "tags": [
+   "Backend"
+  ],
+  "where": "Bengaluru · Gurugram · Pune",
+  "careers": "https://www.google.com/about/careers/applications/students/",
+  "ats": null,
+  "notes": "Applications closed on 15 Sep 2026",
+  "startup": false
+ },
+ {
+  "id": "amazon",
+  "name": "Amazon",
+  "segment": "main",
+  "tier": 2,
+  "pay": "SDE-1 packages are reported at ₹20–35 LPA or more with the sign-on bonus.",
+  "tags": [
+   "Backend"
+  ],
+  "where": "Bengaluru · Pune · Delhi NCR · Chennai",
+  "careers": "https://www.amazon.jobs/en/business_categories/student-programs",
+  "ats": {
+   "type": "amazon"
+  },
+  "notes": "Opened 7 Sep; the posting had been removed by 14 Oct",
+  "startup": false
+ },
+ {
+  "id": "cisco",
+  "name": "Cisco",
+  "segment": "main",
+  "tier": 2,
+  "pay": "Reported at ₹20–35 LPA.",
+  "tags": [
+   "Systems",
+   "Backend"
+  ],
+  "where": "Bengaluru",
+  "careers": "https://careers.cisco.com/",
+  "ats": {
+   "type": "workday",
+   "host": "cisco.wd5.myworkdayjobs.com",
+   "tenant": "cisco",
+   "site": "Cisco_Careers"
+  },
+  "notes": "Stopped accepting applications by 14 Oct; this role reopens from time to time",
+  "startup": false
+ },
+ {
+  "id": "flipkart",
+  "name": "Flipkart",
+  "segment": "main",
+  "tier": 2,
+  "pay": "SDE-1 packages are reported at ₹20–35 LPA or more.",
+  "tags": [
+   "Backend"
+  ],
+  "where": "Bengaluru",
+  "careers": "https://www.flipkartcareers.com/",
+  "ats": null,
+  "notes": "Registration closed on 7 Jul; watch for SDE-1 and winter-intern drives",
+  "startup": false
+ },
+ {
+  "id": "crowdstrike",
+  "name": "CrowdStrike",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Systems",
+   "Backend"
+  ],
+  "where": "Pune · Bengaluru",
+  "careers": "https://www.crowdstrike.com/careers/",
+  "ats": {
+   "type": "workday",
+   "host": "crowdstrike.wd5.myworkdayjobs.com",
+   "tenant": "crowdstrike",
+   "site": "crowdstrikecareers"
+  },
+  "notes": "",
+  "startup": false
+ },
+ {
+  "id": "intel",
+  "name": "Intel",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Systems"
+  ],
+  "where": "Bengaluru",
+  "careers": "https://jobs.intel.com/",
+  "ats": {
+   "type": "workday",
+   "host": "intel.wd1.myworkdayjobs.com",
+   "tenant": "intel",
+   "site": "External"
+  },
+  "notes": "",
+  "startup": false
+ },
+ {
+  "id": "target",
+  "name": "Target in India",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Backend"
+  ],
+  "where": "Bengaluru",
+  "careers": "https://india.target.com/careers",
+  "ats": {
+   "type": "workday",
+   "host": "target.wd5.myworkdayjobs.com",
+   "tenant": "target",
+   "site": "targetcareers"
+  },
+  "notes": "",
+  "startup": false
+ },
+ {
+  "id": "deutsche-bank",
+  "name": "Deutsche Bank",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Fintech",
+   "Backend"
+  ],
+  "where": "Pune · Bengaluru · Mumbai",
+  "careers": "https://careers.db.com/",
+  "ats": {
+   "type": "workday",
+   "host": "db.wd3.myworkdayjobs.com",
+   "tenant": "db",
+   "site": "DBWebsite"
+  },
+  "notes": "",
+  "startup": false
+ },
+ {
+  "id": "atlan",
+  "name": "Atlan",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Backend",
+   "GenAI"
+  ],
+  "where": "India",
+  "careers": "https://jobs.ashbyhq.com/atlan",
+  "ats": {
+   "type": "ashby",
+   "slug": "atlan"
+  },
+  "notes": "",
+  "startup": true
+ },
+ {
+  "id": "composio",
+  "name": "Composio",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "GenAI",
+   "Backend"
+  ],
+  "where": "India",
+  "careers": "https://jobs.ashbyhq.com/composio",
+  "ats": {
+   "type": "ashby",
+   "slug": "composio"
+  },
+  "notes": "",
+  "startup": true
+ },
+ {
+  "id": "inmobi",
+  "name": "InMobi",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Backend"
+  ],
+  "where": "India",
+  "careers": "https://job-boards.greenhouse.io/inmobi",
+  "ats": {
+   "type": "greenhouse",
+   "slug": "inmobi"
+  },
+  "notes": "",
+  "startup": true
+ },
+ {
+  "id": "glance",
+  "name": "Glance",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Backend"
+  ],
+  "where": "India",
+  "careers": "https://job-boards.greenhouse.io/glance",
+  "ats": {
+   "type": "greenhouse",
+   "slug": "glance"
+  },
+  "notes": "",
+  "startup": true
+ },
+ {
+  "id": "cars24",
+  "name": "CARS24",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Backend"
+  ],
+  "where": "India",
+  "careers": "https://jobs.smartrecruiters.com/cars24",
+  "ats": {
+   "type": "smartrecruiters",
+   "slug": "cars24"
+  },
+  "notes": "",
+  "startup": true
+ },
+ {
+  "id": "whatfix",
+  "name": "Whatfix",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Backend"
+  ],
+  "where": "India",
+  "careers": "https://jobs.smartrecruiters.com/whatfix",
+  "ats": {
+   "type": "smartrecruiters",
+   "slug": "whatfix"
+  },
+  "notes": "",
+  "startup": true
+ },
+ {
+  "id": "observeai",
+  "name": "Observe.AI",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "GenAI",
+   "Backend"
+  ],
+  "where": "India",
+  "careers": "https://job-boards.greenhouse.io/observeai",
+  "ats": {
+   "type": "greenhouse",
+   "slug": "observeai"
+  },
+  "notes": "",
+  "startup": true
+ },
+ {
+  "id": "scaler",
+  "name": "Scaler (InterviewBit)",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Backend"
+  ],
+  "where": "India",
+  "careers": "https://jobs.smartrecruiters.com/interviewbit",
+  "ats": {
+   "type": "smartrecruiters",
+   "slug": "interviewbit"
+  },
+  "notes": "",
+  "startup": true
+ },
+ {
+  "id": "pocketfm",
+  "name": "Pocket FM",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Backend"
+  ],
+  "where": "India",
+  "careers": "https://jobs.lever.co/pocketfm",
+  "ats": {
+   "type": "lever",
+   "slug": "pocketfm"
+  },
+  "notes": "",
+  "startup": true
+ },
+ {
+  "id": "hevo",
+  "name": "Hevo Data",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Backend"
+  ],
+  "where": "India",
+  "careers": "https://jobs.lever.co/hevodata",
+  "ats": {
+   "type": "lever",
+   "slug": "hevodata"
+  },
+  "notes": "",
+  "startup": true
+ },
+ {
+  "id": "devrev",
+  "name": "DevRev",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Backend",
+   "GenAI"
+  ],
+  "where": "India",
+  "careers": "https://job-boards.greenhouse.io/devrev",
+  "ats": {
+   "type": "greenhouse",
+   "slug": "devrev"
+  },
+  "notes": "",
+  "startup": true
+ },
+ {
+  "id": "zeta",
+  "name": "Zeta",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Fintech",
+   "Backend"
+  ],
+  "where": "India",
+  "careers": "https://jobs.lever.co/zeta",
+  "ats": {
+   "type": "lever",
+   "slug": "zeta"
+  },
+  "notes": "",
+  "startup": true
+ },
+ {
+  "id": "mindtickle",
+  "name": "Mindtickle",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Backend"
+  ],
+  "where": "India",
+  "careers": "https://jobs.lever.co/mindtickle",
+  "ats": {
+   "type": "lever",
+   "slug": "mindtickle"
+  },
+  "notes": "",
+  "startup": true
+ },
+ {
+  "id": "unacademy",
+  "name": "Unacademy",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Backend"
+  ],
+  "where": "India",
+  "careers": "https://jobs.smartrecruiters.com/unacademy",
+  "ats": {
+   "type": "smartrecruiters",
+   "slug": "unacademy"
+  },
+  "notes": "",
+  "startup": true
+ },
+ {
+  "id": "databricks",
+  "name": "Databricks",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Backend",
+   "Systems"
+  ],
+  "where": "India",
+  "careers": "https://job-boards.greenhouse.io/databricks",
+  "ats": {
+   "type": "greenhouse",
+   "slug": "databricks"
+  },
+  "notes": "",
+  "startup": false
+ },
+ {
+  "id": "snowflake",
+  "name": "Snowflake",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Systems",
+   "Backend"
+  ],
+  "where": "India",
+  "careers": "https://jobs.ashbyhq.com/snowflake",
+  "ats": {
+   "type": "ashby",
+   "slug": "snowflake"
+  },
+  "notes": "",
+  "startup": false
+ },
+ {
+  "id": "okta",
+  "name": "Okta",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Backend"
+  ],
+  "where": "India",
+  "careers": "https://job-boards.greenhouse.io/okta",
+  "ats": {
+   "type": "greenhouse",
+   "slug": "okta"
+  },
+  "notes": "",
+  "startup": false
+ },
+ {
+  "id": "twilio",
+  "name": "Twilio",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Backend"
+  ],
+  "where": "India",
+  "careers": "https://job-boards.greenhouse.io/twilio",
+  "ats": {
+   "type": "greenhouse",
+   "slug": "twilio"
+  },
+  "notes": "",
+  "startup": false
+ },
+ {
+  "id": "harness",
+  "name": "Harness",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Backend"
+  ],
+  "where": "India",
+  "careers": "https://job-boards.greenhouse.io/harnessinc",
+  "ats": {
+   "type": "greenhouse",
+   "slug": "harnessinc"
+  },
+  "notes": "",
+  "startup": false
+ },
+ {
+  "id": "freshworks",
+  "name": "Freshworks",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Backend"
+  ],
+  "where": "India",
+  "careers": "https://jobs.smartrecruiters.com/freshworks",
+  "ats": {
+   "type": "smartrecruiters",
+   "slug": "freshworks"
+  },
+  "notes": "",
+  "startup": false
+ },
+ {
+  "id": "coinbase",
+  "name": "Coinbase",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Fintech",
+   "Backend"
+  ],
+  "where": "India",
+  "careers": "https://job-boards.greenhouse.io/coinbase",
+  "ats": {
+   "type": "greenhouse",
+   "slug": "coinbase"
+  },
+  "notes": "",
+  "startup": false
+ },
+ {
+  "id": "grab",
+  "name": "Grab",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Backend"
+  ],
+  "where": "India",
+  "careers": "https://jobs.smartrecruiters.com/grab",
+  "ats": {
+   "type": "smartrecruiters",
+   "slug": "grab"
+  },
+  "notes": "",
+  "startup": false
+ },
+ {
+  "id": "dunzo",
+  "name": "Commvault",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Backend"
+  ],
+  "where": "India",
+  "careers": "https://job-boards.greenhouse.io/commvault",
+  "ats": {
+   "type": "greenhouse",
+   "slug": "commvault"
+  },
+  "notes": "",
+  "startup": false
+ },
+ {
+  "id": "cockroach",
+  "name": "Cockroach Labs",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Systems"
+  ],
+  "where": "India",
+  "careers": "https://job-boards.greenhouse.io/cockroachlabs",
+  "ats": {
+   "type": "greenhouse",
+   "slug": "cockroachlabs"
+  },
+  "notes": "",
+  "startup": false
+ },
+ {
+  "id": "elastic",
+  "name": "Elastic",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Systems",
+   "Backend"
+  ],
+  "where": "India",
+  "careers": "https://job-boards.greenhouse.io/elastic",
+  "ats": {
+   "type": "greenhouse",
+   "slug": "elastic"
+  },
+  "notes": "",
+  "startup": false
+ },
+ {
+  "id": "gitlab",
+  "name": "GitLab",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Backend"
+  ],
+  "where": "India",
+  "careers": "https://job-boards.greenhouse.io/gitlab",
+  "ats": {
+   "type": "greenhouse",
+   "slug": "gitlab"
+  },
+  "notes": "",
+  "startup": false
+ },
+ {
+  "id": "datadog",
+  "name": "Datadog",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Systems",
+   "Backend"
+  ],
+  "where": "India",
+  "careers": "https://job-boards.greenhouse.io/datadog",
+  "ats": {
+   "type": "greenhouse",
+   "slug": "datadog"
+  },
+  "notes": "",
+  "startup": false
+ },
+ {
+  "id": "fivetran",
+  "name": "Fivetran",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Backend"
+  ],
+  "where": "India",
+  "careers": "https://job-boards.greenhouse.io/fivetran",
+  "ats": {
+   "type": "greenhouse",
+   "slug": "fivetran"
+  },
+  "notes": "",
+  "startup": false
+ },
+ {
+  "id": "airbnb",
+  "name": "Airbnb",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Backend"
+  ],
+  "where": "India",
+  "careers": "https://job-boards.greenhouse.io/airbnb",
+  "ats": {
+   "type": "greenhouse",
+   "slug": "airbnb"
+  },
+  "notes": "",
+  "startup": false
+ },
+ {
+  "id": "wise",
+  "name": "Wise",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Fintech",
+   "Backend"
+  ],
+  "where": "India",
+  "careers": "https://jobs.smartrecruiters.com/wise",
+  "ats": {
+   "type": "smartrecruiters",
+   "slug": "wise"
+  },
+  "notes": "",
+  "startup": false
+ },
+ {
+  "id": "sigtuple",
+  "name": "Toast",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Backend"
+  ],
+  "where": "India",
+  "careers": "https://job-boards.greenhouse.io/toast",
+  "ats": {
+   "type": "greenhouse",
+   "slug": "toast"
+  },
+  "notes": "",
+  "startup": false
+ },
+ {
+  "id": "servicenow",
+  "name": "ServiceNow",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Backend"
+  ],
+  "where": "India",
+  "careers": "https://jobs.smartrecruiters.com/ServiceNow",
+  "ats": {
+   "type": "smartrecruiters",
+   "slug": "ServiceNow"
+  },
+  "notes": "",
+  "startup": false
+ },
+ {
+  "id": "paytm",
+  "name": "Paytm",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Fintech",
+   "Backend"
+  ],
+  "where": "India",
+  "careers": "https://jobs.lever.co/paytm",
+  "ats": {
+   "type": "lever",
+   "slug": "paytm"
+  },
+  "notes": "",
+  "startup": false
+ },
+ {
+  "id": "tcs",
+  "name": "TCS (Digital / Prime)",
+  "segment": "backup",
+  "tier": -1,
+  "pay": "Premium fresher tracks are reported around ₹6–11 LPA; standard tracks pay less. Check the drive notice.",
+  "tags": [
+   "Backend"
+  ],
+  "where": "Several Indian cities",
+  "careers": "https://www.tcs.com/careers/india/tcs-fresher-hiring",
+  "ats": null,
+  "notes": "Batch drives are announced on the careers site and on its fresher-hiring page.",
+  "startup": false
+ },
+ {
+  "id": "infosys",
+  "name": "Infosys (Specialist Programmer / DSE)",
+  "segment": "backup",
+  "tier": -1,
+  "pay": "Premium fresher tracks are reported around ₹6–11 LPA; standard tracks pay less. Check the drive notice.",
+  "tags": [
+   "Backend"
+  ],
+  "where": "Several Indian cities",
+  "careers": "https://www.infosys.com/careers/graduates.html",
+  "ats": null,
+  "notes": "Batch drives are announced on the careers site and on its fresher-hiring page.",
+  "startup": false
+ },
+ {
+  "id": "wipro",
+  "name": "Wipro (Turbo / Elite)",
+  "segment": "backup",
+  "tier": -1,
+  "pay": "Premium fresher tracks are reported around ₹6–11 LPA; standard tracks pay less. Check the drive notice.",
+  "tags": [
+   "Backend"
+  ],
+  "where": "Several Indian cities",
+  "careers": "https://careers.wipro.com/",
+  "ats": null,
+  "notes": "Batch drives are announced on the careers site and on its fresher-hiring page.",
+  "startup": false
+ },
+ {
+  "id": "cognizant",
+  "name": "Cognizant (GenC Next / Pro)",
+  "segment": "backup",
+  "tier": -1,
+  "pay": "Premium fresher tracks are reported around ₹6–11 LPA; standard tracks pay less. Check the drive notice.",
+  "tags": [
+   "Backend"
+  ],
+  "where": "Several Indian cities",
+  "careers": "https://careers.cognizant.com/in-en/",
+  "ats": null,
+  "notes": "Batch drives are announced on the careers site and on its fresher-hiring page.",
+  "startup": false
+ },
+ {
+  "id": "capgemini",
+  "name": "Capgemini (Analyst, premium tracks)",
+  "segment": "backup",
+  "tier": -1,
+  "pay": "Premium fresher tracks are reported around ₹6–11 LPA; standard tracks pay less. Check the drive notice.",
+  "tags": [
+   "Backend"
+  ],
+  "where": "Several Indian cities",
+  "careers": "https://www.capgemini.com/in-en/careers/",
+  "ats": null,
+  "notes": "Batch drives are announced on the careers site and on its fresher-hiring page.",
+  "startup": false
+ },
+ {
+  "id": "deloitte",
+  "name": "Deloitte USI (Analyst, technology)",
+  "segment": "backup",
+  "tier": -1,
+  "pay": "Premium fresher tracks are reported around ₹6–11 LPA; standard tracks pay less. Check the drive notice.",
+  "tags": [
+   "Backend"
+  ],
+  "where": "Several Indian cities",
+  "careers": "https://www2.deloitte.com/ui/en/careers/students.html",
+  "ats": null,
+  "notes": "Batch drives are announced on the careers site and on its fresher-hiring page.",
+  "startup": false
+ },
+ {
+  "id": "ltimindtree",
+  "name": "LTIMindtree",
+  "segment": "backup",
+  "tier": -1,
+  "pay": "Premium fresher tracks are reported around ₹6–11 LPA; standard tracks pay less. Check the drive notice.",
+  "tags": [
+   "Backend"
+  ],
+  "where": "Several Indian cities",
+  "careers": "https://www.ltimindtree.com/careers/",
+  "ats": null,
+  "notes": "Batch drives are announced on the careers site and on its fresher-hiring page.",
+  "startup": false
+ }
+]

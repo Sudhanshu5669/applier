@@ -1,0 +1,22 @@
+[
+ {"id": "manual:gs:170478", "company_id": "goldman-sachs", "company": "Goldman Sachs", "title": "2027 New Analyst – Engineering",
+  "location": "Bengaluru", "url": "https://higher.gs.com/roles/170478", "type": "fulltime", "status": "open",
+  "first_seen": "2026-10-14", "note": "Listed on GS's site; the posting page failed to load on 14 Oct. GS allows one active application at a time.",
+  "fits": {"sudhanshu": "2027 graduates"}},
+ {"id": "manual:ubs:gtp-2027", "company_id": "ubs", "company": "UBS", "title": "2027 Graduate Talent Program – Group Technology",
+  "location": "Pune", "url": "https://www.ubs.com/global/en/careers/early-careers.html", "type": "fulltime", "status": "open",
+  "first_seen": "2026-10-14", "note": "Reported on a job board, not yet confirmed on UBS's site. CGPA 7+, June 2027 graduates. Pick Pune, not Hyderabad.",
+  "fits": {"sudhanshu": "2027 graduates"}},
+ {"id": "manual:paypal:intern-2027", "company_id": "paypal", "company": "PayPal", "title": "Software Engineering Intern (2027 graduates)",
+  "location": "Bengaluru · Chennai", "url": "https://careers.pypl.com/home/", "type": "intern", "status": "open",
+  "first_seen": "2026-10-14", "note": "Seen on Unstop for 2027 graduates; confirm dates before applying.",
+  "fits": {"sudhanshu": "2027 graduates"}},
+ {"id": "manual:nvidia:cpu-compiler-intern-2027", "company_id": "nvidia", "company": "NVIDIA", "title": "CPU Compiler Intern – 2027",
+  "location": "Bengaluru · Pune", "url": "https://in.linkedin.com/jobs/view/cpu-compiler-intern-2027-at-nvidia-4477940543", "type": "intern", "status": "open",
+  "first_seen": "2026-10-13", "note": "Posted on LinkedIn; not on NVIDIA's own board when checked. Pune link: https://in.linkedin.com/jobs/view/cpu-compiler-intern-2027-at-nvidia-4477940541. A stretch: C/C++ and compiler internals.",
+  "fits": {"sudhanshu": "2027 intern"}},
+ {"id": "manual:alphagrep:qt-intern-2027", "company_id": "alphagrep", "company": "AlphaGrep Securities", "title": "Intern Hiring 2027: Quantitative Trading Intern",
+  "location": "Bengaluru", "url": "https://job-boards.greenhouse.io/alphagrepsecurities/jobs/8769725002", "type": "intern", "status": "open",
+  "first_seen": "2026-10-14", "note": "A trading role, not pure software: expect probability and puzzle rounds. A stretch.",
+  "fits": {"sudhanshu": "2027 intern"}}
+]

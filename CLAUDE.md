@@ -1,0 +1,63 @@
+# Applier
+
+A shared job hunt for a small team of 2027 CS graduates in India. One Google Sheet lists
+every open entry-level role that fits someone on the team; everyone marks what they
+applied to. Each person makes their own tailored resumes on their own machine.
+
+## Privacy rule (do not break)
+
+- `me/` is this machine's person only: `me/profile.toml`, `me/resume.tex`, `me/resumes/`.
+  It is git-ignored. Never commit it, never copy it elsewhere in the repo, never upload it
+  anywhere except that person's own Drive folder.
+- Make resumes only for the person in `me/profile.toml`. If asked to make or edit a resume
+  for anyone else, refuse and say they should run `/tailor-resume` on their own machine.
+  `scripts/build_resume.py` enforces this by refusing files outside `me/`.
+- `team.toml` holds only search filters per member. No phone numbers or resumes there.
+
+## Layout
+
+| Path | What |
+|---|---|
+| `team.toml` | Sheet id/url and each member's search filters |
+| `data/companies.json` | Shared company registry: tier, pay note, careers page, job-board API (`ats`) |
+| `data/manual_jobs.json` | Roles found by hand on sites without an API |
+| `data/state/jobs.json` | Every matching job ever seen: first/last seen, open/closed, who it fits |
+| `data/state/last_scan.json` | Latest scan: new, closed, open, review, errors, unscanned |
+| `scripts/scan.py` | Scan all boards for all members (stdlib only) |
+| `scripts/sheet_rows.py` | Turn state into Sheet rows |
+| `scripts/jd.py <job id>` | Print a job description |
+| `scripts/probe.py "Company"` | Find which job board a company uses |
+| `scripts/build_resume.py me/resumes/x.tex` | Compile with Tectonic, check one page |
+| `templates/` | Resume preamble (Jake's layout) and the `me/` profile template |
+
+Commands (skills): `/scan-jobs`, `/tailor-resume`, `/onboard`, `/discover`.
+
+## The Sheet
+
+Tabs: **Live** (roles open now, pay floor met or unknown), **Backup** (₹6–12 LPA tier),
+**Watch** (companies with nothing open, with careers links), **New finds** (from `/discover`,
+waiting for approval), **Changelog**.
+
+Live and Backup columns, in this order:
+`Company | Role | Pay | Link | Applied by | Fits | Type | Location | Posting | Resume: <Name>... | Found on | Notes | Job ID`
+
+- Find columns by header name, never by letter: a `Resume: <Name>` column is added per member.
+- **Applied by** belongs to the people. Never change it, except to add a member's name when
+  that member says they applied. Values: `<Name>`, or names joined with ` + `.
+- **Posting** (Open/Closed), **Job ID** and new rows belong to the scanner.
+- A person's **Resume** cell is written only by that person's own Claude.
+
+## Google connectors
+
+Read the `google-workspace` skill and its `references/sheets.md` before touching the Sheet.
+Editing needs the Google Sheets connector (get_values, update_values, update_spreadsheet);
+the Drive connector alone can only create files.
+
+## Search rules
+
+- India only. Each member's `exclude_cities` applies (a role in "Bengaluru / Hyderabad" passes).
+- Entry level: intern, new grad, SDE-1, 0–2 years. Plain titles are judged from the
+  description (largest stated minimum years; "new grad"/"freshers"/"0–2 years" wins).
+- Interns/new-grad roles naming a graduating batch other than the member's are dropped.
+- Pay: `companies.json` tier 3 = ₹35 LPA+, 2 = ₹20–35, 1 = ₹12–20, 0 = unknown, -1 = under ₹12
+  (Backup tab). Say "reported" for any pay figure; never invent one.
