@@ -1,6 +1,533 @@
 {
- "date": "2026-10-15",
- "new": [],
+ "date": "2026-10-16",
+ "new": [
+  {
+   "id": "ef:qualcomm.com:3089099",
+   "title": "Engineer - Camera Systems (3A)",
+   "location": "Hyderabad, Telangāna, India",
+   "url": "https://careers.qualcomm.com/careers/job/446717819532",
+   "posted": "2026-07-27",
+   "kind": "",
+   "_ref": 446717819532,
+   "type": "fulltime",
+   "company_id": "qualcomm",
+   "company": "Qualcomm",
+   "fits": {
+    "abhinav": "0-2 years"
+   },
+   "last_seen": "2026-10-16",
+   "status": "open",
+   "first_seen": "2026-10-16"
+  },
+  {
+   "id": "ef:qualcomm.com:3095638",
+   "title": "Engineer",
+   "location": "Hyderabad, Telangāna, India",
+   "url": "https://careers.qualcomm.com/careers/job/446720779606",
+   "posted": "2026-10-14",
+   "kind": "",
+   "_ref": 446720779606,
+   "type": "fulltime",
+   "company_id": "qualcomm",
+   "company": "Qualcomm",
+   "fits": {
+    "abhinav": "1 year"
+   },
+   "last_seen": "2026-10-16",
+   "status": "open",
+   "first_seen": "2026-10-16"
+  },
+  {
+   "id": "ef:qualcomm.com:3096962",
+   "title": "Engineer- Modem Development",
+   "location": "Hyderabad, Telangāna, India",
+   "url": "https://careers.qualcomm.com/careers/job/446721275984",
+   "posted": "2026-09-28",
+   "kind": "",
+   "_ref": 446721275984,
+   "type": "fulltime",
+   "company_id": "qualcomm",
+   "company": "Qualcomm",
+   "fits": {
+    "abhinav": "1 year"
+   },
+   "last_seen": "2026-10-16",
+   "status": "open",
+   "first_seen": "2026-10-16"
+  },
+  {
+   "id": "ef:qualcomm.com:3097392",
+   "title": "Engineer",
+   "location": "Hyderabad, Telangāna, India",
+   "url": "https://careers.qualcomm.com/careers/job/446721390247",
+   "posted": "2026-10-12",
+   "kind": "",
+   "_ref": 446721390247,
+   "type": "fulltime",
+   "company_id": "qualcomm",
+   "company": "Qualcomm",
+   "fits": {
+    "abhinav": "1 year"
+   },
+   "last_seen": "2026-10-16",
+   "status": "open",
+   "first_seen": "2026-10-16"
+  },
+  {
+   "id": "ef:qualcomm.com:3095813",
+   "title": "Engineer",
+   "location": "Hyderabad, Telangāna, India",
+   "url": "https://careers.qualcomm.com/careers/job/446720892993",
+   "posted": "2026-09-28",
+   "kind": "",
+   "_ref": 446720892993,
+   "type": "fulltime",
+   "company_id": "qualcomm",
+   "company": "Qualcomm",
+   "fits": {
+    "abhinav": "1 year"
+   },
+   "last_seen": "2026-10-16",
+   "status": "open",
+   "first_seen": "2026-10-16"
+  },
+  {
+   "id": "ef:qualcomm.com:3095910",
+   "title": "Camera Firmware Engineer",
+   "location": "Hyderabad, Telangāna, India",
+   "url": "https://careers.qualcomm.com/careers/job/446720858537",
+   "posted": "2026-08-31",
+   "kind": "",
+   "_ref": 446720858537,
+   "type": "fulltime",
+   "company_id": "qualcomm",
+   "company": "Qualcomm",
+   "fits": {
+    "abhinav": "1 year"
+   },
+   "last_seen": "2026-10-16",
+   "status": "open",
+   "first_seen": "2026-10-16"
+  },
+  {
+   "id": "wd:salesforce:JR356580",
+   "title": "Software Engineering AMTS",
+   "location": "India   Hyderabad (2 Locations)",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Software-Engineering-AMTS_JR356580",
+   "posted": "Posted Today",
+   "kind": "",
+   "_ref": "/job/India---Hyderabad/Software-Engineering-AMTS_JR356580",
+   "type": "fulltime",
+   "company_id": "salesforce",
+   "company": "Salesforce",
+   "fits": {
+    "abhinav": "graduating in"
+   },
+   "last_seen": "2026-10-16",
+   "status": "open",
+   "first_seen": "2026-10-16"
+  },
+  {
+   "id": "wd:salesforce:JR356834",
+   "title": "Software Engineering MTS",
+   "location": "India   Hyderabad (India - Hyderabad)",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Software-Engineering-MTS_JR356834",
+   "posted": "Posted Today",
+   "kind": "",
+   "_ref": "/job/India---Hyderabad/Software-Engineering-MTS_JR356834",
+   "type": "fulltime",
+   "company_id": "salesforce",
+   "company": "Salesforce",
+   "fits": {
+    "abhinav": "no experience level stated"
+   },
+   "last_seen": "2026-10-16",
+   "status": "open",
+   "first_seen": "2026-10-16"
+  },
+  {
+   "id": "gh:purestorage:8131745",
+   "title": "MTS-Exa",
+   "location": "Bangalore, India",
+   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8131745",
+   "posted": "2026-09-16",
+   "kind": "",
+   "type": "fulltime",
+   "company_id": "pure-storage",
+   "company": "Pure Storage",
+   "fits": {
+    "sudhanshu": "no experience level stated",
+    "abhinav": "no experience level stated"
+   },
+   "last_seen": "2026-10-16",
+   "status": "open",
+   "first_seen": "2026-10-16"
+  },
+  {
+   "id": "gh:purestorage:8131747",
+   "title": "MTS-Exa",
+   "location": "Bangalore, India",
+   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8131747",
+   "posted": "2026-09-16",
+   "kind": "",
+   "type": "fulltime",
+   "company_id": "pure-storage",
+   "company": "Pure Storage",
+   "fits": {
+    "sudhanshu": "no experience level stated",
+    "abhinav": "no experience level stated"
+   },
+   "last_seen": "2026-10-16",
+   "status": "open",
+   "first_seen": "2026-10-16"
+  },
+  {
+   "id": "gh:purestorage:8131743",
+   "title": "MTS-Exa",
+   "location": "Bangalore, India",
+   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8131743",
+   "posted": "2026-09-16",
+   "kind": "",
+   "type": "fulltime",
+   "company_id": "pure-storage",
+   "company": "Pure Storage",
+   "fits": {
+    "sudhanshu": "no experience level stated",
+    "abhinav": "no experience level stated"
+   },
+   "last_seen": "2026-10-16",
+   "status": "open",
+   "first_seen": "2026-10-16"
+  },
+  {
+   "id": "gh:purestorage:8131770",
+   "title": "MTS-Exa",
+   "location": "Bangalore, India",
+   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8131770",
+   "posted": "2026-08-24",
+   "kind": "",
+   "type": "fulltime",
+   "company_id": "pure-storage",
+   "company": "Pure Storage",
+   "fits": {
+    "sudhanshu": "no experience level stated",
+    "abhinav": "no experience level stated"
+   },
+   "last_seen": "2026-10-16",
+   "status": "open",
+   "first_seen": "2026-10-16"
+  },
+  {
+   "id": "gh:purestorage:8131772",
+   "title": "MTS-Exa",
+   "location": "Bangalore, India",
+   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8131772",
+   "posted": "2026-08-24",
+   "kind": "",
+   "type": "fulltime",
+   "company_id": "pure-storage",
+   "company": "Pure Storage",
+   "fits": {
+    "sudhanshu": "no experience level stated",
+    "abhinav": "no experience level stated"
+   },
+   "last_seen": "2026-10-16",
+   "status": "open",
+   "first_seen": "2026-10-16"
+  },
+  {
+   "id": "gh:purestorage:8131754",
+   "title": "MTS-Exa",
+   "location": "Bangalore, India",
+   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8131754",
+   "posted": "2026-08-24",
+   "kind": "",
+   "type": "fulltime",
+   "company_id": "pure-storage",
+   "company": "Pure Storage",
+   "fits": {
+    "sudhanshu": "no experience level stated",
+    "abhinav": "no experience level stated"
+   },
+   "last_seen": "2026-10-16",
+   "status": "open",
+   "first_seen": "2026-10-16"
+  },
+  {
+   "id": "gh:purestorage:8131760",
+   "title": "MTS-Exa",
+   "location": "Bangalore, India",
+   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8131760",
+   "posted": "2026-08-24",
+   "kind": "",
+   "type": "fulltime",
+   "company_id": "pure-storage",
+   "company": "Pure Storage",
+   "fits": {
+    "sudhanshu": "no experience level stated",
+    "abhinav": "no experience level stated"
+   },
+   "last_seen": "2026-10-16",
+   "status": "open",
+   "first_seen": "2026-10-16"
+  },
+  {
+   "id": "gh:purestorage:8242551",
+   "title": "MTS - Performance Engineering",
+   "location": "Bangalore, India",
+   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8242551",
+   "posted": "2026-10-05",
+   "kind": "",
+   "type": "fulltime",
+   "company_id": "pure-storage",
+   "company": "Pure Storage",
+   "fits": {
+    "sudhanshu": "no experience level stated",
+    "abhinav": "no experience level stated"
+   },
+   "last_seen": "2026-10-16",
+   "status": "open",
+   "first_seen": "2026-10-16"
+  },
+  {
+   "id": "gh:purestorage:8169046",
+   "title": "MTS - Performance Engineering",
+   "location": "Bangalore, India",
+   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8169046",
+   "posted": "2026-09-17",
+   "kind": "",
+   "type": "fulltime",
+   "company_id": "pure-storage",
+   "company": "Pure Storage",
+   "fits": {
+    "sudhanshu": "no experience level stated",
+    "abhinav": "no experience level stated"
+   },
+   "last_seen": "2026-10-16",
+   "status": "open",
+   "first_seen": "2026-10-16"
+  },
+  {
+   "id": "gh:purestorage:8034917",
+   "title": "MTS - VIFA",
+   "location": "Bangalore, India",
+   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8034917",
+   "posted": "2026-07-22",
+   "kind": "",
+   "type": "fulltime",
+   "company_id": "pure-storage",
+   "company": "Pure Storage",
+   "fits": {
+    "sudhanshu": "no experience level stated",
+    "abhinav": "no experience level stated"
+   },
+   "last_seen": "2026-10-16",
+   "status": "open",
+   "first_seen": "2026-10-16"
+  },
+  {
+   "id": "gh:enterpret:7847134003",
+   "title": "[Backend, Onsite] Software Engineering Intern",
+   "location": "Bengaluru, Onsite",
+   "url": "https://job-boards.greenhouse.io/enterpret/jobs/7847134003",
+   "posted": "2026-10-07",
+   "kind": "",
+   "type": "intern",
+   "company_id": "enterpret",
+   "company": "Enterpret",
+   "fits": {
+    "sudhanshu": "no experience level stated",
+    "abhinav": "no experience level stated"
+   },
+   "last_seen": "2026-10-16",
+   "status": "open",
+   "first_seen": "2026-10-16"
+  },
+  {
+   "id": "ashby:Meraki-Labs:93ff65d2-f0cd-4fd1-b76f-b2e350f2d6c8",
+   "title": "AI Engineer Intern",
+   "location": "Bangalore, India",
+   "url": "https://jobs.ashbyhq.com/Meraki-Labs/93ff65d2-f0cd-4fd1-b76f-b2e350f2d6c8",
+   "posted": "2026-09-07",
+   "kind": "FullTime",
+   "type": "intern",
+   "company_id": "meraki-labs",
+   "company": "Meraki Labs (Nurix, Fermi)",
+   "fits": {
+    "sudhanshu": "no experience level stated",
+    "abhinav": "no experience level stated"
+   },
+   "last_seen": "2026-10-16",
+   "status": "open",
+   "first_seen": "2026-10-16"
+  },
+  {
+   "id": "lever:fampay:bbbbbfd2-1855-4991-82d5-84ef57607c24",
+   "title": "Security Engineer Intern",
+   "location": "Bengaluru",
+   "url": "https://jobs.lever.co/fampay/bbbbbfd2-1855-4991-82d5-84ef57607c24",
+   "posted": "2026-09-23",
+   "kind": "Full Time",
+   "type": "intern",
+   "company_id": "fampay",
+   "company": "FamPay",
+   "fits": {
+    "sudhanshu": "no experience level stated",
+    "abhinav": "no experience level stated"
+   },
+   "last_seen": "2026-10-16",
+   "status": "open",
+   "first_seen": "2026-10-16"
+  },
+  {
+   "id": "lever:Sprinto:6dfd5f41-57b6-40e8-9eab-ba4083c1a7c4",
+   "title": "AI Implementation Intern",
+   "location": "Bengaluru",
+   "url": "https://jobs.lever.co/Sprinto/6dfd5f41-57b6-40e8-9eab-ba4083c1a7c4",
+   "posted": "2026-03-05",
+   "kind": "Remote",
+   "type": "intern",
+   "company_id": "sprinto",
+   "company": "Sprinto",
+   "fits": {
+    "sudhanshu": "no experience level stated",
+    "abhinav": "no experience level stated"
+   },
+   "last_seen": "2026-10-16",
+   "status": "open",
+   "first_seen": "2026-10-16"
+  },
+  {
+   "id": "lever:merklescience:20675d00-156c-4f3f-a9bf-4cacee176bc2",
+   "title": "Software Engineer - Intern (Frontend)",
+   "location": "Bangalore",
+   "url": "https://jobs.lever.co/merklescience/20675d00-156c-4f3f-a9bf-4cacee176bc2",
+   "posted": "2026-09-28",
+   "kind": "Full-Time",
+   "type": "intern",
+   "company_id": "merkle-science",
+   "company": "Merkle Science",
+   "fits": {
+    "sudhanshu": "no experience level stated",
+    "abhinav": "no experience level stated"
+   },
+   "last_seen": "2026-10-16",
+   "status": "open",
+   "first_seen": "2026-10-16"
+  },
+  {
+   "id": "lever:merklescience:e663b69b-264a-4bd7-b04d-fb3c0a824a28",
+   "title": "Software Engineer(Intern)- Backend",
+   "location": "Bangalore",
+   "url": "https://jobs.lever.co/merklescience/e663b69b-264a-4bd7-b04d-fb3c0a824a28",
+   "posted": "2026-08-07",
+   "kind": "Intern",
+   "type": "intern",
+   "company_id": "merkle-science",
+   "company": "Merkle Science",
+   "fits": {
+    "sudhanshu": "1 year",
+    "abhinav": "1 year"
+   },
+   "last_seen": "2026-10-16",
+   "status": "open",
+   "first_seen": "2026-10-16"
+  },
+  {
+   "id": "sr:TheNielsenCompany:3743990016111076",
+   "title": "AI / ML Data Scientist I",
+   "location": "Bengaluru, India",
+   "url": "https://jobs.smartrecruiters.com/TheNielsenCompany/3743990016111076",
+   "posted": "2026-10-14",
+   "kind": "Full-time",
+   "type": "fulltime",
+   "company_id": "nielsen",
+   "company": "Nielsen",
+   "fits": {
+    "sudhanshu": "0 years",
+    "abhinav": "0 years"
+   },
+   "last_seen": "2026-10-16",
+   "status": "open",
+   "first_seen": "2026-10-16"
+  },
+  {
+   "id": "wd:lnw:R322528",
+   "title": "Associate Front-end Software Engineer",
+   "location": "Pune India (Pune, India)",
+   "url": "https://lnw.wd5.myworkdayjobs.com/en-US/LightWonderExternalCareers/job/Pune-India/Associate-Front-end-Software-Engineer_R322528",
+   "posted": "Posted 3 Days Ago",
+   "kind": "",
+   "_ref": "/job/Pune-India/Associate-Front-end-Software-Engineer_R322528",
+   "type": "fulltime",
+   "company_id": "light-wonder",
+   "company": "Light & Wonder",
+   "fits": {
+    "sudhanshu": "1 year",
+    "abhinav": "1 year"
+   },
+   "last_seen": "2026-10-16",
+   "status": "open",
+   "first_seen": "2026-10-16"
+  },
+  {
+   "id": "wd:lnw:R322697",
+   "title": "Associate Back-End Software Engineer",
+   "location": "Pune India (Pune, India)",
+   "url": "https://lnw.wd5.myworkdayjobs.com/en-US/LightWonderExternalCareers/job/Pune-India/Associate-Back-End-Software-Engineer_R322697",
+   "posted": "Posted 3 Days Ago",
+   "kind": "",
+   "_ref": "/job/Pune-India/Associate-Back-End-Software-Engineer_R322697",
+   "type": "fulltime",
+   "company_id": "light-wonder",
+   "company": "Light & Wonder",
+   "fits": {
+    "sudhanshu": "1 year",
+    "abhinav": "1 year"
+   },
+   "last_seen": "2026-10-16",
+   "status": "open",
+   "first_seen": "2026-10-16"
+  },
+  {
+   "id": "wd:lnw:R322935",
+   "title": "BI Developer",
+   "location": "Bangalore India (Bangalore, India)",
+   "url": "https://lnw.wd5.myworkdayjobs.com/en-US/LightWonderExternalCareers/job/Bangalore-India/BI-Developer_R322935",
+   "posted": "Posted 8 Days Ago",
+   "kind": "",
+   "_ref": "/job/Bangalore-India/BI-Developer_R322935",
+   "type": "fulltime",
+   "company_id": "light-wonder",
+   "company": "Light & Wonder",
+   "fits": {
+    "sudhanshu": "1 year",
+    "abhinav": "1 year"
+   },
+   "last_seen": "2026-10-16",
+   "status": "open",
+   "first_seen": "2026-10-16"
+  },
+  {
+   "id": "wd:monotype:R0004910",
+   "title": "Research Engineer",
+   "location": "Noida",
+   "url": "https://monotype.wd1.myworkdayjobs.com/en-US/Monotype/job/Noida/Research-Engineer_R0004910",
+   "posted": "Posted 15 Days Ago",
+   "kind": "",
+   "_ref": "/job/Noida/Research-Engineer_R0004910",
+   "type": "fulltime",
+   "company_id": "monotype",
+   "company": "Monotype",
+   "fits": {
+    "sudhanshu": "fresh graduates",
+    "abhinav": "fresh graduates"
+   },
+   "last_seen": "2026-10-16",
+   "status": "open",
+   "first_seen": "2026-10-16"
+  }
+ ],
  "closed": [],
  "open": [
   {
@@ -14,9 +541,10 @@
    "company_id": "tower-research",
    "company": "Tower Research Capital",
    "fits": {
-    "sudhanshu": "no experience level stated"
+    "sudhanshu": "no experience level stated",
+    "abhinav": "no experience level stated"
    },
-   "last_seen": "2026-10-15",
+   "last_seen": "2026-10-16",
    "status": "open",
    "first_seen": "2026-10-15"
   },
@@ -31,9 +559,10 @@
    "company_id": "rubrik",
    "company": "Rubrik",
    "fits": {
-    "sudhanshu": "0-2 years"
+    "sudhanshu": "0-2 years",
+    "abhinav": "0-2 years"
    },
-   "last_seen": "2026-10-15",
+   "last_seen": "2026-10-16",
    "status": "open",
    "first_seen": "2026-10-15"
   },
@@ -48,9 +577,10 @@
    "company_id": "rubrik",
    "company": "Rubrik",
    "fits": {
-    "sudhanshu": "no experience level stated"
+    "sudhanshu": "no experience level stated",
+    "abhinav": "no experience level stated"
    },
-   "last_seen": "2026-10-15",
+   "last_seen": "2026-10-16",
    "status": "open",
    "first_seen": "2026-10-15"
   },
@@ -65,9 +595,10 @@
    "company_id": "rubrik",
    "company": "Rubrik",
    "fits": {
-    "sudhanshu": "0-2 years"
+    "sudhanshu": "0-2 years",
+    "abhinav": "0-2 years"
    },
-   "last_seen": "2026-10-15",
+   "last_seen": "2026-10-16",
    "status": "open",
    "first_seen": "2026-10-15"
   },
@@ -82,9 +613,10 @@
    "company_id": "ion-group",
    "company": "ION Group",
    "fits": {
-    "sudhanshu": "no experience level stated"
+    "sudhanshu": "no experience level stated",
+    "abhinav": "no experience level stated"
    },
-   "last_seen": "2026-10-15",
+   "last_seen": "2026-10-16",
    "status": "open",
    "first_seen": "2026-10-15"
   },
@@ -100,9 +632,10 @@
    "company_id": "qualcomm",
    "company": "Qualcomm",
    "fits": {
-    "sudhanshu": "Recent Graduate"
+    "sudhanshu": "Recent Graduate",
+    "abhinav": "Recent Graduate"
    },
-   "last_seen": "2026-10-15",
+   "last_seen": "2026-10-16",
    "status": "open",
    "first_seen": "2026-10-15"
   },
@@ -118,9 +651,10 @@
    "company_id": "qualcomm",
    "company": "Qualcomm",
    "fits": {
-    "sudhanshu": "1 year"
+    "sudhanshu": "1 year",
+    "abhinav": "1 year"
    },
-   "last_seen": "2026-10-15",
+   "last_seen": "2026-10-16",
    "status": "open",
    "first_seen": "2026-10-15"
   },
@@ -136,11 +670,30 @@
    "company_id": "qualcomm",
    "company": "Qualcomm",
    "fits": {
-    "sudhanshu": "no experience level stated"
+    "sudhanshu": "no experience level stated",
+    "abhinav": "no experience level stated"
    },
-   "last_seen": "2026-10-15",
+   "last_seen": "2026-10-16",
    "status": "open",
    "first_seen": "2026-10-15"
+  },
+  {
+   "id": "ef:qualcomm.com:3089099",
+   "title": "Engineer - Camera Systems (3A)",
+   "location": "Hyderabad, Telangāna, India",
+   "url": "https://careers.qualcomm.com/careers/job/446717819532",
+   "posted": "2026-07-27",
+   "kind": "",
+   "_ref": 446717819532,
+   "type": "fulltime",
+   "company_id": "qualcomm",
+   "company": "Qualcomm",
+   "fits": {
+    "abhinav": "0-2 years"
+   },
+   "last_seen": "2026-10-16",
+   "status": "open",
+   "first_seen": "2026-10-16"
   },
   {
    "id": "ef:qualcomm.com:3097117",
@@ -154,11 +707,30 @@
    "company_id": "qualcomm",
    "company": "Qualcomm",
    "fits": {
-    "sudhanshu": "1 year"
+    "sudhanshu": "1 year",
+    "abhinav": "1 year"
    },
-   "last_seen": "2026-10-15",
+   "last_seen": "2026-10-16",
    "status": "open",
    "first_seen": "2026-10-15"
+  },
+  {
+   "id": "ef:qualcomm.com:3095638",
+   "title": "Engineer",
+   "location": "Hyderabad, Telangāna, India",
+   "url": "https://careers.qualcomm.com/careers/job/446720779606",
+   "posted": "2026-10-14",
+   "kind": "",
+   "_ref": 446720779606,
+   "type": "fulltime",
+   "company_id": "qualcomm",
+   "company": "Qualcomm",
+   "fits": {
+    "abhinav": "1 year"
+   },
+   "last_seen": "2026-10-16",
+   "status": "open",
+   "first_seen": "2026-10-16"
   },
   {
    "id": "ef:qualcomm.com:3097329",
@@ -172,11 +744,30 @@
    "company_id": "qualcomm",
    "company": "Qualcomm",
    "fits": {
-    "sudhanshu": "1 year"
+    "sudhanshu": "1 year",
+    "abhinav": "1 year"
    },
-   "last_seen": "2026-10-15",
+   "last_seen": "2026-10-16",
    "status": "open",
    "first_seen": "2026-10-15"
+  },
+  {
+   "id": "ef:qualcomm.com:3096962",
+   "title": "Engineer- Modem Development",
+   "location": "Hyderabad, Telangāna, India",
+   "url": "https://careers.qualcomm.com/careers/job/446721275984",
+   "posted": "2026-09-28",
+   "kind": "",
+   "_ref": 446721275984,
+   "type": "fulltime",
+   "company_id": "qualcomm",
+   "company": "Qualcomm",
+   "fits": {
+    "abhinav": "1 year"
+   },
+   "last_seen": "2026-10-16",
+   "status": "open",
+   "first_seen": "2026-10-16"
   },
   {
    "id": "ef:qualcomm.com:3097527",
@@ -190,11 +781,66 @@
    "company_id": "qualcomm",
    "company": "Qualcomm",
    "fits": {
-    "sudhanshu": "no experience level stated"
+    "sudhanshu": "no experience level stated",
+    "abhinav": "no experience level stated"
    },
-   "last_seen": "2026-10-15",
+   "last_seen": "2026-10-16",
    "status": "open",
    "first_seen": "2026-10-15"
+  },
+  {
+   "id": "ef:qualcomm.com:3097392",
+   "title": "Engineer",
+   "location": "Hyderabad, Telangāna, India",
+   "url": "https://careers.qualcomm.com/careers/job/446721390247",
+   "posted": "2026-10-12",
+   "kind": "",
+   "_ref": 446721390247,
+   "type": "fulltime",
+   "company_id": "qualcomm",
+   "company": "Qualcomm",
+   "fits": {
+    "abhinav": "1 year"
+   },
+   "last_seen": "2026-10-16",
+   "status": "open",
+   "first_seen": "2026-10-16"
+  },
+  {
+   "id": "ef:qualcomm.com:3095813",
+   "title": "Engineer",
+   "location": "Hyderabad, Telangāna, India",
+   "url": "https://careers.qualcomm.com/careers/job/446720892993",
+   "posted": "2026-09-28",
+   "kind": "",
+   "_ref": 446720892993,
+   "type": "fulltime",
+   "company_id": "qualcomm",
+   "company": "Qualcomm",
+   "fits": {
+    "abhinav": "1 year"
+   },
+   "last_seen": "2026-10-16",
+   "status": "open",
+   "first_seen": "2026-10-16"
+  },
+  {
+   "id": "ef:qualcomm.com:3095910",
+   "title": "Camera Firmware Engineer",
+   "location": "Hyderabad, Telangāna, India",
+   "url": "https://careers.qualcomm.com/careers/job/446720858537",
+   "posted": "2026-08-31",
+   "kind": "",
+   "_ref": 446720858537,
+   "type": "fulltime",
+   "company_id": "qualcomm",
+   "company": "Qualcomm",
+   "fits": {
+    "abhinav": "1 year"
+   },
+   "last_seen": "2026-10-16",
+   "status": "open",
+   "first_seen": "2026-10-16"
   },
   {
    "id": "ef:qualcomm.com:3096185",
@@ -208,9 +854,10 @@
    "company_id": "qualcomm",
    "company": "Qualcomm",
    "fits": {
-    "sudhanshu": "no experience level stated"
+    "sudhanshu": "no experience level stated",
+    "abhinav": "no experience level stated"
    },
-   "last_seen": "2026-10-15",
+   "last_seen": "2026-10-16",
    "status": "open",
    "first_seen": "2026-10-15"
   },
@@ -225,9 +872,10 @@
    "company_id": "hackerrank",
    "company": "HackerRank",
    "fits": {
-    "sudhanshu": "no experience level stated"
+    "sudhanshu": "no experience level stated",
+    "abhinav": "no experience level stated"
    },
-   "last_seen": "2026-10-15",
+   "last_seen": "2026-10-16",
    "status": "open",
    "first_seen": "2026-10-15"
   },
@@ -242,9 +890,10 @@
    "company_id": "stripe",
    "company": "Stripe",
    "fits": {
-    "sudhanshu": "1 year"
+    "sudhanshu": "1 year",
+    "abhinav": "1 year"
    },
-   "last_seen": "2026-10-15",
+   "last_seen": "2026-10-16",
    "status": "open",
    "first_seen": "2026-10-15"
   },
@@ -259,9 +908,10 @@
    "company_id": "singlestore",
    "company": "SingleStore",
    "fits": {
-    "sudhanshu": "University Graduates"
+    "sudhanshu": "University Graduates",
+    "abhinav": "University Graduates"
    },
-   "last_seen": "2026-10-15",
+   "last_seen": "2026-10-16",
    "status": "open",
    "first_seen": "2026-10-15"
   },
@@ -276,9 +926,10 @@
    "company_id": "singlestore",
    "company": "SingleStore",
    "fits": {
-    "sudhanshu": "University Graduates"
+    "sudhanshu": "University Graduates",
+    "abhinav": "University Graduates"
    },
-   "last_seen": "2026-10-15",
+   "last_seen": "2026-10-16",
    "status": "open",
    "first_seen": "2026-10-15"
   },
@@ -293,11 +944,48 @@
    "company_id": "graviton",
    "company": "Graviton Research Capital",
    "fits": {
-    "sudhanshu": "no experience level stated"
+    "sudhanshu": "no experience level stated",
+    "abhinav": "no experience level stated"
    },
-   "last_seen": "2026-10-15",
+   "last_seen": "2026-10-16",
    "status": "open",
    "first_seen": "2026-10-15"
+  },
+  {
+   "id": "wd:salesforce:JR356580",
+   "title": "Software Engineering AMTS",
+   "location": "India   Hyderabad (2 Locations)",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Software-Engineering-AMTS_JR356580",
+   "posted": "Posted Today",
+   "kind": "",
+   "_ref": "/job/India---Hyderabad/Software-Engineering-AMTS_JR356580",
+   "type": "fulltime",
+   "company_id": "salesforce",
+   "company": "Salesforce",
+   "fits": {
+    "abhinav": "graduating in"
+   },
+   "last_seen": "2026-10-16",
+   "status": "open",
+   "first_seen": "2026-10-16"
+  },
+  {
+   "id": "wd:salesforce:JR356834",
+   "title": "Software Engineering MTS",
+   "location": "India   Hyderabad (India - Hyderabad)",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Software-Engineering-MTS_JR356834",
+   "posted": "Posted Today",
+   "kind": "",
+   "_ref": "/job/India---Hyderabad/Software-Engineering-MTS_JR356834",
+   "type": "fulltime",
+   "company_id": "salesforce",
+   "company": "Salesforce",
+   "fits": {
+    "abhinav": "no experience level stated"
+   },
+   "last_seen": "2026-10-16",
+   "status": "open",
+   "first_seen": "2026-10-16"
   },
   {
    "id": "sr:swiggy:6000000001491502",
@@ -310,94 +998,10 @@
    "company_id": "swiggy",
    "company": "Swiggy",
    "fits": {
-    "sudhanshu": "1 year"
+    "sudhanshu": "1 year",
+    "abhinav": "1 year"
    },
-   "last_seen": "2026-10-15",
-   "status": "open",
-   "first_seen": "2026-10-15"
-  },
-  {
-   "id": "amazon:10555910",
-   "title": "SDE-I, Rewards",
-   "location": "Gurugram, Haryana, IND",
-   "url": "https://www.amazon.jobs/en/jobs/10555910/sde-i-rewards",
-   "posted": "September 22, 2026",
-   "kind": "full-time",
-   "type": "fulltime",
-   "company_id": "amazon",
-   "company": "Amazon",
-   "fits": {
-    "sudhanshu": "1 year"
-   },
-   "last_seen": "2026-10-15",
-   "status": "open",
-   "first_seen": "2026-10-15"
-  },
-  {
-   "id": "amazon:10525643",
-   "title": "SDE-1 (FTC)",
-   "location": "Bengaluru, Karnataka, IND",
-   "url": "https://www.amazon.jobs/en/jobs/10525643/sde-1-ftc",
-   "posted": "September  2, 2026",
-   "kind": "full-time",
-   "type": "fulltime",
-   "company_id": "amazon",
-   "company": "Amazon",
-   "fits": {
-    "sudhanshu": "1 year"
-   },
-   "last_seen": "2026-10-15",
-   "status": "open",
-   "first_seen": "2026-10-15"
-  },
-  {
-   "id": "amazon:10511883",
-   "title": "Software Development Engineer -I, IESP Merchant Tech",
-   "location": "Bengaluru, Karnataka, IND",
-   "url": "https://www.amazon.jobs/en/jobs/10511883/software-development-engineer-i-iesp-merchant-tech",
-   "posted": "August 24, 2026",
-   "kind": "full-time",
-   "type": "fulltime",
-   "company_id": "amazon",
-   "company": "Amazon",
-   "fits": {
-    "sudhanshu": "1 year"
-   },
-   "last_seen": "2026-10-15",
-   "status": "open",
-   "first_seen": "2026-10-15"
-  },
-  {
-   "id": "amazon:10478388",
-   "title": "SDE, Alexa For Shopping",
-   "location": "Bengaluru, Karnataka, IND",
-   "url": "https://www.amazon.jobs/en/jobs/10478388/sde-alexa-for-shopping",
-   "posted": "July 20, 2026",
-   "kind": "full-time",
-   "type": "fulltime",
-   "company_id": "amazon",
-   "company": "Amazon",
-   "fits": {
-    "sudhanshu": "early-career engineer"
-   },
-   "last_seen": "2026-10-15",
-   "status": "open",
-   "first_seen": "2026-10-15"
-  },
-  {
-   "id": "amazon:10432823",
-   "title": "Software Development Engineer I, FinOps FP&A",
-   "location": "Bengaluru, Karnataka, IND",
-   "url": "https://www.amazon.jobs/en/jobs/10432823/software-development-engineer-i-finops-fp-a",
-   "posted": "May 28, 2026",
-   "kind": "full-time",
-   "type": "fulltime",
-   "company_id": "amazon",
-   "company": "Amazon",
-   "fits": {
-    "sudhanshu": "1 year"
-   },
-   "last_seen": "2026-10-15",
+   "last_seen": "2026-10-16",
    "status": "open",
    "first_seen": "2026-10-15"
   },
@@ -413,9 +1017,10 @@
    "company_id": "cisco",
    "company": "Cisco",
    "fits": {
-    "sudhanshu": "0 to 2 years"
+    "sudhanshu": "0 to 2 years",
+    "abhinav": "0 to 2 years"
    },
-   "last_seen": "2026-10-15",
+   "last_seen": "2026-10-16",
    "status": "open",
    "first_seen": "2026-10-15"
   },
@@ -431,9 +1036,10 @@
    "company_id": "cisco",
    "company": "Cisco",
    "fits": {
-    "sudhanshu": "1 year"
+    "sudhanshu": "1 year",
+    "abhinav": "1 year"
    },
-   "last_seen": "2026-10-15",
+   "last_seen": "2026-10-16",
    "status": "open",
    "first_seen": "2026-10-15"
   },
@@ -449,9 +1055,10 @@
    "company_id": "cisco",
    "company": "Cisco",
    "fits": {
-    "sudhanshu": "1 year"
+    "sudhanshu": "1 year",
+    "abhinav": "1 year"
    },
-   "last_seen": "2026-10-15",
+   "last_seen": "2026-10-16",
    "status": "open",
    "first_seen": "2026-10-15"
   },
@@ -467,9 +1074,10 @@
    "company_id": "cisco",
    "company": "Cisco",
    "fits": {
-    "sudhanshu": "0-2 years"
+    "sudhanshu": "0-2 years",
+    "abhinav": "0-2 years"
    },
-   "last_seen": "2026-10-15",
+   "last_seen": "2026-10-16",
    "status": "open",
    "first_seen": "2026-10-15"
   },
@@ -484,9 +1092,10 @@
    "company_id": "hevo",
    "company": "Hevo Data",
    "fits": {
-    "sudhanshu": "Freshers"
+    "sudhanshu": "Freshers",
+    "abhinav": "Freshers"
    },
-   "last_seen": "2026-10-15",
+   "last_seen": "2026-10-16",
    "status": "open",
    "first_seen": "2026-10-15"
   },
@@ -501,11 +1110,394 @@
    "company_id": "hevo",
    "company": "Hevo Data",
    "fits": {
-    "sudhanshu": "0-1 years"
+    "sudhanshu": "0-1 years",
+    "abhinav": "0-1 years"
    },
-   "last_seen": "2026-10-15",
+   "last_seen": "2026-10-16",
    "status": "open",
    "first_seen": "2026-10-15"
+  },
+  {
+   "id": "gh:purestorage:8131745",
+   "title": "MTS-Exa",
+   "location": "Bangalore, India",
+   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8131745",
+   "posted": "2026-09-16",
+   "kind": "",
+   "type": "fulltime",
+   "company_id": "pure-storage",
+   "company": "Pure Storage",
+   "fits": {
+    "sudhanshu": "no experience level stated",
+    "abhinav": "no experience level stated"
+   },
+   "last_seen": "2026-10-16",
+   "status": "open",
+   "first_seen": "2026-10-16"
+  },
+  {
+   "id": "gh:purestorage:8131747",
+   "title": "MTS-Exa",
+   "location": "Bangalore, India",
+   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8131747",
+   "posted": "2026-09-16",
+   "kind": "",
+   "type": "fulltime",
+   "company_id": "pure-storage",
+   "company": "Pure Storage",
+   "fits": {
+    "sudhanshu": "no experience level stated",
+    "abhinav": "no experience level stated"
+   },
+   "last_seen": "2026-10-16",
+   "status": "open",
+   "first_seen": "2026-10-16"
+  },
+  {
+   "id": "gh:purestorage:8131743",
+   "title": "MTS-Exa",
+   "location": "Bangalore, India",
+   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8131743",
+   "posted": "2026-09-16",
+   "kind": "",
+   "type": "fulltime",
+   "company_id": "pure-storage",
+   "company": "Pure Storage",
+   "fits": {
+    "sudhanshu": "no experience level stated",
+    "abhinav": "no experience level stated"
+   },
+   "last_seen": "2026-10-16",
+   "status": "open",
+   "first_seen": "2026-10-16"
+  },
+  {
+   "id": "gh:purestorage:8131770",
+   "title": "MTS-Exa",
+   "location": "Bangalore, India",
+   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8131770",
+   "posted": "2026-08-24",
+   "kind": "",
+   "type": "fulltime",
+   "company_id": "pure-storage",
+   "company": "Pure Storage",
+   "fits": {
+    "sudhanshu": "no experience level stated",
+    "abhinav": "no experience level stated"
+   },
+   "last_seen": "2026-10-16",
+   "status": "open",
+   "first_seen": "2026-10-16"
+  },
+  {
+   "id": "gh:purestorage:8131772",
+   "title": "MTS-Exa",
+   "location": "Bangalore, India",
+   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8131772",
+   "posted": "2026-08-24",
+   "kind": "",
+   "type": "fulltime",
+   "company_id": "pure-storage",
+   "company": "Pure Storage",
+   "fits": {
+    "sudhanshu": "no experience level stated",
+    "abhinav": "no experience level stated"
+   },
+   "last_seen": "2026-10-16",
+   "status": "open",
+   "first_seen": "2026-10-16"
+  },
+  {
+   "id": "gh:purestorage:8131754",
+   "title": "MTS-Exa",
+   "location": "Bangalore, India",
+   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8131754",
+   "posted": "2026-08-24",
+   "kind": "",
+   "type": "fulltime",
+   "company_id": "pure-storage",
+   "company": "Pure Storage",
+   "fits": {
+    "sudhanshu": "no experience level stated",
+    "abhinav": "no experience level stated"
+   },
+   "last_seen": "2026-10-16",
+   "status": "open",
+   "first_seen": "2026-10-16"
+  },
+  {
+   "id": "gh:purestorage:8131760",
+   "title": "MTS-Exa",
+   "location": "Bangalore, India",
+   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8131760",
+   "posted": "2026-08-24",
+   "kind": "",
+   "type": "fulltime",
+   "company_id": "pure-storage",
+   "company": "Pure Storage",
+   "fits": {
+    "sudhanshu": "no experience level stated",
+    "abhinav": "no experience level stated"
+   },
+   "last_seen": "2026-10-16",
+   "status": "open",
+   "first_seen": "2026-10-16"
+  },
+  {
+   "id": "gh:purestorage:8242551",
+   "title": "MTS - Performance Engineering",
+   "location": "Bangalore, India",
+   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8242551",
+   "posted": "2026-10-05",
+   "kind": "",
+   "type": "fulltime",
+   "company_id": "pure-storage",
+   "company": "Pure Storage",
+   "fits": {
+    "sudhanshu": "no experience level stated",
+    "abhinav": "no experience level stated"
+   },
+   "last_seen": "2026-10-16",
+   "status": "open",
+   "first_seen": "2026-10-16"
+  },
+  {
+   "id": "gh:purestorage:8169046",
+   "title": "MTS - Performance Engineering",
+   "location": "Bangalore, India",
+   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8169046",
+   "posted": "2026-09-17",
+   "kind": "",
+   "type": "fulltime",
+   "company_id": "pure-storage",
+   "company": "Pure Storage",
+   "fits": {
+    "sudhanshu": "no experience level stated",
+    "abhinav": "no experience level stated"
+   },
+   "last_seen": "2026-10-16",
+   "status": "open",
+   "first_seen": "2026-10-16"
+  },
+  {
+   "id": "gh:purestorage:8034917",
+   "title": "MTS - VIFA",
+   "location": "Bangalore, India",
+   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8034917",
+   "posted": "2026-07-22",
+   "kind": "",
+   "type": "fulltime",
+   "company_id": "pure-storage",
+   "company": "Pure Storage",
+   "fits": {
+    "sudhanshu": "no experience level stated",
+    "abhinav": "no experience level stated"
+   },
+   "last_seen": "2026-10-16",
+   "status": "open",
+   "first_seen": "2026-10-16"
+  },
+  {
+   "id": "gh:enterpret:7847134003",
+   "title": "[Backend, Onsite] Software Engineering Intern",
+   "location": "Bengaluru, Onsite",
+   "url": "https://job-boards.greenhouse.io/enterpret/jobs/7847134003",
+   "posted": "2026-10-07",
+   "kind": "",
+   "type": "intern",
+   "company_id": "enterpret",
+   "company": "Enterpret",
+   "fits": {
+    "sudhanshu": "no experience level stated",
+    "abhinav": "no experience level stated"
+   },
+   "last_seen": "2026-10-16",
+   "status": "open",
+   "first_seen": "2026-10-16"
+  },
+  {
+   "id": "ashby:Meraki-Labs:93ff65d2-f0cd-4fd1-b76f-b2e350f2d6c8",
+   "title": "AI Engineer Intern",
+   "location": "Bangalore, India",
+   "url": "https://jobs.ashbyhq.com/Meraki-Labs/93ff65d2-f0cd-4fd1-b76f-b2e350f2d6c8",
+   "posted": "2026-09-07",
+   "kind": "FullTime",
+   "type": "intern",
+   "company_id": "meraki-labs",
+   "company": "Meraki Labs (Nurix, Fermi)",
+   "fits": {
+    "sudhanshu": "no experience level stated",
+    "abhinav": "no experience level stated"
+   },
+   "last_seen": "2026-10-16",
+   "status": "open",
+   "first_seen": "2026-10-16"
+  },
+  {
+   "id": "lever:fampay:bbbbbfd2-1855-4991-82d5-84ef57607c24",
+   "title": "Security Engineer Intern",
+   "location": "Bengaluru",
+   "url": "https://jobs.lever.co/fampay/bbbbbfd2-1855-4991-82d5-84ef57607c24",
+   "posted": "2026-09-23",
+   "kind": "Full Time",
+   "type": "intern",
+   "company_id": "fampay",
+   "company": "FamPay",
+   "fits": {
+    "sudhanshu": "no experience level stated",
+    "abhinav": "no experience level stated"
+   },
+   "last_seen": "2026-10-16",
+   "status": "open",
+   "first_seen": "2026-10-16"
+  },
+  {
+   "id": "lever:Sprinto:6dfd5f41-57b6-40e8-9eab-ba4083c1a7c4",
+   "title": "AI Implementation Intern",
+   "location": "Bengaluru",
+   "url": "https://jobs.lever.co/Sprinto/6dfd5f41-57b6-40e8-9eab-ba4083c1a7c4",
+   "posted": "2026-03-05",
+   "kind": "Remote",
+   "type": "intern",
+   "company_id": "sprinto",
+   "company": "Sprinto",
+   "fits": {
+    "sudhanshu": "no experience level stated",
+    "abhinav": "no experience level stated"
+   },
+   "last_seen": "2026-10-16",
+   "status": "open",
+   "first_seen": "2026-10-16"
+  },
+  {
+   "id": "lever:merklescience:20675d00-156c-4f3f-a9bf-4cacee176bc2",
+   "title": "Software Engineer - Intern (Frontend)",
+   "location": "Bangalore",
+   "url": "https://jobs.lever.co/merklescience/20675d00-156c-4f3f-a9bf-4cacee176bc2",
+   "posted": "2026-09-28",
+   "kind": "Full-Time",
+   "type": "intern",
+   "company_id": "merkle-science",
+   "company": "Merkle Science",
+   "fits": {
+    "sudhanshu": "no experience level stated",
+    "abhinav": "no experience level stated"
+   },
+   "last_seen": "2026-10-16",
+   "status": "open",
+   "first_seen": "2026-10-16"
+  },
+  {
+   "id": "lever:merklescience:e663b69b-264a-4bd7-b04d-fb3c0a824a28",
+   "title": "Software Engineer(Intern)- Backend",
+   "location": "Bangalore",
+   "url": "https://jobs.lever.co/merklescience/e663b69b-264a-4bd7-b04d-fb3c0a824a28",
+   "posted": "2026-08-07",
+   "kind": "Intern",
+   "type": "intern",
+   "company_id": "merkle-science",
+   "company": "Merkle Science",
+   "fits": {
+    "sudhanshu": "1 year",
+    "abhinav": "1 year"
+   },
+   "last_seen": "2026-10-16",
+   "status": "open",
+   "first_seen": "2026-10-16"
+  },
+  {
+   "id": "sr:TheNielsenCompany:3743990016111076",
+   "title": "AI / ML Data Scientist I",
+   "location": "Bengaluru, India",
+   "url": "https://jobs.smartrecruiters.com/TheNielsenCompany/3743990016111076",
+   "posted": "2026-10-14",
+   "kind": "Full-time",
+   "type": "fulltime",
+   "company_id": "nielsen",
+   "company": "Nielsen",
+   "fits": {
+    "sudhanshu": "0 years",
+    "abhinav": "0 years"
+   },
+   "last_seen": "2026-10-16",
+   "status": "open",
+   "first_seen": "2026-10-16"
+  },
+  {
+   "id": "wd:lnw:R322528",
+   "title": "Associate Front-end Software Engineer",
+   "location": "Pune India (Pune, India)",
+   "url": "https://lnw.wd5.myworkdayjobs.com/en-US/LightWonderExternalCareers/job/Pune-India/Associate-Front-end-Software-Engineer_R322528",
+   "posted": "Posted 3 Days Ago",
+   "kind": "",
+   "_ref": "/job/Pune-India/Associate-Front-end-Software-Engineer_R322528",
+   "type": "fulltime",
+   "company_id": "light-wonder",
+   "company": "Light & Wonder",
+   "fits": {
+    "sudhanshu": "1 year",
+    "abhinav": "1 year"
+   },
+   "last_seen": "2026-10-16",
+   "status": "open",
+   "first_seen": "2026-10-16"
+  },
+  {
+   "id": "wd:lnw:R322697",
+   "title": "Associate Back-End Software Engineer",
+   "location": "Pune India (Pune, India)",
+   "url": "https://lnw.wd5.myworkdayjobs.com/en-US/LightWonderExternalCareers/job/Pune-India/Associate-Back-End-Software-Engineer_R322697",
+   "posted": "Posted 3 Days Ago",
+   "kind": "",
+   "_ref": "/job/Pune-India/Associate-Back-End-Software-Engineer_R322697",
+   "type": "fulltime",
+   "company_id": "light-wonder",
+   "company": "Light & Wonder",
+   "fits": {
+    "sudhanshu": "1 year",
+    "abhinav": "1 year"
+   },
+   "last_seen": "2026-10-16",
+   "status": "open",
+   "first_seen": "2026-10-16"
+  },
+  {
+   "id": "wd:lnw:R322935",
+   "title": "BI Developer",
+   "location": "Bangalore India (Bangalore, India)",
+   "url": "https://lnw.wd5.myworkdayjobs.com/en-US/LightWonderExternalCareers/job/Bangalore-India/BI-Developer_R322935",
+   "posted": "Posted 8 Days Ago",
+   "kind": "",
+   "_ref": "/job/Bangalore-India/BI-Developer_R322935",
+   "type": "fulltime",
+   "company_id": "light-wonder",
+   "company": "Light & Wonder",
+   "fits": {
+    "sudhanshu": "1 year",
+    "abhinav": "1 year"
+   },
+   "last_seen": "2026-10-16",
+   "status": "open",
+   "first_seen": "2026-10-16"
+  },
+  {
+   "id": "wd:monotype:R0004910",
+   "title": "Research Engineer",
+   "location": "Noida",
+   "url": "https://monotype.wd1.myworkdayjobs.com/en-US/Monotype/job/Noida/Research-Engineer_R0004910",
+   "posted": "Posted 15 Days Ago",
+   "kind": "",
+   "_ref": "/job/Noida/Research-Engineer_R0004910",
+   "type": "fulltime",
+   "company_id": "monotype",
+   "company": "Monotype",
+   "fits": {
+    "sudhanshu": "fresh graduates",
+    "abhinav": "fresh graduates"
+   },
+   "last_seen": "2026-10-16",
+   "status": "open",
+   "first_seen": "2026-10-16"
   }
  ],
  "review": [
@@ -541,6 +1533,39 @@
    "company": "Qualcomm"
   },
   {
+   "id": "ef:qualcomm.com:3094028",
+   "title": "Interim Engineering Intern_2027_SW",
+   "location": "Hyderabad, Telangāna, India",
+   "url": "https://careers.qualcomm.com/careers/job/446719785836",
+   "posted": "2026-09-15",
+   "kind": "",
+   "_ref": 446719785836,
+   "company_id": "qualcomm",
+   "company": "Qualcomm"
+  },
+  {
+   "id": "ef:qualcomm.com:3096438",
+   "title": "Engineer- Camera Test",
+   "location": "Hyderabad, Telangāna, India",
+   "url": "https://careers.qualcomm.com/careers/job/446721234467",
+   "posted": "2026-09-25",
+   "kind": "",
+   "_ref": 446721234467,
+   "company_id": "qualcomm",
+   "company": "Qualcomm"
+  },
+  {
+   "id": "ef:qualcomm.com:3095428",
+   "title": "Engineer - Audio DSP",
+   "location": "Hyderabad, Telangāna, India",
+   "url": "https://careers.qualcomm.com/careers/job/446720545289",
+   "posted": "2026-09-01",
+   "kind": "",
+   "_ref": 446720545289,
+   "company_id": "qualcomm",
+   "company": "Qualcomm"
+  },
+  {
    "id": "ef:qualcomm.com:3096456",
    "title": "Engineer",
    "location": "Bangalore, India",
@@ -563,15 +1588,15 @@
    "company": "Qualcomm"
   },
   {
-   "id": "ef:microsoft.com:200036515",
-   "title": "Software Engineering",
-   "location": "India, Karnataka, Bangalore",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393556863192",
-   "posted": "2026-10-12",
+   "id": "ef:qualcomm.com:3088862",
+   "title": "Engineer - Linker Developer",
+   "location": "Hyderabad, Telangāna, India",
+   "url": "https://careers.qualcomm.com/careers/job/446717801058",
+   "posted": "2026-07-08",
    "kind": "",
-   "_ref": 1970393556863192,
-   "company_id": "microsoft",
-   "company": "Microsoft"
+   "_ref": 446717801058,
+   "company_id": "qualcomm",
+   "company": "Qualcomm"
   },
   {
    "id": "gh:hackerrank:7461142",
@@ -602,6 +1627,17 @@
    "kind": "",
    "company_id": "graviton",
    "company": "Graviton Research Capital"
+  },
+  {
+   "id": "wd:salesforce:JR357893",
+   "title": "Software Engineering PMTS - Backend Distributed Systems - Cloud Infrastructure",
+   "location": "India   Hyderabad (India - Hyderabad)",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Software-Engineering-PMTS---Cloud-Security---Hyderabad_JR357893",
+   "posted": "Posted Yesterday",
+   "kind": "",
+   "_ref": "/job/India---Hyderabad/Software-Engineering-PMTS---Cloud-Security---Hyderabad_JR357893",
+   "company_id": "salesforce",
+   "company": "Salesforce"
   },
   {
    "id": "wd:mastercard:R-290463",
@@ -737,46 +1773,6 @@
    "company": "Sarvam AI"
   },
   {
-   "id": "amazon:10564584",
-   "title": "Software Development Engineer, AI Trust & Innovation",
-   "location": "Bengaluru, Karnataka, IND",
-   "url": "https://www.amazon.jobs/en/jobs/10564584/software-development-engineer-ai-trust-innovation",
-   "posted": "September 30, 2026",
-   "kind": "full-time",
-   "company_id": "amazon",
-   "company": "Amazon"
-  },
-  {
-   "id": "amazon:10578602",
-   "title": "Software Development Engineer, AI Trust & Innovation",
-   "location": "Bengaluru, Karnataka, IND",
-   "url": "https://www.amazon.jobs/en/jobs/10578602/software-development-engineer-ai-trust-innovation",
-   "posted": "October 14, 2026",
-   "kind": "full-time",
-   "company_id": "amazon",
-   "company": "Amazon"
-  },
-  {
-   "id": "amazon:10558338",
-   "title": "WiFi Software Development Engineer, eero",
-   "location": "Chennai, Tamil Nadu, IND",
-   "url": "https://www.amazon.jobs/en/jobs/10558338/wifi-software-development-engineer-eero",
-   "posted": "September 23, 2026",
-   "kind": "full-time",
-   "company_id": "amazon",
-   "company": "Amazon"
-  },
-  {
-   "id": "amazon:10558339",
-   "title": "WiFi Software Development Engineer, eero",
-   "location": "Chennai, Tamil Nadu, IND",
-   "url": "https://www.amazon.jobs/en/jobs/10558339/wifi-software-development-engineer-eero",
-   "posted": "September 23, 2026",
-   "kind": "full-time",
-   "company_id": "amazon",
-   "company": "Amazon"
-  },
-  {
    "id": "wd:cisco:2025487",
    "title": "Security Engineer",
    "location": "Bangalore India (Bangalore, India)",
@@ -852,6 +1848,16 @@
    "_ref": "/job/India-Bangalore/Software-Enabling-and-Optimization-Engineer_JR0287256",
    "company_id": "intel",
    "company": "Intel"
+  },
+  {
+   "id": "gh:observeai:5432596008",
+   "title": "AI Agent Engineer",
+   "location": "Hyderabad, Telangana, India",
+   "url": "https://www.observe.ai/position?gh_jid=5432596008",
+   "posted": "2026-09-23",
+   "kind": "",
+   "company_id": "observeai",
+   "company": "Observe.AI"
   },
   {
    "id": "sr:interviewbit:108121718",
@@ -952,9 +1958,185 @@
    "kind": "",
    "company_id": "gitlab",
    "company": "GitLab"
+  },
+  {
+   "id": "gh:purestorage:8108379",
+   "title": "Cloud Native Technical Services Engineer",
+   "location": "Bangalore, India",
+   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8108379",
+   "posted": "2026-08-12",
+   "kind": "",
+   "company_id": "pure-storage",
+   "company": "Pure Storage"
+  },
+  {
+   "id": "gh:purestorage:8186404",
+   "title": "Datapath Engineer, Portworx",
+   "location": "Bangalore, India",
+   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8186404",
+   "posted": "2026-09-15",
+   "kind": "",
+   "company_id": "pure-storage",
+   "company": "Pure Storage"
+  },
+  {
+   "id": "gh:purestorage:8108426",
+   "title": "GTM Integration Developer - Boomi",
+   "location": "Bangalore, India",
+   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8108426",
+   "posted": "2026-08-11",
+   "kind": "",
+   "company_id": "pure-storage",
+   "company": "Pure Storage"
+  },
+  {
+   "id": "gh:purestorage:8068891",
+   "title": "ServiceNow Developer",
+   "location": "Bangalore, India",
+   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8068891",
+   "posted": "2026-08-26",
+   "kind": "",
+   "company_id": "pure-storage",
+   "company": "Pure Storage"
+  },
+  {
+   "id": "gh:purestorage:8129753",
+   "title": "Technical Services Engineer Representative",
+   "location": "Bangalore, India",
+   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8129753",
+   "posted": "2026-08-18",
+   "kind": "",
+   "company_id": "pure-storage",
+   "company": "Pure Storage"
+  },
+  {
+   "id": "gh:appian:8047813",
+   "title": "Demo Engineer / Presales Solutions Consulting",
+   "location": "Chennai, India",
+   "url": "https://job-boards.greenhouse.io/appian/jobs/8047813",
+   "posted": "2026-09-29",
+   "kind": "",
+   "company_id": "appian",
+   "company": "Appian"
+  },
+  {
+   "id": "gh:emergentlabsinc:4088471009",
+   "title": "AI Analyst - Business Analytics and Product Intelligence",
+   "location": "Bangalore ",
+   "url": "https://job-boards.greenhouse.io/emergentlabsinc/jobs/4088471009",
+   "posted": "2026-09-21",
+   "kind": "",
+   "company_id": "emergent",
+   "company": "Emergent"
+  },
+  {
+   "id": "gh:emergentlabsinc:4407934009",
+   "title": "AI Filmmaker",
+   "location": "Bengaluru",
+   "url": "https://job-boards.greenhouse.io/emergentlabsinc/jobs/4407934009",
+   "posted": "2026-09-21",
+   "kind": "",
+   "company_id": "emergent",
+   "company": "Emergent"
+  },
+  {
+   "id": "gh:enterpret:7580532003",
+   "title": "Applied AI Research Engineer",
+   "location": "Bengaluru",
+   "url": "https://job-boards.greenhouse.io/enterpret/jobs/7580532003",
+   "posted": "2026-01-07",
+   "kind": "",
+   "company_id": "enterpret",
+   "company": "Enterpret"
+  },
+  {
+   "id": "ashby:Meraki-Labs:958edd0a-edca-4da9-b65e-2aac4c6564fe",
+   "title": "AI Engineer",
+   "location": "Bangalore, India",
+   "url": "https://jobs.ashbyhq.com/Meraki-Labs/958edd0a-edca-4da9-b65e-2aac4c6564fe",
+   "posted": "2026-08-17",
+   "kind": "FullTime",
+   "company_id": "meraki-labs",
+   "company": "Meraki Labs (Nurix, Fermi)"
+  },
+  {
+   "id": "ashby:Meraki-Labs:a4cf68d9-40c1-43f8-84cd-7ec262fc1bd6",
+   "title": "Founding AI Engineer/CTO - MyRico",
+   "location": "Bangalore, India",
+   "url": "https://jobs.ashbyhq.com/Meraki-Labs/a4cf68d9-40c1-43f8-84cd-7ec262fc1bd6",
+   "posted": "2026-09-09",
+   "kind": "FullTime",
+   "company_id": "meraki-labs",
+   "company": "Meraki Labs (Nurix, Fermi)"
+  },
+  {
+   "id": "ashby:Meraki-Labs:57817c37-f0d4-4332-84d0-14b1d2cf2792",
+   "title": "Founding AI Engineer - Proofline",
+   "location": "Bangalore, India",
+   "url": "https://jobs.ashbyhq.com/Meraki-Labs/57817c37-f0d4-4332-84d0-14b1d2cf2792",
+   "posted": "2026-08-15",
+   "kind": "FullTime",
+   "company_id": "meraki-labs",
+   "company": "Meraki Labs (Nurix, Fermi)"
+  },
+  {
+   "id": "ashby:Meraki-Labs:02a8eecd-af9d-4231-8988-6f91f53dca35",
+   "title": "AI Evaluation Engineer - Proofline",
+   "location": "Bangalore, India",
+   "url": "https://jobs.ashbyhq.com/Meraki-Labs/02a8eecd-af9d-4231-8988-6f91f53dca35",
+   "posted": "2026-08-15",
+   "kind": "FullTime",
+   "company_id": "meraki-labs",
+   "company": "Meraki Labs (Nurix, Fermi)"
+  },
+  {
+   "id": "sr:TheNielsenCompany:3743990015948826",
+   "title": "Zendesk Developer ( 6 months contractual role)",
+   "location": "Mumbai, MH, India",
+   "url": "https://jobs.smartrecruiters.com/TheNielsenCompany/3743990015948826",
+   "posted": "2026-10-07",
+   "kind": "Full-time",
+   "company_id": "nielsen",
+   "company": "Nielsen"
+  },
+  {
+   "id": "wd:lnw:R322626",
+   "title": "Software Engineer",
+   "location": "Bangalore India (Bangalore, India)",
+   "url": "https://lnw.wd5.myworkdayjobs.com/en-US/LightWonderExternalCareers/job/Bangalore-India/Software-Engineer_R322626",
+   "posted": "Posted 30+ Days Ago",
+   "kind": "",
+   "_ref": "/job/Bangalore-India/Software-Engineer_R322626",
+   "company_id": "light-wonder",
+   "company": "Light & Wonder"
+  },
+  {
+   "id": "wd:lnw:R322599",
+   "title": "Software Engineer",
+   "location": "Chennai India (Chennai, India)",
+   "url": "https://lnw.wd5.myworkdayjobs.com/en-US/LightWonderExternalCareers/job/Chennai-India/Software-Engineer_R322599",
+   "posted": "Posted 30+ Days Ago",
+   "kind": "",
+   "_ref": "/job/Chennai-India/Software-Engineer_R322599",
+   "company_id": "light-wonder",
+   "company": "Light & Wonder"
+  },
+  {
+   "id": "wd:philips:580333",
+   "title": "Analytics (Power BI & Qlik & ADL)) & Workflow Automation Developer",
+   "location": "Bangalore",
+   "url": "https://philips.wd3.myworkdayjobs.com/en-US/jobs-and-careers/job/Bangalore/Analytics---Workflow-Automation-Developer_580333",
+   "posted": "Posted 15 Days Ago",
+   "kind": "",
+   "_ref": "/job/Bangalore/Analytics---Workflow-Automation-Developer_580333",
+   "company_id": "philips",
+   "company": "Philips"
   }
  ],
- "errors": {},
+ "errors": {
+  "microsoft": "URLError https://apply.careers.microsoft.com/api/pcsx/search?domain=microsoft.com&query=entry&location=India&start=10",
+  "amazon": "URLError https://www.amazon.jobs/en/search.json?normalized_country_code%5B%5D=IND&base_query=university&result_limit=100&offset=0&sort=recent"
+ },
  "unscanned": [
   "ubs",
   "goldman-sachs",
@@ -996,6 +2178,52 @@
   "cognizant",
   "capgemini",
   "deloitte",
-  "ltimindtree"
+  "ltimindtree",
+  "irage-capital",
+  "imc-trading",
+  "quantbox-research",
+  "isocode-labs",
+  "matrice-ai",
+  "jar",
+  "pramana",
+  "onsurity",
+  "ressl-ai",
+  "magi",
+  "discoverdollar",
+  "electronic-arts",
+  "smytten-pulseai",
+  "bank-of-america",
+  "hpe",
+  "tesla",
+  "truefoundry",
+  "amd",
+  "aryaxai",
+  "updatrr",
+  "athenahealth",
+  "texas-instruments",
+  "netapp",
+  "thermo-fisher",
+  "siemens-eda",
+  "cornerstone",
+  "toprankers",
+  "kapture-cx",
+  "harman",
+  "epsilon",
+  "frnd",
+  "zycus",
+  "sony-research-india",
+  "icertis",
+  "symphonyai",
+  "ge-healthcare",
+  "apple",
+  "lam-research",
+  "akamai",
+  "intentwise",
+  "cure-fit",
+  "powerschool",
+  "global-payments",
+  "iqvia",
+  "ibm",
+  "sapientpriors"
  ]
 }
