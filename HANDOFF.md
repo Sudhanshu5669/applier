@@ -28,8 +28,9 @@ Working:
   `companies.json` (23 with a board the scanner reads; the rest `ats: null`, checked by hand;
   Quantbox is on EU Greenhouse, which the scanner's API can't read).
 - Sheet layout is finished (Google Sheets connector works locally and is attached to the routine).
-  Tabs: Live (34 rows), Backup (headers only, no backup-tier roles open yet), Watch (94 companies),
-  New finds (empty, Approve? dropdown), Changelog (one "Created" row), Guide. Live and Backup have
+  Tabs (after the 2026-10-16 sync): Live (140 rows), Backup (5: DiscoverDollar, IBM ×2, Magi,
+  Ressl AI), Watch (90 companies), New finds (empty, Approve? dropdown), Changelog, Guide.
+  `Resume: Abhinav` column exists; Fits refreshed for the 34 original rows. Live and Backup have
   the Applied by dropdown (Sudhanshu / Abhinav / Sudhanshu + Abhinav, not strict), the Posting
   dropdown, grey text for Closed rows, green rows once Applied by is filled, a filter, and a
   frozen header row and first column. Tab sheetIds: Live 1561982816, Backup 1, Watch 2,
@@ -41,9 +42,6 @@ Working:
   anything outside `me/`).
 
 Not yet confirmed:
-0. **Sheet sync for the 2026-10-16 import** (~110 new rows, `Resume: Abhinav` column, Fits refresh,
-   Watch tab) was handed to the local session that has the Sheets connector. Check the Live tab
-   has `manual:*` rows with Fits = Abhinav; if not, run step 5 of `/scan-jobs`.
 1. **First watcher run with Sheets attached** is 2026-10-16 08:05 IST. Check its report
    (`RemoteTrigger list_runs` → `get_run_log`) says the Sheet was updated, not "Sheet sync skipped".
    The routine prompt's step 4 (first-time layout) is now inert because `setup_pending = false`.
