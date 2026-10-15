@@ -1402,5 +1402,1949 @@
 "ef:qualcomm.com:3090993|2027": [
 "reject",
 "asks for 5+ years"
+],
+"atlassian:27475|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:cohesity:R04280|2027": [
+"reject",
+"asks for 4+ years"
+],
+"google:83262703669256902|2027": [
+"ok",
+"1 year"
+],
+"google:93439214212784838|2027": [
+"reject",
+"asks for 2+ years"
+],
+"google:104556982945358534|2027": [
+"reject",
+"asks for 2+ years"
+],
+"google:96710280632771270|2027": [
+"ok",
+"1 year"
+],
+"google:125086141714965190|2027": [
+"unclear",
+"no experience level stated"
+],
+"google:137635533642703558|2027": [
+"unclear",
+"no experience level stated"
+],
+"google:122710813273137862|2027": [
+"ok",
+"1 year"
+],
+"google:138674961899233990|2027": [
+"ok",
+"1 year"
+],
+"google:84538429215253190|2027": [
+"reject",
+"asks for 2+ years"
+],
+"google:105109659337007814|2027": [
+"unclear",
+"no experience level stated"
+],
+"google:77695403851424454|2027": [
+"ok",
+"1 year"
+],
+"amazon:10563602|2027": [
+"ok",
+"1 year"
+],
+"amazon:10516674|2027": [
+"reject",
+"asks for 3+ years"
+],
+"amazon:10580014|2027": [
+"ok",
+"1 year"
+],
+"amazon:10580008|2027": [
+"ok",
+"1 year"
+],
+"amazon:10580007|2027": [
+"ok",
+"1 year"
+],
+"amazon:10580010|2027": [
+"ok",
+"1 year"
+],
+"amazon:10580009|2027": [
+"ok",
+"1 year"
+],
+"amazon:10580013|2027": [
+"ok",
+"1 year"
+],
+"amazon:10580011|2027": [
+"ok",
+"1 year"
+],
+"amazon:10570248|2027": [
+"reject",
+"asks for 3+ years"
+],
+"amazon:10570197|2027": [
+"reject",
+"asks for 3+ years"
+],
+"amazon:10561005|2027": [
+"reject",
+"asks for 3+ years"
+],
+"amazon:10561001|2027": [
+"reject",
+"asks for 3+ years"
+],
+"amazon:10561007|2027": [
+"reject",
+"asks for 3+ years"
+],
+"amazon:10561002|2027": [
+"reject",
+"asks for 3+ years"
+],
+"amazon:10571940|2027": [
+"reject",
+"asks for 4+ years"
+],
+"amazon:10555143|2027": [
+"reject",
+"asks for 3+ years"
+],
+"amazon:10566195|2027": [
+"reject",
+"asks for 3+ years"
+],
+"amazon:10558940|2027": [
+"reject",
+"asks for 3+ years"
+],
+"amazon:10558939|2027": [
+"reject",
+"asks for 3+ years"
+],
+"amazon:10554458|2027": [
+"reject",
+"asks for 3+ years"
+],
+"amazon:10523762|2027": [
+"reject",
+"asks for 3+ years"
+],
+"amazon:10557470|2027": [
+"reject",
+"asks for 3+ years"
+],
+"amazon:10491197|2027": [
+"reject",
+"asks for 3+ years"
+],
+"amazon:10439823|2027": [
+"reject",
+"asks for 3+ years"
+],
+"amazon:10427781|2027": [
+"reject",
+"asks for 3+ years"
+],
+"wd:hpe:1206529|2027": [
+"reject",
+"asks for 8+ years"
+],
+"gh:netskope:7418429|2027": [
+"reject",
+"asks for 7+ years"
+],
+"gh:gleanwork:4739203005|2027": [
+"reject",
+"asks for 3+ years"
+],
+"ashby:plane:188f905e-3f6f-4569-9a32-d8ec48dfe656|2027": [
+"unclear",
+"no experience level stated"
+],
+"ashby:plane:15cf6387-af74-4616-924f-3659fb76de01|2027": [
+"unclear",
+"no experience level stated"
+],
+"ashby:plane:00beeb42-56c0-48ce-9082-9fba93836b54|2027": [
+"unclear",
+"no experience level stated"
+],
+"ashby:plane:b62a4d81-db95-40e8-9570-1a8efd9ec0b5|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:hpe:1212908|2027": [
+"reject",
+"asks for 5+ years"
+],
+"gh:gleanwork:4012824005|2027": [
+"reject",
+"asks for 2+ years"
+],
+"gh:gleanwork:4712442005|2027": [
+"reject",
+"asks for 6+ years"
+],
+"gh:gleanwork:4006731005|2027": [
+"reject",
+"asks for 6+ years"
+],
+"sr:ixigo:744000144034719|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:hpe:1209106|2027": [
+"ok",
+"0-2 years"
+],
+"gh:cloudsek:6210527004|2027": [
+"unclear",
+"no experience level stated"
+],
+"gh:gleanwork:4712438005|2027": [
+"reject",
+"asks for 6+ years"
+],
+"gh:cloudsek:6139513004|2027": [
+"unclear",
+"no experience level stated"
+],
+"gh:gleanwork:4012745005|2027": [
+"reject",
+"asks for 6+ years"
+],
+"sr:ubisoft2:744000155801228|2027": [
+"reject",
+"asks for 5+ years"
+],
+"gh:cloudsek:6222340004|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:ubisoft2:744000155789969|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:hpe:1192156|2027": [
+"reject",
+"asks for 8+ years"
+],
+"gh:squarepointcapital:1433622|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:aristanetworks:744000154008074|2027": [
+"reject",
+"asks for 3+ years"
+],
+"gh:squarepointcapital:953511|2027": [
+"reject",
+"asks for 4+ years"
+],
+"sr:ubisoft2:744000155725659|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:aristanetworks:744000150304670|2027": [
+"reject",
+"asks for 5+ years"
+],
+"gh:squarepointcapital:4346989|2027": [
+"reject",
+"asks for 4+ years"
+],
+"gh:jumptrading:5555988|2027": [
+"ok",
+"recent graduate"
+],
+"gh:squarepointcapital:8092644|2027": [
+"reject",
+"asks for 4+ years"
+],
+"wd:hpe:1198468|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:aristanetworks:744000150058443|2027": [
+"reject",
+"asks for 4+ years"
+],
+"gh:jumptrading:7606254|2027": [
+"reject",
+"asks for 5+ years"
+],
+"gh:squarepointcapital:271708|2027": [
+"reject",
+"asks for 4+ years"
+],
+"gh:squarepointcapital:6212106|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:experian:744000152401794|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:aristanetworks:744000146960659|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:hpe:1198240|2027": [
+"reject",
+"asks for 8+ years"
+],
+"sr:aristanetworks:744000143091750|2027": [
+"reject",
+"asks for 5+ years"
+],
+"gh:sigmoid:8829803002|2027": [
+"unclear",
+"no experience level stated"
+],
+"gh:highradius:7511618003|2027": [
+"reject",
+"asks for 5+ years"
+],
+"gh:zenoti:8004584003|2027": [
+"reject",
+"asks for 5+ years"
+],
+"gh:sigmoid:8675405002|2027": [
+"reject",
+"asks for 10+ years"
+],
+"sr:aristanetworks:744000132384890|2027": [
+"reject",
+"asks for 6+ years"
+],
+"gh:highradius:7601743003|2027": [
+"reject",
+"asks for 2+ years"
+],
+"sr:continental:744000155161549|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:hpe:1203110|2027": [
+"unclear",
+"no experience level stated"
+],
+"gh:highradius:7565703003|2027": [
+"reject",
+"asks for 3+ years"
+],
+"sr:aristanetworks:744000132384634|2027": [
+"reject",
+"asks for 6+ years"
+],
+"sr:continental:744000154002299|2027": [
+"reject",
+"asks for 4+ years"
+],
+"gh:highradius:7107816003|2027": [
+"reject",
+"asks for 7+ years"
+],
+"sr:aristanetworks:744000132384629|2027": [
+"reject",
+"asks for 6+ years"
+],
+"sr:continental:744000152599925|2027": [
+"unclear",
+"no experience level stated"
+],
+"ashby:notion:49bdf081-6e20-4323-8c73-6d6b19544ff5|2027": [
+"reject",
+"asks for 10+ years"
+],
+"ashby:notion:79c18580-c927-456c-9d5f-72efbc6c43cb|2027": [
+"reject",
+"asks for 3+ years"
+],
+"wd:hpe:1204371|2027": [
+"reject",
+"asks for 6+ years"
+],
+"sr:aristanetworks:744000132384569|2027": [
+"reject",
+"asks for 6+ years"
+],
+"sr:continental:744000148716589|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:hpe:1202431|2027": [
+"reject",
+"asks for 4+ years"
+],
+"sr:aristanetworks:744000103242181|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:continental:744000048934665|2027": [
+"reject",
+"asks for 2+ years"
+],
+"sr:canva:6000000001261958|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:continental:744000047118282|2027": [
+"reject",
+"asks for 2+ years"
+],
+"sr:aristanetworks:744000103241897|2027": [
+"unclear",
+"no experience level stated"
+],
+"gh:netradyne:4729961005|2027": [
+"ok",
+"1 year"
+],
+"ashby:openai:87989505-81e5-4513-bba0-5f00bb064216|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:aristanetworks:744000103096425|2027": [
+"reject",
+"asks for 3+ years"
+],
+"sr:boschgroup:744000155769159|2027": [
+"reject",
+"asks for 5+ years"
+],
+"ashby:commure:b7f99d0b-e511-41ba-a585-ce636f454e99|2027": [
+"ok",
+"1 year"
+],
+"sr:boschgroup:744000155761606|2027": [
+"reject",
+"asks for 7+ years"
+],
+"sr:lendingkart:82097348|2027": [
+"reject",
+"asks for 2+ years"
+],
+"sr:aristanetworks:744000101547755|2027": [
+"reject",
+"asks for 2+ years"
+],
+"sr:boschgroup:744000155761408|2027": [
+"reject",
+"asks for 7+ years"
+],
+"sr:boschgroup:744000155720139|2027": [
+"reject",
+"asks for 3+ years"
+],
+"sr:boschgroup:744000155700095|2027": [
+"reject",
+"asks for 3+ years"
+],
+"sr:boschgroup:744000155451389|2027": [
+"reject",
+"asks for 3+ years"
+],
+"wd:nasdaq:R0026639|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:boschgroup:744000155444296|2027": [
+"ok",
+"1 year"
+],
+"wd:spgi:329638|2027": [
+"ok",
+"1 year"
+],
+"wd:transunion:19042811|2027": [
+"reject",
+"asks for 3+ years"
+],
+"sr:boschgroup:744000155412979|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:nasdaq:R0027104|2027": [
+"reject",
+"asks for 3+ years"
+],
+"wd:spgi:331958|2027": [
+"reject",
+"asks for 3+ years"
+],
+"wd:kla:2636644|2027": [
+"reject",
+"asks for 8+ years"
+],
+"wd:transunion:19041667|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:boschgroup:744000155227649|2027": [
+"reject",
+"asks for 2+ years"
+],
+"sr:boschgroup:744000155211199|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:kla:2638455|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:spgi:332164|2027": [
+"reject",
+"asks for 3+ years"
+],
+"sr:boschgroup:744000155201130|2027": [
+"reject",
+"asks for 15+ years"
+],
+"sr:boschgroup:744000155034608|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:microchiphr:R3676-26|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:ciena:R030250|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:spgi:332168|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:kla:2634037|2027": [
+"ok",
+"0 years"
+],
+"sr:boschgroup:744000154990505|2027": [
+"reject",
+"asks for 2+ years"
+],
+"sr:boschgroup:744000154990583|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:kla:2639622|2027": [
+"ok",
+"0 years"
+],
+"sr:boschgroup:744000154989438|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:ptc:JR111593|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:kla:2640184|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:boschgroup:744000154989118|2027": [
+"reject",
+"asks for 4+ years"
+],
+"wd:zebra:JR102695|2027": [
+"reject",
+"asks for 10+ years"
+],
+"wd:ptc:JR112163|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:boschgroup:744000154926418|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:kla:2639772|2027": [
+"ok",
+"0 years"
+],
+"sr:boschgroup:744000154667338|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:zebra:JR102780|2027": [
+"reject",
+"asks for 6+ years"
+],
+"wd:morningstar:AP-24776841|2027": [
+"reject",
+"asks for 3+ years"
+],
+"sr:boschgroup:744000154664373|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:sabre:JR108783|2027": [
+"reject",
+"asks for 3+ years"
+],
+"wd:zebra:JR102778|2027": [
+"reject",
+"asks for 6+ years"
+],
+"sr:boschgroup:744000154666968|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:thomsonreuters:Bangalore|2027": [
+"reject",
+"asks for 7+ years"
+],
+"wd:morningstar:AP-24857104|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:sabre:JR108797|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:boschgroup:744000154656259|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:zebra:JR103298|2027": [
+"reject",
+"asks for 10+ years"
+],
+"wd:morningstar:REQ-058319|2027": [
+"ok",
+"1 year"
+],
+"sr:boschgroup:744000154656049|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:sabre:JR108799|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:boschgroup:744000154653834|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:zebra:JR102109|2027": [
+"reject",
+"asks for 10+ years"
+],
+"sr:boschgroup:744000154649239|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:synchronyfinancial:2602582|2027": [
+"reject",
+"asks for 4+ years"
+],
+"wd:sabre:JR108777|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:equifax:/job/IND-Pune-Equifax-Analytics-PEC/Software-Engineer---Career_J00170267|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:ptc:JR112454|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:zebra:JR102074|2027": [
+"reject",
+"asks for 8+ years"
+],
+"sr:boschgroup:744000154606660|2027": [
+"reject",
+"asks for 6+ years"
+],
+"sr:boschgroup:744000154606418|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:equifax:J00178023|2027": [
+"reject",
+"asks for 3+ years"
+],
+"wd:synchronyfinancial:2602366|2027": [
+"reject",
+"asks for 8+ years"
+],
+"wd:ptc:JR112635|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:zebra:JR102132|2027": [
+"reject",
+"asks for 8+ years"
+],
+"sr:boschgroup:744000154605478|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:equifax:J00179080|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:synchronyfinancial:2602408|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:ptc:JR112829|2027": [
+"reject",
+"asks for 3+ years"
+],
+"sr:boschgroup:744000154604548|2027": [
+"reject",
+"asks for 6+ years"
+],
+"sr:boschgroup:744000154604338|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:synchronyfinancial:2602509|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:equifax:J00179077|2027": [
+"reject",
+"asks for 2+ years"
+],
+"sr:boschgroup:744000154603648|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:equifax:J00179224|2027": [
+"reject",
+"for 2024 graduates"
+],
+"sr:boschgroup:744000154602988|2027": [
+"reject",
+"asks for 7+ years"
+],
+"sr:boschgroup:744000154601353|2027": [
+"reject",
+"asks for 7+ years"
+],
+"wd:equifax:J00179407|2027": [
+"ok",
+"1 year"
+],
+"sr:boschgroup:744000154580640|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:boschgroup:744000154399049|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:boschgroup:744000154173553|2027": [
+"reject",
+"asks for 7+ years"
+],
+"wd:ebay:R0071419|2027": [
+"reject",
+"asks for 5+ years"
+],
+"sr:boschgroup:744000154173617|2027": [
+"reject",
+"asks for 7+ years"
+],
+"sr:boschgroup:744000154171898|2027": [
+"reject",
+"asks for 7+ years"
+],
+"wd:hp:3169354|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:ebay:R0071416|2027": [
+"reject",
+"asks for 5+ years"
+],
+"sr:boschgroup:744000154170834|2027": [
+"reject",
+"asks for 7+ years"
+],
+"wd:hp:3166746|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:ebay:R0069582|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:workday:JR-0109475|2027": [
+"reject",
+"asks for 5+ years"
+],
+"sr:boschgroup:744000153732448|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:hp:3166748|2027": [
+"reject",
+"asks for 2+ years"
+],
+"sr:boschgroup:744000153674539|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:ebay:R0069672|2027": [
+"reject",
+"asks for 6+ years"
+],
+"wd:workday:JR-0110318|2027": [
+"reject",
+"asks for 4+ years"
+],
+"sr:boschgroup:744000153519369|2027": [
+"reject",
+"asks for 8+ years"
+],
+"wd:marvell:2603039|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:ebay:R0072843|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:hp:3164310|2027": [
+"reject",
+"asks for 6+ years"
+],
+"sr:boschgroup:744000153495804|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:boschgroup:744000153404468|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:marvell:2603038|2027": [
+"reject",
+"asks for 10+ years"
+],
+"wd:ebay:R0074109|2027": [
+"reject",
+"asks for 10+ years"
+],
+"wd:hp:3149122|2027": [
+"reject",
+"asks for 5+ years"
+],
+"sr:boschgroup:744000153372859|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:boschgroup:744000153372798|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:ebay:R0074386|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:marvell:2604998|2027": [
+"reject",
+"asks for 10+ years"
+],
+"wd:hp:3165857|2027": [
+"reject",
+"asks for 4+ years"
+],
+"sr:boschgroup:744000153229468|2027": [
+"reject",
+"asks for 6+ years"
+],
+"wd:ebay:R0074934|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:hp:3166496|2027": [
+"reject",
+"asks for 4+ years"
+],
+"wd:analogdevices:R262134|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:marvell:2604955|2027": [
+"reject",
+"asks for 5+ years"
+],
+"sr:boschgroup:744000152838649|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:boschgroup:744000152826609|2027": [
+"reject",
+"asks for 3+ years"
+],
+"wd:ebay:R0075330|2027": [
+"reject",
+"asks for 4+ years"
+],
+"wd:analogdevices:R264593|2027": [
+"reject",
+"asks for 7+ years"
+],
+"wd:equifax:J00179330|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:marvell:2604311|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:boschgroup:744000152601059|2027": [
+"reject",
+"asks for 3+ years"
+],
+"sr:boschgroup:744000152587999|2027": [
+"reject",
+"asks for 6+ years"
+],
+"wd:ebay:R0069928|2027": [
+"reject",
+"asks for 6+ years"
+],
+"wd:analogdevices:R264340|2027": [
+"ok",
+"0–2 years"
+],
+"sr:boschgroup:744000152583789|2027": [
+"reject",
+"asks for 8+ years"
+],
+"wd:nxp:R-10067300|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:ebay:R0075535|2027": [
+"reject",
+"asks for 6+ years"
+],
+"sr:boschgroup:744000152510308|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:nxp:R-10064889|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:analogdevices:R264592|2027": [
+"reject",
+"asks for 3+ years"
+],
+"sr:boschgroup:744000152442368|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:boeing:JR2026525378|2027": [
+"reject",
+"asks for 4+ years"
+],
+"wd:ebay:R0075890|2027": [
+"reject",
+"asks for 7+ years"
+],
+"sr:boschgroup:744000152438015|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:analogdevices:R266293|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:boschgroup:744000152431390|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:boeing:JR2026525386|2027": [
+"reject",
+"asks for 7+ years"
+],
+"sr:boschgroup:744000152363648|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:analogdevices:R266280|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:boeing:JR2026522789|2027": [
+"reject",
+"asks for 8+ years"
+],
+"sr:boschgroup:744000152329808|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:boschgroup:744000152327948|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:boschgroup:744000152079861|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:blackrock:R265956|2027": [
+"ok",
+"1 year"
+],
+"sr:boschgroup:744000151593329|2027": [
+"reject",
+"asks for 6+ years"
+],
+"sr:boschgroup:744000151293529|2027": [
+"unclear",
+"no experience level stated"
+],
+"ohcm:jpmc:210784896|2027": [
+"reject",
+"asks for 3+ years"
+],
+"wd:blackrock:R260054|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:boschgroup:744000151005470|2027": [
+"unclear",
+"no experience level stated"
+],
+"ohcm:jpmc:210800119|2027": [
+"reject",
+"asks for 4+ years"
+],
+"sr:boschgroup:744000150619260|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:blackrock:R265849|2027": [
+"reject",
+"asks for 4+ years"
+],
+"sr:boschgroup:744000150051588|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:boschgroup:744000149800559|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:autodesk:26WD101348|2027": [
+"reject",
+"asks for 5+ years"
+],
+"sr:boschgroup:744000149609680|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:boschgroup:744000149497459|2027": [
+"ok",
+"1 year"
+],
+"sr:boschgroup:744000148921619|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:boschgroup:744000148411659|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:boschgroup:744000148239600|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:boschgroup:744000148199029|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:boschgroup:744000148197169|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:micron:JR112672|2027": [
+"ok",
+"fresh graduates"
+],
+"sr:boschgroup:744000148197019|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:boschgroup:744000147912218|2027": [
+"reject",
+"asks for 3+ years"
+],
+"wd:micron:JR114515|2027": [
+"reject",
+"asks for 10+ years"
+],
+"sr:boschgroup:744000147154689|2027": [
+"reject",
+"asks for 8+ years"
+],
+"sr:boschgroup:744000147147508|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:micron:JR109114|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:boschgroup:744000146789028|2027": [
+"reject",
+"asks for 3+ years"
+],
+"sr:boschgroup:744000146788598|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:micron:JR114481|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:boschgroup:744000146614575|2027": [
+"reject",
+"asks for 5+ years"
+],
+"sr:boschgroup:744000146525898|2027": [
+"reject",
+"asks for 6+ years"
+],
+"wd:micron:JR105825|2027": [
+"reject",
+"asks for 2+ years"
+],
+"sr:boschgroup:744000146525468|2027": [
+"reject",
+"asks for 6+ years"
+],
+"sr:boschgroup:744000146393239|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:micron:JR114287|2027": [
+"reject",
+"asks for 10+ years"
+],
+"sr:boschgroup:744000146144792|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:boschgroup:744000146001769|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:boschgroup:744000145907468|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:micron:JR107726|2027": [
+"reject",
+"asks for 3+ years"
+],
+"sr:boschgroup:744000145453179|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:boschgroup:744000145443839|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:micron:JR109005|2027": [
+"ok",
+"1 year"
+],
+"sr:boschgroup:744000145331758|2027": [
+"reject",
+"asks for 5+ years"
+],
+"sr:boschgroup:744000145189729|2027": [
+"reject",
+"asks for 3+ years"
+],
+"wd:micron:JR109189|2027": [
+"reject",
+"asks for 5+ years"
+],
+"sr:boschgroup:744000145185264|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:boschgroup:744000144692725|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:micron:JR105934|2027": [
+"reject",
+"asks for 2+ years"
+],
+"sr:boschgroup:744000144458758|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:micron:JR105933|2027": [
+"reject",
+"asks for 2+ years"
+],
+"sr:boschgroup:744000144249838|2027": [
+"reject",
+"asks for 4+ years"
+],
+"sr:boschgroup:744000143515178|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:micron:JR103096|2027": [
+"reject",
+"asks for 2+ years"
+],
+"sr:boschgroup:744000143479120|2027": [
+"reject",
+"asks for 2+ years"
+],
+"sr:boschgroup:744000143436818|2027": [
+"reject",
+"asks for 6+ years"
+],
+"wd:micron:JR112144|2027": [
+"reject",
+"asks for 8+ years"
+],
+"sr:boschgroup:744000142103929|2027": [
+"reject",
+"asks for 5+ years"
+],
+"sr:boschgroup:744000140668268|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:micron:JR111443|2027": [
+"reject",
+"asks for 3+ years"
+],
+"sr:boschgroup:744000140652569|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:boschgroup:744000139912639|2027": [
+"reject",
+"asks for 3+ years"
+],
+"wd:micron:JR111440|2027": [
+"reject",
+"asks for 3+ years"
+],
+"sr:boschgroup:744000139911419|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:micron:JR109805|2027": [
+"ok",
+"Fresh graduates"
+],
+"sr:boschgroup:744000139563941|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:boschgroup:744000139487969|2027": [
+"reject",
+"asks for 5+ years"
+],
+"sr:boschgroup:744000138992861|2027": [
+"reject",
+"asks for 3+ years"
+],
+"wd:micron:JR110699|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:boschgroup:744000138994758|2027": [
+"reject",
+"asks for 3+ years"
+],
+"wd:micron:JR105201|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:boschgroup:744000138994648|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:boschgroup:744000138992892|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:micron:JR105686|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:boschgroup:744000138990420|2027": [
+"reject",
+"asks for 5+ years"
+],
+"sr:boschgroup:744000138990280|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:micron:JR106971|2027": [
+"reject",
+"asks for 2+ years"
+],
+"sr:boschgroup:744000138991649|2027": [
+"reject",
+"asks for 3+ years"
+],
+"sr:boschgroup:744000138989578|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:micron:JR107814|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:boschgroup:744000135413208|2027": [
+"reject",
+"asks for 6+ years"
+],
+"wd:micron:JR105741|2027": [
+"ok",
+"Fresh graduates"
+],
+"sr:boschgroup:744000133860691|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:boschgroup:744000127855103|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:micron:JR107790|2027": [
+"reject",
+"asks for 2+ years"
+],
+"sr:boschgroup:744000118233576|2027": [
+"reject",
+"asks for 5+ years"
+],
+"sr:boschgroup:744000112834696|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:micron:JR109039|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:boschgroup:744000107262005|2027": [
+"reject",
+"asks for 5+ years"
+],
+"sr:boschgroup:744000105853514|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:micron:JR100581|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:boschgroup:744000104429519|2027": [
+"reject",
+"asks for 5+ years"
+],
+"sr:boschgroup:743999962813213|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:micron:JR106312|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:micron:JR92704|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:micron:JR105601|2027": [
+"ok",
+"Fresh graduates"
+],
+"wd:micron:JR101206|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:micron:JR103300|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:micron:JR99305|2027": [
+"unclear",
+"no experience level stated"
+],
+"ef:microsoft.com:200061106|2027": [
+"reject",
+"asks for 7+ years"
+],
+"ef:microsoft.com:200050103|2027": [
+"ok",
+"early-career engineer"
+],
+"ef:microsoft.com:200062074|2027": [
+"unclear",
+"no experience level stated"
+],
+"ef:microsoft.com:200058692|2027": [
+"unclear",
+"no experience level stated"
+],
+"rippling:rippling:16068c5d-b468-4628-a8ca-093f53ac1420|2027": [
+"unclear",
+"no experience level stated"
+],
+"ohcm:amex:26015101|2027": [
+"unclear",
+"no experience level stated"
+],
+"ohcm:amex:26014882|2027": [
+"unclear",
+"no experience level stated"
+],
+"ohcm:amex:26014511|2027": [
+"reject",
+"asks for 5+ years"
+],
+"ohcm:amex:26009713|2027": [
+"unclear",
+"no experience level stated"
+],
+"ohcm:akamai:4073|2027": [
+"reject",
+"asks for 6+ years"
+],
+"ohcm:akamai:3820|2027": [
+"unclear",
+"no experience level stated"
+],
+"jibe:amd:84401|2027": [
+"reject",
+"asks for 5+ years"
+],
+"jibe:amd:91697|2027": [
+"reject",
+"asks for 8+ years"
+],
+"jibe:amd:93310|2027": [
+"reject",
+"asks for 9+ years"
+],
+"jibe:amd:89229|2027": [
+"unclear",
+"no experience level stated"
+],
+"jibe:amd:92432|2027": [
+"reject",
+"asks for 3+ years"
+],
+"jibe:amd:92872|2027": [
+"reject",
+"asks for 7+ years"
+],
+"jibe:amd:91065|2027": [
+"reject",
+"asks for 5+ years"
+],
+"jibe:amd:93321|2027": [
+"reject",
+"asks for 7+ years"
+],
+"jibe:amd:92431|2027": [
+"reject",
+"asks for 3+ years"
+],
+"jibe:amd:89230|2027": [
+"unclear",
+"no experience level stated"
+],
+"jibe:amd:88585|2027": [
+"reject",
+"asks for 4+ years"
+],
+"jibe:amd:93312|2027": [
+"reject",
+"asks for 6+ years"
+],
+"jibe:amd:92873|2027": [
+"reject",
+"asks for 7+ years"
+],
+"jibe:amd:91693|2027": [
+"reject",
+"asks for 8+ years"
+],
+"jibe:amd:93024|2027": [
+"reject",
+"asks for 15+ years"
+],
+"jibe:amd:85900|2027": [
+"reject",
+"asks for 8+ years"
+],
+"jibe:amd:92859|2027": [
+"reject",
+"asks for 15+ years"
+],
+"jibe:amd:86001|2027": [
+"reject",
+"asks for 10+ years"
+],
+"jibe:amd:93404|2027": [
+"unclear",
+"no experience level stated"
+],
+"jibe:amd:92698|2027": [
+"unclear",
+"no experience level stated"
+],
+"jibe:amd:93405|2027": [
+"unclear",
+"no experience level stated"
+],
+"jibe:amd:91694|2027": [
+"reject",
+"asks for 8+ years"
+],
+"jibe:amd:92562|2027": [
+"reject",
+"asks for 9+ years"
+],
+"jibe:amd:90190|2027": [
+"reject",
+"asks for 5+ years"
+],
+"jibe:amd:92546|2027": [
+"reject",
+"asks for 7+ years"
+],
+"jibe:amd:92544|2027": [
+"reject",
+"asks for 7+ years"
+],
+"jibe:amd:92545|2027": [
+"unclear",
+"no experience level stated"
+],
+"jibe:amd:91850|2027": [
+"unclear",
+"no experience level stated"
+],
+"jibe:amd:93399|2027": [
+"reject",
+"asks for 5+ years"
+],
+"ohcm:ti:25017848|2027": [
+"reject",
+"asks for 5+ years"
+],
+"ohcm:ti:25017908|2027": [
+"reject",
+"asks for 2+ years"
+],
+"ohcm:ti:25018127|2027": [
+"reject",
+"asks for 3+ years"
+],
+"ohcm:ti:25018087|2027": [
+"reject",
+"asks for 2+ years"
+],
+"ohcm:ti:25018046|2027": [
+"unclear",
+"no experience level stated"
+],
+"ohcm:ti:25017277|2027": [
+"reject",
+"asks for 5+ years"
+],
+"ohcm:ti:25010626|2027": [
+"reject",
+"asks for 2+ years"
+],
+"ohcm:ti:25010250|2027": [
+"reject",
+"asks for 3+ years"
+],
+"ohcm:ti:25009777|2027": [
+"ok",
+"1 year"
+],
+"ohcm:ti:25008954|2027": [
+"ok",
+"1 year"
+],
+"wd:thomsonreuters:JREQ201915-1|2027": [
+"unclear",
+"no experience level stated"
+],
+"ohcm:ti:25017396|2027": [
+"unclear",
+"no experience level stated"
+],
+"ohcm:ti:25018503|2027": [
+"unclear",
+"no experience level stated"
+],
+"ohcm:ti:25018505|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:thomsonreuters:JREQ201047-1|2027": [
+"reject",
+"asks for 7+ years"
+],
+"ohcm:ti:25018233|2027": [
+"unclear",
+"no experience level stated"
+],
+"ef:lamresearch.com:203238|2027": [
+"ok",
+"Graduating in"
+],
+"wd:equifax:J00170267|2027": [
+"reject",
+"asks for 5+ years"
+],
+"ohcm:ti:25018235|2027": [
+"unclear",
+"no experience level stated"
+],
+"ohcm:ti:25018237|2027": [
+"unclear",
+"no experience level stated"
+],
+"ohcm:ti:25017823|2027": [
+"unclear",
+"no experience level stated"
+],
+"ef:lamresearch.com:202664|2027": [
+"unclear",
+"no experience level stated"
+],
+"ohcm:ti:25018020|2027": [
+"reject",
+"asks for 2+ years"
+],
+"ohcm:ti:25009855|2027": [
+"reject",
+"asks for 5+ years"
+],
+"ohcm:ti:25017268|2027": [
+"reject",
+"asks for 4+ years"
+],
+"ohcm:ti:25017106|2027": [
+"reject",
+"asks for 2+ years"
+],
+"ef:lamresearch.com:200585|2027": [
+"reject",
+"asks for 14+ years"
+],
+"ohcm:ti:25016856|2027": [
+"reject",
+"asks for 3+ years"
+],
+"ohcm:ti:25016704|2027": [
+"reject",
+"asks for 3+ years"
+],
+"ohcm:ti:25016677|2027": [
+"ok",
+"0-2 years"
+],
+"ef:lamresearch.com:202828|2027": [
+"reject",
+"asks for 10+ years"
+],
+"ohcm:ti:25016644|2027": [
+"reject",
+"asks for 6+ years"
+],
+"ohcm:ti:25011383|2027": [
+"unclear",
+"no experience level stated"
+],
+"ohcm:ti:25010591|2027": [
+"unclear",
+"no experience level stated"
+],
+"ohcm:ti:25007095|2027": [
+"reject",
+"asks for 3+ years"
+],
+"wd:motorolasolutions:R67051|2027": [
+"reject",
+"asks for 4+ years"
+],
+"wd:motorolasolutions:R67142|2027": [
+"reject",
+"asks for 7+ years"
+],
+"wd:motorolasolutions:R67118-1|2027": [
+"reject",
+"asks for 7+ years"
+],
+"wd:motorolasolutions:R67057|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:motorolasolutions:R68186|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:motorolasolutions:R67114|2027": [
+"reject",
+"asks for 3+ years"
+],
+"wd:motorolasolutions:R68250|2027": [
+"reject",
+"asks for 3+ years"
+],
+"wd:motorolasolutions:R68249|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:motorolasolutions:R68231|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:motorolasolutions:R69466|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:motorolasolutions:R68277|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:motorolasolutions:R68252|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:motorolasolutions:R67833|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:motorolasolutions:R68414-1|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:motorolasolutions:R69449|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:cisco:2026174|2027": [
+"ok",
+"1 year"
+],
+"wd:cisco:2026189|2027": [
+"ok",
+"1 year"
+],
+"wd:cisco:2026343|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:cisco:2026139|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:cisco:2026312|2027": [
+"ok",
+"1 year"
+],
+"wd:cisco:2027065|2027": [
+"reject",
+"asks for 3+ years"
+],
+"sr:boschgroup:744000155720828|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:boschgroup:744000155662678|2027": [
+"reject",
+"asks for 6+ years"
+],
+"sr:boschgroup:744000154955389|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:boschgroup:744000153495314|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:boschgroup:744000153373138|2027": [
+"reject",
+"asks for 5+ years"
+],
+"sr:boschgroup:744000153372868|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:boschgroup:744000153224794|2027": [
+"reject",
+"asks for 4+ years"
+],
+"sr:boschgroup:744000153224614|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:boschgroup:744000149849174|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:boschgroup:744000149849059|2027": [
+"reject",
+"asks for 5+ years"
+],
+"sr:boschgroup:744000146640025|2027": [
+"reject",
+"asks for 6+ years"
+],
+"sr:boschgroup:744000143513618|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:boschgroup:744000136381748|2027": [
+"reject",
+"asks for 4+ years"
+],
+"ef:qualcomm.com:3094022|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:sec:R55619|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:sec:R114597|2027": [
+"reject",
+"asks for 4+ years"
+],
+"wd:sec:R114954|2027": [
+"reject",
+"asks for 4+ years"
+],
+"wd:sec:R117344|2027": [
+"reject",
+"asks for 4+ years"
+],
+"wd:sec:R118171|2027": [
+"reject",
+"asks for 6+ years"
+],
+"ef:netapp.com:136568|2027": [
+"reject",
+"asks for 5+ years"
+],
+"ef:netapp.com:136548|2027": [
+"reject",
+"asks for 5+ years"
+],
+"ef:netapp.com:136363|2027": [
+"reject",
+"asks for 14+ years"
+],
+"ef:netapp.com:136289|2027": [
+"reject",
+"asks for 5+ years"
+],
+"ef:netapp.com:136042|2027": [
+"reject",
+"asks for 4+ years"
+],
+"ef:netapp.com:135949|2027": [
+"reject",
+"asks for 5+ years"
+],
+"ef:netapp.com:135722|2027": [
+"reject",
+"asks for 2+ years"
+],
+"ef:netapp.com:135721|2027": [
+"ok",
+"1 year"
+],
+"ef:netapp.com:135669|2027": [
+"reject",
+"asks for 4+ years"
+],
+"ef:netapp.com:135585|2027": [
+"reject",
+"asks for 8+ years"
+],
+"ef:netapp.com:135449|2027": [
+"reject",
+"asks for 12+ years"
+],
+"ef:netapp.com:136666|2027": [
+"reject",
+"asks for 8+ years"
+],
+"ef:netapp.com:136418|2027": [
+"reject",
+"asks for 4+ years"
+],
+"ef:netapp.com:136889|2027": [
+"reject",
+"asks for 3+ years"
+],
+"ef:netapp.com:136163|2027": [
+"unclear",
+"no experience level stated"
+],
+"ef:netapp.com:136374|2027": [
+"reject",
+"asks for 5+ years"
+],
+"ef:netapp.com:134270|2027": [
+"reject",
+"asks for 5+ years"
+],
+"ef:netapp.com:135987|2027": [
+"reject",
+"asks for 8+ years"
+],
+"ef:netapp.com:135846|2027": [
+"reject",
+"asks for 2+ years"
+],
+"ef:netapp.com:135843|2027": [
+"unclear",
+"no experience level stated"
+],
+"ef:netapp.com:136514|2027": [
+"reject",
+"asks for 5+ years"
+],
+"ef:netapp.com:134143|2027": [
+"reject",
+"asks for 10+ years"
 ]
 }

@@ -13,12 +13,16 @@ description names a graduating batch that isn't the member's.
 Writes data/state/jobs.json (every matching job ever seen; first/last seen; open/closed;
 which members it fits) and data/state/last_scan.json:
     {"new": [...], "closed": [...], "open": [...], "review": [...], "errors": {...}, "unscanned": [...]}
-"review" holds plain titles whose description gave no experience level; judge those by hand.
+"review" holds plain titles whose description gave no experience level; judge those by hand
+and record each decision in data/state/reviewed.json ({job id: {"verdict": "ok" | "reject",
+"why": "...", "date": "YYYY-MM-DD"}}). Reviewed jobs never return to "review"; "ok" ones are
+kept like any other match (and closed when the posting comes down).
 "unscanned" lists companies with no supported board; check those with WebFetch.
 """
 
 import argparse
 import json
+import re
 import sys
 import time
 import tomllib
@@ -31,6 +35,9 @@ from applier import ats  # noqa: E402
 from applier.filters import city_ok, classify, experience_verdict  # noqa: E402
 
 STATE = ROOT / "data" / "state"
+SOFTWARE_TITLE = (r"\b(software|sw|developer|programmer|devops|sre|site reliability|cloud|data engineer|machine learning|"
+                  r"ml|ai|genai|llm|backend|back-end|frontend|front-end|full[- ]?stack|platform|compiler|kernel|"
+                  r"security engineer|web|mobile|android|ios|sde|swe|application developer)\b")
 
 
 def member_wants_company(m, c):
@@ -41,14 +48,25 @@ def member_wants_company(m, c):
     return True
 
 
-def judge(job, c, members, verdicts):
-    """Return {member_id: reason} for the members this job fits, plus a review flag."""
+def judge(job, c, members, verdicts, reviewed=None):
+    """Return {member_id: reason} for the members this job fits, plus a review flag.
+    reviewed holds decisions made by reading a description by hand (data/state/reviewed.json)."""
     fits, review = {}, False
     text = None
+    decision = (reviewed or {}).get(job["id"])
+    # Chipmakers and manufacturers call every role "Engineer"; for them the title must name
+    # software work.
+    if c.get("software_titles_only") and not re.search(SOFTWARE_TITLE, job["title"].replace("_", " "), re.I):
+        return fits, review
     for m in members:
         if not member_wants_company(m, c) or not city_ok(job["location"], m.get("exclude_cities", [])):
             continue
-        level, kind = classify(job["title"], m)
+        level, kind = classify(job["title"], m, early=job.get("early", False))
+        if decision:
+            if decision["verdict"] == "ok" and level is not None:
+                job["type"] = kind
+                fits[m["id"]] = decision.get("why", "reviewed by hand")
+            continue
         if level is None:
             continue
         key = f"{job['id']}|{m.get('graduation_year')}"
@@ -91,29 +109,32 @@ def main():
     state = json.loads(state_path.read_text()) if state_path.exists() else {}
     verdict_path = STATE / "verdicts.json"
     verdicts = json.loads(verdict_path.read_text()) if verdict_path.exists() else {}
+    reviewed_path = STATE / "reviewed.json"
+    reviewed = json.loads(reviewed_path.read_text()) if reviewed_path.exists() else {}
 
     def run(c):
         try:
             jobs = ats.fetch(c["ats"])
         except Exception as e:  # noqa: BLE001 - one broken board must not stop the scan
-            return c["id"], [], [], str(e)[:200]
+            return c["id"], [], [], set(), str(e)[:200]
         kept, review = [], []
         for j in jobs:
-            fits, needs_review = judge(j, c, members, verdicts)
+            fits, needs_review = judge(j, c, members, verdicts, reviewed)
             j.pop("_desc", None)
             if fits:
                 kept.append({**j, "company_id": c["id"], "company": c["name"], "fits": fits})
             elif needs_review:
                 review.append({**j, "company_id": c["id"], "company": c["name"]})
-        return c["id"], kept, review, None
+        return c["id"], kept, review, {j["id"] for j in jobs}, None
 
-    found, review, errors = [], [], {}
+    found, review, errors, posted = [], [], {}, set()
     with ThreadPoolExecutor(10) as pool:
-        for cid, kept, rev, err in pool.map(run, scannable):
+        for cid, kept, rev, ids, err in pool.map(run, scannable):
             if err:
                 errors[cid] = err
             found.extend(kept)
             review.extend(rev)
+            posted |= ids
 
     today = time.strftime("%Y-%m-%d")
     scanned_ids = {c["id"] for c in scannable if c["id"] not in errors}
@@ -132,6 +153,11 @@ def main():
     closed = []
     for jid, rec in state.items():
         if rec.get("status") == "open" and jid not in seen_now and rec.get("company_id") in scanned_ids:
+            if jid in posted:
+                # Still posted but no longer matches (a filter got stricter): stop offering it,
+                # but don't mark a row that is already in the Sheet as Closed.
+                rec["fits"] = {}
+                continue
             rec["status"] = "closed"
             rec["closed_on"] = today
             closed.append(rec)

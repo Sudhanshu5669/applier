@@ -7,6 +7,7 @@ board exposes one ("" otherwise).
 """
 
 import json
+import re
 import time
 import urllib.error
 import urllib.parse
@@ -20,8 +21,9 @@ class FetchError(Exception):
     pass
 
 
-def http(url, data=None, headers=None, retries=2):
-    hdrs = {"User-Agent": UA, "Accept": "application/json"}
+def http(url, data=None, headers=None, retries=2, raw=False):
+    """GET (or POST JSON when data is given) and parse the JSON reply; raw=True returns the text."""
+    hdrs = {"User-Agent": UA, "Accept": "text/html" if raw else "application/json"}
     if data is not None:
         data = json.dumps(data).encode()
         hdrs["Content-Type"] = "application/json"
@@ -30,7 +32,8 @@ def http(url, data=None, headers=None, retries=2):
         try:
             req = urllib.request.Request(url, data=data, headers=hdrs)
             with urllib.request.urlopen(req, timeout=TIMEOUT) as r:
-                return json.loads(r.read().decode("utf-8", "replace"))
+                body = r.read().decode("utf-8", "replace")
+                return body if raw else json.loads(body)
         except urllib.error.HTTPError as e:
             if e.code in (404, 400, 401, 403, 410, 422):
                 raise FetchError(f"HTTP {e.code} {url}") from e
@@ -156,8 +159,13 @@ def workday(cfg):
                 # externalPath looks like /job/India-Bengaluru/Title_JR123; it carries the primary location.
                 primary = path.split("/")[2].replace("-", " ") if path.count("/") >= 3 else ""
                 loc = j.get("locationsText", "")
+                # bulletFields[0] is the requisition id on most tenants, but a location on some
+                # (Thomson Reuters, Motorola); fall back to the id at the end of the path.
+                ref = (j.get("bulletFields") or [""])[0]
+                if not re.fullmatch(r"[A-Za-z0-9_.-]*\d[A-Za-z0-9_.-]*", ref or ""):
+                    ref = path.rsplit("_", 1)[-1] if "_" in path else path
                 out.append({
-                    "id": f"wd:{tenant}:{(j.get('bulletFields') or [path])[0]}",
+                    "id": f"wd:{tenant}:{ref}",
                     "title": j.get("title", "").strip(),
                     "location": f"{primary} ({loc})" if primary and primary not in loc else loc,
                     "url": f"https://{host}/en-US/{site}{path}",
@@ -172,8 +180,11 @@ def workday(cfg):
 
 
 def eightfold(cfg):
-    """Eightfold PCSX search (Microsoft, PayPal, Qualcomm...). cfg: host, domain."""
+    """Eightfold PCSX search (Microsoft, PayPal, Qualcomm...). cfg: host, domain, and
+    "api": "v2" for tenants still on the older /api/apply/v2 search (NetApp)."""
     host, domain = cfg["host"], cfg["domain"]
+    if cfg.get("api") == "v2":
+        return _eightfold_v2(cfg)
     out, seen = [], set()
     for query in cfg.get("queries", ["intern", "graduate", "university", "college", "entry", "associate", "software engineer"]):
         start = 0
@@ -197,6 +208,35 @@ def eightfold(cfg):
                 })
             start += len(posts) or 10
             if len(posts) < 10:
+                break
+    return out
+
+
+def _eightfold_v2(cfg):
+    host, domain = cfg["host"], cfg["domain"]
+    out, seen = [], set()
+    for query in cfg.get("queries", ["intern", "graduate", "university", "entry", "associate", "software engineer"]):
+        start = 0
+        while start < 300:
+            q = urllib.parse.urlencode({"domain": domain, "query": query, "location": "India", "start": start, "num": 50})
+            d = http(f"https://{host}/api/apply/v2/jobs?{q}", retries=4)
+            time.sleep(1.2)
+            posts = d.get("positions", [])
+            for j in posts:
+                if j["id"] in seen:
+                    continue
+                seen.add(j["id"])
+                out.append({
+                    "id": f"ef:{domain}:{j.get('display_job_id') or j['id']}",
+                    "title": (j.get("name") or "").strip(),
+                    "location": " / ".join(j.get("locations") or [j.get("location", "")]),
+                    "url": j.get("canonicalPositionUrl") or f"https://{host}/careers/job/{j['id']}",
+                    "posted": _ts(int(j.get("t_create") or 0) * 1000),
+                    "kind": "",
+                    "_ref": j["id"],
+                })
+            start += len(posts)
+            if not posts or start >= d.get("count", 0):
                 break
     return out
 
@@ -228,7 +268,145 @@ def amazon(cfg):
     return out
 
 
+def google(cfg):
+    """Google Careers. The results page embeds its data as JSON (AF_initDataCallback 'ds:1').
+    Asks only for India early-career and intern levels, so every result is entry level by
+    Google's own filter ("early": True); Google's new-grad title is "Software Engineer II"."""
+    import re
+    out, page = [], 1
+    while page <= 25:
+        q = urllib.parse.urlencode([("location", "India"), ("target_level", "EARLY"),
+                                    ("target_level", "INTERN_AND_APPRENTICE"), ("page", page)])
+        html = http(f"https://www.google.com/about/careers/applications/jobs/results/?{q}", raw=True)
+        m = re.search(r"AF_initDataCallback\(\{key: 'ds:1', hash: '[^']*', data:(.*?), sideChannel: \{\}\}\);", html, re.S)
+        if not m:
+            raise FetchError("Google careers page layout changed (no ds:1 data)")
+        d = json.loads(m.group(1))
+        jobs, total = d[0] or [], d[2] or 0
+
+        def text(x):
+            return x[1] if isinstance(x, list) and len(x) > 1 and x[1] else ""
+        for j in jobs:
+            slug = re.sub(r"[^a-z0-9]+", "-", j[1].lower()).strip("-")
+            out.append({
+                "id": f"google:{j[0]}",
+                "title": j[1].strip(),
+                "location": " / ".join(loc[0] for loc in j[9] or [] if loc),
+                "url": f"https://www.google.com/about/careers/applications/jobs/results/{j[0]}-{slug}",
+                "posted": _ts((j[12] or [0])[0] * 1000),
+                "kind": "",
+                "early": True,
+                "_desc": plain("\n".join([text(j[4]), text(j[3]), text(j[10])])),
+            })
+        if not jobs or page * 20 >= total:
+            return out
+        page += 1
+    return out
+
+
+def atlassian(cfg):
+    """Atlassian's careers listing: every open role worldwide in one JSON list."""
+    d = http("https://www.atlassian.com/endpoint/careers/listings")
+    return [{
+        "id": f"atlassian:{j['id']}",
+        "title": j.get("title", "").strip(),
+        "location": " / ".join(j.get("locations") or []),
+        "url": (j.get("portalJobPost") or {}).get("portalUrl") or j.get("applyUrl", ""),
+        "posted": ((j.get("portalJobPost") or {}).get("updatedDate") or "")[:10],
+        "kind": j.get("type", "") or "",
+        "_desc": plain("\n".join(j.get(k) or "" for k in ("overview", "responsibilities", "qualifications"))),
+    } for j in d]
+
+
+def oracle_hcm(cfg):
+    """Oracle Recruiting Cloud (JPMorgan Chase, Texas Instruments, Akamai...). cfg: host, site
+    (e.g. CX_1001), and key when the host is shared between companies. Runs a few keyword
+    searches limited to India; describe() fetches each description."""
+    host, site = cfg["host"], cfg["site"]
+    tag = cfg.get("key") or host.split(".")[0]
+    out, seen = [], set()
+    for kw in cfg.get("queries", ["software", "engineer", "developer", "graduate", "intern", "analyst", "associate"]):
+        offset = 0
+        while offset < 500:
+            finder = (f'findReqs;siteNumber={site},limit=25,offset={offset},keyword="{kw}",'
+                      f'location="India",sortBy=POSTING_DATES_DESC')
+            url = (f"https://{host}/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true"
+                   f"&expand=requisitionList.secondaryLocations&finder={urllib.parse.quote(finder, safe='=;,')}")
+            items = http(url).get("items") or [{}]
+            reqs = items[0].get("requisitionList") or []
+            for r in reqs:
+                if r["Id"] in seen:
+                    continue
+                seen.add(r["Id"])
+                locs = [r.get("PrimaryLocation", "")] + [s.get("Name", "") for s in r.get("secondaryLocations") or []]
+                out.append({
+                    "id": f"ohcm:{tag}:{r['Id']}",
+                    "title": (r.get("Title") or "").strip(),
+                    "location": " / ".join(l for l in locs if l),
+                    "url": f"https://{host}/hcmUI/CandidateExperience/en/sites/{site}/job/{r['Id']}",
+                    "posted": r.get("PostedDate") or "",
+                    "kind": r.get("JobSchedule") or "",
+                    "_ref": r["Id"],
+                })
+            offset += 25
+            if len(reqs) < 25:
+                break
+    return out
+
+
+def rippling(cfg):
+    """Rippling ATS boards (ats.rippling.com/<slug>/jobs), Rippling's own and its customers'."""
+    slug = cfg["slug"]
+    out, page = [], 0
+    while page < 60:
+        d = http(f"https://ats.rippling.com/api/v2/board/{slug}/jobs?page={page}")
+        for j in d.get("items", []):
+            locs = j.get("locations") or []
+            out.append({
+                "id": f"rippling:{slug}:{j['id']}",
+                "title": (j.get("name") or "").strip(),
+                "location": " / ".join(f"{l.get('name', '')}, {l.get('country', '')}".strip(", ") for l in locs),
+                "url": j.get("url", ""),
+                "posted": "",
+                "kind": "",
+            })
+        page += 1
+        if page >= d.get("totalPages", 0):
+            return out
+    return out
+
+
+def jibe(cfg):
+    """iCIMS Jibe career sites (careers.amd.com): /api/jobs with a location filter."""
+    host = cfg["host"]
+    tag = cfg.get("key") or host.split(".")[-2]
+    out, page = [], 1
+    while page <= 20:
+        q = urllib.parse.urlencode({"location": "India", "page": page, "limit": 100})
+        d = http(f"https://{host}/api/jobs?{q}")
+        for item in d.get("jobs", []):
+            j = item.get("data") or {}
+            out.append({
+                "id": f"jibe:{tag}:{j.get('req_id') or j.get('slug')}",
+                "title": (j.get("title") or "").strip(),
+                "location": j.get("full_location") or ", ".join(x for x in (j.get("city"), j.get("country")) if x),
+                "url": f"https://{host}/careers-home/jobs/{j.get('slug')}",
+                "posted": (j.get("posted_date") or "")[:10],
+                "kind": j.get("employment_type") or "",
+                "_desc": plain("\n".join(j.get(k) or "" for k in ("description", "qualifications", "responsibilities"))),
+            })
+        if page * 100 >= d.get("totalCount", 0):
+            return out
+        page += 1
+    return out
+
+
 FETCHERS = {
+    "jibe": jibe,
+    "rippling": rippling,
+    "oracle_hcm": oracle_hcm,
+    "google": google,
+    "atlassian": atlassian,
     "greenhouse": greenhouse,
     "lever": lever,
     "ashby": ashby,
@@ -263,6 +441,22 @@ def describe(ats_cfg, job):
     if kind == "workday" and job.get("_ref"):
         d = http(f"https://{ats_cfg['host']}/wday/cxs/{ats_cfg['tenant']}/{ats_cfg['site']}{job['_ref']}")
         return plain((d.get("jobPostingInfo") or {}).get("jobDescription", ""))
+    if kind == "rippling":
+        d = http(f"https://ats.rippling.com/api/v2/board/{ats_cfg['slug']}/jobs/{jid}")
+        desc = d.get("description") or {}
+        return plain("\n".join(v for v in desc.values() if isinstance(v, str)) if isinstance(desc, dict) else str(desc))
+    if kind == "oracle_hcm" and job.get("_ref"):
+        finder = urllib.parse.quote(f'ById;Id="{job["_ref"]}",siteNumber={ats_cfg["site"]}', safe="=;,")
+        d = http(f"https://{ats_cfg['host']}/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails"
+                 f"?expand=all&onlyData=true&finder={finder}")
+        r = (d.get("items") or [{}])[0]
+        return plain("\n".join(r.get(k) or "" for k in
+                               ("ExternalDescriptionStr", "ExternalQualificationsStr", "ExternalResponsibilitiesStr")))
+    if kind == "eightfold" and job.get("_ref") and ats_cfg.get("api") == "v2":
+        q = urllib.parse.urlencode({"domain": ats_cfg["domain"]})
+        d = http(f"https://{ats_cfg['host']}/api/apply/v2/jobs/{job['_ref']}?{q}", retries=4)
+        time.sleep(1.2)
+        return plain(d.get("job_description", ""))
     if kind == "eightfold" and job.get("_ref"):
         q = urllib.parse.urlencode({"position_id": job["_ref"], "domain": ats_cfg["domain"]})
         d = http(f"https://{ats_cfg['host']}/api/pcsx/position_details?{q}", retries=4)

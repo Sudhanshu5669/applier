@@ -4,7 +4,7 @@ Where the project stands, for the next session (yours, a teammate's, or the clou
 Read this first; update it before you finish. Personal resume status lives in `me/NOTES.md`
 on each person's machine, never here.
 
-_Last updated: 2026-10-16 (Abhinav onboard session)._
+_Last updated: 2026-10-16 (company expansion session, Sudhanshu's machine)._
 
 ## IDs
 
@@ -18,19 +18,35 @@ _Last updated: 2026-10-16 (Abhinav onboard session)._
 ## Status
 
 Working:
-- `scripts/scan.py` scans 93 boards (Greenhouse, Lever, Ashby, SmartRecruiters, Workday, Eightfold,
-  Amazon) in ~1–4 min locally. Needs Python 3.11+ (`tomllib`): on Abhinav's Mac use `python3.11`
-  (system `python3` is 3.9). Scan 2026-10-16: 58 open roles (53 fit Abhinav), 29 new, 0 closed;
-  Amazon and Microsoft errored (URLError) that run. 61 plain-titled roles in `last_scan.json` → `review`.
+- `scripts/scan.py` scans 193 of the 262 companies in `companies.json`: Workday 67, Greenhouse 56,
+  SmartRecruiters 26, Lever 15, Ashby 14, Eightfold 5 (NetApp on the older v2 API), Oracle
+  Recruiting Cloud 5 (JPMorgan, Amex, TI, Akamai, Icertis), and one each for Google (careers-page
+  data, early-career filter), Atlassian, Rippling, AMD (Jibe) and Amazon. A full scan takes
+  ~10–15 min; descriptions are cached in `verdicts.json`. Needs Python 3.11+ (`tomllib`): on
+  Abhinav's Mac use `python3.11` (system `python3` is 3.9).
+- Scan 2026-10-16 (late): 112 open scanned roles (85 fit Sudhanshu, 112 Abhinav) plus 87 hand-found.
+  Hand decisions on the review list live in `data/state/reviewed.json` (212 so far: 18 ok,
+  194 reject); the scanner honours them, so rejected roles stop coming back and ok ones close
+  automatically. Filters added this session: `software_titles_only` on chipmakers and
+  manufacturers (Micron, KLA, TI, NXP, Bosch…), batch years in titles, PhD/MBA/postdoc, bank
+  operations titles, "Experience: N–M years" lines. A role that stops matching but is still
+  posted keeps its Sheet row as is (fits emptied); only a role gone from the board is Closed.
+- `sheet_rows.py` skips a scanned role when a hand-added row has the same link or company+title.
+- Hand-found roles now list every member whose filters they pass (72 of Abhinav's roles also fit
+  Sudhanshu; 4 of Sudhanshu's fit Abhinav).
+- Still checked by hand (no readable API): D. E. Shaw, Uber, Flipkart and Navi (TurboHire),
+  Walmart, PhonePe, Myntra, Zepto, Juspay, Media.net, Postman, Intuit (15 per page, all senior on
+  16 Oct), Oracle, Apple, Synopsys, Quantbox (EU Greenhouse host doesn't resolve), Keka/Darwinbox
+  startups, the IT services firms.
 - Abhinav onboarded 2026-10-16: `[[members]]` block in `team.toml` (all India, intern + full-time,
   ₹12 LPA floor + Backup, startups). His own tracker was imported: 82 roles in
   `data/manual_jobs.json` (fits `abhinav`, note carries the reported pay), 69 companies in
   `companies.json` (23 with a board the scanner reads; the rest `ats: null`, checked by hand;
   Quantbox is on EU Greenhouse, which the scanner's API can't read).
 - Sheet layout is finished (Google Sheets connector works locally and is attached to the routine).
-  Tabs (after the 2026-10-16 sync): Live (140 rows), Backup (5: DiscoverDollar, IBM ×2, Magi,
-  Ressl AI), Watch (90 companies), New finds (empty, Approve? dropdown), Changelog, Guide.
-  `Resume: Abhinav` column exists; Fits refreshed for the 34 original rows. Live and Backup have
+  Tabs (after the late 2026-10-16 sync): Live (191 rows; 155 fit Sudhanshu), Backup (5:
+  DiscoverDollar, IBM ×2, Magi, Ressl AI), Watch (154 companies), New finds (empty, Approve?
+  dropdown), Changelog, Guide. `Resume: Abhinav` column exists; Fits refreshed for every row. Live and Backup have
   the Applied by dropdown (Sudhanshu / Abhinav / Sudhanshu + Abhinav, not strict), the Posting
   dropdown, grey text for Closed rows, green rows once Applied by is filled, a filter, and a
   frozen header row and first column. Tab sheetIds: Live 1561982816, Backup 1, Watch 2,
@@ -45,6 +61,10 @@ Not yet confirmed:
 1. **First watcher run with Sheets attached** is 2026-10-16 08:05 IST. Check its report
    (`RemoteTrigger list_runs` → `get_run_log`) says the Sheet was updated, not "Sheet sync skipped".
    The routine prompt's step 4 (first-time layout) is now inert because `setup_pending = false`.
+   It is also the first cloud run with the new adapters: if its report lists errors for Google,
+   JPMorgan/Amex/TI/Akamai/Icertis, NetApp, Rippling, AMD or Atlassian, the cloud environment's
+   network allowlist needs www.google.com, *.oraclecloud.com, *.eightfold.ai, ats.rippling.com,
+   careers.amd.com and www.atlassian.com.
 2. ~~Cloud network~~: fixed. The first watcher run got HTTP 403 from every board; after the owner
    opened network access, the 18:08 UTC run scanned all 70 boards with 0 errors and pushed
    `Scan 2026-10-15: 0 new, 0 closed` to main by itself.
@@ -64,5 +84,10 @@ Not yet confirmed:
 
 1. Check the 2026-10-16 morning watcher run (see "Not yet confirmed" above).
 2. ~~Abhinav onboard~~: done 2026-10-16 (see Status).
-3. Work through the 43 roles in `review` (or let the watcher do 15 per run).
+3. ~~Review list~~: all 212 judged on 2026-10-16; new ones arrive per scan (watcher does 15 a run).
 4. Set up the weekly `/discover` (a second routine, or run it by hand).
+5. Hyderabad: Sudhanshu excludes it, which hides 36 Live roles (Qualcomm 10, Amazon 9, EA 4,
+   Google 3, Microsoft 3, Salesforce 2, Apple, CDK, Franklin Templeton, Observe.AI, S&P Global).
+   His call whether to lift it (`exclude_cities` in `team.toml`).
+6. Possible adapters, by value: Uber (careers API moved; old `loadSearchJobsResults` is gone),
+   TurboHire (Flipkart, Navi), Phenom (Thermo Fisher, athenahealth), Keka/Darwinbox startups.

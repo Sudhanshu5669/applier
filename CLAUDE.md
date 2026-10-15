@@ -27,6 +27,7 @@ exists, `me/NOTES.md` (this machine's person: resume queue, personal rules).
 | `data/manual_jobs.json` | Roles found by hand on sites without an API |
 | `data/state/jobs.json` | Every matching job ever seen: first/last seen, open/closed, who it fits |
 | `data/state/last_scan.json` | Latest scan: new, closed, open, review, errors, unscanned |
+| `data/state/reviewed.json` | Hand decisions on review-list roles (`ok` / `reject`); the scanner honours them |
 | `scripts/scan.py` | Scan all boards for all members (stdlib only) |
 | `scripts/sheet_rows.py` | Turn state into Sheet rows |
 | `scripts/jd.py <job id>` | Print a job description |

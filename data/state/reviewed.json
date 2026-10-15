@@ -1,0 +1,1062 @@
+{
+ "gh:towerresearchcapital:7102180": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "gh:rubrik:7956918": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "ef:qualcomm.com:3094027": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "ef:qualcomm.com:3094028": {
+  "verdict": "ok",
+  "why": "2027 campus intern (software)",
+  "date": "2026-10-16"
+ },
+ "ef:qualcomm.com:3096438": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "ef:qualcomm.com:3095428": {
+  "verdict": "ok",
+  "why": "1 year",
+  "date": "2026-10-16"
+ },
+ "ef:qualcomm.com:3096456": {
+  "verdict": "ok",
+  "why": "no years stated; Qualcomm's entry Engineer level",
+  "date": "2026-10-16"
+ },
+ "ef:qualcomm.com:3097391": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "ef:qualcomm.com:3088862": {
+  "verdict": "ok",
+  "why": "1–3 years",
+  "date": "2026-10-16"
+ },
+ "ef:microsoft.com:200062074": {
+  "verdict": "ok",
+  "why": "internships and projects count as the 1 year",
+  "date": "2026-10-16"
+ },
+ "ef:microsoft.com:200058692": {
+  "verdict": "ok",
+  "why": "internships and projects count as the 1 year",
+  "date": "2026-10-16"
+ },
+ "gh:hackerrank:7461142": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "gh:alphagrepsecurities:8785616002": {
+  "verdict": "ok",
+  "why": "no experience level stated",
+  "date": "2026-10-16"
+ },
+ "atlassian:27475": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "gh:gravitonresearchcapital:8147013002": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:salesforce:JR357893": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:mastercard:R-290463": {
+  "verdict": "ok",
+  "why": "no years stated; asks for proven Java/Spring Boot work",
+  "date": "2026-10-16"
+ },
+ "wd:mastercard:R-289609": {
+  "verdict": "ok",
+  "why": "no years stated; asks for proven CI/CD work",
+  "date": "2026-10-16"
+ },
+ "wd:mastercard:R-293356": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "ashby:sarvam:b2201b5e-1e96-497a-962c-bca1768f75fd": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "ashby:sarvam:87d5a5af-ea7d-4b94-a0fa-81dc64e54907": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "ashby:sarvam:e7f783e8-6378-4158-97d5-48a397a91698": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "ashby:sarvam:10a352d0-a65b-4599-8998-e09deef34349": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "ashby:sarvam:e1dd678f-6e25-48b4-82d8-a1a7d10a78d6": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "ashby:sarvam:fcb15601-6440-41f7-aa79-b9992057a4b2": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "ashby:sarvam:72783205-b637-4431-9a0e-676a8223b063": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "ashby:sarvam:7d2faba2-21a1-4a8a-aff5-f708a6959195": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "ashby:sarvam:d2d593e6-be5a-4431-b1fa-86f18d1c7edf": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "ashby:sarvam:0371342b-5cb8-487b-9310-4d0eb5b37f47": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "amazon:10564584": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "amazon:10578602": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "amazon:10558338": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "amazon:10558339": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:cisco:2025487": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:cisco:2019628": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:cisco:2025251": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:cisco:2020675": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:cisco:2010969": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:cisco:2018479": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:intel:JR0287256": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "gh:observeai:5432596008": {
+  "verdict": "ok",
+  "why": "1–5 years",
+  "date": "2026-10-16"
+ },
+ "sr:interviewbit:108121718": {
+  "verdict": "reject",
+  "why": "placeholder posting (lorem ipsum)",
+  "date": "2026-10-16"
+ },
+ "gh:devrev:6180279004": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "gh:devrev:5668939004": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "gh:devrev:6196802004": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "gh:devrev:6196801004": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "lever:mindtickle:d62b36db-b088-48c7-a606-4ed458e30208": {
+  "verdict": "ok",
+  "why": "1–3 years",
+  "date": "2026-10-16"
+ },
+ "sr:unacademy:743999672726735": {
+  "verdict": "reject",
+  "why": "placeholder posting",
+  "date": "2026-10-16"
+ },
+ "gh:okta:8243101": {
+  "verdict": "ok",
+  "why": "junior SRE, works under senior SREs",
+  "date": "2026-10-16"
+ },
+ "gh:gitlab:8867756002": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "gh:gitlab:8867649002": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "gh:purestorage:8108379": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "gh:purestorage:8186404": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "gh:purestorage:8108426": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "gh:purestorage:8068891": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "gh:purestorage:8129753": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "gh:appian:8047813": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "gh:emergentlabsinc:4088471009": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "gh:emergentlabsinc:4407934009": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "gh:enterpret:7580532003": {
+  "verdict": "reject",
+  "why": "research role that expects shipped LLM systems",
+  "date": "2026-10-16"
+ },
+ "ashby:Meraki-Labs:958edd0a-edca-4da9-b65e-2aac4c6564fe": {
+  "verdict": "ok",
+  "why": "1–5 years; internships and projects count",
+  "date": "2026-10-16"
+ },
+ "ashby:Meraki-Labs:a4cf68d9-40c1-43f8-84cd-7ec262fc1bd6": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "ashby:Meraki-Labs:57817c37-f0d4-4332-84d0-14b1d2cf2792": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "ashby:Meraki-Labs:02a8eecd-af9d-4231-8988-6f91f53dca35": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:TheNielsenCompany:3743990015948826": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:hpe:1198468": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:hpe:1203110": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:lnw:R322626": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:lnw:R322599": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:philips:580333": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "ashby:plane:188f905e-3f6f-4569-9a32-d8ec48dfe656": {
+  "verdict": "ok",
+  "why": "no level stated; wants shipped production work",
+  "date": "2026-10-16"
+ },
+ "ashby:plane:15cf6387-af74-4616-924f-3659fb76de01": {
+  "verdict": "ok",
+  "why": "no level stated; wants shipped production work",
+  "date": "2026-10-16"
+ },
+ "ashby:plane:00beeb42-56c0-48ce-9082-9fba93836b54": {
+  "verdict": "ok",
+  "why": "no level stated; wants shipped production work",
+  "date": "2026-10-16"
+ },
+ "ashby:plane:b62a4d81-db95-40e8-9570-1a8efd9ec0b5": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:ixigo:744000144034719": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:ubisoft2:744000155789969": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:ubisoft2:744000155725659": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "gh:cloudsek:6210527004": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "gh:cloudsek:6139513004": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:aristanetworks:744000103242181": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:aristanetworks:744000103241897": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "gh:squarepointcapital:1433622": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "gh:squarepointcapital:6212106": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:experian:744000152401794": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "gh:sigmoid:8829803002": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000155412979": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000154990583": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000154989438": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000154926418": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000154667338": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000154664373": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000154666968": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000154656049": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000154653834": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000154649239": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000154606418": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000154605478": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000154604338": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000154603648": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000154580640": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000154399049": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000153732448": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000153674539": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000153495804": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000153404468": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000153372859": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000153372798": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000152838649": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000152510308": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000152442368": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000152438015": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000152431390": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000152329808": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000152327948": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000152079861": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000151293529": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000151005470": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000150619260": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000150051588": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000149609680": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000148921619": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000148411659": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000148239600": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000148199029": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000148197169": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000148197019": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000146393239": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000146144792": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000146001769": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000145907468": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000145453179": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000145443839": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000145185264": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000144692725": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000144458758": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000140652569": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000139911419": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000139563941": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000138994648": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000138992892": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000138989578": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000133860691": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000127855103": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:continental:744000152599925": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:canva:6000000001261958": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "ashby:openai:87989505-81e5-4513-bba0-5f00bb064216": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:nasdaq:R0026639": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:transunion:19041667": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:kla:2640184": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:thomsonreuters:Hyderabad; Bangalore": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:sabre:JR108797": {
+  "verdict": "reject",
+  "why": "delivery manager role",
+  "date": "2026-10-16"
+ },
+ "wd:sabre:JR108799": {
+  "verdict": "reject",
+  "why": "delivery manager role",
+  "date": "2026-10-16"
+ },
+ "wd:sabre:JR108777": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:ebay:R0069582": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:micron:JR109114": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:micron:JR114481": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:micron:JR110699": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:micron:JR105201": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:micron:JR105686": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:micron:JR107814": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:micron:JR109039": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:micron:JR100581": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:micron:JR106312": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:micron:JR92704": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:micron:JR101206": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:micron:JR103300": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:micron:JR99305": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:marvell:2603039": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:marvell:2604311": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:analogdevices:R262134": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:analogdevices:R266293": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:nxp:R-10067300": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:motorolasolutions:Bangalore, India (ZIN114)": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:blackrock:R260054": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "rippling:rippling:16068c5d-b468-4628-a8ca-093f53ac1420": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "jibe:amd:89229": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "jibe:amd:89230": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "jibe:amd:93404": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "jibe:amd:92698": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "jibe:amd:93405": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "jibe:amd:92545": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "jibe:amd:91850": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "ohcm:ti:25018046": {
+  "verdict": "ok",
+  "why": "IT application developer; no years stated",
+  "date": "2026-10-16"
+ },
+ "ohcm:ti:25017396": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "ohcm:ti:25018503": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "ohcm:ti:25018505": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "ohcm:ti:25018233": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "ohcm:ti:25018235": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "ohcm:ti:25018237": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "ohcm:ti:25017823": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "ohcm:ti:25011383": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "ohcm:ti:25010591": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "ef:lamresearch.com:202664": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "ohcm:akamai:3820": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:thomsonreuters:JREQ201915-1": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:motorolasolutions:R67057": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:motorolasolutions:R68186": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:motorolasolutions:R68249": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:motorolasolutions:R68231": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:motorolasolutions:R69466": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:motorolasolutions:R68252": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:motorolasolutions:R69449": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:cisco:2026139": {
+  "verdict": "ok",
+  "why": "no years stated",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000155720828": {
+  "verdict": "reject",
+  "why": "asks for 4+ years",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000154955389": {
+  "verdict": "reject",
+  "why": "asks for 4+ years",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000153495314": {
+  "verdict": "reject",
+  "why": "asks for 4+ years",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000153372868": {
+  "verdict": "reject",
+  "why": "asks for 4+ years",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000153224614": {
+  "verdict": "reject",
+  "why": "asks for 4+ years",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000143513618": {
+  "verdict": "reject",
+  "why": "asks for 4+ years",
+  "date": "2026-10-16"
+ },
+ "wd:sec:R55619": {
+  "verdict": "reject",
+  "why": "asks for 9+ years",
+  "date": "2026-10-16"
+ },
+ "ef:netapp.com:136163": {
+  "verdict": "reject",
+  "why": "IT data-pipeline support; expects platform experience",
+  "date": "2026-10-16"
+ },
+ "ef:netapp.com:135843": {
+  "verdict": "reject",
+  "why": "asks for 7+ years",
+  "date": "2026-10-16"
+ }
+}

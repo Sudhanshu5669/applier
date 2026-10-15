@@ -12,8 +12,12 @@ and `references/sheets.md` before the first Sheet call.
 2. Run `python3 scripts/scan.py`. It prints new, closed and to-review roles and writes
    `data/state/last_scan.json`.
 3. **Review list** (plain titles whose description gave no level): for up to 15 of them,
-   run `python3 scripts/jd.py <id>` and decide. If it's entry level for a member, add it to
-   `data/manual_jobs.json` with `"fits": {"<member id>": "<reason>"}` and `"status": "open"`.
+   run `python3 scripts/jd.py <id>` and decide. Record every decision in
+   `data/state/reviewed.json` as `"<job id>": {"verdict": "ok" | "reject", "why": "<short reason>",
+   "date": "YYYY-MM-DD"}`. "ok" means entry level (0–1 years, new grad, or no level stated with
+   nothing senior in it); 2+ years, senior signals (mentoring, "deep expertise"), hardware, support
+   or presales mean "reject". Then run `python3 scripts/scan.py` again: "ok" roles become normal
+   matches and rejected ones stop coming back. Don't put scanned roles in `manual_jobs.json`.
 4. **Companies without a board** (`unscanned`): check at most 8 per run, rotating by the
    oldest date in `data/state/web_checks.json` (`{company_id: "YYYY-MM-DD"}`; missing = never).
    Fetch the careers page (from `data/companies.json`) with WebFetch. Add any open

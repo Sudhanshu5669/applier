@@ -28,6 +28,7 @@ DEFAULT_SENIOR = [
     r"\b([2-9]|1\d)\s*\+?\s*(?:-|–|to)?\s*\d*\s*\+?\s*(yrs|years)", r"\bintermediate\b", r"\bl[4-9]\b",
     r"\bengineer[- ]?[2-5]\b", r"\bsde[- ]?[2-5]\b", r"\bphd\b", r"\bmba\b", r"\bdistinguished\b", r"\bfellow\b",
     r"\bexpert\b", r"\bspecialist\b", r"\bconsultant\b",
+    r"\b(sde|swe)\s*[-–]\s*[2-5]\b", r"\b(pmts|smts|lmts)\b", r"\bfounding\b", r"\bcto\b", r"^experienced\b",
 ]
 # Titles that are software/engineering work.
 DEFAULT_TECH = [
@@ -36,6 +37,7 @@ DEFAULT_TECH = [
     r"\bml\b", r"\bmachine learning\b", r"\bai\b", r"\bgenai\b", r"\bllm\b", r"\bdata engineer", r"\bcompiler",
     r"\bquant(itative)? (developer|dev)\b", r"\btechnical staff\b", r"\bmts\b", r"\btechnology\b",
     r"\bproduct engineer\b", r"\bcloud\b", r"\bdevops\b", r"\bsre\b", r"\bsecurity engineer",
+    r"\bprogrammer\b",  # Citi's entry developer title is "Applications Development Programmer Analyst"
 ]
 DEFAULT_NONTECH = [
     r"\bnon[- ]?tech", r"\bquantitative research", r"\bresearch scientist\b", r"\baccount", r"\bfinance\b", r"\bsales\b", r"\bmarketing\b", r"\brecruit", r"\btalent\b", r"\bhr\b",
@@ -50,6 +52,17 @@ DEFAULT_NONTECH = [
     r"\bqa\b", r"\bsdet\b", r"\bin test\b", r"\btest(ing)? (development |automation )?engineer", r"\bsolutions? engineer",
     r"\bconsulting engineer", r"\bstrategist\b", r"\bpeople systems\b", r"\bbusiness systems?\b", r"\bworkday\b",
     r"\bon contract\b", r"\bresearcher\b",
+    # Bank and finance operations roles whose titles mention a "Technology" desk or team.
+    r"\bcredit\b", r"\b(market|operational|liquidity) risk\b", r"\brisk (analyst|associate|officer)\b", r"\bassistant\b",
+    r"\bclient (service|support)\b", r"\bfund servic", r"\btrading services\b", r"\breference data\b",
+    r"\bdocumentation\b", r"\bsurveillance\b", r"\bkyc\b", r"\baml\b", r"\bunderwrit", r"\bcollections\b",
+    r"\binvestment bank", r"\bwealth (advisor|manager|planner)\b", r"\brelationship manager\b",
+    # Plant, field and customer-facing engineering titles from manufacturers and SaaS sales teams.
+    r"\bquality engineer", r"\bcost engineer", r"\bfea\b", r"\bconstruction\b", r"\bphotolithograph", r"\bfacilities\b",
+    r"\bprocess (control|planner|engineer)", r"\bmechatronic", r"\bfield service", r"\bpre-?sales\b", r"\bgtm\b",
+    r"\bevaluator\b", r"\bfilmmaker\b", r"\bintellectual property\b", r"\bworkplace\b", r"\btest equipment\b",
+    r"\bequipment engineer", r"\bpackag(e|ing) (device|engineer)", r"\btechnical services?\b", r"\bdemo engineer",
+    r"\bresident engineer", r"\bcost engineering\b",
 ]
 
 
@@ -82,32 +95,44 @@ def city_ok(location, exclude_cities):
     return not any(x.lower() in location.lower() for x in exclude_cities) or "multiple" in location.lower()
 
 
-def classify(title, prefs):
+def classify(title, prefs, early=False):
     """Sort a job title for one member: ("entry", type), ("maybe", type) or (None, reason).
     "maybe" is an engineering title that names no level, such as "Software Engineer - Cloud";
-    the scanner decides those from the job description."""
-    t = title or ""
+    the scanner decides those from the job description. early=True means the board itself
+    filed the role as early career (Google's "Software Engineer II" is its new-grad level),
+    so level words in the title are ignored."""
+    t = (title or "").replace("_", " ")  # "IN_RBIN_Senior Engineer" must still read as senior
     entry = prefs.get("entry_patterns") or DEFAULT_ENTRY
     senior = prefs.get("senior_patterns") or DEFAULT_SENIOR
     tech = prefs.get("tech_patterns") or DEFAULT_TECH
     nontech = prefs.get("nontech_patterns") or DEFAULT_NONTECH
     if _any(nontech, t):
         return None, "non-tech"
+    if re.search(r"\b(phd|ph\.d|mba|postdoc\w*)\b", t, re.I):
+        return None, "needs a PhD or MBA"
+    grad = prefs.get("graduation_year")
+    years = {int(y) for y in re.findall(r"\b(20[2-3]\d)\b", t)}
+    if grad and years and max(years) < grad:
+        return None, f"for the {max(years)} batch"
     if not _any(tech, t):
         return None, "not engineering"
     is_intern = bool(re.search(r"\bintern(ship)?\b|\btrainee\b|\bapprentice|\bco-?op\b", t, re.I))
-    if _any(senior, t) and not is_intern:
+    if _any(senior, t) and not is_intern and not early:
         return None, "senior"
     want = prefs.get("job_types", ["intern", "fulltime"])
     kind = "intern" if is_intern else "fulltime"
     if kind not in want:
         return None, f"{kind} not wanted"
-    return ("entry" if _any(entry, t) or is_intern else "maybe"), kind
+    return ("entry" if _any(entry, t) or is_intern or early else "maybe"), kind
 
 
 _YEARS = re.compile(
     r"(?:minimum|min\.?|at least|over)?\s*(\d{1,2})\s*(?:\+|plus)?\s*(?:-|–|to)?\s*(\d{1,2})?\s*\+?\s*"
     r"(?:years?|yrs?)(?:'|’)?\s*(?:of)?\s*(?:[\w/&,-]+\s){0,5}?(?:experience|exp\b|work|industry|professional)",
+    re.I)
+# "Experience : 3-6 years", "Experience Level: 3-5 Years", "Experience required: 5-6 Years".
+_YEARS_LABEL = re.compile(
+    r"experience(?:\s+(?:level|required))?\s*[:\-–]\s*(\d{1,2})\s*\+?\s*(?:-|–|to)?\s*(\d{1,2})?\s*\+?\s*(?:years?|yrs?)",
     re.I)
 _FRESH = re.compile(
     r"\b(new grads?|new college grads?|university grads?|freshers?|fresh graduates?|recent graduates?|entry[- ]level|"
@@ -131,7 +156,7 @@ def experience_verdict(text, grad_year=None):
         if plausible and grad_year not in plausible:
             return "reject", f"for {'/'.join(map(str, sorted(plausible)))} graduates"
     # Use the largest stated minimum: "Bachelor's + 2 years OR Master's + 1 year" means 2 for a B.E.
-    mins = [int(m.group(1)) for m in _YEARS.finditer(text) if int(m.group(1)) <= 15]
+    mins = [int(m.group(1)) for rx in (_YEARS, _YEARS_LABEL) for m in rx.finditer(text) if int(m.group(1)) <= 15]
     need = max(mins) if mins else None
     fresh = _FRESH.search(text)
     if fresh:

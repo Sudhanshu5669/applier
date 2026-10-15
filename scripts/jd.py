@@ -30,14 +30,15 @@ def main():
     if jid.startswith("manual:") or not c.get("ats"):
         print("(no API description; open the link above with WebFetch)")
         return
-    # Workday and Eightfold need the board's internal reference, which the scan doesn't keep;
-    # refetch the list to recover it.
-    if c["ats"]["type"] in ("workday", "eightfold") and not job.get("_ref"):
+    text = ats.describe(c["ats"], job)
+    if not text:
+        # Some boards send the description only with the job list (Lever, Ashby, Amazon, Google,
+        # Atlassian) or need an internal reference the scan doesn't keep; refetch the list.
         for j in ats.fetch(c["ats"]):
             if j["id"] == jid:
-                job = {**job, **j}
+                text = ats.describe(c["ats"], {**job, **j})
                 break
-    print(ats.describe(c["ats"], job) or "(empty description; open the link above with WebFetch)")
+    print(text or "(empty description; open the link above with WebFetch)")
 
 
 if __name__ == "__main__":

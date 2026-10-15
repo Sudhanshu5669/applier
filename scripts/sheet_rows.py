@@ -33,6 +33,16 @@ def headers(people):
             + [f"Resume: {p}" for p in people] + ["Found on", "Notes", "Job ID"])
 
 
+def same_url(url):
+    """A link reduced to host and path, so tracking parameters don't hide a duplicate."""
+    u = re.sub(r"^https?://(www\.)?", "", (url or "").strip().lower())
+    return re.split(r"[?#]", u)[0].rstrip("/")
+
+
+def same_title(title):
+    return re.sub(r"[^a-z0-9]+", " ", (title or "").lower()).strip()
+
+
 def reorder(row, ours, theirs):
     by_name = dict(zip(ours, row))
     return [by_name.get(h, "") for h in theirs]
@@ -50,8 +60,7 @@ def load():
 
 
 def row_for(j, c, members, people):
-    names = {m["id"]: m["display"] for m in members}
-    fits = " + ".join(names.get(mid, mid) for mid in j.get("fits", {}))
+    fits = " + ".join(m["display"] for m in members if m["id"] in j.get("fits", {}))  # team order, as in Applied by
     why = "; ".join(sorted(set(j.get("fits", {}).values())))
     note = j.get("note") or (f"JD: {why}." if why and why != "no experience level stated" else "")
     if re.search(r"\bFTC\b|fixed[- ]term|\bcontract\b", j["title"], re.I):
@@ -84,6 +93,13 @@ def main():
     live, backup, closed_ids, changelog = [], [], [], []
     today = time.strftime("%Y-%m-%d")
     open_companies = set()
+    # A role added by hand (manual:...) and later found by the scanner has two Job IDs.
+    # Skip the scanned copy when a row already in the sheet has the same link, or when a
+    # hand-added row has the same company and title. (Scanned titles repeat legitimately:
+    # Cisco posts several separate "Software Engineer" roles.)
+    in_sheet = [state[i] for i in existing if i in state]
+    seen_urls = {same_url(j.get("url")) for j in in_sheet} - {""}
+    seen_titles = {(j.get("company_id"), same_title(j.get("title"))) for j in in_sheet if j["id"].startswith("manual:")}
     for jid, j in sorted(state.items(), key=lambda kv: (kv[1].get("company", ""), kv[1].get("title", ""))):
         c = companies.get(j.get("company_id"))
         if j.get("status") == "open":
@@ -95,6 +111,9 @@ def main():
             continue
         if jid in existing or not j.get("fits"):
             continue
+        if same_url(j.get("url")) in seen_urls or (j.get("company_id"), same_title(j.get("title"))) in seen_titles:
+            continue
+        seen_urls.add(same_url(j.get("url")))
         row = reorder(row_for(j, c, members, people), ours, theirs)
         (backup if c and c.get("segment") == "backup" else live).append(row)
         changelog.append([today, "Added", j["company"], j["title"], j["url"]])

@@ -269,7 +269,9 @@
   ],
   "where": "Bengaluru · remote in India",
   "careers": "https://www.atlassian.com/company/careers/earlycareers",
-  "ats": null,
+  "ats": {
+   "type": "atlassian"
+  },
   "notes": "India grad hiring is mostly through campuses; off-campus roles appear on the early-careers page",
   "startup": false
  },
@@ -353,7 +355,10 @@
   ],
   "where": "Bengaluru",
   "careers": "https://www.rippling.com/careers",
-  "ats": null,
+  "ats": {
+   "type": "rippling",
+   "slug": "rippling"
+  },
   "notes": "Hires in Bengaluru through the year",
   "startup": false
  },
@@ -443,7 +448,12 @@
   ],
   "where": "Bengaluru · Pune",
   "careers": "https://www.cohesity.com/company/careers/",
-  "ats": null,
+  "ats": {
+   "type": "workday",
+   "host": "cohesity.wd5.myworkdayjobs.com",
+   "tenant": "cohesity",
+   "site": "cohesity_careers"
+  },
   "notes": "Has run intern postings open to the 2026 and 2027 batches",
   "startup": false
  },
@@ -535,7 +545,12 @@
   ],
   "where": "Gurugram · Bengaluru",
   "careers": "https://www.americanexpress.com/en-us/careers/",
-  "ats": null,
+  "ats": {
+   "type": "oracle_hcm",
+   "host": "egug.fa.us2.oraclecloud.com",
+   "site": "CX_1",
+   "key": "amex"
+  },
   "notes": "Campus and off-campus roles are posted on the careers site",
   "startup": false
  },
@@ -551,7 +566,11 @@
   ],
   "where": "Bengaluru · Mumbai",
   "careers": "https://careers.jpmorgan.com/in/en/students/programs",
-  "ats": null,
+  "ats": {
+   "type": "oracle_hcm",
+   "host": "jpmc.fa.oraclecloud.com",
+   "site": "CX_1001"
+  },
   "notes": "Its summer internships are for 2028 graduates; watch for the 2027 full-time programme",
   "startup": false
  },
@@ -639,7 +658,12 @@
   ],
   "where": "Gurugram · Bengaluru",
   "careers": "https://careers.expediagroup.com/",
-  "ats": null,
+  "ats": {
+   "type": "workday",
+   "host": "expedia.wd108.myworkdayjobs.com",
+   "tenant": "expedia",
+   "site": "search"
+  },
   "notes": "Some SDE I postings ask for 6 months to 2 years of experience, so read each one",
   "startup": false
  },
@@ -856,7 +880,12 @@
   ],
   "where": "Mumbai · Bengaluru",
   "careers": "https://www.browserstack.com/careers",
-  "ats": null,
+  "ats": {
+   "type": "workday",
+   "host": "browserstack.wd3.myworkdayjobs.com",
+   "tenant": "browserstack",
+   "site": "External"
+  },
   "notes": "Roles are posted on the careers site",
   "startup": false
  },
@@ -1011,7 +1040,12 @@
   ],
   "where": "Bengaluru · Noida",
   "careers": "https://research.samsung.com/careers",
-  "ats": null,
+  "ats": {
+   "type": "workday",
+   "host": "sec.wd3.myworkdayjobs.com",
+   "tenant": "sec",
+   "site": "Samsung_Careers"
+  },
   "notes": "Mostly campus hiring; off-campus roles appear on Samsung Research's careers page",
   "startup": false
  },
@@ -1106,7 +1140,9 @@
   ],
   "where": "Bengaluru · Gurugram · Pune",
   "careers": "https://www.google.com/about/careers/applications/students/",
-  "ats": null,
+  "ats": {
+   "type": "google"
+  },
   "notes": "Applications closed on 15 Sep 2026",
   "startup": false
  },
@@ -2342,7 +2378,12 @@
   "tags": [],
   "where": "Mumbai / Hyderabad / Chennai",
   "careers": "https://careers.bankofamerica.com/en-us/job-detail/26036892/apprentice-multiple-locations",
-  "ats": null,
+  "ats": {
+   "type": "workday",
+   "host": "ghr.wd1.myworkdayjobs.com",
+   "tenant": "ghr",
+   "site": "Lateral-US"
+  },
   "notes": "From Abhinav's tracker.",
   "startup": false
  },
@@ -2355,7 +2396,12 @@
   "tags": [],
   "where": "Bangalore (remote)",
   "careers": "https://careers.hpe.com/us/en/job/1210218/Graduate-Software-Engineer",
-  "ats": null,
+  "ats": {
+   "type": "workday",
+   "host": "hpe.wd5.myworkdayjobs.com",
+   "tenant": "hpe",
+   "site": "Jobsathpe"
+  },
   "notes": "From Abhinav's tracker.",
   "startup": false
  },
@@ -2448,9 +2494,14 @@
   "tags": [],
   "where": "Bengaluru (on-site)",
   "careers": "https://careers.amd.com/careers-home/jobs/91918",
-  "ats": null,
+  "ats": {
+   "type": "jibe",
+   "host": "careers.amd.com",
+   "key": "amd"
+  },
   "notes": "From Abhinav's tracker.",
-  "startup": false
+  "startup": false,
+  "software_titles_only": true
  },
  {
   "id": "lg-ad-solutions",
@@ -2534,9 +2585,15 @@
   "tags": [],
   "where": "Bangalore",
   "careers": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25017214",
-  "ats": null,
+  "ats": {
+   "type": "oracle_hcm",
+   "host": "edbz.fa.us2.oraclecloud.com",
+   "site": "CX",
+   "key": "ti"
+  },
   "notes": "From Abhinav's tracker.",
-  "startup": false
+  "startup": false,
+  "software_titles_only": true
  },
  {
   "id": "netapp",
@@ -2547,7 +2604,18 @@
   "tags": [],
   "where": "Bangalore",
   "careers": "https://careers.netapp.com/job/bengaluru/software-engineer/27600/97816764512",
-  "ats": null,
+  "ats": {
+   "type": "eightfold",
+   "host": "netapp.eightfold.ai",
+   "domain": "netapp.com",
+   "api": "v2",
+   "queries": [
+    "software",
+    "engineer",
+    "intern",
+    "graduate"
+   ]
+  },
   "notes": "From Abhinav's tracker.",
   "startup": false
  },
@@ -2690,7 +2758,12 @@
   "tags": [],
   "where": "Pune",
   "careers": "https://iaaviz.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Jobs-at-Icertis/job/7563",
-  "ats": null,
+  "ats": {
+   "type": "oracle_hcm",
+   "host": "iaaviz.fa.ocs.oraclecloud.com",
+   "site": "Jobs-at-Icertis",
+   "key": "icertis"
+  },
   "notes": "From Abhinav's tracker.",
   "startup": false
  },
@@ -2721,7 +2794,8 @@
    "slug": "Sandisk"
   },
   "notes": "From Abhinav's tracker.",
-  "startup": false
+  "startup": false,
+  "software_titles_only": true
  },
  {
   "id": "ge-healthcare",
@@ -2732,9 +2806,15 @@
   "tags": [],
   "where": "Bengaluru",
   "careers": "https://careers.gehealthcare.com/global/en/job/GEVGHLGLOBALR4046876EXTERNALENGLOBAL/Trainee-Engineer",
-  "ats": null,
+  "ats": {
+   "type": "workday",
+   "host": "gehc.wd5.myworkdayjobs.com",
+   "tenant": "gehc",
+   "site": "GEHC_ExternalSite"
+  },
   "notes": "From Abhinav's tracker.",
-  "startup": false
+  "startup": false,
+  "software_titles_only": true
  },
  {
   "id": "apple",
@@ -2758,9 +2838,14 @@
   "tags": [],
   "where": "Bangalore",
   "careers": "https://careers.lamresearch.com/careers/job/1099554889673",
-  "ats": null,
+  "ats": {
+   "type": "eightfold",
+   "host": "careers.lamresearch.com",
+   "domain": "lamresearch.com"
+  },
   "notes": "From Abhinav's tracker.",
-  "startup": false
+  "startup": false,
+  "software_titles_only": true
  },
  {
   "id": "akamai",
@@ -2771,7 +2856,12 @@
   "tags": [],
   "where": "Bangalore",
   "careers": "https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3475",
-  "ats": null,
+  "ats": {
+   "type": "oracle_hcm",
+   "host": "fa-extu-saasfaprod1.fa.ocs.oraclecloud.com",
+   "site": "CX_1",
+   "key": "akamai"
+  },
   "notes": "From Abhinav's tracker.",
   "startup": false
  },
@@ -2817,7 +2907,8 @@
    "site": "jobs-and-careers"
   },
   "notes": "From Abhinav's tracker.",
-  "startup": false
+  "startup": false,
+  "software_titles_only": true
  },
  {
   "id": "monotype",
@@ -2910,7 +3001,8 @@
    "site": "SemtechCareers"
   },
   "notes": "From Abhinav's tracker.",
-  "startup": false
+  "startup": false,
+  "software_titles_only": true
  },
  {
   "id": "ibm",
@@ -2936,6 +3028,1574 @@
   "careers": "https://www.sapientpriors.com/careers",
   "ats": null,
   "notes": "From Abhinav's tracker.",
+  "startup": false
+ },
+ {
+  "id": "yugabyte",
+  "name": "Yugabyte",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Distributed systems"
+  ],
+  "where": "India",
+  "careers": "https://job-boards.greenhouse.io/yugabyte",
+  "ats": {
+   "type": "greenhouse",
+   "slug": "yugabyte"
+  },
+  "notes": "",
+  "startup": true
+ },
+ {
+  "id": "redis",
+  "name": "Redis",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Backend"
+  ],
+  "where": "India",
+  "careers": "https://jobs.ashbyhq.com/redis",
+  "ats": {
+   "type": "ashby",
+   "slug": "redis"
+  },
+  "notes": "",
+  "startup": false
+ },
+ {
+  "id": "netskope",
+  "name": "Netskope",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Backend"
+  ],
+  "where": "India",
+  "careers": "https://job-boards.greenhouse.io/netskope",
+  "ats": {
+   "type": "greenhouse",
+   "slug": "netskope"
+  },
+  "notes": "",
+  "startup": false
+ },
+ {
+  "id": "sumo-logic",
+  "name": "Sumo Logic",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Backend"
+  ],
+  "where": "India",
+  "careers": "https://job-boards.greenhouse.io/sumologic",
+  "ats": {
+   "type": "greenhouse",
+   "slug": "sumologic"
+  },
+  "notes": "",
+  "startup": false
+ },
+ {
+  "id": "new-relic",
+  "name": "New Relic",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Backend"
+  ],
+  "where": "India",
+  "careers": "https://job-boards.greenhouse.io/newrelic",
+  "ats": {
+   "type": "greenhouse",
+   "slug": "newrelic"
+  },
+  "notes": "",
+  "startup": false
+ },
+ {
+  "id": "glean",
+  "name": "Glean",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "GenAI"
+  ],
+  "where": "India",
+  "careers": "https://job-boards.greenhouse.io/gleanwork",
+  "ats": {
+   "type": "greenhouse",
+   "slug": "gleanwork"
+  },
+  "notes": "",
+  "startup": true
+ },
+ {
+  "id": "spotdraft",
+  "name": "SpotDraft",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "GenAI"
+  ],
+  "where": "India",
+  "careers": "https://jobs.ashbyhq.com/spotdraft",
+  "ats": {
+   "type": "ashby",
+   "slug": "spotdraft"
+  },
+  "notes": "",
+  "startup": true
+ },
+ {
+  "id": "plane",
+  "name": "Plane",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Full-stack"
+  ],
+  "where": "India",
+  "careers": "https://jobs.ashbyhq.com/plane",
+  "ats": {
+   "type": "ashby",
+   "slug": "plane"
+  },
+  "notes": "",
+  "startup": true
+ },
+ {
+  "id": "upstox",
+  "name": "Upstox",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Backend"
+  ],
+  "where": "India",
+  "careers": "https://jobs.smartrecruiters.com/upstox",
+  "ats": {
+   "type": "smartrecruiters",
+   "slug": "upstox"
+  },
+  "notes": "",
+  "startup": false
+ },
+ {
+  "id": "loop-health",
+  "name": "Loop Health",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Backend"
+  ],
+  "where": "India",
+  "careers": "https://jobs.smartrecruiters.com/loophealth",
+  "ats": {
+   "type": "smartrecruiters",
+   "slug": "loophealth"
+  },
+  "notes": "",
+  "startup": true
+ },
+ {
+  "id": "ixigo",
+  "name": "ixigo",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Backend"
+  ],
+  "where": "India",
+  "careers": "https://jobs.smartrecruiters.com/ixigo",
+  "ats": {
+   "type": "smartrecruiters",
+   "slug": "ixigo"
+  },
+  "notes": "",
+  "startup": false
+ },
+ {
+  "id": "nobroker",
+  "name": "NoBroker",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Backend"
+  ],
+  "where": "India",
+  "careers": "https://jobs.smartrecruiters.com/nobroker",
+  "ats": {
+   "type": "smartrecruiters",
+   "slug": "nobroker"
+  },
+  "notes": "",
+  "startup": true
+ },
+ {
+  "id": "truecaller",
+  "name": "Truecaller",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Backend"
+  ],
+  "where": "India",
+  "careers": "https://job-boards.greenhouse.io/truecaller",
+  "ats": {
+   "type": "greenhouse",
+   "slug": "truecaller"
+  },
+  "notes": "",
+  "startup": false
+ },
+ {
+  "id": "ubisoft",
+  "name": "Ubisoft",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Games"
+  ],
+  "where": "India",
+  "careers": "https://jobs.smartrecruiters.com/ubisoft2",
+  "ats": {
+   "type": "smartrecruiters",
+   "slug": "ubisoft2"
+  },
+  "notes": "",
+  "startup": false
+ },
+ {
+  "id": "newton-school",
+  "name": "Newton School",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Full-stack"
+  ],
+  "where": "India",
+  "careers": "https://jobs.smartrecruiters.com/newtonschool",
+  "ats": {
+   "type": "smartrecruiters",
+   "slug": "newtonschool"
+  },
+  "notes": "",
+  "startup": true
+ },
+ {
+  "id": "cloudsek",
+  "name": "CloudSEK",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Security"
+  ],
+  "where": "India",
+  "careers": "https://job-boards.greenhouse.io/cloudsek",
+  "ats": {
+   "type": "greenhouse",
+   "slug": "cloudsek"
+  },
+  "notes": "",
+  "startup": true
+ },
+ {
+  "id": "arista-networks",
+  "name": "Arista Networks",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Distributed systems"
+  ],
+  "where": "India",
+  "careers": "https://jobs.smartrecruiters.com/aristanetworks",
+  "ats": {
+   "type": "smartrecruiters",
+   "slug": "aristanetworks"
+  },
+  "notes": "",
+  "startup": false
+ },
+ {
+  "id": "sophos",
+  "name": "Sophos",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Security"
+  ],
+  "where": "India",
+  "careers": "https://jobs.lever.co/sophos",
+  "ats": {
+   "type": "lever",
+   "slug": "sophos"
+  },
+  "notes": "",
+  "startup": false
+ },
+ {
+  "id": "squarepoint-capital",
+  "name": "Squarepoint Capital",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Quant"
+  ],
+  "where": "India",
+  "careers": "https://job-boards.greenhouse.io/squarepointcapital",
+  "ats": {
+   "type": "greenhouse",
+   "slug": "squarepointcapital"
+  },
+  "notes": "",
+  "startup": false
+ },
+ {
+  "id": "worldquant",
+  "name": "WorldQuant",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Quant"
+  ],
+  "where": "India",
+  "careers": "https://job-boards.greenhouse.io/worldquant",
+  "ats": {
+   "type": "greenhouse",
+   "slug": "worldquant"
+  },
+  "notes": "",
+  "startup": false
+ },
+ {
+  "id": "apt-portfolio",
+  "name": "APT Portfolio",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Quant"
+  ],
+  "where": "India",
+  "careers": "https://job-boards.greenhouse.io/aptportfolio",
+  "ats": {
+   "type": "greenhouse",
+   "slug": "aptportfolio"
+  },
+  "notes": "",
+  "startup": false
+ },
+ {
+  "id": "jump-trading",
+  "name": "Jump Trading",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Quant"
+  ],
+  "where": "India",
+  "careers": "https://job-boards.greenhouse.io/jumptrading",
+  "ats": {
+   "type": "greenhouse",
+   "slug": "jumptrading"
+  },
+  "notes": "",
+  "startup": false
+ },
+ {
+  "id": "experian",
+  "name": "Experian",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Backend"
+  ],
+  "where": "India",
+  "careers": "https://jobs.smartrecruiters.com/experian",
+  "ats": {
+   "type": "smartrecruiters",
+   "slug": "experian"
+  },
+  "notes": "",
+  "startup": false
+ },
+ {
+  "id": "agoda",
+  "name": "Agoda",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Backend"
+  ],
+  "where": "India",
+  "careers": "https://job-boards.greenhouse.io/agoda",
+  "ats": {
+   "type": "greenhouse",
+   "slug": "agoda"
+  },
+  "notes": "",
+  "startup": false
+ },
+ {
+  "id": "western-digital",
+  "name": "Western Digital",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Systems"
+  ],
+  "where": "India",
+  "careers": "https://jobs.smartrecruiters.com/westerndigital",
+  "ats": {
+   "type": "smartrecruiters",
+   "slug": "westerndigital"
+  },
+  "notes": "",
+  "startup": false,
+  "software_titles_only": true
+ },
+ {
+  "id": "thoughtworks",
+  "name": "Thoughtworks",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Full-stack"
+  ],
+  "where": "India",
+  "careers": "https://job-boards.greenhouse.io/thoughtworks",
+  "ats": {
+   "type": "greenhouse",
+   "slug": "thoughtworks"
+  },
+  "notes": "",
+  "startup": false
+ },
+ {
+  "id": "sigmoid",
+  "name": "Sigmoid",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Data"
+  ],
+  "where": "India",
+  "careers": "https://job-boards.greenhouse.io/sigmoid",
+  "ats": {
+   "type": "greenhouse",
+   "slug": "sigmoid"
+  },
+  "notes": "",
+  "startup": true
+ },
+ {
+  "id": "bosch",
+  "name": "Bosch",
+  "segment": "backup",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Embedded"
+  ],
+  "where": "India",
+  "careers": "https://jobs.smartrecruiters.com/boschgroup",
+  "ats": {
+   "type": "smartrecruiters",
+   "slug": "boschgroup"
+  },
+  "notes": "",
+  "startup": false,
+  "software_titles_only": true
+ },
+ {
+  "id": "continental",
+  "name": "Continental",
+  "segment": "backup",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Embedded"
+  ],
+  "where": "India",
+  "careers": "https://jobs.smartrecruiters.com/continental",
+  "ats": {
+   "type": "smartrecruiters",
+   "slug": "continental"
+  },
+  "notes": "",
+  "startup": false,
+  "software_titles_only": true
+ },
+ {
+  "id": "highradius",
+  "name": "Highradius",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Backend"
+  ],
+  "where": "India",
+  "careers": "https://job-boards.greenhouse.io/highradius",
+  "ats": {
+   "type": "greenhouse",
+   "slug": "highradius"
+  },
+  "notes": "",
+  "startup": false
+ },
+ {
+  "id": "zenoti",
+  "name": "Zenoti",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Backend"
+  ],
+  "where": "India",
+  "careers": "https://job-boards.greenhouse.io/zenoti",
+  "ats": {
+   "type": "greenhouse",
+   "slug": "zenoti"
+  },
+  "notes": "",
+  "startup": false
+ },
+ {
+  "id": "doordash",
+  "name": "DoorDash",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Backend"
+  ],
+  "where": "India",
+  "careers": "https://job-boards.greenhouse.io/doordashusa",
+  "ats": {
+   "type": "greenhouse",
+   "slug": "doordashusa"
+  },
+  "notes": "",
+  "startup": false
+ },
+ {
+  "id": "figma",
+  "name": "Figma",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Full-stack"
+  ],
+  "where": "India",
+  "careers": "https://job-boards.greenhouse.io/figma",
+  "ats": {
+   "type": "greenhouse",
+   "slug": "figma"
+  },
+  "notes": "",
+  "startup": false
+ },
+ {
+  "id": "canva",
+  "name": "Canva",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Full-stack"
+  ],
+  "where": "India",
+  "careers": "https://jobs.smartrecruiters.com/canva",
+  "ats": {
+   "type": "smartrecruiters",
+   "slug": "canva"
+  },
+  "notes": "",
+  "startup": false
+ },
+ {
+  "id": "notion",
+  "name": "Notion",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Full-stack"
+  ],
+  "where": "India",
+  "careers": "https://jobs.ashbyhq.com/notion",
+  "ats": {
+   "type": "ashby",
+   "slug": "notion"
+  },
+  "notes": "",
+  "startup": false
+ },
+ {
+  "id": "anthropic",
+  "name": "Anthropic",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "GenAI"
+  ],
+  "where": "India",
+  "careers": "https://job-boards.greenhouse.io/anthropic",
+  "ats": {
+   "type": "greenhouse",
+   "slug": "anthropic"
+  },
+  "notes": "",
+  "startup": false
+ },
+ {
+  "id": "openai",
+  "name": "OpenAI",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "GenAI"
+  ],
+  "where": "India",
+  "careers": "https://jobs.ashbyhq.com/openai",
+  "ats": {
+   "type": "ashby",
+   "slug": "openai"
+  },
+  "notes": "",
+  "startup": false
+ },
+ {
+  "id": "scale-ai",
+  "name": "Scale AI",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "GenAI"
+  ],
+  "where": "India",
+  "careers": "https://job-boards.greenhouse.io/scaleai",
+  "ats": {
+   "type": "greenhouse",
+   "slug": "scaleai"
+  },
+  "notes": "",
+  "startup": false
+ },
+ {
+  "id": "commure",
+  "name": "Commure",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Backend"
+  ],
+  "where": "India",
+  "careers": "https://jobs.ashbyhq.com/commure",
+  "ats": {
+   "type": "ashby",
+   "slug": "commure"
+  },
+  "notes": "",
+  "startup": true
+ },
+ {
+  "id": "netradyne",
+  "name": "Netradyne",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "GenAI"
+  ],
+  "where": "India",
+  "careers": "https://job-boards.greenhouse.io/netradyne",
+  "ats": {
+   "type": "greenhouse",
+   "slug": "netradyne"
+  },
+  "notes": "",
+  "startup": true
+ },
+ {
+  "id": "lendingkart",
+  "name": "Lendingkart",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Backend"
+  ],
+  "where": "India",
+  "careers": "https://jobs.smartrecruiters.com/lendingkart",
+  "ats": {
+   "type": "smartrecruiters",
+   "slug": "lendingkart"
+  },
+  "notes": "",
+  "startup": true
+ },
+ {
+  "id": "kredx",
+  "name": "KredX",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Backend"
+  ],
+  "where": "India",
+  "careers": "https://jobs.smartrecruiters.com/kredx",
+  "ats": {
+   "type": "smartrecruiters",
+   "slug": "kredx"
+  },
+  "notes": "",
+  "startup": true
+ },
+ {
+  "id": "captain-fresh",
+  "name": "Captain Fresh",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Backend"
+  ],
+  "where": "India",
+  "careers": "https://jobs.smartrecruiters.com/captainfresh",
+  "ats": {
+   "type": "smartrecruiters",
+   "slug": "captainfresh"
+  },
+  "notes": "",
+  "startup": true
+ },
+ {
+  "id": "gap-inc",
+  "name": "Gap Inc",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Backend"
+  ],
+  "where": "India",
+  "careers": "https://gapinc.wd1.myworkdayjobs.com/gapinc",
+  "ats": {
+   "type": "workday",
+   "host": "gapinc.wd1.myworkdayjobs.com",
+   "tenant": "gapinc",
+   "site": "gapinc"
+  },
+  "notes": "",
+  "startup": false
+ },
+ {
+  "id": "nasdaq",
+  "name": "Nasdaq",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Backend"
+  ],
+  "where": "India",
+  "careers": "https://nasdaq.wd1.myworkdayjobs.com/Global_External_Site",
+  "ats": {
+   "type": "workday",
+   "host": "nasdaq.wd1.myworkdayjobs.com",
+   "tenant": "nasdaq",
+   "site": "Global_External_Site"
+  },
+  "notes": "",
+  "startup": false
+ },
+ {
+  "id": "s-p-global",
+  "name": "S&P Global",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Backend"
+  ],
+  "where": "India",
+  "careers": "https://spgi.wd5.myworkdayjobs.com/spgi_careers",
+  "ats": {
+   "type": "workday",
+   "host": "spgi.wd5.myworkdayjobs.com",
+   "tenant": "spgi",
+   "site": "spgi_careers"
+  },
+  "notes": "",
+  "startup": false
+ },
+ {
+  "id": "lseg",
+  "name": "LSEG",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Backend"
+  ],
+  "where": "India",
+  "careers": "https://lseg.wd3.myworkdayjobs.com/Careers",
+  "ats": {
+   "type": "workday",
+   "host": "lseg.wd3.myworkdayjobs.com",
+   "tenant": "lseg",
+   "site": "Careers"
+  },
+  "notes": "",
+  "startup": false
+ },
+ {
+  "id": "transunion",
+  "name": "TransUnion",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Backend"
+  ],
+  "where": "India",
+  "careers": "https://transunion.wd5.myworkdayjobs.com/transunion",
+  "ats": {
+   "type": "workday",
+   "host": "transunion.wd5.myworkdayjobs.com",
+   "tenant": "transunion",
+   "site": "transunion"
+  },
+  "notes": "",
+  "startup": false
+ },
+ {
+  "id": "applied-materials",
+  "name": "Applied Materials",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Systems"
+  ],
+  "where": "India",
+  "careers": "https://amat.wd1.myworkdayjobs.com/External",
+  "ats": {
+   "type": "workday",
+   "host": "amat.wd1.myworkdayjobs.com",
+   "tenant": "amat",
+   "site": "External"
+  },
+  "notes": "",
+  "startup": false,
+  "software_titles_only": true
+ },
+ {
+  "id": "kla",
+  "name": "KLA",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Systems"
+  ],
+  "where": "India",
+  "careers": "https://kla.wd1.myworkdayjobs.com/Search",
+  "ats": {
+   "type": "workday",
+   "host": "kla.wd1.myworkdayjobs.com",
+   "tenant": "kla",
+   "site": "Search"
+  },
+  "notes": "",
+  "startup": false,
+  "software_titles_only": true
+ },
+ {
+  "id": "microchip",
+  "name": "Microchip",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Embedded"
+  ],
+  "where": "India",
+  "careers": "https://microchiphr.wd5.myworkdayjobs.com/External",
+  "ats": {
+   "type": "workday",
+   "host": "microchiphr.wd5.myworkdayjobs.com",
+   "tenant": "microchiphr",
+   "site": "External"
+  },
+  "notes": "",
+  "startup": false,
+  "software_titles_only": true
+ },
+ {
+  "id": "ciena",
+  "name": "Ciena",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Systems"
+  ],
+  "where": "India",
+  "careers": "https://ciena.wd5.myworkdayjobs.com/Careers",
+  "ats": {
+   "type": "workday",
+   "host": "ciena.wd5.myworkdayjobs.com",
+   "tenant": "ciena",
+   "site": "Careers"
+  },
+  "notes": "",
+  "startup": false,
+  "software_titles_only": true
+ },
+ {
+  "id": "sony",
+  "name": "Sony",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Systems"
+  ],
+  "where": "India",
+  "careers": "https://sonyglobal.wd1.myworkdayjobs.com/sonyglobalcareers",
+  "ats": {
+   "type": "workday",
+   "host": "sonyglobal.wd1.myworkdayjobs.com",
+   "tenant": "sonyglobal",
+   "site": "sonyglobalcareers"
+  },
+  "notes": "",
+  "startup": false
+ },
+ {
+  "id": "ptc",
+  "name": "PTC",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Backend"
+  ],
+  "where": "India",
+  "careers": "https://ptc.wd1.myworkdayjobs.com/ptc",
+  "ats": {
+   "type": "workday",
+   "host": "ptc.wd1.myworkdayjobs.com",
+   "tenant": "ptc",
+   "site": "ptc"
+  },
+  "notes": "",
+  "startup": false
+ },
+ {
+  "id": "morningstar",
+  "name": "Morningstar",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Backend"
+  ],
+  "where": "India",
+  "careers": "https://morningstar.wd5.myworkdayjobs.com/morningstar",
+  "ats": {
+   "type": "workday",
+   "host": "morningstar.wd5.myworkdayjobs.com",
+   "tenant": "morningstar",
+   "site": "morningstar"
+  },
+  "notes": "",
+  "startup": false
+ },
+ {
+  "id": "zebra-technologies",
+  "name": "Zebra Technologies",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Embedded"
+  ],
+  "where": "India",
+  "careers": "https://zebra.wd501.myworkdayjobs.com/zebra_careers",
+  "ats": {
+   "type": "workday",
+   "host": "zebra.wd501.myworkdayjobs.com",
+   "tenant": "zebra",
+   "site": "zebra_careers"
+  },
+  "notes": "",
+  "startup": false,
+  "software_titles_only": true
+ },
+ {
+  "id": "thomson-reuters",
+  "name": "Thomson Reuters",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Backend"
+  ],
+  "where": "India",
+  "careers": "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site",
+  "ats": {
+   "type": "workday",
+   "host": "thomsonreuters.wd5.myworkdayjobs.com",
+   "tenant": "thomsonreuters",
+   "site": "External_Career_Site"
+  },
+  "notes": "",
+  "startup": false
+ },
+ {
+  "id": "sabre",
+  "name": "Sabre",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Backend"
+  ],
+  "where": "India",
+  "careers": "https://sabre.wd1.myworkdayjobs.com/SabreJobs",
+  "ats": {
+   "type": "workday",
+   "host": "sabre.wd1.myworkdayjobs.com",
+   "tenant": "sabre",
+   "site": "SabreJobs"
+  },
+  "notes": "",
+  "startup": false
+ },
+ {
+  "id": "equifax",
+  "name": "Equifax",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Backend"
+  ],
+  "where": "India",
+  "careers": "https://equifax.wd5.myworkdayjobs.com/External",
+  "ats": {
+   "type": "workday",
+   "host": "equifax.wd5.myworkdayjobs.com",
+   "tenant": "equifax",
+   "site": "External"
+  },
+  "notes": "",
+  "startup": false
+ },
+ {
+  "id": "synchrony",
+  "name": "Synchrony",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Backend"
+  ],
+  "where": "India",
+  "careers": "https://synchronyfinancial.wd5.myworkdayjobs.com/Careers",
+  "ats": {
+   "type": "workday",
+   "host": "synchronyfinancial.wd5.myworkdayjobs.com",
+   "tenant": "synchronyfinancial",
+   "site": "Careers"
+  },
+  "notes": "",
+  "startup": false
+ },
+ {
+  "id": "qualys",
+  "name": "Qualys",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Security"
+  ],
+  "where": "India",
+  "careers": "https://qualys.wd5.myworkdayjobs.com/Careers",
+  "ats": {
+   "type": "workday",
+   "host": "qualys.wd5.myworkdayjobs.com",
+   "tenant": "qualys",
+   "site": "Careers"
+  },
+  "notes": "",
+  "startup": false
+ },
+ {
+  "id": "lowe-s",
+  "name": "Lowe's",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Backend"
+  ],
+  "where": "India",
+  "careers": "https://lowes.wd5.myworkdayjobs.com/LWS_External_CS",
+  "ats": {
+   "type": "workday",
+   "host": "lowes.wd5.myworkdayjobs.com",
+   "tenant": "lowes",
+   "site": "LWS_External_CS"
+  },
+  "notes": "",
+  "startup": false
+ },
+ {
+  "id": "wells-fargo",
+  "name": "Wells Fargo",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Backend"
+  ],
+  "where": "India",
+  "careers": "https://wf.wd1.myworkdayjobs.com/WellsFargoJobs",
+  "ats": {
+   "type": "workday",
+   "host": "wf.wd1.myworkdayjobs.com",
+   "tenant": "wf",
+   "site": "WellsFargoJobs"
+  },
+  "notes": "",
+  "startup": false
+ },
+ {
+  "id": "fis",
+  "name": "FIS",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Backend"
+  ],
+  "where": "India",
+  "careers": "https://fis.wd5.myworkdayjobs.com/SearchJobs",
+  "ats": {
+   "type": "workday",
+   "host": "fis.wd5.myworkdayjobs.com",
+   "tenant": "fis",
+   "site": "SearchJobs"
+  },
+  "notes": "",
+  "startup": false
+ },
+ {
+  "id": "barclays",
+  "name": "Barclays",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Backend"
+  ],
+  "where": "India",
+  "careers": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays",
+  "ats": {
+   "type": "workday",
+   "host": "barclays.wd3.myworkdayjobs.com",
+   "tenant": "barclays",
+   "site": "External_Career_Site_Barclays"
+  },
+  "notes": "",
+  "startup": false
+ },
+ {
+  "id": "rakuten",
+  "name": "Rakuten",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Backend"
+  ],
+  "where": "India",
+  "careers": "https://rakuten.wd1.myworkdayjobs.com/RakutenInc",
+  "ats": {
+   "type": "workday",
+   "host": "rakuten.wd1.myworkdayjobs.com",
+   "tenant": "rakuten",
+   "site": "RakutenInc"
+  },
+  "notes": "",
+  "startup": false
+ },
+ {
+  "id": "trellix",
+  "name": "Trellix",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Security"
+  ],
+  "where": "India",
+  "careers": "https://trellix.wd1.myworkdayjobs.com/EnterpriseCareers",
+  "ats": {
+   "type": "workday",
+   "host": "trellix.wd1.myworkdayjobs.com",
+   "tenant": "trellix",
+   "site": "EnterpriseCareers"
+  },
+  "notes": "",
+  "startup": false
+ },
+ {
+  "id": "ebay",
+  "name": "eBay",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Backend"
+  ],
+  "where": "India",
+  "careers": "https://ebay.wd5.myworkdayjobs.com/apply",
+  "ats": {
+   "type": "workday",
+   "host": "ebay.wd5.myworkdayjobs.com",
+   "tenant": "ebay",
+   "site": "apply"
+  },
+  "notes": "",
+  "startup": false
+ },
+ {
+  "id": "workday",
+  "name": "Workday",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Backend"
+  ],
+  "where": "India",
+  "careers": "https://workday.wd5.myworkdayjobs.com/Workday",
+  "ats": {
+   "type": "workday",
+   "host": "workday.wd5.myworkdayjobs.com",
+   "tenant": "workday",
+   "site": "Workday"
+  },
+  "notes": "",
+  "startup": false
+ },
+ {
+  "id": "hp",
+  "name": "HP",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Systems"
+  ],
+  "where": "India",
+  "careers": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite",
+  "ats": {
+   "type": "workday",
+   "host": "hp.wd5.myworkdayjobs.com",
+   "tenant": "hp",
+   "site": "ExternalCareerSite"
+  },
+  "notes": "",
+  "startup": false
+ },
+ {
+  "id": "broadcom",
+  "name": "Broadcom",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Systems"
+  ],
+  "where": "India",
+  "careers": "https://broadcom.wd1.myworkdayjobs.com/External_Career",
+  "ats": {
+   "type": "workday",
+   "host": "broadcom.wd1.myworkdayjobs.com",
+   "tenant": "broadcom",
+   "site": "External_Career"
+  },
+  "notes": "",
+  "startup": false,
+  "software_titles_only": true
+ },
+ {
+  "id": "micron",
+  "name": "Micron",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Systems"
+  ],
+  "where": "India",
+  "careers": "https://micron.wd1.myworkdayjobs.com/External",
+  "ats": {
+   "type": "workday",
+   "host": "micron.wd1.myworkdayjobs.com",
+   "tenant": "micron",
+   "site": "External"
+  },
+  "notes": "",
+  "startup": false,
+  "software_titles_only": true
+ },
+ {
+  "id": "marvell",
+  "name": "Marvell",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Systems"
+  ],
+  "where": "India",
+  "careers": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers",
+  "ats": {
+   "type": "workday",
+   "host": "marvell.wd1.myworkdayjobs.com",
+   "tenant": "marvell",
+   "site": "MarvellCareers"
+  },
+  "notes": "",
+  "startup": false,
+  "software_titles_only": true
+ },
+ {
+  "id": "analog-devices",
+  "name": "Analog Devices",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Embedded"
+  ],
+  "where": "India",
+  "careers": "https://analogdevices.wd1.myworkdayjobs.com/External",
+  "ats": {
+   "type": "workday",
+   "host": "analogdevices.wd1.myworkdayjobs.com",
+   "tenant": "analogdevices",
+   "site": "External"
+  },
+  "notes": "",
+  "startup": false,
+  "software_titles_only": true
+ },
+ {
+  "id": "nxp",
+  "name": "NXP",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Embedded"
+  ],
+  "where": "India",
+  "careers": "https://nxp.wd3.myworkdayjobs.com/careers",
+  "ats": {
+   "type": "workday",
+   "host": "nxp.wd3.myworkdayjobs.com",
+   "tenant": "nxp",
+   "site": "careers"
+  },
+  "notes": "",
+  "startup": false,
+  "software_titles_only": true
+ },
+ {
+  "id": "motorola-solutions",
+  "name": "Motorola Solutions",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Backend"
+  ],
+  "where": "India",
+  "careers": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers",
+  "ats": {
+   "type": "workday",
+   "host": "motorolasolutions.wd5.myworkdayjobs.com",
+   "tenant": "motorolasolutions",
+   "site": "Careers"
+  },
+  "notes": "",
+  "startup": false
+ },
+ {
+  "id": "boeing",
+  "name": "Boeing",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Systems"
+  ],
+  "where": "India",
+  "careers": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS",
+  "ats": {
+   "type": "workday",
+   "host": "boeing.wd1.myworkdayjobs.com",
+   "tenant": "boeing",
+   "site": "EXTERNAL_CAREERS"
+  },
+  "notes": "",
+  "startup": false,
+  "software_titles_only": true
+ },
+ {
+  "id": "blackrock",
+  "name": "BlackRock",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Backend"
+  ],
+  "where": "India",
+  "careers": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional",
+  "ats": {
+   "type": "workday",
+   "host": "blackrock.wd1.myworkdayjobs.com",
+   "tenant": "blackrock",
+   "site": "BlackRock_Professional"
+  },
+  "notes": "",
+  "startup": false
+ },
+ {
+  "id": "state-street",
+  "name": "State Street",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Backend"
+  ],
+  "where": "India",
+  "careers": "https://statestreet.wd1.myworkdayjobs.com/Global",
+  "ats": {
+   "type": "workday",
+   "host": "statestreet.wd1.myworkdayjobs.com",
+   "tenant": "statestreet",
+   "site": "Global"
+  },
+  "notes": "",
+  "startup": false
+ },
+ {
+  "id": "fidelity-investments",
+  "name": "Fidelity Investments",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Backend"
+  ],
+  "where": "India",
+  "careers": "https://fmr.wd1.myworkdayjobs.com/FidelityCareers",
+  "ats": {
+   "type": "workday",
+   "host": "fmr.wd1.myworkdayjobs.com",
+   "tenant": "fmr",
+   "site": "FidelityCareers"
+  },
+  "notes": "",
+  "startup": false
+ },
+ {
+  "id": "citi",
+  "name": "Citi",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Backend"
+  ],
+  "where": "India",
+  "careers": "https://citi.wd5.myworkdayjobs.com/2",
+  "ats": {
+   "type": "workday",
+   "host": "citi.wd5.myworkdayjobs.com",
+   "tenant": "citi",
+   "site": "2"
+  },
+  "notes": "",
+  "startup": false
+ },
+ {
+  "id": "autodesk",
+  "name": "Autodesk",
+  "segment": "main",
+  "tier": 0,
+  "pay": "Not verified yet.",
+  "tags": [
+   "Backend"
+  ],
+  "where": "India",
+  "careers": "https://autodesk.wd1.myworkdayjobs.com/Ext",
+  "ats": {
+   "type": "workday",
+   "host": "autodesk.wd1.myworkdayjobs.com",
+   "tenant": "autodesk",
+   "site": "Ext"
+  },
+  "notes": "",
   "startup": false
  }
 ]
