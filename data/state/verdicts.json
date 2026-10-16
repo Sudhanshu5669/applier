@@ -3346,5 +3346,81 @@
 "ef:netapp.com:134143|2027": [
 "reject",
 "asks for 10+ years"
+],
+"gh:stripe:7618977|2027": [
+"reject",
+"asks for 7+ years"
+],
+"wd:salesforce:JR350272|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:salesforce:JR364395|2027": [
+"reject",
+"asks for 6+ years"
+],
+"wd:salesforce:JR364392|2027": [
+"reject",
+"asks for 6+ years"
+],
+"ef:paypal.com:R0138417|2027": [
+"ok",
+"1 year"
+],
+"gh:databricks:8771566002|2027": [
+"reject",
+"asks for 6+ years"
+],
+"sr:grab:744000155917439|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:hpe:1209091|2027": [
+"reject",
+"asks for 2+ years"
+],
+"sr:ubisoft2:744000155910588|2027": [
+"reject",
+"asks for 5+ years"
+],
+"ohcm:amex:26014930|2027": [
+"ok",
+"1 year"
+],
+"ohcm:amex:26015103|2027": [
+"reject",
+"asks for 10+ years"
+],
+"ohcm:amex:26015104|2027": [
+"reject",
+"asks for 10+ years"
+],
+"sr:boschgroup:744000155916878|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:transunion:19042130|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:morningstar:REQ-058239|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:synchronyfinancial:2602508|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:lowes:JR-02622143|2027": [
+"reject",
+"asks for 2+ years"
+],
+"ef:qualcomm.com:3096319|2027": [
+"reject",
+"asks for 4+ years"
+],
+"ef:microsoft.com:200042523|2027": [
+"unclear",
+"no experience level stated"
 ]
 }

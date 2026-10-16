@@ -68,8 +68,9 @@
    "abhinav": "0-2 years"
   },
   "last_seen": "2026-10-16",
-  "status": "open",
-  "first_seen": "2026-10-15"
+  "status": "closed",
+  "first_seen": "2026-10-15",
+  "closed_on": "2026-10-16"
  },
  "lever:ion:6f66cbb4-c882-4234-b84e-68baea56e1ea": {
   "id": "lever:ion:6f66cbb4-c882-4234-b84e-68baea56e1ea",
@@ -327,8 +328,9 @@
    "abhinav": "1 year"
   },
   "last_seen": "2026-10-16",
-  "status": "open",
-  "first_seen": "2026-10-15"
+  "status": "closed",
+  "first_seen": "2026-10-15",
+  "closed_on": "2026-10-16"
  },
  "amazon:10555910": {
   "id": "amazon:10555910",
@@ -425,7 +427,7 @@
   "title": "Software Engineer",
   "location": "Bangalore India (Bangalore, India)",
   "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2028048-1",
-  "posted": "Posted Today",
+  "posted": "Posted Yesterday",
   "kind": "",
   "_ref": "/job/Bangalore-India/Software-Engineer_2028048-1",
   "type": "fulltime",
@@ -444,7 +446,7 @@
   "title": "Software Engineer",
   "location": "Bangalore India (Bangalore, India)",
   "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2027309-1",
-  "posted": "Posted 2 Days Ago",
+  "posted": "Posted 3 Days Ago",
   "kind": "",
   "_ref": "/job/Bangalore-India/Software-Engineer_2027309-1",
   "type": "fulltime",
@@ -463,7 +465,7 @@
   "title": "Software Engineer",
   "location": "Bangalore India (Bangalore, India)",
   "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2025032-1",
-  "posted": "Posted 10 Days Ago",
+  "posted": "Posted 11 Days Ago",
   "kind": "",
   "_ref": "/job/Bangalore-India/Software-Engineer_2025032-1",
   "type": "fulltime",
@@ -645,7 +647,7 @@
   "title": "Software Engineering AMTS",
   "location": "India   Hyderabad (2 Locations)",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Software-Engineering-AMTS_JR356580",
-  "posted": "Posted Today",
+  "posted": "Posted Yesterday",
   "kind": "",
   "_ref": "/job/India---Hyderabad/Software-Engineering-AMTS_JR356580",
   "type": "fulltime",
@@ -673,8 +675,9 @@
    "abhinav": "no experience level stated"
   },
   "last_seen": "2026-10-16",
-  "status": "open",
-  "first_seen": "2026-10-16"
+  "status": "closed",
+  "first_seen": "2026-10-16",
+  "closed_on": "2026-10-16"
  },
  "gh:purestorage:8131745": {
   "id": "gh:purestorage:8131745",
@@ -979,15 +982,16 @@
    "abhinav": "0 years"
   },
   "last_seen": "2026-10-16",
-  "status": "open",
-  "first_seen": "2026-10-16"
+  "status": "closed",
+  "first_seen": "2026-10-16",
+  "closed_on": "2026-10-16"
  },
  "wd:lnw:R322528": {
   "id": "wd:lnw:R322528",
   "title": "Associate Front-end Software Engineer",
   "location": "Pune India (Pune, India)",
   "url": "https://lnw.wd5.myworkdayjobs.com/en-US/LightWonderExternalCareers/job/Pune-India/Associate-Front-end-Software-Engineer_R322528",
-  "posted": "Posted 3 Days Ago",
+  "posted": "Posted 4 Days Ago",
   "kind": "",
   "_ref": "/job/Pune-India/Associate-Front-end-Software-Engineer_R322528",
   "type": "fulltime",
@@ -1006,7 +1010,7 @@
   "title": "Associate Back-End Software Engineer",
   "location": "Pune India (Pune, India)",
   "url": "https://lnw.wd5.myworkdayjobs.com/en-US/LightWonderExternalCareers/job/Pune-India/Associate-Back-End-Software-Engineer_R322697",
-  "posted": "Posted 3 Days Ago",
+  "posted": "Posted 4 Days Ago",
   "kind": "",
   "_ref": "/job/Pune-India/Associate-Back-End-Software-Engineer_R322697",
   "type": "fulltime",
@@ -1025,7 +1029,7 @@
   "title": "BI Developer",
   "location": "Bangalore India (Bangalore, India)",
   "url": "https://lnw.wd5.myworkdayjobs.com/en-US/LightWonderExternalCareers/job/Bangalore-India/BI-Developer_R322935",
-  "posted": "Posted 8 Days Ago",
+  "posted": "Posted 9 Days Ago",
   "kind": "",
   "_ref": "/job/Bangalore-India/BI-Developer_R322935",
   "type": "fulltime",
@@ -1044,7 +1048,7 @@
   "title": "Research Engineer",
   "location": "Noida",
   "url": "https://monotype.wd1.myworkdayjobs.com/en-US/Monotype/job/Noida/Research-Engineer_R0004910",
-  "posted": "Posted 15 Days Ago",
+  "posted": "Posted 16 Days Ago",
   "kind": "",
   "_ref": "/job/Noida/Research-Engineer_R0004910",
   "type": "fulltime",
@@ -1291,8 +1295,9 @@
    "abhinav": "1 year"
   },
   "last_seen": "2026-10-16",
-  "status": "open",
-  "first_seen": "2026-10-16"
+  "status": "closed",
+  "first_seen": "2026-10-16",
+  "closed_on": "2026-10-16"
  },
  "amazon:10580010": {
   "id": "amazon:10580010",
@@ -1367,7 +1372,7 @@
   "title": "WLAN Engineer",
   "location": "Chennai Tamil Nadu India (2 Locations)",
   "url": "https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/Chennai-Tamil-Nadu-India/WLAN-Engineer_1209106-2",
-  "posted": "Posted Yesterday",
+  "posted": "Posted 2 Days Ago",
   "kind": "",
   "_ref": "/job/Chennai-Tamil-Nadu-India/WLAN-Engineer_1209106-2",
   "type": "fulltime",
@@ -1488,7 +1493,7 @@
   "title": "Associate Software Development Engineer - Information Security",
   "location": "Hyderabad Telangana (Hyderabad, Telangana)",
   "url": "https://spgi.wd5.myworkdayjobs.com/en-US/spgi_careers/job/Hyderabad-Telangana/Associate-Software-Development-Engineer---Information-Security_329638-1",
-  "posted": "Posted 2 Days Ago",
+  "posted": "Posted 3 Days Ago",
   "kind": "",
   "_ref": "/job/Hyderabad-Telangana/Associate-Software-Development-Engineer---Information-Security_329638-1",
   "type": "fulltime",
@@ -1554,7 +1559,7 @@
   "title": "Associate Software Analyst",
   "location": "Pune India (Pune, India)",
   "url": "https://ptc.wd1.myworkdayjobs.com/en-US/ptc/job/Pune-India/Associate-Software-Analyst_JR112163",
-  "posted": "Posted Today",
+  "posted": "Posted Yesterday",
   "kind": "",
   "_ref": "/job/Pune-India/Associate-Software-Analyst_JR112163",
   "type": "fulltime",
@@ -1573,7 +1578,7 @@
   "title": "Associate Software Engineer",
   "location": "Mumbai",
   "url": "https://morningstar.wd5.myworkdayjobs.com/en-US/morningstar/job/Mumbai/Associate-Software-Engineer_REQ-058319",
-  "posted": "Posted 3 Days Ago",
+  "posted": "Posted 4 Days Ago",
   "kind": "",
   "_ref": "/job/Mumbai/Associate-Software-Engineer_REQ-058319",
   "type": "fulltime",
@@ -1592,7 +1597,7 @@
   "title": "Site Reliability Engineer - I",
   "location": "IND Trivandrum Equifax Analytics PEC (IND-Trivandrum-Equifax Analytics-PEC)",
   "url": "https://equifax.wd5.myworkdayjobs.com/en-US/External/job/IND-Trivandrum-Equifax-Analytics-PEC/Site-Reliability-Engineer---I_J00179407",
-  "posted": "Posted Yesterday",
+  "posted": "Posted 2 Days Ago",
   "kind": "",
   "_ref": "/job/IND-Trivandrum-Equifax-Analytics-PEC/Site-Reliability-Engineer---I_J00179407",
   "type": "fulltime",
@@ -1707,7 +1712,7 @@
   "title": "Models Infrastructure Platform Enablement (Python + React), Multi-Asset  Strategies & Solutions (MASS), Analyst",
   "location": "Gurugram India (Gurugram, India)",
   "url": "https://blackrock.wd1.myworkdayjobs.com/en-US/BlackRock_Professional/job/Gurugram-India/Models-Infrastructure-Platform-Enablement--Python---React---Multi-Asset--Strategies---Solutions--MASS---Associate_R265956",
-  "posted": "Posted 7 Days Ago",
+  "posted": "Posted 8 Days Ago",
   "kind": "",
   "_ref": "/job/Gurugram-India/Models-Infrastructure-Platform-Enablement--Python---React---Multi-Asset--Strategies---Solutions--MASS---Associate_R265956",
   "type": "fulltime",
@@ -1842,8 +1847,9 @@
   "company": "Lam Research",
   "fits": {},
   "last_seen": "2026-10-16",
-  "status": "open",
-  "first_seen": "2026-10-16"
+  "status": "closed",
+  "first_seen": "2026-10-16",
+  "closed_on": "2026-10-16"
  },
  "ef:qualcomm.com:3094028": {
   "id": "ef:qualcomm.com:3094028",
@@ -1951,8 +1957,9 @@
    "abhinav": "internships and projects count as the 1 year"
   },
   "last_seen": "2026-10-16",
-  "status": "open",
-  "first_seen": "2026-10-16"
+  "status": "closed",
+  "first_seen": "2026-10-16",
+  "closed_on": "2026-10-16"
  },
  "ef:microsoft.com:200058692": {
   "id": "ef:microsoft.com:200058692",
@@ -1995,7 +2002,7 @@
   "title": "Software Engineer",
   "location": "Pune India (Pune, India)",
   "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Pune-India/Software-Engineer_R-290463",
-  "posted": "Posted Yesterday",
+  "posted": "Posted 2 Days Ago",
   "kind": "",
   "_ref": "/job/Pune-India/Software-Engineer_R-290463",
   "type": "fulltime",
@@ -2014,7 +2021,7 @@
   "title": "Software Engineer (DevSecOps)",
   "location": "Pune India (Pune, India)",
   "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Pune-India/Software-Engineer--DevSecOps-_R-289609-1",
-  "posted": "Posted Yesterday",
+  "posted": "Posted 2 Days Ago",
   "kind": "",
   "_ref": "/job/Pune-India/Software-Engineer--DevSecOps-_R-289609-1",
   "type": "fulltime",
@@ -2277,6 +2284,83 @@
   "fits": {
    "sudhanshu": "1 year",
    "abhinav": "1 year"
+  },
+  "last_seen": "2026-10-16",
+  "status": "closed",
+  "first_seen": "2026-10-16",
+  "closed_on": "2026-10-16"
+ },
+ "ef:paypal.com:R0138417": {
+  "id": "ef:paypal.com:R0138417",
+  "title": "Software Engineer, Back End",
+  "location": "Bangalore, Karnataka, India",
+  "url": "https://paypal.eightfold.ai/careers/job/274922911697",
+  "posted": "2026-10-16",
+  "kind": "",
+  "_ref": 274922911697,
+  "type": "fulltime",
+  "company_id": "paypal",
+  "company": "PayPal",
+  "fits": {
+   "sudhanshu": "1 year",
+   "abhinav": "1 year"
+  },
+  "last_seen": "2026-10-16",
+  "status": "open",
+  "first_seen": "2026-10-16"
+ },
+ "wd:salesforce:JR350272": {
+  "id": "wd:salesforce:JR350272",
+  "title": "Software Engineering, MTS (Backend)",
+  "location": "India   Hyderabad (India - Hyderabad)",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Software-Engineering--MTS--Backend---Infra-_JR350272",
+  "posted": "Posted Today",
+  "kind": "",
+  "_ref": "/job/India---Hyderabad/Software-Engineering--MTS--Backend---Infra-_JR350272",
+  "type": "fulltime",
+  "company_id": "salesforce",
+  "company": "Salesforce",
+  "fits": {
+   "abhinav": "no experience level stated"
+  },
+  "last_seen": "2026-10-16",
+  "status": "closed",
+  "first_seen": "2026-10-16",
+  "closed_on": "2026-10-16"
+ },
+ "ohcm:amex:26014930": {
+  "id": "ohcm:amex:26014930",
+  "title": "Software Engineer I",
+  "location": "Gurugram, HR, India",
+  "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014930",
+  "posted": "2026-10-16",
+  "kind": "",
+  "_ref": "26014930",
+  "type": "fulltime",
+  "company_id": "amex",
+  "company": "American Express",
+  "fits": {
+   "sudhanshu": "1 year",
+   "abhinav": "1 year"
+  },
+  "last_seen": "2026-10-16",
+  "status": "open",
+  "first_seen": "2026-10-16"
+ },
+ "ef:microsoft.com:200042523": {
+  "id": "ef:microsoft.com:200042523",
+  "title": "Software Engineer",
+  "location": "India, Karnataka, Bangalore",
+  "url": "https://apply.careers.microsoft.com/careers/job/1970393556925493",
+  "posted": "2026-10-16",
+  "kind": "",
+  "_ref": 1970393556925493,
+  "type": "fulltime",
+  "company_id": "microsoft",
+  "company": "Microsoft",
+  "fits": {
+   "sudhanshu": "no years required, CS degree, backend platform SWE",
+   "abhinav": "no years required, CS degree, backend platform SWE"
   },
   "last_seen": "2026-10-16",
   "status": "open",
