@@ -4,7 +4,7 @@ Where the project stands, for the next session (yours, a teammate's, or the clou
 Read this first; update it before you finish. Personal resume status lives in `me/NOTES.md`
 on each person's machine, never here.
 
-_Last updated: 2026-10-17 (cloud watcher scan; Sheets sync worked; 8 unscanned companies web-checked, none gave roles: MakeMyTrip timed out, Myntra error page, Navi 403, Zepto empty, PhonePe/Postman/Eternal pages list no roles, Juspay none)._
+_Last updated: 2026-10-17 (second cloud watcher scan: 0 new, 0 closed; zebra-technologies Workday board returned bad JSON; 8 unscanned companies web-checked, none gave roles: Urban Company, Synopsys, UKG, ZS, Accenture, CarDekho, Flipkart, TCS; Sheet needed no changes)._
 
 ## IDs
 
