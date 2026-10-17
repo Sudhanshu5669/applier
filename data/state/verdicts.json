@@ -3422,5 +3422,17 @@
 "ef:microsoft.com:200042523|2027": [
 "unclear",
 "no experience level stated"
+],
+"wd:mastercard:R-293576|2027": [
+"unclear",
+"no experience level stated"
+],
+"amazon:10581459|2027": [
+"reject",
+"asks for 3+ years"
+],
+"amazon:10581433|2027": [
+"reject",
+"asks for 3+ years"
 ]
 }
