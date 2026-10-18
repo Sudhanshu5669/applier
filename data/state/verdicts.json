@@ -3434,5 +3434,17 @@
 "amazon:10581433|2027": [
 "reject",
 "asks for 3+ years"
+],
+"sr:grab:744000156181749|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:philips:589859|2027": [
+"reject",
+"asks for 4+ years"
+],
+"wd:philips:591109|2027": [
+"reject",
+"asks for 4+ years"
 ]
 }

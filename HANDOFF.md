@@ -4,7 +4,7 @@ Where the project stands, for the next session (yours, a teammate's, or the clou
 Read this first; update it before you finish. Personal resume status lives in `me/NOTES.md`
 on each person's machine, never here.
 
-_Last updated: 2026-10-18 (cloud watcher scan: 1 new (Rubrik O365, reopened), 1 closed (Microsoft); 0 errors; 8 unscanned web-checked, none gave new roles: Infosys 403, Wipro, Cognizant 404, Capgemini, Deloitte, LTIMindtree redirect, iRage (already tracked), IMC; Sheet synced)._
+_Last updated: 2026-10-18 evening (cloud watcher: 0 new, 0 closed on boards, 0 errors; web-checked IsoCode (open), Ressl AI (404, marked closed in manual_jobs and Sheet); Sheet synced)._
 
 ## IDs
 
