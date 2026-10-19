@@ -3446,5 +3446,17 @@
 "wd:philips:591109|2027": [
 "reject",
 "asks for 4+ years"
+],
+"rippling:rippling:28e76743-13cf-4e30-94f2-bbaa021a2d9b|2027": [
+"ok",
+"1 year"
+],
+"wd:cisco:2025938|2027": [
+"reject",
+"asks for 8+ years"
+],
+"wd:cisco:2026188|2027": [
+"reject",
+"asks for 6+ years"
 ]
 }
