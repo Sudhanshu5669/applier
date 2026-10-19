@@ -3458,5 +3458,61 @@
 "wd:cisco:2026188|2027": [
 "reject",
 "asks for 6+ years"
+],
+"wd:cohesity:R04350|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:intel:JR0287726|2027": [
+"reject",
+"asks for 8+ years"
+],
+"wd:cisco:2025094|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:cisco:2026514|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:cisco:2026644|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:lnw:R322945|2027": [
+"reject",
+"asks for 4+ years"
+],
+"wd:hpe:1200474|2027": [
+"reject",
+"asks for 3+ years"
+],
+"wd:trellix:JR0037995|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:hp:3164655|2027": [
+"reject",
+"asks for 10+ years"
+],
+"wd:workday:JR-0109223|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:autodesk:26WD100819|2027": [
+"unclear",
+"no experience level stated"
+],
+"ef:microsoft.com:200060730|2027": [
+"unclear",
+"no experience level stated"
+],
+"ef:qualcomm.com:3095661|2027": [
+"reject",
+"asks for 6+ years"
+],
+"ef:qualcomm.com:3095070|2027": [
+"unclear",
+"no experience level stated"
 ]
 }

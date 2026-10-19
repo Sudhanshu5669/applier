@@ -40,24 +40,6 @@
    "first_seen": "2026-10-15"
   },
   {
-   "id": "gh:rubrik:8166537",
-   "title": "Software Engineer (CPD) - Winter Intern",
-   "location": "Bangalore",
-   "url": "https://www.rubrik.com/company/careers/departments/job.8166537?gh_jid=8166537",
-   "posted": "2026-10-14",
-   "kind": "",
-   "type": "intern",
-   "company_id": "rubrik",
-   "company": "Rubrik",
-   "fits": {
-    "sudhanshu": "no experience level stated",
-    "abhinav": "no experience level stated"
-   },
-   "last_seen": "2026-10-19",
-   "status": "open",
-   "first_seen": "2026-10-15"
-  },
-  {
    "id": "gh:rubrik:8256407",
    "title": "Software Engineer- SaaS O365",
    "location": "Bangalore ",
@@ -112,32 +94,87 @@
    "first_seen": "2026-10-16"
   },
   {
-   "id": "ef:qualcomm.com:3097616",
-   "title": "Engineer",
-   "location": "Bangalore, India",
-   "url": "https://careers.qualcomm.com/careers/job/446721549211",
-   "posted": "2026-10-15",
+   "id": "ef:qualcomm.com:3094023",
+   "title": "2027 Campus Hire_Associate Engineer_SW",
+   "location": "Hyderabad, Telangāna, India / Chennai, Tamil Nādu, India",
+   "url": "https://careers.qualcomm.com/careers/job/446719784235",
+   "posted": "2026-09-09",
    "kind": "",
-   "_ref": 446721549211,
+   "_ref": 446719784235,
    "type": "fulltime",
    "company_id": "qualcomm",
    "company": "Qualcomm",
    "fits": {
-    "sudhanshu": "Recent Graduate",
-    "abhinav": "Recent Graduate"
+    "sudhanshu": "no experience level stated",
+    "abhinav": "no experience level stated"
    },
    "last_seen": "2026-10-19",
    "status": "open",
    "first_seen": "2026-10-15"
   },
   {
-   "id": "ef:qualcomm.com:3095638",
+   "id": "ef:qualcomm.com:3094022",
+   "title": "2027 Campus Hire_Engineer_SW",
+   "location": "Hyderabad, Telangāna, India",
+   "url": "https://careers.qualcomm.com/careers/job/446719783573",
+   "posted": "2026-09-09",
+   "kind": "",
+   "_ref": 446719783573,
+   "type": "fulltime",
+   "company_id": "qualcomm",
+   "company": "Qualcomm",
+   "fits": {
+    "abhinav": "no experience level stated"
+   },
+   "last_seen": "2026-10-19",
+   "status": "open",
+   "first_seen": "2026-10-16"
+  },
+  {
+   "id": "ef:qualcomm.com:3095428",
+   "title": "Engineer - Audio DSP",
+   "location": "Hyderabad, Telangāna, India",
+   "url": "https://careers.qualcomm.com/careers/job/446720545289",
+   "posted": "2026-09-01",
+   "kind": "",
+   "_ref": 446720545289,
+   "type": "fulltime",
+   "company_id": "qualcomm",
+   "company": "Qualcomm",
+   "fits": {
+    "abhinav": "1 year"
+   },
+   "last_seen": "2026-10-19",
+   "status": "open",
+   "first_seen": "2026-10-16"
+  },
+  {
+   "id": "ef:qualcomm.com:3097117",
+   "title": "WLAN- Engineer",
+   "location": "Bangalore, India",
+   "url": "https://careers.qualcomm.com/careers/job/446721334036",
+   "posted": "2026-09-30",
+   "kind": "",
+   "_ref": 446721334036,
+   "type": "fulltime",
+   "company_id": "qualcomm",
+   "company": "Qualcomm",
+   "fits": {
+    "sudhanshu": "1 year",
+    "abhinav": "1 year"
+   },
+   "last_seen": "2026-10-19",
+   "status": "open",
+   "first_seen": "2026-10-15"
+  },
+  {
+   "id": "ef:qualcomm.com:3095813",
    "title": "Engineer",
    "location": "Hyderabad, Telangāna, India",
-   "url": "https://careers.qualcomm.com/careers/job/446720779606",
-   "posted": "2026-10-14",
+   "url": "https://careers.qualcomm.com/careers/job/446720892993",
+   "posted": "2026-09-28",
    "kind": "",
-   "_ref": 446720779606,
+   "_ref": 446720892993,
    "type": "fulltime",
    "company_id": "qualcomm",
    "company": "Qualcomm",
@@ -166,6 +203,99 @@
    "last_seen": "2026-10-19",
    "status": "open",
    "first_seen": "2026-10-15"
+  },
+  {
+   "id": "ef:qualcomm.com:3097392",
+   "title": "Engineer",
+   "location": "Hyderabad, Telangāna, India",
+   "url": "https://careers.qualcomm.com/careers/job/446721390247",
+   "posted": "2026-10-12",
+   "kind": "",
+   "_ref": 446721390247,
+   "type": "fulltime",
+   "company_id": "qualcomm",
+   "company": "Qualcomm",
+   "fits": {
+    "abhinav": "1 year"
+   },
+   "last_seen": "2026-10-19",
+   "status": "open",
+   "first_seen": "2026-10-16"
+  },
+  {
+   "id": "ef:qualcomm.com:3097527",
+   "title": "Associate Engineer",
+   "location": "Bangalore, India",
+   "url": "https://careers.qualcomm.com/careers/job/446721481766",
+   "posted": "2026-10-12",
+   "kind": "",
+   "_ref": 446721481766,
+   "type": "fulltime",
+   "company_id": "qualcomm",
+   "company": "Qualcomm",
+   "fits": {
+    "sudhanshu": "no experience level stated",
+    "abhinav": "no experience level stated"
+   },
+   "last_seen": "2026-10-19",
+   "status": "open",
+   "first_seen": "2026-10-15"
+  },
+  {
+   "id": "ef:qualcomm.com:3097329",
+   "title": "2027 Campus Hire_ System Engineer",
+   "location": "Bangalore, India",
+   "url": "https://careers.qualcomm.com/careers/job/446721334828",
+   "posted": "2026-09-30",
+   "kind": "",
+   "_ref": 446721334828,
+   "type": "fulltime",
+   "company_id": "qualcomm",
+   "company": "Qualcomm",
+   "fits": {
+    "sudhanshu": "1 year",
+    "abhinav": "1 year"
+   },
+   "last_seen": "2026-10-19",
+   "status": "open",
+   "first_seen": "2026-10-15"
+  },
+  {
+   "id": "ef:qualcomm.com:3096456",
+   "title": "Engineer",
+   "location": "Bangalore, India",
+   "url": "https://careers.qualcomm.com/careers/job/446721093420",
+   "posted": "2026-09-25",
+   "kind": "",
+   "_ref": 446721093420,
+   "type": "fulltime",
+   "company_id": "qualcomm",
+   "company": "Qualcomm",
+   "fits": {
+    "sudhanshu": "no years stated; Qualcomm's entry Engineer level",
+    "abhinav": "no years stated; Qualcomm's entry Engineer level"
+   },
+   "last_seen": "2026-10-19",
+   "status": "open",
+   "first_seen": "2026-10-16"
+  },
+  {
+   "id": "ef:qualcomm.com:3095910",
+   "title": "Camera Firmware Engineer",
+   "location": "Hyderabad, Telangāna, India",
+   "url": "https://careers.qualcomm.com/careers/job/446720858537",
+   "posted": "2026-08-31",
+   "kind": "",
+   "_ref": 446720858537,
+   "type": "fulltime",
+   "company_id": "qualcomm",
+   "company": "Qualcomm",
+   "fits": {
+    "abhinav": "1 year"
+   },
+   "last_seen": "2026-10-19",
+   "status": "open",
+   "first_seen": "2026-10-16"
   },
   {
    "id": "ef:qualcomm.com:3088862",
@@ -204,6 +334,24 @@
    "first_seen": "2026-10-16"
   },
   {
+   "id": "ef:qualcomm.com:3095638",
+   "title": "Engineer",
+   "location": "Hyderabad, Telangāna, India",
+   "url": "https://careers.qualcomm.com/careers/job/446720779606",
+   "posted": "2026-10-14",
+   "kind": "",
+   "_ref": 446720779606,
+   "type": "fulltime",
+   "company_id": "qualcomm",
+   "company": "Qualcomm",
+   "fits": {
+    "abhinav": "1 year"
+   },
+   "last_seen": "2026-10-19",
+   "status": "open",
+   "first_seen": "2026-10-16"
+  },
+  {
    "id": "ef:qualcomm.com:3096962",
    "title": "Engineer- Modem Development",
    "location": "Hyderabad, Telangāna, India",
@@ -222,204 +370,19 @@
    "first_seen": "2026-10-16"
   },
   {
-   "id": "ef:qualcomm.com:3095428",
-   "title": "Engineer - Audio DSP",
-   "location": "Hyderabad, Telangāna, India",
-   "url": "https://careers.qualcomm.com/careers/job/446720545289",
-   "posted": "2026-09-01",
-   "kind": "",
-   "_ref": 446720545289,
-   "type": "fulltime",
-   "company_id": "qualcomm",
-   "company": "Qualcomm",
-   "fits": {
-    "abhinav": "1 year"
-   },
-   "last_seen": "2026-10-19",
-   "status": "open",
-   "first_seen": "2026-10-16"
-  },
-  {
-   "id": "ef:qualcomm.com:3094022",
-   "title": "2027 Campus Hire_Engineer_SW",
-   "location": "Hyderabad, Telangāna, India",
-   "url": "https://careers.qualcomm.com/careers/job/446719783573",
-   "posted": "2026-09-09",
-   "kind": "",
-   "_ref": 446719783573,
-   "type": "fulltime",
-   "company_id": "qualcomm",
-   "company": "Qualcomm",
-   "fits": {
-    "abhinav": "no experience level stated"
-   },
-   "last_seen": "2026-10-19",
-   "status": "open",
-   "first_seen": "2026-10-16"
-  },
-  {
-   "id": "ef:qualcomm.com:3094023",
-   "title": "2027 Campus Hire_Associate Engineer_SW",
-   "location": "Hyderabad, Telangāna, India / Chennai, Tamil Nādu, India",
-   "url": "https://careers.qualcomm.com/careers/job/446719784235",
-   "posted": "2026-09-09",
-   "kind": "",
-   "_ref": 446719784235,
-   "type": "fulltime",
-   "company_id": "qualcomm",
-   "company": "Qualcomm",
-   "fits": {
-    "sudhanshu": "no experience level stated",
-    "abhinav": "no experience level stated"
-   },
-   "last_seen": "2026-10-19",
-   "status": "open",
-   "first_seen": "2026-10-15"
-  },
-  {
-   "id": "ef:qualcomm.com:3097117",
-   "title": "WLAN- Engineer",
-   "location": "Bangalore, India",
-   "url": "https://careers.qualcomm.com/careers/job/446721334036",
-   "posted": "2026-09-30",
-   "kind": "",
-   "_ref": 446721334036,
-   "type": "fulltime",
-   "company_id": "qualcomm",
-   "company": "Qualcomm",
-   "fits": {
-    "sudhanshu": "1 year",
-    "abhinav": "1 year"
-   },
-   "last_seen": "2026-10-19",
-   "status": "open",
-   "first_seen": "2026-10-15"
-  },
-  {
-   "id": "ef:qualcomm.com:3097527",
-   "title": "Associate Engineer",
-   "location": "Bangalore, India",
-   "url": "https://careers.qualcomm.com/careers/job/446721481766",
-   "posted": "2026-10-12",
-   "kind": "",
-   "_ref": 446721481766,
-   "type": "fulltime",
-   "company_id": "qualcomm",
-   "company": "Qualcomm",
-   "fits": {
-    "sudhanshu": "no experience level stated",
-    "abhinav": "no experience level stated"
-   },
-   "last_seen": "2026-10-19",
-   "status": "open",
-   "first_seen": "2026-10-15"
-  },
-  {
-   "id": "ef:qualcomm.com:3095910",
-   "title": "Camera Firmware Engineer",
-   "location": "Hyderabad, Telangāna, India",
-   "url": "https://careers.qualcomm.com/careers/job/446720858537",
-   "posted": "2026-08-31",
-   "kind": "",
-   "_ref": 446720858537,
-   "type": "fulltime",
-   "company_id": "qualcomm",
-   "company": "Qualcomm",
-   "fits": {
-    "abhinav": "1 year"
-   },
-   "last_seen": "2026-10-19",
-   "status": "open",
-   "first_seen": "2026-10-16"
-  },
-  {
-   "id": "ef:qualcomm.com:3096456",
+   "id": "ef:qualcomm.com:3097616",
    "title": "Engineer",
    "location": "Bangalore, India",
-   "url": "https://careers.qualcomm.com/careers/job/446721093420",
-   "posted": "2026-09-25",
+   "url": "https://careers.qualcomm.com/careers/job/446721549211",
+   "posted": "2026-10-19",
    "kind": "",
-   "_ref": 446721093420,
+   "_ref": 446721549211,
    "type": "fulltime",
    "company_id": "qualcomm",
    "company": "Qualcomm",
    "fits": {
-    "sudhanshu": "no years stated; Qualcomm's entry Engineer level",
-    "abhinav": "no years stated; Qualcomm's entry Engineer level"
-   },
-   "last_seen": "2026-10-19",
-   "status": "open",
-   "first_seen": "2026-10-16"
-  },
-  {
-   "id": "ef:qualcomm.com:3097329",
-   "title": "2027 Campus Hire_ System Engineer",
-   "location": "Bangalore, India",
-   "url": "https://careers.qualcomm.com/careers/job/446721334828",
-   "posted": "2026-09-30",
-   "kind": "",
-   "_ref": 446721334828,
-   "type": "fulltime",
-   "company_id": "qualcomm",
-   "company": "Qualcomm",
-   "fits": {
-    "sudhanshu": "1 year",
-    "abhinav": "1 year"
-   },
-   "last_seen": "2026-10-19",
-   "status": "open",
-   "first_seen": "2026-10-15"
-  },
-  {
-   "id": "ef:qualcomm.com:3097392",
-   "title": "Engineer",
-   "location": "Hyderabad, Telangāna, India",
-   "url": "https://careers.qualcomm.com/careers/job/446721390247",
-   "posted": "2026-10-12",
-   "kind": "",
-   "_ref": 446721390247,
-   "type": "fulltime",
-   "company_id": "qualcomm",
-   "company": "Qualcomm",
-   "fits": {
-    "abhinav": "1 year"
-   },
-   "last_seen": "2026-10-19",
-   "status": "open",
-   "first_seen": "2026-10-16"
-  },
-  {
-   "id": "ef:qualcomm.com:3095813",
-   "title": "Engineer",
-   "location": "Hyderabad, Telangāna, India",
-   "url": "https://careers.qualcomm.com/careers/job/446720892993",
-   "posted": "2026-09-28",
-   "kind": "",
-   "_ref": 446720892993,
-   "type": "fulltime",
-   "company_id": "qualcomm",
-   "company": "Qualcomm",
-   "fits": {
-    "abhinav": "1 year"
-   },
-   "last_seen": "2026-10-19",
-   "status": "open",
-   "first_seen": "2026-10-16"
-  },
-  {
-   "id": "ef:qualcomm.com:3096185",
-   "title": "Associate Engineer",
-   "location": "Bangalore, India",
-   "url": "https://careers.qualcomm.com/careers/job/446721019961",
-   "posted": "2026-10-15",
-   "kind": "",
-   "_ref": 446721019961,
-   "type": "fulltime",
-   "company_id": "qualcomm",
-   "company": "Qualcomm",
-   "fits": {
-    "sudhanshu": "no experience level stated",
-    "abhinav": "no experience level stated"
+    "sudhanshu": "Recent Graduate",
+    "abhinav": "Recent Graduate"
    },
    "last_seen": "2026-10-19",
    "status": "open",
@@ -534,24 +497,6 @@
    "first_seen": "2026-10-15"
   },
   {
-   "id": "gh:alphagrepsecurities:8785616002",
-   "title": "C++ Developer",
-   "location": "India",
-   "url": "https://job-boards.greenhouse.io/alphagrepsecurities/jobs/8785616002",
-   "posted": "2026-09-09",
-   "kind": "",
-   "type": "fulltime",
-   "company_id": "alphagrep",
-   "company": "AlphaGrep Securities",
-   "fits": {
-    "sudhanshu": "no experience level stated",
-    "abhinav": "no experience level stated"
-   },
-   "last_seen": "2026-10-19",
-   "status": "open",
-   "first_seen": "2026-10-16"
-  },
-  {
    "id": "gh:gravitonresearchcapital:8764240002",
    "title": "Software Engineer (2027 Graduate)",
    "location": "Gurugram, Haryana, India",
@@ -592,7 +537,7 @@
    "title": "Software Engineer",
    "location": "Pune India (Pune, India)",
    "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Pune-India/Software-Engineer_R-290463",
-   "posted": "Posted 4 Days Ago",
+   "posted": "Posted 5 Days Ago",
    "kind": "",
    "_ref": "/job/Pune-India/Software-Engineer_R-290463",
    "type": "fulltime",
@@ -611,7 +556,7 @@
    "title": "Software Engineer (DevSecOps)",
    "location": "Pune India (Pune, India)",
    "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Pune-India/Software-Engineer--DevSecOps-_R-289609-1",
-   "posted": "Posted 4 Days Ago",
+   "posted": "Posted 5 Days Ago",
    "kind": "",
    "_ref": "/job/Pune-India/Software-Engineer--DevSecOps-_R-289609-1",
    "type": "fulltime",
@@ -653,6 +598,25 @@
    "kind": "",
    "_ref": "26015101",
    "type": "fulltime",
+   "company_id": "amex",
+   "company": "American Express",
+   "fits": {
+    "sudhanshu": "no experience level stated",
+    "abhinav": "no experience level stated"
+   },
+   "last_seen": "2026-10-19",
+   "status": "open",
+   "first_seen": "2026-10-16"
+  },
+  {
+   "id": "ohcm:amex:26009713",
+   "title": "Apprentice - Enterprise Technology Services",
+   "location": "Bengaluru, KA, India / Gurugram, HR, India / Chennai, TN, India",
+   "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26009713",
+   "posted": "2026-10-19",
+   "kind": "",
+   "_ref": "26009713",
+   "type": "intern",
    "company_id": "amex",
    "company": "American Express",
    "fits": {
@@ -1023,30 +987,11 @@
    "first_seen": "2026-10-15"
   },
   {
-   "id": "wd:cisco:2026139",
-   "title": "Software Engineer",
-   "location": "Bangalore India (Bangalore, India)",
-   "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2026139",
-   "posted": "Posted 2 Days Ago",
-   "kind": "",
-   "_ref": "/job/Bangalore-India/Software-Engineer_2026139",
-   "type": "fulltime",
-   "company_id": "cisco",
-   "company": "Cisco",
-   "fits": {
-    "sudhanshu": "no years stated",
-    "abhinav": "no years stated"
-   },
-   "last_seen": "2026-10-19",
-   "status": "open",
-   "first_seen": "2026-10-16"
-  },
-  {
    "id": "wd:cisco:2026174",
    "title": "IT Software Engineer",
    "location": "Bangalore India (Bangalore, India)",
    "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/IT-Software-Engineer_2026174",
-   "posted": "Posted 2 Days Ago",
+   "posted": "Posted 3 Days Ago",
    "kind": "",
    "_ref": "/job/Bangalore-India/IT-Software-Engineer_2026174",
    "type": "fulltime",
@@ -1065,7 +1010,7 @@
    "title": "IT Software Engineer",
    "location": "Bangalore India (Bangalore, India)",
    "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/IT-Software-Engineer_2026189",
-   "posted": "Posted 2 Days Ago",
+   "posted": "Posted 3 Days Ago",
    "kind": "",
    "_ref": "/job/Bangalore-India/IT-Software-Engineer_2026189",
    "type": "fulltime",
@@ -1084,7 +1029,7 @@
    "title": "Software Engineer",
    "location": "Bangalore India (Bangalore, India)",
    "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2026312",
-   "posted": "Posted 2 Days Ago",
+   "posted": "Posted 3 Days Ago",
    "kind": "",
    "_ref": "/job/Bangalore-India/Software-Engineer_2026312",
    "type": "fulltime",
@@ -1103,7 +1048,7 @@
    "title": "Software Engineer",
    "location": "Bangalore India (Bangalore, India)",
    "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2028048-1",
-   "posted": "Posted 3 Days Ago",
+   "posted": "Posted 4 Days Ago",
    "kind": "",
    "_ref": "/job/Bangalore-India/Software-Engineer_2028048-1",
    "type": "fulltime",
@@ -1122,7 +1067,7 @@
    "title": "Software Engineer",
    "location": "Bangalore India (Bangalore, India)",
    "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2027309-1",
-   "posted": "Posted 5 Days Ago",
+   "posted": "Posted 6 Days Ago",
    "kind": "",
    "_ref": "/job/Bangalore-India/Software-Engineer_2027309-1",
    "type": "fulltime",
@@ -1141,7 +1086,7 @@
    "title": "Software Engineer",
    "location": "Bangalore India (Bangalore, India)",
    "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2025032-1",
-   "posted": "Posted 13 Days Ago",
+   "posted": "Posted 14 Days Ago",
    "kind": "",
    "_ref": "/job/Bangalore-India/Software-Engineer_2025032-1",
    "type": "fulltime",
@@ -1264,10 +1209,10 @@
    "first_seen": "2026-10-16"
   },
   {
-   "id": "gh:purestorage:8131743",
+   "id": "gh:purestorage:8131745",
    "title": "MTS-Exa",
    "location": "Bangalore, India",
-   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8131743",
+   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8131745",
    "posted": "2026-09-16",
    "kind": "",
    "type": "fulltime",
@@ -1282,10 +1227,10 @@
    "first_seen": "2026-10-16"
   },
   {
-   "id": "gh:purestorage:8131745",
+   "id": "gh:purestorage:8131743",
    "title": "MTS-Exa",
    "location": "Bangalore, India",
-   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8131745",
+   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8131743",
    "posted": "2026-09-16",
    "kind": "",
    "type": "fulltime",
@@ -1354,24 +1299,6 @@
    "first_seen": "2026-10-16"
   },
   {
-   "id": "gh:purestorage:8131770",
-   "title": "MTS-Exa",
-   "location": "Bangalore, India",
-   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8131770",
-   "posted": "2026-08-24",
-   "kind": "",
-   "type": "fulltime",
-   "company_id": "pure-storage",
-   "company": "Pure Storage",
-   "fits": {
-    "sudhanshu": "no experience level stated",
-    "abhinav": "no experience level stated"
-   },
-   "last_seen": "2026-10-19",
-   "status": "open",
-   "first_seen": "2026-10-16"
-  },
-  {
    "id": "gh:purestorage:8131754",
    "title": "MTS-Exa",
    "location": "Bangalore, India",
@@ -1390,11 +1317,11 @@
    "first_seen": "2026-10-16"
   },
   {
-   "id": "gh:purestorage:8169046",
-   "title": "MTS - Performance Engineering",
+   "id": "gh:purestorage:8131770",
+   "title": "MTS-Exa",
    "location": "Bangalore, India",
-   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8169046",
-   "posted": "2026-09-17",
+   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8131770",
+   "posted": "2026-08-24",
    "kind": "",
    "type": "fulltime",
    "company_id": "pure-storage",
@@ -1413,6 +1340,24 @@
    "location": "Bangalore, India",
    "url": "https://job-boards.greenhouse.io/purestorage/jobs/8242551",
    "posted": "2026-10-05",
+   "kind": "",
+   "type": "fulltime",
+   "company_id": "pure-storage",
+   "company": "Pure Storage",
+   "fits": {
+    "sudhanshu": "no experience level stated",
+    "abhinav": "no experience level stated"
+   },
+   "last_seen": "2026-10-19",
+   "status": "open",
+   "first_seen": "2026-10-16"
+  },
+  {
+   "id": "gh:purestorage:8169046",
+   "title": "MTS - Performance Engineering",
+   "location": "Bangalore, India",
+   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8169046",
+   "posted": "2026-09-17",
    "kind": "",
    "type": "fulltime",
    "company_id": "pure-storage",
@@ -1574,7 +1519,7 @@
    "title": "WLAN Engineer",
    "location": "Chennai Tamil Nadu India (2 Locations)",
    "url": "https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/Chennai-Tamil-Nadu-India/WLAN-Engineer_1209106-2",
-   "posted": "Posted 4 Days Ago",
+   "posted": "Posted 5 Days Ago",
    "kind": "",
    "_ref": "/job/Chennai-Tamil-Nadu-India/WLAN-Engineer_1209106-2",
    "type": "fulltime",
@@ -1593,28 +1538,9 @@
    "title": "Associate Front-end Software Engineer",
    "location": "Pune India (Pune, India)",
    "url": "https://lnw.wd5.myworkdayjobs.com/en-US/LightWonderExternalCareers/job/Pune-India/Associate-Front-end-Software-Engineer_R322528",
-   "posted": "Posted 6 Days Ago",
+   "posted": "Posted 7 Days Ago",
    "kind": "",
    "_ref": "/job/Pune-India/Associate-Front-end-Software-Engineer_R322528",
-   "type": "fulltime",
-   "company_id": "light-wonder",
-   "company": "Light & Wonder",
-   "fits": {
-    "sudhanshu": "1 year",
-    "abhinav": "1 year"
-   },
-   "last_seen": "2026-10-19",
-   "status": "open",
-   "first_seen": "2026-10-16"
-  },
-  {
-   "id": "wd:lnw:R322697",
-   "title": "Associate Back-End Software Engineer",
-   "location": "Pune India (Pune, India)",
-   "url": "https://lnw.wd5.myworkdayjobs.com/en-US/LightWonderExternalCareers/job/Pune-India/Associate-Back-End-Software-Engineer_R322697",
-   "posted": "Posted 6 Days Ago",
-   "kind": "",
-   "_ref": "/job/Pune-India/Associate-Back-End-Software-Engineer_R322697",
    "type": "fulltime",
    "company_id": "light-wonder",
    "company": "Light & Wonder",
@@ -1631,7 +1557,7 @@
    "title": "BI Developer",
    "location": "Bangalore India (Bangalore, India)",
    "url": "https://lnw.wd5.myworkdayjobs.com/en-US/LightWonderExternalCareers/job/Bangalore-India/BI-Developer_R322935",
-   "posted": "Posted 11 Days Ago",
+   "posted": "Posted 12 Days Ago",
    "kind": "",
    "_ref": "/job/Bangalore-India/BI-Developer_R322935",
    "type": "fulltime",
@@ -1688,7 +1614,7 @@
    "title": "Research Engineer",
    "location": "Noida",
    "url": "https://monotype.wd1.myworkdayjobs.com/en-US/Monotype/job/Noida/Research-Engineer_R0004910",
-   "posted": "Posted 18 Days Ago",
+   "posted": "Posted 19 Days Ago",
    "kind": "",
    "_ref": "/job/Noida/Research-Engineer_R0004910",
    "type": "fulltime",
@@ -1757,24 +1683,6 @@
    "first_seen": "2026-10-16"
   },
   {
-   "id": "gh:cloudsek:6222340004",
-   "title": "SDE Intern - Backend",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://job-boards.greenhouse.io/cloudsek/jobs/6222340004",
-   "posted": "2026-10-13",
-   "kind": "",
-   "type": "intern",
-   "company_id": "cloudsek",
-   "company": "CloudSEK",
-   "fits": {
-    "sudhanshu": "no experience level stated",
-    "abhinav": "no experience level stated"
-   },
-   "last_seen": "2026-10-19",
-   "status": "open",
-   "first_seen": "2026-10-16"
-  },
-  {
    "id": "gh:jumptrading:5555988",
    "title": "HPC Systems Engineer",
    "location": "Mumbai",
@@ -1833,7 +1741,7 @@
    "title": "Associate Software Analyst",
    "location": "Pune India (Pune, India)",
    "url": "https://ptc.wd1.myworkdayjobs.com/en-US/ptc/job/Pune-India/Associate-Software-Analyst_JR112163",
-   "posted": "Posted 3 Days Ago",
+   "posted": "Posted 4 Days Ago",
    "kind": "",
    "_ref": "/job/Pune-India/Associate-Software-Analyst_JR112163",
    "type": "fulltime",
@@ -1852,7 +1760,7 @@
    "title": "Associate Software Engineer",
    "location": "Mumbai",
    "url": "https://morningstar.wd5.myworkdayjobs.com/en-US/morningstar/job/Mumbai/Associate-Software-Engineer_REQ-058319",
-   "posted": "Posted 6 Days Ago",
+   "posted": "Posted 7 Days Ago",
    "kind": "",
    "_ref": "/job/Mumbai/Associate-Software-Engineer_REQ-058319",
    "type": "fulltime",
@@ -1871,7 +1779,7 @@
    "title": "Site Reliability Engineer - I",
    "location": "IND Trivandrum Equifax Analytics PEC (IND-Trivandrum-Equifax Analytics-PEC)",
    "url": "https://equifax.wd5.myworkdayjobs.com/en-US/External/job/IND-Trivandrum-Equifax-Analytics-PEC/Site-Reliability-Engineer---I_J00179407",
-   "posted": "Posted 4 Days Ago",
+   "posted": "Posted 5 Days Ago",
    "kind": "",
    "_ref": "/job/IND-Trivandrum-Equifax-Analytics-PEC/Site-Reliability-Engineer---I_J00179407",
    "type": "fulltime",
@@ -1886,11 +1794,30 @@
    "first_seen": "2026-10-16"
   },
   {
+   "id": "wd:trellix:JR0037995",
+   "title": "Associate Software Engineer",
+   "location": "India Bangalore (India, Bangalore)",
+   "url": "https://trellix.wd1.myworkdayjobs.com/en-US/EnterpriseCareers/job/India-Bangalore/Associate-Software-Engineer_JR0037995",
+   "posted": "Posted Today",
+   "kind": "",
+   "_ref": "/job/India-Bangalore/Associate-Software-Engineer_JR0037995",
+   "type": "fulltime",
+   "company_id": "trellix",
+   "company": "Trellix",
+   "fits": {
+    "sudhanshu": "no experience level stated",
+    "abhinav": "no experience level stated"
+   },
+   "last_seen": "2026-10-19",
+   "status": "open",
+   "first_seen": "2026-10-19"
+  },
+  {
    "id": "wd:blackrock:R265956",
    "title": "Models Infrastructure Platform Enablement (Python + React), Multi-Asset  Strategies & Solutions (MASS), Analyst",
    "location": "Gurugram India (Gurugram, India)",
    "url": "https://blackrock.wd1.myworkdayjobs.com/en-US/BlackRock_Professional/job/Gurugram-India/Models-Infrastructure-Platform-Enablement--Python---React---Multi-Asset--Strategies---Solutions--MASS---Associate_R265956",
-   "posted": "Posted 10 Days Ago",
+   "posted": "Posted 11 Days Ago",
    "kind": "",
    "_ref": "/job/Gurugram-India/Models-Infrastructure-Platform-Enablement--Python---React---Multi-Asset--Strategies---Solutions--MASS---Associate_R265956",
    "type": "fulltime",
@@ -1906,7 +1833,9 @@
   }
  ],
  "review": [],
- "errors": {},
+ "errors": {
+  "salesforce": "HTTP 429 https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/jobs"
+ },
  "unscanned": [
   "ubs",
   "goldman-sachs",

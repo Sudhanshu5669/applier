@@ -50,8 +50,9 @@
    "abhinav": "no experience level stated"
   },
   "last_seen": "2026-10-19",
-  "status": "open",
-  "first_seen": "2026-10-15"
+  "status": "closed",
+  "first_seen": "2026-10-15",
+  "closed_on": "2026-10-19"
  },
  "gh:rubrik:8256407": {
   "id": "gh:rubrik:8256407",
@@ -94,7 +95,7 @@
   "title": "Engineer",
   "location": "Bangalore, India",
   "url": "https://careers.qualcomm.com/careers/job/446721549211",
-  "posted": "2026-10-15",
+  "posted": "2026-10-19",
   "kind": "",
   "_ref": 446721549211,
   "type": "fulltime",
@@ -219,8 +220,9 @@
    "abhinav": "no experience level stated"
   },
   "last_seen": "2026-10-19",
-  "status": "open",
-  "first_seen": "2026-10-15"
+  "status": "closed",
+  "first_seen": "2026-10-15",
+  "closed_on": "2026-10-19"
  },
  "gh:hackerrank:8229735": {
   "id": "gh:hackerrank:8229735",
@@ -426,7 +428,7 @@
   "title": "Software Engineer",
   "location": "Bangalore India (Bangalore, India)",
   "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2028048-1",
-  "posted": "Posted 3 Days Ago",
+  "posted": "Posted 4 Days Ago",
   "kind": "",
   "_ref": "/job/Bangalore-India/Software-Engineer_2028048-1",
   "type": "fulltime",
@@ -445,7 +447,7 @@
   "title": "Software Engineer",
   "location": "Bangalore India (Bangalore, India)",
   "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2027309-1",
-  "posted": "Posted 5 Days Ago",
+  "posted": "Posted 6 Days Ago",
   "kind": "",
   "_ref": "/job/Bangalore-India/Software-Engineer_2027309-1",
   "type": "fulltime",
@@ -464,7 +466,7 @@
   "title": "Software Engineer",
   "location": "Bangalore India (Bangalore, India)",
   "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2025032-1",
-  "posted": "Posted 13 Days Ago",
+  "posted": "Posted 14 Days Ago",
   "kind": "",
   "_ref": "/job/Bangalore-India/Software-Engineer_2025032-1",
   "type": "fulltime",
@@ -991,7 +993,7 @@
   "title": "Associate Front-end Software Engineer",
   "location": "Pune India (Pune, India)",
   "url": "https://lnw.wd5.myworkdayjobs.com/en-US/LightWonderExternalCareers/job/Pune-India/Associate-Front-end-Software-Engineer_R322528",
-  "posted": "Posted 6 Days Ago",
+  "posted": "Posted 7 Days Ago",
   "kind": "",
   "_ref": "/job/Pune-India/Associate-Front-end-Software-Engineer_R322528",
   "type": "fulltime",
@@ -1021,15 +1023,16 @@
    "abhinav": "1 year"
   },
   "last_seen": "2026-10-19",
-  "status": "open",
-  "first_seen": "2026-10-16"
+  "status": "closed",
+  "first_seen": "2026-10-16",
+  "closed_on": "2026-10-19"
  },
  "wd:lnw:R322935": {
   "id": "wd:lnw:R322935",
   "title": "BI Developer",
   "location": "Bangalore India (Bangalore, India)",
   "url": "https://lnw.wd5.myworkdayjobs.com/en-US/LightWonderExternalCareers/job/Bangalore-India/BI-Developer_R322935",
-  "posted": "Posted 11 Days Ago",
+  "posted": "Posted 12 Days Ago",
   "kind": "",
   "_ref": "/job/Bangalore-India/BI-Developer_R322935",
   "type": "fulltime",
@@ -1048,7 +1051,7 @@
   "title": "Research Engineer",
   "location": "Noida",
   "url": "https://monotype.wd1.myworkdayjobs.com/en-US/Monotype/job/Noida/Research-Engineer_R0004910",
-  "posted": "Posted 18 Days Ago",
+  "posted": "Posted 19 Days Ago",
   "kind": "",
   "_ref": "/job/Noida/Research-Engineer_R0004910",
   "type": "fulltime",
@@ -1372,7 +1375,7 @@
   "title": "WLAN Engineer",
   "location": "Chennai Tamil Nadu India (2 Locations)",
   "url": "https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/Chennai-Tamil-Nadu-India/WLAN-Engineer_1209106-2",
-  "posted": "Posted 4 Days Ago",
+  "posted": "Posted 5 Days Ago",
   "kind": "",
   "_ref": "/job/Chennai-Tamil-Nadu-India/WLAN-Engineer_1209106-2",
   "type": "fulltime",
@@ -1401,8 +1404,9 @@
    "abhinav": "no experience level stated"
   },
   "last_seen": "2026-10-19",
-  "status": "open",
-  "first_seen": "2026-10-16"
+  "status": "closed",
+  "first_seen": "2026-10-16",
+  "closed_on": "2026-10-19"
  },
  "gh:jumptrading:5555988": {
   "id": "gh:jumptrading:5555988",
@@ -1560,7 +1564,7 @@
   "title": "Associate Software Analyst",
   "location": "Pune India (Pune, India)",
   "url": "https://ptc.wd1.myworkdayjobs.com/en-US/ptc/job/Pune-India/Associate-Software-Analyst_JR112163",
-  "posted": "Posted 3 Days Ago",
+  "posted": "Posted 4 Days Ago",
   "kind": "",
   "_ref": "/job/Pune-India/Associate-Software-Analyst_JR112163",
   "type": "fulltime",
@@ -1579,7 +1583,7 @@
   "title": "Associate Software Engineer",
   "location": "Mumbai",
   "url": "https://morningstar.wd5.myworkdayjobs.com/en-US/morningstar/job/Mumbai/Associate-Software-Engineer_REQ-058319",
-  "posted": "Posted 6 Days Ago",
+  "posted": "Posted 7 Days Ago",
   "kind": "",
   "_ref": "/job/Mumbai/Associate-Software-Engineer_REQ-058319",
   "type": "fulltime",
@@ -1598,7 +1602,7 @@
   "title": "Site Reliability Engineer - I",
   "location": "IND Trivandrum Equifax Analytics PEC (IND-Trivandrum-Equifax Analytics-PEC)",
   "url": "https://equifax.wd5.myworkdayjobs.com/en-US/External/job/IND-Trivandrum-Equifax-Analytics-PEC/Site-Reliability-Engineer---I_J00179407",
-  "posted": "Posted 4 Days Ago",
+  "posted": "Posted 5 Days Ago",
   "kind": "",
   "_ref": "/job/IND-Trivandrum-Equifax-Analytics-PEC/Site-Reliability-Engineer---I_J00179407",
   "type": "fulltime",
@@ -1713,7 +1717,7 @@
   "title": "Models Infrastructure Platform Enablement (Python + React), Multi-Asset  Strategies & Solutions (MASS), Analyst",
   "location": "Gurugram India (Gurugram, India)",
   "url": "https://blackrock.wd1.myworkdayjobs.com/en-US/BlackRock_Professional/job/Gurugram-India/Models-Infrastructure-Platform-Enablement--Python---React---Multi-Asset--Strategies---Solutions--MASS---Associate_R265956",
-  "posted": "Posted 10 Days Ago",
+  "posted": "Posted 11 Days Ago",
   "kind": "",
   "_ref": "/job/Gurugram-India/Models-Infrastructure-Platform-Enablement--Python---React---Multi-Asset--Strategies---Solutions--MASS---Associate_R265956",
   "type": "fulltime",
@@ -1771,7 +1775,7 @@
   "title": "Apprentice - Enterprise Technology Services",
   "location": "Bengaluru, KA, India / Gurugram, HR, India / Chennai, TN, India",
   "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26009713",
-  "posted": "2026-10-09",
+  "posted": "2026-10-19",
   "kind": "",
   "_ref": "26009713",
   "type": "intern",
@@ -1781,10 +1785,9 @@
    "sudhanshu": "no experience level stated",
    "abhinav": "no experience level stated"
   },
-  "last_seen": "2026-10-16",
-  "status": "closed",
-  "first_seen": "2026-10-16",
-  "closed_on": "2026-10-17"
+  "last_seen": "2026-10-19",
+  "status": "open",
+  "first_seen": "2026-10-16"
  },
  "ohcm:ti:25009777": {
   "id": "ohcm:ti:25009777",
@@ -1997,15 +2000,16 @@
    "abhinav": "no experience level stated"
   },
   "last_seen": "2026-10-19",
-  "status": "open",
-  "first_seen": "2026-10-16"
+  "status": "closed",
+  "first_seen": "2026-10-16",
+  "closed_on": "2026-10-19"
  },
  "wd:mastercard:R-290463": {
   "id": "wd:mastercard:R-290463",
   "title": "Software Engineer",
   "location": "Pune India (Pune, India)",
   "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Pune-India/Software-Engineer_R-290463",
-  "posted": "Posted 4 Days Ago",
+  "posted": "Posted 5 Days Ago",
   "kind": "",
   "_ref": "/job/Pune-India/Software-Engineer_R-290463",
   "type": "fulltime",
@@ -2024,7 +2028,7 @@
   "title": "Software Engineer (DevSecOps)",
   "location": "Pune India (Pune, India)",
   "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Pune-India/Software-Engineer--DevSecOps-_R-289609-1",
-  "posted": "Posted 4 Days Ago",
+  "posted": "Posted 5 Days Ago",
   "kind": "",
   "_ref": "/job/Pune-India/Software-Engineer--DevSecOps-_R-289609-1",
   "type": "fulltime",
@@ -2043,7 +2047,7 @@
   "title": "IT Software Engineer",
   "location": "Bangalore India (Bangalore, India)",
   "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/IT-Software-Engineer_2026174",
-  "posted": "Posted 2 Days Ago",
+  "posted": "Posted 3 Days Ago",
   "kind": "",
   "_ref": "/job/Bangalore-India/IT-Software-Engineer_2026174",
   "type": "fulltime",
@@ -2062,7 +2066,7 @@
   "title": "IT Software Engineer",
   "location": "Bangalore India (Bangalore, India)",
   "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/IT-Software-Engineer_2026189",
-  "posted": "Posted 2 Days Ago",
+  "posted": "Posted 3 Days Ago",
   "kind": "",
   "_ref": "/job/Bangalore-India/IT-Software-Engineer_2026189",
   "type": "fulltime",
@@ -2081,7 +2085,7 @@
   "title": "Software Engineer",
   "location": "Bangalore India (Bangalore, India)",
   "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2026312",
-  "posted": "Posted 2 Days Ago",
+  "posted": "Posted 3 Days Ago",
   "kind": "",
   "_ref": "/job/Bangalore-India/Software-Engineer_2026312",
   "type": "fulltime",
@@ -2270,8 +2274,9 @@
    "abhinav": "no years stated"
   },
   "last_seen": "2026-10-19",
-  "status": "open",
-  "first_seen": "2026-10-16"
+  "status": "closed",
+  "first_seen": "2026-10-16",
+  "closed_on": "2026-10-19"
  },
  "ef:netapp.com:135721": {
   "id": "ef:netapp.com:135721",
@@ -2404,6 +2409,25 @@
   "fits": {
    "sudhanshu": "1 year",
    "abhinav": "1 year"
+  },
+  "last_seen": "2026-10-19",
+  "status": "open",
+  "first_seen": "2026-10-19"
+ },
+ "wd:trellix:JR0037995": {
+  "id": "wd:trellix:JR0037995",
+  "title": "Associate Software Engineer",
+  "location": "India Bangalore (India, Bangalore)",
+  "url": "https://trellix.wd1.myworkdayjobs.com/en-US/EnterpriseCareers/job/India-Bangalore/Associate-Software-Engineer_JR0037995",
+  "posted": "Posted Today",
+  "kind": "",
+  "_ref": "/job/India-Bangalore/Associate-Software-Engineer_JR0037995",
+  "type": "fulltime",
+  "company_id": "trellix",
+  "company": "Trellix",
+  "fits": {
+   "sudhanshu": "no experience level stated",
+   "abhinav": "no experience level stated"
   },
   "last_seen": "2026-10-19",
   "status": "open",

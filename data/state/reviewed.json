@@ -1068,5 +1068,30 @@
   "verdict": "reject",
   "why": "senior infra/ops role",
   "date": "2026-10-16"
+ },
+ "ef:qualcomm.com:3095070": {
+  "verdict": "reject",
+  "why": "embedded/UEFI DDR tools, hardware-adjacent",
+  "date": "2026-10-19"
+ },
+ "ef:microsoft.com:200060730": {
+  "verdict": "reject",
+  "why": "Senior Software Engineer",
+  "date": "2026-10-19"
+ },
+ "wd:cisco:2025094": {
+  "verdict": "reject",
+  "why": "mentors juniors, owner-level role",
+  "date": "2026-10-19"
+ },
+ "wd:autodesk:26WD100819": {
+  "verdict": "reject",
+  "why": "application security, deep expertise",
+  "date": "2026-10-19"
+ },
+ "wd:cohesity:R04350": {
+  "verdict": "reject",
+  "why": "2+ years required",
+  "date": "2026-10-19"
  }
 }
