@@ -4,7 +4,7 @@ Where the project stands, for the next session (yours, a teammate's, or the clou
 Read this first; update it before you finish. Personal resume status lives in `me/NOTES.md`
 on each person's machine, never here.
 
-_Last updated: 2026-10-20 (cloud watcher, evening run: 0 new, 4 closed (Cisco x2, Okta, Micron), 0 errors, 0 to review; web checks of no-board companies skipped; Sheet synced)._
+_Last updated: 2026-10-21 (added `/apply`). Last scan: 2026-10-20 cloud watcher, evening run: 0 new, 4 closed (Cisco x2, Okta, Micron), 0 errors, 0 to review; web checks of no-board companies skipped; Sheet synced._
 
 ## IDs
 
@@ -82,12 +82,25 @@ Not yet confirmed:
 
 ## Next steps
 
+0. `/apply` (added 2026-10-21, `.claude/skills/apply/`): applies in Claude in Chrome to the open rows that fit
+   the machine's person and lack their name in Applied by. Fills forms from `me/apply_answers.md` (template in
+   `templates/me/`), asks for anything missing and saves it, hands the tab over at logins, CAPTCHAs, codes and
+   file pickers, then marks Applied by and logs to `me/apply_log.md`. Board behaviour is in `boards.md` there.
+   Not run yet.
+   Browser auto-apply (Claude in Chrome) ran 2026-10-17 with the person logged in to Amazon and LinkedIn:
+   Amazon, Akamai, Amex, TI, Cisco, Onsurity, Sony Research done; ~45 stale rows marked Closed in the Sheet.
+   What's left is mostly behind account walls (Workday, Qualcomm/Microsoft), hidden file uploads (Google,
+   AryaXAI) or needs a personal figure (Pramana CTC). Details in each person's `me/apply_log.md`.
+   Workday: only Light & Wonder allows guest apply; every other tenant needs an account (Cisco, Mastercard, BlackRock, Equifax, HPE, Morningstar, PTC, Franklin, Monotype); CDK/JioStar/Philips/Red Hat/Semtech/Monotype trainee postings gone (Closed).
+   Light & Wonder 79-81 submitted (Workday guest apply, no account; direct /apply/applyManually URL).
+   Google: Search (148) and Cloud AI Engineer (66) submitted; cap is 3 per 30 days, SWE II roles skipped by choice.
+   Sheet reconciled against the log 2026-10-17 (Applied by / Closed match; Resume cells filled where the file is known).
+
 1. Check the 2026-10-16 morning watcher run (see "Not yet confirmed" above).
 2. ~~Abhinav onboard~~: done 2026-10-16 (see Status).
 3. ~~Review list~~: all 212 judged on 2026-10-16; new ones arrive per scan (watcher does 15 a run).
 4. Set up the weekly `/discover` (a second routine, or run it by hand).
-5. Hyderabad: Sudhanshu excludes it, which hides 36 Live roles (Qualcomm 10, Amazon 9, EA 4,
-   Google 3, Microsoft 3, Salesforce 2, Apple, CDK, Franklin Templeton, Observe.AI, S&P Global).
-   His call whether to lift it (`exclude_cities` in `team.toml`).
+5. ~~Hyderabad~~: Sudhanshu's ban removed 2026-10-21 (`exclude_cities = []`, no `last_choice_cities`);
+   Fits in the Sheet and `manual_jobs.json` updated for the Hyderabad roles.
 6. Possible adapters, by value: Uber (careers API moved; old `loadSearchJobsResults` is gone),
    TurboHire (Flipkart, Navi), Phenom (Thermo Fisher, athenahealth), Keka/Darwinbox startups.

@@ -10,7 +10,8 @@ exists, `me/NOTES.md` (this machine's person: resume queue, personal rules).
 
 ## Privacy rule (do not break)
 
-- `me/` is this machine's person only: `me/profile.toml`, `me/resume.tex`, `me/resumes/`.
+- `me/` is this machine's person only: `me/profile.toml`, `me/resume.tex`, `me/resumes/`,
+  `me/NOTES.md`, `me/apply_answers.md` (form answers), `me/apply_log.md`.
   It is git-ignored. Never commit it, never copy it elsewhere in the repo, never upload it
   anywhere except that person's own Drive folder.
 - Make resumes only for the person in `me/profile.toml`. If asked to make or edit a resume
@@ -33,9 +34,10 @@ exists, `me/NOTES.md` (this machine's person: resume queue, personal rules).
 | `scripts/jd.py <job id>` | Print a job description |
 | `scripts/probe.py "Company"` | Find which job board a company uses |
 | `scripts/build_resume.py me/resumes/x.tex` | Compile with Tectonic, check one page |
-| `templates/` | Resume preamble (Jake's layout) and the `me/` profile template |
+| `templates/` | Resume preamble (Jake's layout) and the `me/` profile and answers templates |
+| `.claude/skills/apply/boards.md` | How each job board's application form behaves (for `/apply`) |
 
-Commands (skills): `/scan-jobs`, `/tailor-resume`, `/onboard`, `/discover`.
+Commands (skills): `/scan-jobs`, `/tailor-resume`, `/apply`, `/onboard`, `/discover`.
 
 ## The Sheet
 
@@ -48,8 +50,9 @@ Live and Backup columns, in this order:
 
 - Find columns by header name, never by letter: a `Resume: <Name>` column is added per member.
 - **Applied by** belongs to the people. Never change it, except to add a member's name when
-  that member says they applied. Values: `<Name>`, or names joined with ` + `.
-- **Posting** (Open/Closed), **Job ID** and new rows belong to the scanner.
+  that member says they applied or `/apply` submitted for them. Values: `<Name>`, or names joined with ` + `.
+- **Posting** (Open/Closed), **Job ID** and new rows belong to the scanner (`/apply` may set
+  Closed when a posting's page is gone).
 - A person's **Resume** cell is written only by that person's own Claude.
 
 ## Google connectors
