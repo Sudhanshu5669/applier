@@ -20,15 +20,23 @@ General:
 - After the first application on a tenant, `<job url>/apply/useMyLastApplication` prefills name, address,
   phone and resume; usually only "How did you hear" needs setting again (focus `#source--source`, type
   the option, Enter). Next/Submit is `[data-automation-id=pageFooterNextButton]`; a JS `.click()` works.
+- After "Country" loads, step 1 grows: name, address line 1, city, PIN, phone type (a listbox
+  button), phone. Typing into the inputs works; check the error banner after Save and Continue.
+- Country Phone Code is a search box: type "India", press Enter, click "India (+91)", then click empty
+  space before typing the number. Otherwise the digits go into the search and pick another country
+  (Albania twice); check the chip reads India (+91).
 - Questionnaire dropdowns (`main button[aria-haspopup]`): JS-click the button, then the `[role=option]`.
   Match questions by text, narrowest pattern first (Barclays' screening question mentions "criminal
-  records"; its stakeholder question mentions "screening").
+  records"; its stakeholder question mentions "screening"). Pressing Escape on an open list can pick
+  an option; read every answer back before Save and Continue.
 - Some number fields take whole numbers only and treat 0 as empty (PTC experience / notice period).
-- Field of Study lists are virtualized: typing doesn't filter; scroll the list to the entry.
+- Field of Study lists are virtualized: typing doesn't filter; scroll the list to the entry (on some
+  tenants Enter after typing does filter).
 - Barclays (`barclays.wd3`): search.jobs.barclays "Apply for job" links go here; one account covers all
   roles. Address Line 1 and Address Line 1 - Local are both required; 10 screening yes/no questions.
 - PTC (`ptc.wd1`): "Sign in with Google" works. Sex (Male/Female only) is required under Voluntary
   Disclosures.
+- Monotype: 4 short steps after sign-in (info, resume + LinkedIn, a terms checkbox, review).
 
 ## Oracle Recruiting Cloud (`*.oraclecloud.com`, "ohcm"; JPMorgan, Amex, TI, Akamai, Icertis)
 - No password: the site emails a code. Ask the person for it.
@@ -43,11 +51,24 @@ General:
 - If the form sits in a cookie-gated iframe on the company's site, open
   `https://boards.greenhouse.io/embed/job_app?for=<board>&token=<job id>` instead.
 - react-select dropdowns: click, type the option, Enter.
-- Rubrik: graduation-year options stop at 2026 (pick Other); a typed-name NDA field is required.
+- The embed page first shows only an "Apply" button; click it to load the form.
+- The School list rarely has Indian colleges: pick "Other". Company questions often ask the
+  university again as a free-text box.
+- Rubrik: company link redirects to rubrik.com; use the embed URL. Asks for a typed-name
+  candidate NDA; graduation-year list stopped at 2026 (Other works).
 
 ## Lever (`jobs.lever.co`)
 - After the resume upload it fills name, email and phone from the resume and can append them to
   what was typed ("NameName"). Upload first, then check those three fields right before Submit.
+
+## Rippling ATS (`ats.rippling.com`)
+- No account. The resume parse fills name, email, company, phone, location and LinkedIn.
+- Submit is guarded by Cloudflare Turnstile, which fails for automated clicks ("Unable to apply…
+  try again later"; console: "Turnstile failed 300010"). Fill everything, then hand the Apply
+  click to the person.
+- A Cloudflare "Verify you are human" box can also appear after the first Apply click: hand it over.
+- The SMS-consent radio needs a coordinate click; a ref click doesn't register.
+- If get_page_text is refused there, use screenshots or JS.
 
 ## Ashby
 - "Job not found" = closed.
@@ -72,11 +93,19 @@ General:
   "High school". The CGPA field takes whole numbers only.
 
 ## Cisco
-- careers.cisco.com has its own form with no account, unlike Cisco's Workday links: search the
-  role's title there. The tab froze once while parsing the resume upload.
-- Direct form: `careers.cisco.com/global/en/hvhapply?jobSeqNo=CISCISGLOBAL<id>EXTERNALENGLOBAL`.
-  `file_upload` freezes the tab every time (step-1 parse and step-2 attachment): skip the step-1 upload,
-  type the fields, and hand the step-2 "Additional attachments" upload to the person.
+- careers.cisco.com has its own form with no account, unlike Cisco's Workday links: open
+  `careers.cisco.com/global/en/job/<req number>` (the number in the Workday link) and Apply Now, or go
+  straight to `careers.cisco.com/global/en/hvhapply?jobSeqNo=CISCISGLOBAL<id>EXTERNALENGLOBAL`.
+- After every file upload (step-1 parse and step-2 "Additional attachments") Cisco pops a native
+  browser alert ("uploaded") that blocks the tab and looks like a freeze to the browser tools. Ask the
+  person to click OK on it, then carry on. The step-1 parse saves its data (step 2 comes back prefilled).
+- Native selects there ignore `form_input`; set them with JS (`value` + `change` event) one at a time and
+  read them back: answering one can re-render or reveal others. The earliest-start date needs typing
+  into the date field (dd-mm-yyyy digits); a JS-set value fails validation.
+- "Pursuing further education: Yes" reveals a checkbox list that can arrive with "Doctorate" ticked:
+  untick it and tick Bachelor's. Check the Review page before Submit.
+- "Highest level of education you have completed" means completed: a student answers
+  High School and "pursuing further education: Yes".
 
 ## LinkedIn Easy Apply
 - Check the signed-in name first (this Chrome was once signed in as someone else).
@@ -92,8 +121,3 @@ General:
 - Screenloop (e.g. AryaXAI): the resume button creates its file input on click: hand over.
 - Google Forms: uploads go through the Drive picker: hand over.
 - mokahr (Tesla): needs an account.
-
-## Rippling (`ats.rippling.com`)
-- No account. The resume upload parses name, email, phone, company, location and links well.
-- A Cloudflare "Verify you are human" box appears after the first Apply click: hand it over.
-- The page text can't be read with get_page_text (permission); use screenshots or JS.

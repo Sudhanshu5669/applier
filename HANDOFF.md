@@ -86,7 +86,10 @@ Not yet confirmed:
    the machine's person and lack their name in Applied by. Fills forms from `me/apply_answers.md` (template in
    `templates/me/`), asks for anything missing and saves it, hands the tab over at logins, CAPTCHAs, codes and
    file pickers, then marks Applied by and logs to `me/apply_log.md`. Board behaviour is in `boards.md` there.
-   Not run yet.
+   First run 2026-10-21 (Sudhanshu): 8 applied, 1 closed, 3 skipped (experience/stack mismatch), 1 not found.
+   Learned: Rippling ATS submit needs a human click (Cloudflare Turnstile); Cisco's own site works without
+   Workday (careers.cisco.com/global/en/job/<req>) but pops an alert after each upload; Microsoft, Monotype,
+   Franklin Templeton and Trellix needed sign-in/accounts made by the person. Details in `boards.md`.
    Browser auto-apply (Claude in Chrome) ran 2026-10-17 with the person logged in to Amazon and LinkedIn:
    Amazon, Akamai, Amex, TI, Cisco, Onsurity, Sony Research done; ~45 stale rows marked Closed in the Sheet.
    What's left is mostly behind account walls (Workday, Qualcomm/Microsoft), hidden file uploads (Google,
