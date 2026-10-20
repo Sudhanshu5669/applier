@@ -3514,5 +3514,29 @@
 "ef:qualcomm.com:3095070|2027": [
 "unclear",
 "no experience level stated"
+],
+"amazon:10582579|2027": [
+"reject",
+"asks for 3+ years"
+],
+"amazon:10582690|2027": [
+"reject",
+"asks for 3+ years"
+],
+"wd:cisco:2024167|2027": [
+"reject",
+"asks for 8+ years"
+],
+"wd:hpe:1217816|2027": [
+"reject",
+"asks for 2+ years"
+],
+"sr:ubisoft2:744000156377199|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:ciena:R031817|2027": [
+"reject",
+"asks for 5+ years"
 ]
 }

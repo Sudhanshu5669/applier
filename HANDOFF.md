@@ -4,7 +4,7 @@ Where the project stands, for the next session (yours, a teammate's, or the clou
 Read this first; update it before you finish. Personal resume status lives in `me/NOTES.md`
 on each person's machine, never here.
 
-_Last updated: 2026-10-19 evening (cloud watcher: 2 new (Trellix Associate SWE on Sheet; Amex Apprentice deduped), 6 closed, 1 error (Salesforce 429, cleared on rerun); 5 review-list roles rejected; web-checked Smytten (open), athenahealth (410, closed in manual_jobs), TrueFoundry/AryaXAI/Tesla unreadable; Sheet synced)._
+_Last updated: 2026-10-20 (cloud watcher: 1 new (Microsoft SWE Hyderabad, fits Abhinav, on Sheet), 0 closed, 0 errors; Ubisoft R&D Engineer rejected on review; web checks of no-board companies skipped this run; Sheet synced)._
 
 ## IDs
 
