@@ -4,7 +4,7 @@ Where the project stands, for the next session (yours, a teammate's, or the clou
 Read this first; update it before you finish. Personal resume status lives in `me/NOTES.md`
 on each person's machine, never here.
 
-_Last updated: 2026-10-21 (added `/apply`). Last scan: 2026-10-20 cloud watcher, evening run: 0 new, 4 closed (Cisco x2, Okta, Micron), 0 errors, 0 to review; web checks of no-board companies skipped; Sheet synced._
+_Last updated: 2026-10-21 (Abhinav applying session on his Windows PC)._
 
 ## IDs
 
@@ -105,3 +105,14 @@ Not yet confirmed:
    Hyderabad roles in `data/manual_jobs.json`. Scans from now on include Sudhanshu for Hyderabad.
 6. Possible adapters, by value: Uber (careers API moved; old `loadSearchJobsResults` is gone),
    TurboHire (Flipkart, Navi), Phenom (Thermo Fisher, athenahealth), Keka/Darwinbox startups.
+
+## 2026-10-21 applying run (Abhinav)
+- `data/manual_jobs.json` had lost the 2026-10-17 closures (they were never pushed). Re-applied: every
+  hand-added role marked Closed in the Live tab is now `"status": "closed"` (56 changed, 59 closed in all).
+- Live Applied by: 3 Qualcomm cells (rows 29, 30, 32) had gone back to `Sudhanshu` only; restored to
+  `Sudhanshu + Abhinav`. Re-read before writing, never replace a name.
+- Board notes added to `.claude/skills/apply/boards.md`: Workday `useMyLastApplication`, Barclays, PTC,
+  Rippling (Cloudflare check), Cisco upload freeze, Rubrik.
+- Barclays (16 roles from search.jobs.barclays, Pune/Bengaluru/Chennai/Gurugram) are not in the Sheet.
+  Barclays isn't in `companies.json` yet; its board is Workday tenant `barclays.wd3`, site
+  `External_Career_Site_Barclays`, so the scanner could read it.

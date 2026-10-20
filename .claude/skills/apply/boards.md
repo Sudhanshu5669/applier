@@ -17,6 +17,18 @@ General:
 - Some allow guest apply: go straight to `<job url>/apply/applyManually` (worked for Light & Wonder).
 - "The page you are looking for doesn't exist" = closed.
 - `file_upload` on the resume input works.
+- After the first application on a tenant, `<job url>/apply/useMyLastApplication` prefills name, address,
+  phone and resume; usually only "How did you hear" needs setting again (focus `#source--source`, type
+  the option, Enter). Next/Submit is `[data-automation-id=pageFooterNextButton]`; a JS `.click()` works.
+- Questionnaire dropdowns (`main button[aria-haspopup]`): JS-click the button, then the `[role=option]`.
+  Match questions by text, narrowest pattern first (Barclays' screening question mentions "criminal
+  records"; its stakeholder question mentions "screening").
+- Some number fields take whole numbers only and treat 0 as empty (PTC experience / notice period).
+- Field of Study lists are virtualized: typing doesn't filter; scroll the list to the entry.
+- Barclays (`barclays.wd3`): search.jobs.barclays "Apply for job" links go here; one account covers all
+  roles. Address Line 1 and Address Line 1 - Local are both required; 10 screening yes/no questions.
+- PTC (`ptc.wd1`): "Sign in with Google" works. Sex (Male/Female only) is required under Voluntary
+  Disclosures.
 
 ## Oracle Recruiting Cloud (`*.oraclecloud.com`, "ohcm"; JPMorgan, Amex, TI, Akamai, Icertis)
 - No password: the site emails a code. Ask the person for it.
@@ -31,6 +43,7 @@ General:
 - If the form sits in a cookie-gated iframe on the company's site, open
   `https://boards.greenhouse.io/embed/job_app?for=<board>&token=<job id>` instead.
 - react-select dropdowns: click, type the option, Enter.
+- Rubrik: graduation-year options stop at 2026 (pick Other); a typed-name NDA field is required.
 
 ## Lever (`jobs.lever.co`)
 - After the resume upload it fills name, email and phone from the resume and can append them to
@@ -61,6 +74,9 @@ General:
 ## Cisco
 - careers.cisco.com has its own form with no account, unlike Cisco's Workday links: search the
   role's title there. The tab froze once while parsing the resume upload.
+- Direct form: `careers.cisco.com/global/en/hvhapply?jobSeqNo=CISCISGLOBAL<id>EXTERNALENGLOBAL`.
+  `file_upload` freezes the tab every time (step-1 parse and step-2 attachment): skip the step-1 upload,
+  type the fields, and hand the step-2 "Additional attachments" upload to the person.
 
 ## LinkedIn Easy Apply
 - Check the signed-in name first (this Chrome was once signed in as someone else).
@@ -76,3 +92,8 @@ General:
 - Screenloop (e.g. AryaXAI): the resume button creates its file input on click: hand over.
 - Google Forms: uploads go through the Drive picker: hand over.
 - mokahr (Tesla): needs an account.
+
+## Rippling (`ats.rippling.com`)
+- No account. The resume upload parses name, email, phone, company, location and links well.
+- A Cloudflare "Verify you are human" box appears after the first Apply click: hand it over.
+- The page text can't be read with get_page_text (permission); use screenshots or JS.

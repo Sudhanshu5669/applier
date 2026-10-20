@@ -7,7 +7,8 @@
   "location": "Bengaluru",
   "url": "https://higher.gs.com/roles/170478",
   "type": "fulltime",
-  "status": "open",
+  "status": "closed",
+  "closed_on": "2026-10-21",
   "first_seen": "2026-10-14",
   "note": "Listed on GS's site; the posting page failed to load on 14 Oct. GS allows one active application at a time.",
   "fits": {
@@ -55,7 +56,8 @@
   "location": "Bengaluru · Pune",
   "url": "https://in.linkedin.com/jobs/view/cpu-compiler-intern-2027-at-nvidia-4477940543",
   "type": "intern",
-  "status": "open",
+  "status": "closed",
+  "closed_on": "2026-10-21",
   "first_seen": "2026-10-13",
   "note": "Posted on LinkedIn; not on NVIDIA's own board when checked. Pune link: https://in.linkedin.com/jobs/view/cpu-compiler-intern-2027-at-nvidia-4477940541. A stretch: C/C++ and compiler internals.",
   "fits": {
@@ -71,7 +73,8 @@
   "location": "Bengaluru",
   "url": "https://job-boards.greenhouse.io/alphagrepsecurities/jobs/8769725002",
   "type": "intern",
-  "status": "open",
+  "status": "closed",
+  "closed_on": "2026-10-21",
   "first_seen": "2026-10-14",
   "note": "A trading role, not pure software: expect probability and puzzle rounds. A stretch.",
   "fits": {
@@ -151,7 +154,8 @@
   "location": "India",
   "url": "https://apply.careers.microsoft.com/careers?start=0&location=india&pid=1970393556997609&sort_by=distance&filter_include_remote=1&filter_include_relocation=0&filter_seniority=Entry%2CIntern",
   "type": "intern",
-  "status": "open",
+  "status": "closed",
+  "closed_on": "2026-10-21",
   "first_seen": "2026-10-15",
   "note": "The job pinned in this link asks for 4+ years. Use the Entry/Intern list on the left instead. Pay: Intern ₹70k–1.3L / month (reported) (FresherJobPortal internship guide).",
   "fits": {
@@ -215,7 +219,8 @@
   "location": "Bangalore (on-site)",
   "url": "https://jobs.lever.co/epifi/08c743e8-2b29-4f78-827e-5bd90476ed86",
   "type": "intern",
-  "status": "open",
+  "status": "closed",
+  "closed_on": "2026-10-21",
   "first_seen": "2026-10-15",
   "note": "Backend in Python/Go/Node, LLM APIs, uses AI coding tools. GitHub with real projects. Confirmed open 15 Oct.",
   "fits": {
@@ -231,7 +236,8 @@
   "location": "Bangalore (on-site)",
   "url": "https://jobs.lever.co/epifi/4f5b7548-ea0a-4be0-816b-11d712853169",
   "type": "intern",
-  "status": "open",
+  "status": "closed",
+  "closed_on": "2026-10-21",
   "first_seen": "2026-10-15",
   "note": "Build features end-to-end with LLMs. Wants shipped projects, not just coursework. Confirmed open 15 Oct.",
   "fits": {
@@ -247,7 +253,8 @@
   "location": "Bangalore (on-site)",
   "url": "https://jobs.lever.co/epifi/08fc1577-4593-4b94-b66b-08e638d29f37",
   "type": "intern",
-  "status": "open",
+  "status": "closed",
+  "closed_on": "2026-10-21",
   "first_seen": "2026-10-15",
   "note": "Python, SQL, stats, some LLM exposure. Confirmed open 15 Oct.",
   "fits": {
@@ -279,7 +286,8 @@
   "location": "Bengaluru (hybrid)",
   "url": "https://job-boards.greenhouse.io/emergentlabsinc/jobs/4412590009",
   "type": "intern",
-  "status": "open",
+  "status": "closed",
+  "closed_on": "2026-10-21",
   "first_seen": "2026-10-15",
   "note": "3 months. Needs 3+ live AI side projects; builds full-stack tools fast. Sits in Growth team. Confirmed open 15 Oct.",
   "fits": {
@@ -295,7 +303,8 @@
   "location": "Bengaluru (on-site)",
   "url": "https://jobs.ashbyhq.com/sarvam/681f6891-9f59-4b60-a9cb-4c5cfb1454a1",
   "type": "intern",
-  "status": "open",
+  "status": "closed",
+  "closed_on": "2026-10-21",
   "first_seen": "2026-10-15",
   "note": "Full-stack + building with LLMs. Check it's open.",
   "fits": {
@@ -311,7 +320,8 @@
   "location": "Bengaluru (on-site)",
   "url": "https://jobs.ashbyhq.com/sarvam/8ba81b9f-4f91-4797-9d18-2761613a704e",
   "type": "intern",
-  "status": "open",
+  "status": "closed",
+  "closed_on": "2026-10-21",
   "first_seen": "2026-10-15",
   "note": "Frontend/JS. Check it's open.",
   "fits": {
@@ -327,7 +337,8 @@
   "location": "Bengaluru (Koramangala, on-site)",
   "url": "https://lnkd.in/gNPPyjkK",
   "type": "intern",
-  "status": "open",
+  "status": "closed",
+  "closed_on": "2026-10-21",
   "first_seen": "2026-10-15",
   "note": "LinkedIn short link from The First Pass #48. Check it's open.",
   "fits": {
@@ -471,7 +482,8 @@
   "location": "Hyderabad (hybrid)",
   "url": "https://jobs.ea.com/en_US/careers/JobDetail/AI-Software-Engineer-Intern/215929",
   "type": "intern",
-  "status": "open",
+  "status": "closed",
+  "closed_on": "2026-10-21",
   "first_seen": "2026-10-15",
   "note": "6 months, posted ~5 Oct. Quality Verification team. Check it's open. Pay: Not stated ('best in industry') (—).",
   "fits": {
@@ -503,7 +515,8 @@
   "location": "Mumbai / Hyderabad / Chennai",
   "url": "https://careers.bankofamerica.com/en-us/job-detail/26036892/apprentice-multiple-locations",
   "type": "intern",
-  "status": "open",
+  "status": "closed",
+  "closed_on": "2026-10-21",
   "first_seen": "2026-10-15",
   "note": "2027 batch, CS/CE/IT only, 8.0 CGPA, no backlogs. Posted 14 Oct. Pay: Reported ~₹50k / month (indicative) (Freshershunt (cites reports, not official)).",
   "fits": {
@@ -519,7 +532,8 @@
   "location": "Bangalore (remote)",
   "url": "https://careers.hpe.com/us/en/job/1210218/Graduate-Software-Engineer",
   "type": "fulltime",
-  "status": "open",
+  "status": "closed",
+  "closed_on": "2026-10-21",
   "first_seen": "2026-10-15",
   "note": "0–2 yrs, freshers OK. Listing mentions 2026 batch – ask if 2027 can apply. Posted 29 Sep. Pay: Est. ₹10–16 LPA (unconfirmed) (OffCampusJobs4u FAQ estimate).",
   "fits": {
@@ -551,7 +565,8 @@
   "location": "Bengaluru",
   "url": "https://jiostar.wd102.myworkdayjobs.com/en-GB/JioStar/job/Bengaluru--We-Work/Software-Development-Engineer-I_JR12321-1",
   "type": "fulltime",
-  "status": "open",
+  "status": "closed",
+  "closed_on": "2026-10-21",
   "first_seen": "2026-10-15",
   "note": "0–2 yrs frontend. Posted 21 Sep. Check it's open.",
   "fits": {
@@ -567,7 +582,8 @@
   "location": "India",
   "url": "https://careers.oracle.com/en/sites/jobsearch/job/344317",
   "type": "fulltime",
-  "status": "open",
+  "status": "closed",
+  "closed_on": "2026-10-21",
   "first_seen": "2026-10-15",
   "note": "0–2 yrs. Posted 26 Sep. Check it's open.",
   "fits": {
@@ -583,7 +599,8 @@
   "location": "Bangalore",
   "url": "https://lnw.wd5.myworkdayjobs.com/LightWonderExternalCareers/job/Bangalore-India/SOFTWARE-ENGINEER_R322772-1",
   "type": "fulltime",
-  "status": "open",
+  "status": "closed",
+  "closed_on": "2026-10-21",
   "first_seen": "2026-10-15",
   "note": "Freshers and experienced. Gaming tech. Posted 25 Sep.",
   "fits": {
@@ -599,7 +616,8 @@
   "location": "Bengaluru",
   "url": "https://app.careerpuck.com/job-board/truefoundry/job/5127144008",
   "type": "intern",
-  "status": "open",
+  "status": "closed",
+  "closed_on": "2026-10-21",
   "first_seen": "2026-10-15",
   "note": "AI infra startup. B.E/B.Tech CS. Posted 24 Sep. Check it's open. Pay: Not disclosed (—).",
   "fits": {
@@ -615,7 +633,8 @@
   "location": "Pune / Bengaluru",
   "url": "https://redhat.wd5.myworkdayjobs.com/jobs/job/Pune---Tower-6/Software-Engineering-Intern_R-058560",
   "type": "intern",
-  "status": "open",
+  "status": "closed",
+  "closed_on": "2026-10-21",
   "first_seen": "2026-10-15",
   "note": "Listed for 2027 batch, 6 months. Check it's open. Pay: ₹75,000 / month (listed estimate) (Placement-Officer roundup (Sep 2026)).",
   "fits": {
@@ -631,7 +650,8 @@
   "location": "Hyderabad",
   "url": "https://apply.careers.microsoft.com/careers/job/1970393556957951",
   "type": "fulltime",
-  "status": "open",
+  "status": "closed",
+  "closed_on": "2026-10-21",
   "first_seen": "2026-10-15",
   "note": "Freshers listed as eligible. Posted 8 Sep – check it's open. Pay: Fresher est. ₹18–28 LPA (CloudSoftSol fresher salary table).",
   "fits": {
@@ -647,7 +667,8 @@
   "location": "Noida",
   "url": "https://careers.adobe.com/us/en/job/R171037/Software-Development-Engineer",
   "type": "fulltime",
-  "status": "open",
+  "status": "closed",
+  "closed_on": "2026-10-21",
   "first_seen": "2026-10-15",
   "note": "Early career, 0–3 yrs. Posted 10 Sep – check it's open.",
   "fits": {
@@ -663,7 +684,8 @@
   "location": "Bengaluru (on-site)",
   "url": "https://careers.amd.com/careers-home/jobs/91918",
   "type": "fulltime",
-  "status": "open",
+  "status": "closed",
+  "closed_on": "2026-10-21",
   "first_seen": "2026-10-15",
   "note": "Lists 2024–2026 batches; ask if 2027 can apply. Posted 16 Sep.",
   "fits": {
@@ -679,7 +701,8 @@
   "location": "Bangalore",
   "url": "https://jobs.ashbyhq.com/lgads/02b11bae-83d2-47f5-9ff2-6114f13ee360",
   "type": "fulltime",
-  "status": "open",
+  "status": "closed",
+  "closed_on": "2026-10-21",
   "first_seen": "2026-10-15",
   "note": "Freshers and experienced. Posted 8 Sep – check it's open.",
   "fits": {
@@ -695,7 +718,8 @@
   "location": "Hyderabad (hybrid)",
   "url": "https://jobs.ea.com/en_US/careers/ApplicationMethods?jobId=216034",
   "type": "intern",
-  "status": "open",
+  "status": "closed",
+  "closed_on": "2026-10-21",
   "first_seen": "2026-10-15",
   "note": "Reported 2027 cycle. Pay estimate may be low – ask. Pay: Est. ₹17k–33k / month (third-party, similar role) (Placement-Officer citing third-party data).",
   "fits": {
@@ -711,7 +735,8 @@
   "location": "Hyderabad",
   "url": "https://jobs.ea.com/en_US/careers/JobDetail/Data-and-AI-Engineering-Intern/215934",
   "type": "intern",
-  "status": "open",
+  "status": "closed",
+  "closed_on": "2026-10-21",
   "first_seen": "2026-10-15",
   "note": "Bachelor's in DS/AI/Eng. Posted 10 Sep – check it's open.",
   "fits": {
@@ -743,7 +768,8 @@
   "location": "Bangalore",
   "url": "https://apply.careers.microsoft.com/careers/job/1970393556863192",
   "type": "fulltime",
-  "status": "open",
+  "status": "closed",
+  "closed_on": "2026-10-21",
   "first_seen": "2026-10-15",
   "note": "Listed for 2024–2026 batches – ask if 2027 can apply. Check it's open. Pay: Est. ₹31–52 LPA (page estimate) (Placement-Officer roundup (Sep 2026)).",
   "fits": {
@@ -759,7 +785,8 @@
   "location": "Gurgaon",
   "url": "https://www.linkedin.com/jobs/view/4468476462/",
   "type": "fulltime",
-  "status": "open",
+  "status": "closed",
+  "closed_on": "2026-10-21",
   "first_seen": "2026-10-15",
   "note": "Listed for 2025–26 batches. LinkedIn link. Pay: Est. ₹12–18 LPA (page estimate) (Placement-Officer roundup (Sep 2026)).",
   "fits": {
@@ -823,7 +850,8 @@
   "location": "Bangalore",
   "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25017214",
   "type": "fulltime",
-  "status": "open",
+  "status": "closed",
+  "closed_on": "2026-10-21",
   "first_seen": "2026-10-15",
   "note": "Freshers, GPA 3.0/4 (≈7.5/10). Posted 20 Aug – check it's open.",
   "fits": {
@@ -839,7 +867,8 @@
   "location": "Bangalore",
   "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25010421",
   "type": "fulltime",
-  "status": "open",
+  "status": "closed",
+  "closed_on": "2026-10-21",
   "first_seen": "2026-10-15",
   "note": "Freshers OK. Posted 7 Aug – check it's open.",
   "fits": {
@@ -855,7 +884,8 @@
   "location": "Bangalore",
   "url": "https://careers.netapp.com/job/bengaluru/software-engineer/27600/97816764512",
   "type": "fulltime",
-  "status": "open",
+  "status": "closed",
+  "closed_on": "2026-10-21",
   "first_seen": "2026-10-15",
   "note": "Mainly experienced, but strong freshers sometimes hired. Posted 14 Aug.",
   "fits": {
@@ -871,7 +901,8 @@
   "location": "Bangalore",
   "url": "https://jobs.thermofisher.com/global/en/job/R-01364713/Engineer-1-Software",
   "type": "fulltime",
-  "status": "open",
+  "status": "closed",
+  "closed_on": "2026-10-21",
   "first_seen": "2026-10-15",
   "note": "Freshers – 'no prior experience required'. Posted 19 Aug.",
   "fits": {
@@ -887,7 +918,8 @@
   "location": "New Delhi (on-site)",
   "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/517650",
   "type": "fulltime",
-  "status": "open",
+  "status": "closed",
+  "closed_on": "2026-10-21",
   "first_seen": "2026-10-15",
   "note": "0–2 yrs, freshers eligible. CSE/EE/ECE. Posted 12 Aug.",
   "fits": {
@@ -903,7 +935,8 @@
   "location": "Pune",
   "url": "https://cornerstone.csod.com/ux/ats/careersite/2/home/requisition/11432",
   "type": "fulltime",
-  "status": "open",
+  "status": "closed",
+  "closed_on": "2026-10-21",
   "first_seen": "2026-10-15",
   "note": "Freshers. Test automation, not pure dev. Posted 14 Aug.",
   "fits": {
@@ -919,7 +952,8 @@
   "location": "Bengaluru",
   "url": "https://toprankers.keka.com/careers/jobdetails/155148",
   "type": "fulltime",
-  "status": "open",
+  "status": "closed",
+  "closed_on": "2026-10-21",
   "first_seen": "2026-10-15",
   "note": "0–1 yrs. Edtech startup. Posted 10 Aug.",
   "fits": {
@@ -935,7 +969,8 @@
   "location": "Bangalore",
   "url": "https://kapturecrm.keka.com/careers/jobdetails/154530",
   "type": "intern",
-  "status": "open",
+  "status": "closed",
+  "closed_on": "2026-10-21",
   "first_seen": "2026-10-15",
   "note": "0–1 yrs, freshers. Posted 9 Aug.",
   "fits": {
@@ -951,7 +986,8 @@
   "location": "Bangalore",
   "url": "https://jobsearch.harman.com/en_US/careers/JobDetail/Bluetooth-Intern/32626",
   "type": "intern",
-  "status": "open",
+  "status": "closed",
+  "closed_on": "2026-10-21",
   "first_seen": "2026-10-15",
   "note": "Embedded C/C++, Linux. Posted 18 Aug. Pay: Not disclosed (—).",
   "fits": {
@@ -967,7 +1003,8 @@
   "location": "Bangalore",
   "url": "https://www.linkedin.com/jobs/view/4450323222/",
   "type": "fulltime",
-  "status": "open",
+  "status": "closed",
+  "closed_on": "2026-10-21",
   "first_seen": "2026-10-15",
   "note": "0–1 yrs. LinkedIn link. Posted 8 Aug.",
   "fits": {
@@ -983,7 +1020,8 @@
   "location": "In-office (city not stated)",
   "url": "https://www.linkedin.com/jobs/view/4455599485/",
   "type": "intern",
-  "status": "open",
+  "status": "closed",
+  "closed_on": "2026-10-21",
   "first_seen": "2026-10-15",
   "note": "6 months. Social app startup. LinkedIn link. Posted 18 Aug.",
   "fits": {
@@ -1047,7 +1085,8 @@
   "location": "Pune",
   "url": "https://iaaviz.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Jobs-at-Icertis/job/7563",
   "type": "intern",
-  "status": "open",
+  "status": "closed",
+  "closed_on": "2026-10-21",
   "first_seen": "2026-10-15",
   "note": "Testing-focused. Contract-management SaaS. Posted 20 Aug.",
   "fits": {
@@ -1063,7 +1102,8 @@
   "location": "Bengaluru",
   "url": "https://jobs.symphonyai.com/jobs/2983?mode=apply&iis=LinkedIn",
   "type": "intern",
-  "status": "open",
+  "status": "closed",
+  "closed_on": "2026-10-21",
   "first_seen": "2026-10-15",
   "note": "Final-year students/recent grads preferred. R&D team. Posted 10 Sep.",
   "fits": {
@@ -1079,7 +1119,8 @@
   "location": "Bengaluru",
   "url": "https://jobs.smartrecruiters.com/Sandisk/744000149008929-associate-software-engineer",
   "type": "fulltime",
-  "status": "open",
+  "status": "closed",
+  "closed_on": "2026-10-21",
   "first_seen": "2026-10-15",
   "note": "Freshers. Posted 12 Sep.",
   "fits": {
@@ -1095,7 +1136,8 @@
   "location": "Bengaluru",
   "url": "https://careers.gehealthcare.com/global/en/job/GEVGHLGLOBALR4046876EXTERNALENGLOBAL/Trainee-Engineer",
   "type": "fulltime",
-  "status": "open",
+  "status": "closed",
+  "closed_on": "2026-10-21",
   "first_seen": "2026-10-15",
   "note": "Recent graduates. Embedded-focused. Pay: Not disclosed (—).",
   "fits": {
@@ -1111,7 +1153,8 @@
   "location": "Bengaluru",
   "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26009713",
   "type": "intern",
-  "status": "open",
+  "status": "closed",
+  "closed_on": "2026-10-21",
   "first_seen": "2026-10-15",
   "note": "Listed for 2025–26 batches. Top of range clears your bar. Pay: Est. ₹5–8 LPA (≈ ₹42k–67k / month) (Placement-Officer roundup estimate).",
   "fits": {
@@ -1127,7 +1170,8 @@
   "location": "Gurugram",
   "url": "https://job-boards.greenhouse.io/towerresearchcapital/jobs/6656773",
   "type": "fulltime",
-  "status": "open",
+  "status": "closed",
+  "closed_on": "2026-10-21",
   "first_seen": "2026-10-15",
   "note": "Live on Tower's board (updated Jun). HFT; no finance background needed. Pay: Reported new-grad base ~₹30 LPA (older post) (LeetCode new-grad comp post (older)).",
   "fits": {
@@ -1143,7 +1187,8 @@
   "location": "Hyderabad",
   "url": "https://jobs.apple.com/en-us/details/200669087-1052/early-careers-software-development-engineer?board=JB177",
   "type": "fulltime",
-  "status": "open",
+  "status": "closed",
+  "closed_on": "2026-10-21",
   "first_seen": "2026-10-15",
   "note": "0–2 yrs; lists 2025/2026 grads – ask about 2027. Posted 19 Jun.",
   "fits": {
@@ -1159,7 +1204,8 @@
   "location": "Bangalore",
   "url": "https://corporate.target.com/jobs/w83/68/apprentice-technology",
   "type": "intern",
-  "status": "open",
+  "status": "closed",
+  "closed_on": "2026-10-21",
   "first_seen": "2026-10-15",
   "note": "CS/IT/circuit branches, pursuing or recent grads. Posted 5 Aug.",
   "fits": {
@@ -1175,7 +1221,8 @@
   "location": "Bangalore",
   "url": "https://careers.lamresearch.com/careers/job/1099554889673",
   "type": "fulltime",
-  "status": "open",
+  "status": "closed",
+  "closed_on": "2026-10-21",
   "first_seen": "2026-10-15",
   "note": "Freshers, 0 yrs. Open hiring drive. Posted 24 Jul.",
   "fits": {
@@ -1207,7 +1254,8 @@
   "location": "India",
   "url": "https://intentwise.keka.com/careers/jobdetails/135394",
   "type": "fulltime",
-  "status": "open",
+  "status": "closed",
+  "closed_on": "2026-10-21",
   "first_seen": "2026-10-15",
   "note": "0–2 yrs, freshers eligible. Ad-tech SaaS. Posted 23 Jul.",
   "fits": {
@@ -1223,7 +1271,8 @@
   "location": "Bangalore",
   "url": "https://www.linkedin.com/jobs/view/4428580732/",
   "type": "fulltime",
-  "status": "open",
+  "status": "closed",
+  "closed_on": "2026-10-21",
   "first_seen": "2026-10-15",
   "note": "0–2 yrs, freshers welcome. LinkedIn link. Posted 22 Jun.",
   "fits": {
@@ -1239,7 +1288,8 @@
   "location": "Bangalore",
   "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bangalore/Software-Technologist-I_587287-1/",
   "type": "fulltime",
-  "status": "open",
+  "status": "closed",
+  "closed_on": "2026-10-21",
   "first_seen": "2026-10-15",
   "note": "0–4 yrs, freshers eligible. Posted 1 Aug.",
   "fits": {
@@ -1255,7 +1305,8 @@
   "location": "Noida",
   "url": "https://monotype.wd1.myworkdayjobs.com/Monotype/job/Noida/Software-Engineer-Trainee_R0004822",
   "type": "fulltime",
-  "status": "open",
+  "status": "closed",
+  "closed_on": "2026-10-21",
   "first_seen": "2026-10-15",
   "note": "Fresh B.E/B.Tech grads (2026 drive). Posted 27 Jul.",
   "fits": {
@@ -1271,7 +1322,8 @@
   "location": "Bengaluru",
   "url": "https://careers3-powerschool.icims.com/jobs/52669/associate-software-engineer-1---ic1-(sofeng---software-engineering)/job",
   "type": "fulltime",
-  "status": "open",
+  "status": "closed",
+  "closed_on": "2026-10-21",
   "first_seen": "2026-10-15",
   "note": "Entry level. Posted 30 Jul.",
   "fits": {
@@ -1287,7 +1339,8 @@
   "location": "Hyderabad",
   "url": "https://cdk.wd1.myworkdayjobs.com/en-US/CDK/job/Hyderabad-TG-IND/Assoc-Software-Engineer_JR9175",
   "type": "fulltime",
-  "status": "open",
+  "status": "closed",
+  "closed_on": "2026-10-21",
   "first_seen": "2026-10-15",
   "note": "0–2 yrs. Posted 29 Jul.",
   "fits": {
@@ -1303,7 +1356,8 @@
   "location": "Pune",
   "url": "https://jobs.globalpayments.com/jobs/R0072829-0",
   "type": "fulltime",
-  "status": "open",
+  "status": "closed",
+  "closed_on": "2026-10-21",
   "first_seen": "2026-10-15",
   "note": "0–1 yr. Support-heavy role. Posted 7 Aug.",
   "fits": {
@@ -1319,7 +1373,8 @@
   "location": "Bengaluru",
   "url": "https://jobs.iqvia.com/en/jobs/R1548728-0",
   "type": "fulltime",
-  "status": "open",
+  "status": "closed",
+  "closed_on": "2026-10-21",
   "first_seen": "2026-10-15",
   "note": "Freshers. Posted 20 Jun.",
   "fits": {
@@ -1335,7 +1390,8 @@
   "location": "Pune",
   "url": "https://semtech.wd1.myworkdayjobs.com/SemtechCareers/job/IND---Pune/Intern--Software-Engineering_REQ3416",
   "type": "intern",
-  "status": "open",
+  "status": "closed",
+  "closed_on": "2026-10-21",
   "first_seen": "2026-10-15",
   "note": "Final or pre-final year. Posted 16 Jun.",
   "fits": {
