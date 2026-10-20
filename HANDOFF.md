@@ -100,7 +100,8 @@ Not yet confirmed:
 2. ~~Abhinav onboard~~: done 2026-10-16 (see Status).
 3. ~~Review list~~: all 212 judged on 2026-10-16; new ones arrive per scan (watcher does 15 a run).
 4. Set up the weekly `/discover` (a second routine, or run it by hand).
-5. ~~Hyderabad~~: Sudhanshu's ban removed 2026-10-21 (`exclude_cities = []`, no `last_choice_cities`);
-   Fits in the Sheet and `manual_jobs.json` updated for the Hyderabad roles.
+5. ~~Hyderabad~~: Sudhanshu's ban removed 2026-10-21 (`exclude_cities = []`, no `last_choice_cities`).
+   Fits set to "Sudhanshu + Abhinav" on the 37 Hyderabad Live rows, and `sudhanshu` added to the 10
+   Hyderabad roles in `data/manual_jobs.json`. Scans from now on include Sudhanshu for Hyderabad.
 6. Possible adapters, by value: Uber (careers API moved; old `loadSearchJobsResults` is gone),
    TurboHire (Flipkart, Navi), Phenom (Thermo Fisher, athenahealth), Keka/Darwinbox startups.
