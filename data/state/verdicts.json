@@ -3538,5 +3538,25 @@
 "wd:ciena:R031817|2027": [
 "reject",
 "asks for 5+ years"
+],
+"gh:stripe:8185012|2027": [
+"reject",
+"asks for 8+ years"
+],
+"wd:cisco:2023504|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:synchronyfinancial:2602298|2027": [
+"reject",
+"asks for 8+ years"
+],
+"wd:thomsonreuters:JREQ202801|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:statestreet:R-784973|2027": [
+"reject",
+"asks for 10+ years"
 ]
 }

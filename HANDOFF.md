@@ -4,7 +4,7 @@ Where the project stands, for the next session (yours, a teammate's, or the clou
 Read this first; update it before you finish. Personal resume status lives in `me/NOTES.md`
 on each person's machine, never here.
 
-_Last updated: 2026-10-20 (cloud watcher: 1 new (Microsoft SWE Hyderabad, fits Abhinav, on Sheet), 0 closed, 0 errors; Ubisoft R&D Engineer rejected on review; web checks of no-board companies skipped this run; Sheet synced)._
+_Last updated: 2026-10-20 (cloud watcher, evening run: 0 new, 4 closed (Cisco x2, Okta, Micron), 0 errors, 0 to review; web checks of no-board companies skipped; Sheet synced)._
 
 ## IDs
 
