@@ -3558,5 +3558,29 @@
 "wd:statestreet:R-784973|2027": [
 "reject",
 "asks for 10+ years"
+],
+"amazon:10584606|2027": [
+"reject",
+"asks for 3+ years"
+],
+"amazon:10584599|2027": [
+"reject",
+"asks for 4+ years"
+],
+"amazon:10584598|2027": [
+"reject",
+"asks for 4+ years"
+],
+"amazon:10584602|2027": [
+"reject",
+"asks for 4+ years"
+],
+"amazon:10584600|2027": [
+"reject",
+"asks for 4+ years"
+],
+"wd:spgi:332151|2027": [
+"unclear",
+"no experience level stated"
 ]
 }
