@@ -201,8 +201,9 @@
    "abhinav": "no experience level stated"
   },
   "last_seen": "2026-10-21",
-  "status": "open",
-  "first_seen": "2026-10-15"
+  "status": "closed",
+  "first_seen": "2026-10-15",
+  "closed_on": "2026-10-21"
  },
  "ef:qualcomm.com:3096185": {
   "id": "ef:qualcomm.com:3096185",
@@ -429,7 +430,7 @@
   "title": "Software Engineer",
   "location": "Bangalore India (Bangalore, India)",
   "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2028048-1",
-  "posted": "Posted 5 Days Ago",
+  "posted": "Posted 6 Days Ago",
   "kind": "",
   "_ref": "/job/Bangalore-India/Software-Engineer_2028048-1",
   "type": "fulltime",
@@ -448,7 +449,7 @@
   "title": "Software Engineer",
   "location": "Bangalore India (Bangalore, India)",
   "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2027309-1",
-  "posted": "Posted 7 Days Ago",
+  "posted": "Posted 8 Days Ago",
   "kind": "",
   "_ref": "/job/Bangalore-India/Software-Engineer_2027309-1",
   "type": "fulltime",
@@ -467,7 +468,7 @@
   "title": "Software Engineer",
   "location": "Bangalore India (Bangalore, India)",
   "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2025032-1",
-  "posted": "Posted 15 Days Ago",
+  "posted": "Posted 16 Days Ago",
   "kind": "",
   "_ref": "/job/Bangalore-India/Software-Engineer_2025032-1",
   "type": "fulltime",
@@ -571,8 +572,9 @@
    "abhinav": "1 year"
   },
   "last_seen": "2026-10-21",
-  "status": "open",
-  "first_seen": "2026-10-16"
+  "status": "closed",
+  "first_seen": "2026-10-16",
+  "closed_on": "2026-10-21"
  },
  "ef:qualcomm.com:3096962": {
   "id": "ef:qualcomm.com:3096962",
@@ -1000,7 +1002,7 @@
   "title": "Associate Front-end Software Engineer",
   "location": "Pune India (Pune, India)",
   "url": "https://lnw.wd5.myworkdayjobs.com/en-US/LightWonderExternalCareers/job/Pune-India/Associate-Front-end-Software-Engineer_R322528",
-  "posted": "Posted 8 Days Ago",
+  "posted": "Posted 9 Days Ago",
   "kind": "",
   "_ref": "/job/Pune-India/Associate-Front-end-Software-Engineer_R322528",
   "type": "fulltime",
@@ -1039,7 +1041,7 @@
   "title": "BI Developer",
   "location": "Bangalore India (Bangalore, India)",
   "url": "https://lnw.wd5.myworkdayjobs.com/en-US/LightWonderExternalCareers/job/Bangalore-India/BI-Developer_R322935",
-  "posted": "Posted 13 Days Ago",
+  "posted": "Posted 14 Days Ago",
   "kind": "",
   "_ref": "/job/Bangalore-India/BI-Developer_R322935",
   "type": "fulltime",
@@ -1058,7 +1060,7 @@
   "title": "Research Engineer",
   "location": "Noida",
   "url": "https://monotype.wd1.myworkdayjobs.com/en-US/Monotype/job/Noida/Research-Engineer_R0004910",
-  "posted": "Posted 20 Days Ago",
+  "posted": "Posted 21 Days Ago",
   "kind": "",
   "_ref": "/job/Noida/Research-Engineer_R0004910",
   "type": "fulltime",
@@ -1392,7 +1394,7 @@
   "title": "WLAN Engineer",
   "location": "Chennai Tamil Nadu India (2 Locations)",
   "url": "https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/Chennai-Tamil-Nadu-India/WLAN-Engineer_1209106-2",
-  "posted": "Posted 6 Days Ago",
+  "posted": "Posted 7 Days Ago",
   "kind": "",
   "_ref": "/job/Chennai-Tamil-Nadu-India/WLAN-Engineer_1209106-2",
   "type": "fulltime",
@@ -1581,7 +1583,7 @@
   "title": "Associate Software Analyst",
   "location": "Pune India (Pune, India)",
   "url": "https://ptc.wd1.myworkdayjobs.com/en-US/ptc/job/Pune-India/Associate-Software-Analyst_JR112163",
-  "posted": "Posted 5 Days Ago",
+  "posted": "Posted 6 Days Ago",
   "kind": "",
   "_ref": "/job/Pune-India/Associate-Software-Analyst_JR112163",
   "type": "fulltime",
@@ -1600,7 +1602,7 @@
   "title": "Associate Software Engineer",
   "location": "Mumbai",
   "url": "https://morningstar.wd5.myworkdayjobs.com/en-US/morningstar/job/Mumbai/Associate-Software-Engineer_REQ-058319",
-  "posted": "Posted 8 Days Ago",
+  "posted": "Posted 9 Days Ago",
   "kind": "",
   "_ref": "/job/Mumbai/Associate-Software-Engineer_REQ-058319",
   "type": "fulltime",
@@ -1619,7 +1621,7 @@
   "title": "Site Reliability Engineer - I",
   "location": "IND Trivandrum Equifax Analytics PEC (IND-Trivandrum-Equifax Analytics-PEC)",
   "url": "https://equifax.wd5.myworkdayjobs.com/en-US/External/job/IND-Trivandrum-Equifax-Analytics-PEC/Site-Reliability-Engineer---I_J00179407",
-  "posted": "Posted 6 Days Ago",
+  "posted": "Posted 7 Days Ago",
   "kind": "",
   "_ref": "/job/IND-Trivandrum-Equifax-Analytics-PEC/Site-Reliability-Engineer---I_J00179407",
   "type": "fulltime",
@@ -1735,7 +1737,7 @@
   "title": "Models Infrastructure Platform Enablement (Python + React), Multi-Asset  Strategies & Solutions (MASS), Analyst",
   "location": "Gurugram India (Gurugram, India)",
   "url": "https://blackrock.wd1.myworkdayjobs.com/en-US/BlackRock_Professional/job/Gurugram-India/Models-Infrastructure-Platform-Enablement--Python---React---Multi-Asset--Strategies---Solutions--MASS---Associate_R265956",
-  "posted": "Posted 12 Days Ago",
+  "posted": "Posted 13 Days Ago",
   "kind": "",
   "_ref": "/job/Gurugram-India/Models-Infrastructure-Platform-Enablement--Python---React---Multi-Asset--Strategies---Solutions--MASS---Associate_R265956",
   "type": "fulltime",
@@ -2043,8 +2045,9 @@
    "abhinav": "no years stated; asks for proven Java/Spring Boot work"
   },
   "last_seen": "2026-10-21",
-  "status": "open",
-  "first_seen": "2026-10-16"
+  "status": "closed",
+  "first_seen": "2026-10-16",
+  "closed_on": "2026-10-21"
  },
  "wd:mastercard:R-289609": {
   "id": "wd:mastercard:R-289609",
@@ -2062,8 +2065,9 @@
    "abhinav": "no years stated; asks for proven CI/CD work"
   },
   "last_seen": "2026-10-21",
-  "status": "open",
-  "first_seen": "2026-10-16"
+  "status": "closed",
+  "first_seen": "2026-10-16",
+  "closed_on": "2026-10-21"
  },
  "wd:cisco:2026174": {
   "id": "wd:cisco:2026174",
@@ -2090,7 +2094,7 @@
   "title": "IT Software Engineer",
   "location": "Bangalore India (Bangalore, India)",
   "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/IT-Software-Engineer_2026189",
-  "posted": "Posted 4 Days Ago",
+  "posted": "Posted 5 Days Ago",
   "kind": "",
   "_ref": "/job/Bangalore-India/IT-Software-Engineer_2026189",
   "type": "fulltime",
@@ -2357,12 +2361,12 @@
   "company_id": "salesforce",
   "company": "Salesforce",
   "fits": {
+   "sudhanshu": "no experience level stated",
    "abhinav": "no experience level stated"
   },
-  "last_seen": "2026-10-16",
-  "status": "closed",
-  "first_seen": "2026-10-16",
-  "closed_on": "2026-10-16"
+  "last_seen": "2026-10-21",
+  "status": "open",
+  "first_seen": "2026-10-16"
  },
  "ohcm:amex:26014930": {
   "id": "ohcm:amex:26014930",
@@ -2407,7 +2411,7 @@
   "title": "Software Engineer I-1",
   "location": "Pune India (Pune, India)",
   "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Pune-India/Software-Engineer-I-1_R-293576-1",
-  "posted": "Posted 2 Days Ago",
+  "posted": "Posted Today",
   "kind": "",
   "_ref": "/job/Pune-India/Software-Engineer-I-1_R-293576-1",
   "type": "fulltime",
@@ -2417,10 +2421,9 @@
    "sudhanshu": "no experience level stated",
    "abhinav": "no experience level stated"
   },
-  "last_seen": "2026-10-18",
-  "status": "closed",
-  "first_seen": "2026-10-17",
-  "closed_on": "2026-10-19"
+  "last_seen": "2026-10-21",
+  "status": "open",
+  "first_seen": "2026-10-17"
  },
  "rippling:rippling:28e76743-13cf-4e30-94f2-bbaa021a2d9b": {
   "id": "rippling:rippling:28e76743-13cf-4e30-94f2-bbaa021a2d9b",
@@ -2437,15 +2440,16 @@
    "abhinav": "1 year"
   },
   "last_seen": "2026-10-21",
-  "status": "open",
-  "first_seen": "2026-10-19"
+  "status": "closed",
+  "first_seen": "2026-10-19",
+  "closed_on": "2026-10-21"
  },
  "wd:trellix:JR0037995": {
   "id": "wd:trellix:JR0037995",
   "title": "Associate Software Engineer",
   "location": "India Bangalore (India, Bangalore)",
   "url": "https://trellix.wd1.myworkdayjobs.com/en-US/EnterpriseCareers/job/India-Bangalore/Associate-Software-Engineer_JR0037995",
-  "posted": "Posted Yesterday",
+  "posted": "Posted 2 Days Ago",
   "kind": "",
   "_ref": "/job/India-Bangalore/Associate-Software-Engineer_JR0037995",
   "type": "fulltime",
@@ -2464,7 +2468,7 @@
   "title": "Software Engineer - Enterprise Data Management",
   "location": "Noida Uttarpradesh (Noida, Uttarpradesh)",
   "url": "https://spgi.wd5.myworkdayjobs.com/en-US/spgi_careers/job/Noida-Uttarpradesh/Software-Engineer---Enterprise-Data-Management_332151-1",
-  "posted": "Posted 7 Days Ago",
+  "posted": "Posted 8 Days Ago",
   "kind": "",
   "_ref": "/job/Noida-Uttarpradesh/Software-Engineer---Enterprise-Data-Management_332151-1",
   "type": "fulltime",
@@ -2473,6 +2477,117 @@
   "fits": {
    "sudhanshu": "support/assist duties, no years stated, nothing senior",
    "abhinav": "support/assist duties, no years stated, nothing senior"
+  },
+  "last_seen": "2026-10-21",
+  "status": "open",
+  "first_seen": "2026-10-21"
+ },
+ "gh:rubrik:8282005": {
+  "id": "gh:rubrik:8282005",
+  "title": "Software Engineer Product Infra: Core Services",
+  "location": "Bengaluru",
+  "url": "https://www.rubrik.com/company/careers/departments/job.8282005?gh_jid=8282005",
+  "posted": "2026-10-21",
+  "kind": "",
+  "type": "fulltime",
+  "company_id": "rubrik",
+  "company": "Rubrik",
+  "fits": {
+   "sudhanshu": "1 year",
+   "abhinav": "1 year"
+  },
+  "last_seen": "2026-10-21",
+  "status": "open",
+  "first_seen": "2026-10-21"
+ },
+ "ef:paypal.com:R0138392": {
+  "id": "ef:paypal.com:R0138392",
+  "title": "Data Engineer",
+  "location": "Chennai, Tamil Nadu, India",
+  "url": "https://paypal.eightfold.ai/careers/job/274922961580",
+  "posted": "2026-10-21",
+  "kind": "",
+  "_ref": 274922961580,
+  "type": "fulltime",
+  "company_id": "paypal",
+  "company": "PayPal",
+  "fits": {
+   "sudhanshu": "1 year",
+   "abhinav": "1 year"
+  },
+  "last_seen": "2026-10-21",
+  "status": "open",
+  "first_seen": "2026-10-21"
+ },
+ "wd:expedia:R-110060": {
+  "id": "wd:expedia:R-110060",
+  "title": "Data Engineer 1",
+  "location": "India   Gurgaon (India - Gurgaon)",
+  "url": "https://expedia.wd108.myworkdayjobs.com/en-US/search/job/India---Gurgaon/Data-Engineer-1_R-110060",
+  "posted": "Posted Today",
+  "kind": "",
+  "_ref": "/job/India---Gurgaon/Data-Engineer-1_R-110060",
+  "type": "fulltime",
+  "company_id": "expedia",
+  "company": "Expedia Group",
+  "fits": {
+   "sudhanshu": "no experience level stated",
+   "abhinav": "no experience level stated"
+  },
+  "last_seen": "2026-10-21",
+  "status": "open",
+  "first_seen": "2026-10-21"
+ },
+ "wd:hpe:1217768": {
+  "id": "wd:hpe:1217768",
+  "title": "WLAN Engineer",
+  "location": "Chennai Tamil Nadu India (2 Locations)",
+  "url": "https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/Chennai-Tamil-Nadu-India/WLAN-Engineer_1217768-2",
+  "posted": "Posted Today",
+  "kind": "",
+  "_ref": "/job/Chennai-Tamil-Nadu-India/WLAN-Engineer_1217768-2",
+  "type": "fulltime",
+  "company_id": "hpe",
+  "company": "HPE",
+  "fits": {
+   "sudhanshu": "0–2 years",
+   "abhinav": "0–2 years"
+  },
+  "last_seen": "2026-10-21",
+  "status": "open",
+  "first_seen": "2026-10-21"
+ },
+ "sr:boschgroup:744000156714729": {
+  "id": "sr:boschgroup:744000156714729",
+  "title": "CRM Junior Engineer with Devops",
+  "location": "telengana, India",
+  "url": "https://jobs.smartrecruiters.com/boschgroup/744000156714729",
+  "posted": "2026-10-21",
+  "kind": "Full-time",
+  "type": "fulltime",
+  "company_id": "bosch",
+  "company": "Bosch",
+  "fits": {
+   "sudhanshu": "1 year",
+   "abhinav": "1 year"
+  },
+  "last_seen": "2026-10-21",
+  "status": "open",
+  "first_seen": "2026-10-21"
+ },
+ "gh:commvault:5425593008": {
+  "id": "gh:commvault:5425593008",
+  "title": "Software Engineer (AI with Gen AI)",
+  "location": "Bangalore, India; Hyderbad, India; Pune, India",
+  "url": "https://job-boards.greenhouse.io/commvault/jobs/5425593008",
+  "posted": "2026-10-21",
+  "kind": "",
+  "type": "fulltime",
+  "company_id": "dunzo",
+  "company": "Commvault",
+  "fits": {
+   "sudhanshu": "no years stated, bachelor's required, nothing senior",
+   "abhinav": "no years stated, bachelor's required, nothing senior"
   },
   "last_seen": "2026-10-21",
   "status": "open",

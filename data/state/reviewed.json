@@ -1103,5 +1103,15 @@
   "verdict": "ok",
   "why": "support/assist duties, no years stated, nothing senior",
   "date": "2026-10-21"
+ },
+ "ohcm:jpmc:210796619": {
+  "verdict": "reject",
+  "why": "product owner, leads roadmap, senior management influence",
+  "date": "2026-10-21"
+ },
+ "gh:commvault:5425593008": {
+  "verdict": "ok",
+  "why": "no years stated, bachelor's required, nothing senior",
+  "date": "2026-10-21"
  }
 }

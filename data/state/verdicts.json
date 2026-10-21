@@ -3582,5 +3582,61 @@
 "wd:spgi:332151|2027": [
 "unclear",
 "no experience level stated"
+],
+"gh:rubrik:8282005|2027": [
+"ok",
+"1 year"
+],
+"atlassian:25283|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:nvidia:JR2026874|2027": [
+"reject",
+"asks for 10+ years"
+],
+"wd:expedia:R-110060|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:intel:JR0286908|2027": [
+"reject",
+"asks for 3+ years"
+],
+"wd:intel:JR0287724|2027": [
+"reject",
+"asks for 5+ years"
+],
+"ef:paypal.com:R0138392|2027": [
+"ok",
+"1 year"
+],
+"gh:commvault:5425593008|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:hpe:1217768|2027": [
+"ok",
+"0–2 years"
+],
+"wd:philips:577643|2027": [
+"reject",
+"asks for 4+ years"
+],
+"sr:boschgroup:744000156714729|2027": [
+"ok",
+"1 year"
+],
+"wd:morningstar:REQ-057661|2027": [
+"reject",
+"asks for 2+ years"
+],
+"ohcm:jpmc:210796619|2027": [
+"unclear",
+"no experience level stated"
+],
+"ohcm:ti:25017514|2027": [
+"reject",
+"asks for 2+ years"
 ]
 }
