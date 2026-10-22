@@ -1113,5 +1113,10 @@
   "verdict": "ok",
   "why": "no years stated, bachelor's required, nothing senior",
   "date": "2026-10-21"
+ },
+ "gh:okta:8305392": {
+  "verdict": "reject",
+  "why": "support desk role, not engineering",
+  "date": "2026-10-22"
  }
 }

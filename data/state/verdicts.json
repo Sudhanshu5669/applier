@@ -3638,5 +3638,21 @@
 "ohcm:ti:25017514|2027": [
 "reject",
 "asks for 2+ years"
+],
+"sr:swiggy:6000000001510110|2027": [
+"reject",
+"asks for 4+ years"
+],
+"gh:okta:8305392|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:spgi:332220|2027": [
+"reject",
+"asks for 4+ years"
+],
+"wd:ebay:R0076325|2027": [
+"reject",
+"asks for 4+ years"
 ]
 }
