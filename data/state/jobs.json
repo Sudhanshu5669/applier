@@ -69,8 +69,9 @@
    "abhinav": "0-2 years"
   },
   "last_seen": "2026-10-22",
-  "status": "open",
-  "first_seen": "2026-10-15"
+  "status": "closed",
+  "first_seen": "2026-10-15",
+  "closed_on": "2026-10-22"
  },
  "lever:ion:6f66cbb4-c882-4234-b84e-68baea56e1ea": {
   "id": "lever:ion:6f66cbb4-c882-4234-b84e-68baea56e1ea",
@@ -95,7 +96,7 @@
   "title": "Engineer",
   "location": "Bangalore, India",
   "url": "https://careers.qualcomm.com/careers/job/446721549211",
-  "posted": "2026-10-19",
+  "posted": "2026-10-22",
   "kind": "",
   "_ref": 446721549211,
   "type": "fulltime",
@@ -368,8 +369,9 @@
    "abhinav": "1 year"
   },
   "last_seen": "2026-10-22",
-  "status": "open",
-  "first_seen": "2026-10-15"
+  "status": "closed",
+  "first_seen": "2026-10-15",
+  "closed_on": "2026-10-22"
  },
  "amazon:10511883": {
   "id": "amazon:10511883",
@@ -430,7 +432,7 @@
   "title": "Software Engineer",
   "location": "Bangalore India (Bangalore, India)",
   "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2028048-1",
-  "posted": "Posted 6 Days Ago",
+  "posted": "Posted 7 Days Ago",
   "kind": "",
   "_ref": "/job/Bangalore-India/Software-Engineer_2028048-1",
   "type": "fulltime",
@@ -449,7 +451,7 @@
   "title": "Software Engineer",
   "location": "Bangalore India (Bangalore, India)",
   "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2027309-1",
-  "posted": "Posted 8 Days Ago",
+  "posted": "Posted 9 Days Ago",
   "kind": "",
   "_ref": "/job/Bangalore-India/Software-Engineer_2027309-1",
   "type": "fulltime",
@@ -468,7 +470,7 @@
   "title": "Software Engineer",
   "location": "Bangalore India (Bangalore, India)",
   "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2025032-1",
-  "posted": "Posted 16 Days Ago",
+  "posted": "Posted 17 Days Ago",
   "kind": "",
   "_ref": "/job/Bangalore-India/Software-Engineer_2025032-1",
   "type": "fulltime",
@@ -1042,7 +1044,7 @@
   "title": "BI Developer",
   "location": "Bangalore India (Bangalore, India)",
   "url": "https://lnw.wd5.myworkdayjobs.com/en-US/LightWonderExternalCareers/job/Bangalore-India/BI-Developer_R322935",
-  "posted": "Posted 14 Days Ago",
+  "posted": "Posted 15 Days Ago",
   "kind": "",
   "_ref": "/job/Bangalore-India/BI-Developer_R322935",
   "type": "fulltime",
@@ -1061,7 +1063,7 @@
   "title": "Research Engineer",
   "location": "Noida",
   "url": "https://monotype.wd1.myworkdayjobs.com/en-US/Monotype/job/Noida/Research-Engineer_R0004910",
-  "posted": "Posted 21 Days Ago",
+  "posted": "Posted 22 Days Ago",
   "kind": "",
   "_ref": "/job/Noida/Research-Engineer_R0004910",
   "type": "fulltime",
@@ -1110,8 +1112,9 @@
    "abhinav": "1 year"
   },
   "last_seen": "2026-10-22",
-  "status": "open",
-  "first_seen": "2026-10-16"
+  "status": "closed",
+  "first_seen": "2026-10-16",
+  "closed_on": "2026-10-22"
  },
  "google:96710280632771270": {
   "id": "google:96710280632771270",
@@ -1395,7 +1398,7 @@
   "title": "WLAN Engineer",
   "location": "Chennai Tamil Nadu India (2 Locations)",
   "url": "https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/Chennai-Tamil-Nadu-India/WLAN-Engineer_1209106-2",
-  "posted": "Posted 7 Days Ago",
+  "posted": "Posted 8 Days Ago",
   "kind": "",
   "_ref": "/job/Chennai-Tamil-Nadu-India/WLAN-Engineer_1209106-2",
   "type": "fulltime",
@@ -1584,7 +1587,7 @@
   "title": "Associate Software Analyst",
   "location": "Pune India (Pune, India)",
   "url": "https://ptc.wd1.myworkdayjobs.com/en-US/ptc/job/Pune-India/Associate-Software-Analyst_JR112163",
-  "posted": "Posted 6 Days Ago",
+  "posted": "Posted 7 Days Ago",
   "kind": "",
   "_ref": "/job/Pune-India/Associate-Software-Analyst_JR112163",
   "type": "fulltime",
@@ -1603,7 +1606,7 @@
   "title": "Associate Software Engineer",
   "location": "Mumbai",
   "url": "https://morningstar.wd5.myworkdayjobs.com/en-US/morningstar/job/Mumbai/Associate-Software-Engineer_REQ-058319",
-  "posted": "Posted 9 Days Ago",
+  "posted": "Posted 10 Days Ago",
   "kind": "",
   "_ref": "/job/Mumbai/Associate-Software-Engineer_REQ-058319",
   "type": "fulltime",
@@ -1622,7 +1625,7 @@
   "title": "Site Reliability Engineer - I",
   "location": "IND Trivandrum Equifax Analytics PEC (IND-Trivandrum-Equifax Analytics-PEC)",
   "url": "https://equifax.wd5.myworkdayjobs.com/en-US/External/job/IND-Trivandrum-Equifax-Analytics-PEC/Site-Reliability-Engineer---I_J00179407",
-  "posted": "Posted 7 Days Ago",
+  "posted": "Posted 8 Days Ago",
   "kind": "",
   "_ref": "/job/IND-Trivandrum-Equifax-Analytics-PEC/Site-Reliability-Engineer---I_J00179407",
   "type": "fulltime",
@@ -1738,7 +1741,7 @@
   "title": "Models Infrastructure Platform Enablement (Python + React), Multi-Asset  Strategies & Solutions (MASS), Analyst",
   "location": "Gurugram India (Gurugram, India)",
   "url": "https://blackrock.wd1.myworkdayjobs.com/en-US/BlackRock_Professional/job/Gurugram-India/Models-Infrastructure-Platform-Enablement--Python---React---Multi-Asset--Strategies---Solutions--MASS---Associate_R265956",
-  "posted": "Posted 13 Days Ago",
+  "posted": "Posted 14 Days Ago",
   "kind": "",
   "_ref": "/job/Gurugram-India/Models-Infrastructure-Platform-Enablement--Python---React---Multi-Asset--Strategies---Solutions--MASS---Associate_R265956",
   "type": "fulltime",
@@ -2008,8 +2011,9 @@
    "abhinav": "internships and projects count as the 1 year"
   },
   "last_seen": "2026-10-22",
-  "status": "open",
-  "first_seen": "2026-10-16"
+  "status": "closed",
+  "first_seen": "2026-10-16",
+  "closed_on": "2026-10-22"
  },
  "gh:alphagrepsecurities:8785616002": {
   "id": "gh:alphagrepsecurities:8785616002",
@@ -2095,7 +2099,7 @@
   "title": "IT Software Engineer",
   "location": "Bangalore India (Bangalore, India)",
   "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/IT-Software-Engineer_2026189",
-  "posted": "Posted 5 Days Ago",
+  "posted": "Posted 6 Days Ago",
   "kind": "",
   "_ref": "/job/Bangalore-India/IT-Software-Engineer_2026189",
   "type": "fulltime",
@@ -2365,10 +2369,9 @@
    "sudhanshu": "no experience level stated",
    "abhinav": "no experience level stated"
   },
-  "last_seen": "2026-10-21",
-  "status": "closed",
-  "first_seen": "2026-10-16",
-  "closed_on": "2026-10-22"
+  "last_seen": "2026-10-22",
+  "status": "open",
+  "first_seen": "2026-10-16"
  },
  "ohcm:amex:26014930": {
   "id": "ohcm:amex:26014930",
@@ -2473,7 +2476,7 @@
   "title": "Software Engineer - Enterprise Data Management",
   "location": "Noida Uttarpradesh (Noida, Uttarpradesh)",
   "url": "https://spgi.wd5.myworkdayjobs.com/en-US/spgi_careers/job/Noida-Uttarpradesh/Software-Engineer---Enterprise-Data-Management_332151-1",
-  "posted": "Posted 8 Days Ago",
+  "posted": "Posted 9 Days Ago",
   "kind": "",
   "_ref": "/job/Noida-Uttarpradesh/Software-Engineer---Enterprise-Data-Management_332151-1",
   "type": "fulltime",
@@ -2502,8 +2505,9 @@
    "abhinav": "1 year"
   },
   "last_seen": "2026-10-22",
-  "status": "open",
-  "first_seen": "2026-10-21"
+  "status": "closed",
+  "first_seen": "2026-10-21",
+  "closed_on": "2026-10-22"
  },
  "ef:paypal.com:R0138392": {
   "id": "ef:paypal.com:R0138392",
@@ -2529,7 +2533,7 @@
   "title": "Data Engineer 1",
   "location": "India   Gurgaon (India - Gurgaon)",
   "url": "https://expedia.wd108.myworkdayjobs.com/en-US/search/job/India---Gurgaon/Data-Engineer-1_R-110060",
-  "posted": "Posted Today",
+  "posted": "Posted Yesterday",
   "kind": "",
   "_ref": "/job/India---Gurgaon/Data-Engineer-1_R-110060",
   "type": "fulltime",
@@ -2548,7 +2552,7 @@
   "title": "WLAN Engineer",
   "location": "Chennai Tamil Nadu India (2 Locations)",
   "url": "https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/Chennai-Tamil-Nadu-India/WLAN-Engineer_1217768-2",
-  "posted": "Posted Today",
+  "posted": "Posted Yesterday",
   "kind": "",
   "_ref": "/job/Chennai-Tamil-Nadu-India/WLAN-Engineer_1217768-2",
   "type": "fulltime",
@@ -2595,7 +2599,83 @@
    "abhinav": "no years stated, bachelor's required, nothing senior"
   },
   "last_seen": "2026-10-22",
+  "status": "closed",
+  "first_seen": "2026-10-21",
+  "closed_on": "2026-10-22"
+ },
+ "rippling:rippling:472ecc5e-9610-477b-bbb9-8b075c8f5a67": {
+  "id": "rippling:rippling:472ecc5e-9610-477b-bbb9-8b075c8f5a67",
+  "title": "Software Engineer I",
+  "location": "Bangalore, India, India",
+  "url": "https://ats.rippling.com/rippling/jobs/472ecc5e-9610-477b-bbb9-8b075c8f5a67",
+  "posted": "",
+  "kind": "",
+  "type": "fulltime",
+  "company_id": "rippling",
+  "company": "Rippling",
+  "fits": {
+   "sudhanshu": "1 year",
+   "abhinav": "1 year"
+  },
+  "last_seen": "2026-10-22",
   "status": "open",
-  "first_seen": "2026-10-21"
+  "first_seen": "2026-10-22"
+ },
+ "wd:cisco:2026386": {
+  "id": "wd:cisco:2026386",
+  "title": "Software Engineer",
+  "location": "Bangalore India (Bangalore, India)",
+  "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2026386-1",
+  "posted": "Posted Today",
+  "kind": "",
+  "_ref": "/job/Bangalore-India/Software-Engineer_2026386-1",
+  "type": "fulltime",
+  "company_id": "cisco",
+  "company": "Cisco",
+  "fits": {
+   "sudhanshu": "1 year",
+   "abhinav": "1 year"
+  },
+  "last_seen": "2026-10-22",
+  "status": "open",
+  "first_seen": "2026-10-22"
+ },
+ "wd:cisco:2026331": {
+  "id": "wd:cisco:2026331",
+  "title": "Software Engineer",
+  "location": "Bangalore India (Bangalore, India)",
+  "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2026331-1",
+  "posted": "Posted Today",
+  "kind": "",
+  "_ref": "/job/Bangalore-India/Software-Engineer_2026331-1",
+  "type": "fulltime",
+  "company_id": "cisco",
+  "company": "Cisco",
+  "fits": {
+   "sudhanshu": "0-2 years",
+   "abhinav": "0-2 years"
+  },
+  "last_seen": "2026-10-22",
+  "status": "open",
+  "first_seen": "2026-10-22"
+ },
+ "wd:lnw:R322949": {
+  "id": "wd:lnw:R322949",
+  "title": "Associate Front-End Engineer",
+  "location": "Pune India (Pune, India)",
+  "url": "https://lnw.wd5.myworkdayjobs.com/en-US/LightWonderExternalCareers/job/Pune-India/Associate-Front-End-Engineer_R322949",
+  "posted": "Posted Today",
+  "kind": "",
+  "_ref": "/job/Pune-India/Associate-Front-End-Engineer_R322949",
+  "type": "fulltime",
+  "company_id": "light-wonder",
+  "company": "Light & Wonder",
+  "fits": {
+   "sudhanshu": "1 year",
+   "abhinav": "1 year"
+  },
+  "last_seen": "2026-10-22",
+  "status": "open",
+  "first_seen": "2026-10-22"
  }
 }

@@ -1,5 +1,6 @@
 {
  "accenture": "2026-10-17",
+ "apple": "2026-10-22",
  "arcesium": "2026-10-16",
  "aryaxai": "2026-10-19",
  "athenahealth": "2026-10-19",
@@ -16,10 +17,12 @@
  "eternal": "2026-10-17",
  "flipkart": "2026-10-17",
  "frnd": "2026-10-22",
+ "global-payments": "2026-10-22",
  "goldman-sachs": "2026-10-16",
  "harman": "2026-10-22",
  "imc-trading": "2026-10-18",
  "infosys": "2026-10-18",
+ "intentwise": "2026-10-22",
  "intuit": "2026-10-16",
  "irage-capital": "2026-10-18",
  "isocode-labs": "2026-10-18",
@@ -38,11 +41,13 @@
  "oracle": "2026-10-16",
  "phonepe": "2026-10-17",
  "postman": "2026-10-17",
+ "powerschool": "2026-10-22",
  "pramana": "2026-10-19",
  "quantbox-research": "2026-10-19",
  "ressl-ai": "2026-10-18",
  "siemens-eda": "2026-10-22",
  "smytten-pulseai": "2026-10-19",
+ "symphonyai": "2026-10-22",
  "synopsys": "2026-10-17",
  "tcs": "2026-10-17",
  "tesla": "2026-10-19",
@@ -57,5 +62,6 @@
  "walmart": "2026-10-16",
  "wipro": "2026-10-18",
  "zepto": "2026-10-17",
- "zs": "2026-10-17"
+ "zs": "2026-10-17",
+ "zycus": "2026-10-22"
 }

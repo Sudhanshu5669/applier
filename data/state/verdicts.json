@@ -3654,5 +3654,65 @@
 "wd:ebay:R0076325|2027": [
 "reject",
 "asks for 4+ years"
+],
+"gh:zscaler:5263563007|2027": [
+"reject",
+"asks for 8+ years"
+],
+"amazon:10586124|2027": [
+"reject",
+"asks for 3+ years"
+],
+"rippling:rippling:472ecc5e-9610-477b-bbb9-8b075c8f5a67|2027": [
+"ok",
+"1 year"
+],
+"wd:cisco:2026818|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:lnw:R322944|2027": [
+"reject",
+"asks for 3+ years"
+],
+"wd:cisco:2026817|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:lnw:R322949|2027": [
+"ok",
+"1 year"
+],
+"wd:cisco:2026386|2027": [
+"ok",
+"1 year"
+],
+"wd:cisco:2026331|2027": [
+"ok",
+"0-2 years"
+],
+"sr:aristanetworks:744000157069639|2027": [
+"reject",
+"asks for 3+ years"
+],
+"wd:transunion:19042848|2027": [
+"reject",
+"asks for 2+ years"
+],
+"ef:netapp.com:136532|2027": [
+"reject",
+"asks for 5+ years"
+],
+"ef:netapp.com:136843|2027": [
+"reject",
+"asks for 8+ years"
+],
+"wd:hp:3169566|2027": [
+"reject",
+"asks for 7+ years"
+],
+"ef:qualcomm.com:3091745|2027": [
+"reject",
+"asks for 2+ years"
 ]
 }

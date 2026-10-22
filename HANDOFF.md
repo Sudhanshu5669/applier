@@ -4,7 +4,7 @@ Where the project stands, for the next session (yours, a teammate's, or the clou
 Read this first; update it before you finish. Personal resume status lives in `me/NOTES.md`
 on each person's machine, never here.
 
-_Last updated: 2026-10-22 (cloud watcher)._
+_Last updated: 2026-10-22 (cloud watcher, evening scan)._
 
 ## IDs
 
