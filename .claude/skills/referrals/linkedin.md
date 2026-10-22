@@ -14,3 +14,8 @@ Notes on LinkedIn's pages, learned while finding referral contacts. Nothing pers
   an email. Pilot (Rubrik, Bengaluru, 5 engineers, 2026-10-22): 0 emails.
 - The `/overlay/contact-info/` URL loaded directly redirects to the profile; click "Contact info".
   The overlay is not a `[role=dialog]` the page script can read; use a screenshot/zoom.
+- Working method (2026-10-23, 54 companies): `search/results/people/?keywords=<company>&network=%5B%22F%22%5D`
+  then filter cards for current employees. Found 6 current employees at 4 companies; 3 had an email
+  in Contact info. Search pages render client-side, so `fetch()` of the URL gives no results; navigate.
+- A small helper kept in `localStorage` on linkedin.com survives navigation and can be `eval`ed per
+  page to filter cards (see SKILL.md step 1 for the rules).

@@ -45,15 +45,21 @@ all the roles).
 
 ## Each role
 
-1. **Search.** `https://www.linkedin.com/search/results/people/?keywords=<company> <role keyword> <city>`
-   (role keyword: "software engineer", "backend", "data engineer"… from the title). Prefer, in
-   order: engineers on the same team or stack, SDE-1/2 and recent grads (they reply more),
-   Chitkara University alumni, then engineering managers and technical recruiters. Skip people
-   whose current company isn't the target.
-2. **Profiles.** Open them one by one (≤ 15). Read the About section and the Contact info overlay
-   (`/overlay/contact-info/`). Keep a contact only if an email is written there. Stop the role at
-   3 contacts with email.
-3. **Draft** in `me/referrals/<company-slug>-<role-slug>.md`, one block per contact:
+1. **Search 1st-degree connections first (this is what finds emails).** LinkedIn shows a member's
+   email in Contact info only to their 1st-degree connections, so:
+   `https://www.linkedin.com/search/results/people/?keywords=<company>&network=%5B%22F%22%5D`.
+   Keep only people who work there now: the card says `at <Company>` / `@<Company>` in the
+   headline or a `Current: … at <Company>` line. Ignore `Past:` lines, `Skills:` matches (e.g.
+   "Amazon Web Services") and student programs ("Amazon ML Summer School"). One search per
+   company costs no profile views; do every queued company.
+2. **Profiles.** For each current employee found, open the profile and click "Contact info"
+   (the overlay isn't script-readable; zoom a screenshot). Take only the Email line, never phone,
+   birthday or address. No email: record the person anyway as "no email shared" so the person can
+   message them on LinkedIn.
+3. **Only if no 1st-degree contact has an email:** a normal people search
+   (`?keywords=<company> <role keyword> <city>`), opening ≤ 15 profiles and keeping only emails
+   written in the About text. This rarely finds any (Rubrik pilot: 0 of 6).
+4. **Draft** in `me/referrals/<company-slug>-<role-slug>.md`, one block per contact:
    - Subject: `Referral request: <Role> at <Company> (<req id>)`
    - ~120 words, plain and specific: greeting by first name; one line on why them (their team,
      stack or shared college, from their profile); who the person is (CS 2027, Chitkara, CGPA,
@@ -61,7 +67,7 @@ all the roles).
      and req id; a direct ask to refer if they think it's a fit; note that the resume is attached;
      thanks; name, phone, LinkedIn.
    - Nothing invented; no flattery; no "I hope this email finds you well".
-4. **Record.**
+5. **Record.**
    - Sheet (re-read the row first; touch only these two cells):
      `Referrals: <Name>` = one line per contact `Name — Title — email — linkedin.com/in/<slug>`;
      `Referral status: <Name>` = `<n> profiles, <k> emails, <k> drafted (YYYY-MM-DD)` or

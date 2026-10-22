@@ -128,3 +128,7 @@ Not yet confirmed:
   `sheet_rows.py` leaves unknown headers blank, so new scanner rows are unaffected. Sudhanshu can add
   his own pair by running `/referrals` on his machine (the skill adds missing headers).
 - Citi Core Java Developer (Pune) added by hand (row 211); the other 22 Citi links needed 2+ years.
+- 2026-10-23 first full `/referrals` run (54 companies): the method that works is searching the person's
+  1st-degree connections per company; 6 current employees at 4 companies, 3 with an email. Plain
+  people search finds ~no emails (LinkedIn hides them from non-connections). `scripts/referrals_daily.ps1`
+  runs it headless for new rows; it is meant for a local Windows scheduled task (needs Chrome open).
