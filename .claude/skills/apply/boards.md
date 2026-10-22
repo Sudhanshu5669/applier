@@ -128,3 +128,18 @@ General:
   Clicking the Languages "Add" makes Language + Reading/Speaking/Writing required.
 - Application Questions 1: answering "legally authorized" inserts a follow-up question, which shifts
   the dropdowns; answer by question text and re-check all of them before Next.
+
+## Notes from 2026-10-23
+- PayPal (Eightfold): sign-in needed. The form preselects the last resume used (it was the Applied_AI
+  variant): replace it. A "Data Privacy Agreement" modal appears on first click; country India adds
+  name/address/phone fields; dropdowns open below the field (Yes then No). After Submit the URL moves to
+  `/apply/success` a few seconds later.
+- HPE (Workday): `useMyLastApplication` errors if the account has no previous application; fill manually.
+  Phone type "Pers Mobile"; source "HPE Career site > HPE Careers webpage"; gender has "Undeclared".
+- Light & Wonder: guest `applyManually` works; questions include desired base band (INR ranges),
+  notice period and "current employee" (option "No, I am not an internal applicant").
+- S&P Global (Workday): Application Questions 2 requires a photo upload for identity verification;
+  also asks HiredScore (AI screening) consent, which is optional.
+- Cisco: step 1 now has a required "I acknowledge & agree to my personal data..." checkbox. Typing into
+  name/email by ref click can silently fail; click the field by coordinate. A submit during Workday
+  downtime returns `status=offline-success` (queued).
