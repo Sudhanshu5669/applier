@@ -36,8 +36,9 @@ exists, `me/NOTES.md` (this machine's person: resume queue, personal rules).
 | `scripts/build_resume.py me/resumes/x.tex` | Compile with Tectonic, check one page |
 | `templates/` | Resume preamble (Jake's layout) and the `me/` profile and answers templates |
 | `.claude/skills/apply/boards.md` | How each job board's application form behaves (for `/apply`) |
+| `.claude/skills/referrals/linkedin.md` | How LinkedIn's pages behave (for `/referrals`) |
 
-Commands (skills): `/scan-jobs`, `/tailor-resume`, `/apply`, `/onboard`, `/discover`.
+Commands (skills): `/scan-jobs`, `/tailor-resume`, `/apply`, `/referrals`, `/onboard`, `/discover`.
 
 ## The Sheet
 
@@ -46,7 +47,7 @@ Tabs: **Live** (roles open now, pay floor met or unknown), **Backup** (₹6–12
 waiting for approval), **Changelog**.
 
 Live and Backup columns, in this order:
-`Company | Role | Pay | Link | Applied by | Fits | Type | Location | Posting | Resume: <Name>... | Found on | Notes | Job ID`
+`Company | Role | Pay | Link | Applied by | Fits | Type | Location | Posting | Resume: <Name>... | Found on | Notes | Job ID | Referrals: <Name> | Referral status: <Name>`
 
 - Find columns by header name, never by letter: a `Resume: <Name>` column is added per member.
 - **Applied by** belongs to the people. Never change it, except to add a member's name when
@@ -54,6 +55,9 @@ Live and Backup columns, in this order:
 - **Posting** (Open/Closed), **Job ID** and new rows belong to the scanner (`/apply` may set
   Closed when a posting's page is gone).
 - A person's **Resume** cell is written only by that person's own Claude.
+- A person's **Referrals** and **Referral status** cells (from `/referrals`) are written only by
+  that person's own Claude. They hold contacts' names and the emails those contacts list publicly
+  on their own profiles.
 
 ## Google connectors
 

@@ -119,3 +119,12 @@ Not yet confirmed:
 - Barclays (16 roles from search.jobs.barclays, Pune/Bengaluru/Chennai/Gurugram) are not in the Sheet.
   Barclays isn't in `companies.json` yet; its board is Workday tenant `barclays.wd3`, site
   `External_Career_Site_Barclays`, so the scanner could read it.
+
+## 2026-10-22: referrals
+- New skill `/referrals` (`.claude/skills/referrals/`): finds people at a role's company on LinkedIn
+  (person's own Chrome), keeps only those who list an email on their own profile, drafts referral
+  emails into `me/referrals/` (private), never sends. Caps: 15 profiles per role, 60 per day.
+- Live and Backup now have `Referrals: Abhinav` and `Referral status: Abhinav` (columns O, P).
+  `sheet_rows.py` leaves unknown headers blank, so new scanner rows are unaffected. Sudhanshu can add
+  his own pair by running `/referrals` on his machine (the skill adds missing headers).
+- Citi Core Java Developer (Pune) added by hand (row 211); the other 22 Citi links needed 2+ years.
