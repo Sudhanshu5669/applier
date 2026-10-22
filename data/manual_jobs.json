@@ -1446,5 +1446,21 @@
    "abhinav": "Abhinav's tracker",
    "sudhanshu": "Abhinav's tracker"
   }
+ },
+ {
+  "id": "manual:citi:core-java-developer-25886810",
+  "company_id": "citi",
+  "company": "Citi",
+  "title": "Core Java Developer",
+  "location": "Pune",
+  "url": "https://jobs.citi.com/job/pune/core-java-developer/287/102161063488",
+  "type": "fulltime",
+  "status": "open",
+  "first_seen": "2026-10-22",
+  "note": "No years stated (Core Java, Spring, MongoDB, JMS). Workday req 25886810. Abhinav checked 23 Citi India links on 22 Oct: the rest ask 2+ years or are career-break returnships.",
+  "fits": {
+   "abhinav": "Abhinav found it",
+   "sudhanshu": "Abhinav found it"
+  }
  }
 ]

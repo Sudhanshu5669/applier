@@ -121,3 +121,10 @@ General:
 - Screenloop (e.g. AryaXAI): the resume button creates its file input on click: hand over.
 - Google Forms: uploads go through the Drive picker: hand over.
 - mokahr (Tesla): needs an account.
+
+## Citi (`citi.wd5.myworkdayjobs.com/2`)
+- jobs.citi.com pages link to Workday; `<workday job url>/apply/applyManually` after the account step.
+- My Experience asks for all employers, and Education uses a school search (type the name, Enter).
+  Clicking the Languages "Add" makes Language + Reading/Speaking/Writing required.
+- Application Questions 1: answering "legally authorized" inserts a follow-up question, which shifts
+  the dropdowns; answer by question text and re-check all of them before Next.
