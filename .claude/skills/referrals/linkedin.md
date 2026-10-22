@@ -19,3 +19,6 @@ Notes on LinkedIn's pages, learned while finding referral contacts. Nothing pers
   in Contact info. Search pages render client-side, so `fetch()` of the URL gives no results; navigate.
 - A small helper kept in `localStorage` on linkedin.com survives navigation and can be `eval`ed per
   page to filter cards (see SKILL.md step 1 for the rules).
+- Company inboxes found 2026-10-23 on company pages: Plane (plane.so/careers), Matrice (careers page),
+  Smytten (pyjamahr job post), iRage (job page), IsoCode (careers site, Cloudflare-encoded), SapientPriors
+  (/team). Lever/Greenhouse/Ashby job pages and big-company careers sites list none.

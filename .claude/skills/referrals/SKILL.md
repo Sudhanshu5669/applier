@@ -56,10 +56,16 @@ all the roles).
    (the overlay isn't script-readable; zoom a screenshot). Take only the Email line, never phone,
    birthday or address. No email: record the person anyway as "no email shared" so the person can
    message them on LinkedIn.
-3. **Only if no 1st-degree contact has an email:** a normal people search
+3. **Company inbox (works well for startups).** Open the role's job page and the company's own
+   careers / team / contact page in Chrome (it decodes Cloudflare-protected addresses) and collect
+   `mailto:` links and addresses in the text. Keep hiring/careers/recruitment/hello inboxes the
+   company publishes; skip support/marketing/sales ones. Never use people-search or "email finder"
+   sites (weekday.works, RocketReach, ContactOut…): those are third-party compilations, not
+   published by the person. Draft an application note (not a referral ask) for these.
+4. **Only if no 1st-degree contact has an email:** a normal people search
    (`?keywords=<company> <role keyword> <city>`), opening ≤ 15 profiles and keeping only emails
    written in the About text. This rarely finds any (Rubrik pilot: 0 of 6).
-4. **Draft** in `me/referrals/<company-slug>-<role-slug>.md`, one block per contact:
+5. **Draft** in `me/referrals/<company-slug>-<role-slug>.md`, one block per contact:
    - Subject: `Referral request: <Role> at <Company> (<req id>)`
    - ~120 words, plain and specific: greeting by first name; one line on why them (their team,
      stack or shared college, from their profile); who the person is (CS 2027, Chitkara, CGPA,
@@ -67,7 +73,7 @@ all the roles).
      and req id; a direct ask to refer if they think it's a fit; note that the resume is attached;
      thanks; name, phone, LinkedIn.
    - Nothing invented; no flattery; no "I hope this email finds you well".
-5. **Record.**
+6. **Record.**
    - Sheet (re-read the row first; touch only these two cells):
      `Referrals: <Name>` = one line per contact `Name — Title — email — linkedin.com/in/<slug>`;
      `Referral status: <Name>` = `<n> profiles, <k> emails, <k> drafted (YYYY-MM-DD)` or
