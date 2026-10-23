@@ -3730,5 +3730,49 @@
 "sr:boschgroup:744000157152783|2027": [
 "reject",
 "asks for 7+ years"
+],
+"wd:mastercard:R-294544|2027": [
+"ok",
+"1 year"
+],
+"ashby:sarvam:db89b576-2456-4cc4-ab0b-c45f8c6c27f0|2027": [
+"reject",
+"asks for 3+ years"
+],
+"amazon:10580361|2027": [
+"reject",
+"asks for 3+ years"
+],
+"wd:target:R0000477074|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:cisco:2025418|2027": [
+"ok",
+"1 year"
+],
+"wd:cisco:2026820|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:lnw:R323065|2027": [
+"unclear",
+"no experience level stated"
+],
+"jibe:amd:94338|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:hpe:1217772|2027": [
+"ok",
+"0-2 years"
+],
+"wd:blackrock:R265897|2027": [
+"unclear",
+"no experience level stated"
+],
+"ef:qualcomm.com:3096628|2027": [
+"ok",
+"1 year"
 ]
 }
