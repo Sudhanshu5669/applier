@@ -3714,5 +3714,21 @@
 "ef:qualcomm.com:3091745|2027": [
 "reject",
 "asks for 2+ years"
+],
+"ohcm:amex:26012998|2027": [
+"reject",
+"asks for 3+ years"
+],
+"gh:airbnb:8312713|2027": [
+"reject",
+"asks for 3+ years"
+],
+"wd:nasdaq:R0027120|2027": [
+"ok",
+"1 year"
+],
+"sr:boschgroup:744000157152783|2027": [
+"reject",
+"asks for 7+ years"
 ]
 }
