@@ -3774,5 +3774,21 @@
 "ef:qualcomm.com:3096628|2027": [
 "ok",
 "1 year"
+],
+"gh:singlestore:7863285|2027": [
+"reject",
+"asks for 6+ years"
+],
+"amazon:10587759|2027": [
+"reject",
+"asks for 3+ years"
+],
+"wd:cisco:2003235|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:synchronyfinancial:2602880|2027": [
+"reject",
+"asks for 15+ years"
 ]
 }
