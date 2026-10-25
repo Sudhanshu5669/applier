@@ -37,6 +37,19 @@ General:
 - PTC (`ptc.wd1`): "Sign in with Google" works. Sex (Male/Female only) is required under Voluntary
   Disclosures.
 - Monotype: 4 short steps after sign-in (info, resume + LinkedIn, a terms checkbox, review).
+- Read the Review page before Submit: a phone number typed right after a JS `.focus()` can be dropped
+  ("Phone: No Response"). Retyping it (triple-click, type, Tab) fixed it.
+- Questionnaire dropdowns: open one, pick from the options visible right then (`offsetParent !== null`),
+  close it (click empty space) before the next. Clicking options left over from an earlier list answers
+  the wrong question; picking "Select One" doesn't clear an answer.
+- S&P Global (`spgi.wd5`): account needed. Questions page 1 wants today's date typed to confirm the
+  HiredScore notice, then two HiredScore consents (grading; keeping the application for future roles).
+  Page 2 requires a photo of the candidate for identity checks: the person decides whether to upload one.
+- Questionnaire dropdowns: the open list is `document.getElementById(button.getAttribute('aria-controls'))`;
+  pick options only inside it. Answering one can reveal a follow-up and shift the button order.
+- Expedia (`expedia.wd108`): account needed. 9 questions, including a required background-check consent
+  and a pledge not to use AI in assessments/interviews (the person answers that one). Single-select
+  Gender (Female/Male/Undeclared) and a consent checkbox under Voluntary Disclosures.
 
 ## Oracle Recruiting Cloud (`*.oraclecloud.com`, "ohcm"; JPMorgan, Amex, TI, Akamai, Icertis)
 - No password: the site emails a code. Ask the person for it.
@@ -52,6 +65,8 @@ General:
   `https://boards.greenhouse.io/embed/job_app?for=<board>&token=<job id>` instead.
 - react-select dropdowns: click, type the option, Enter.
 - The embed page first shows only an "Apply" button; click it to load the form.
+- If the job-boards page's resume upload fails ("Cannot read properties of undefined (reading
+  'uploadFile')", Commvault), the embed URL's uploader works.
 - The School list rarely has Indian colleges: pick "Other". Company questions often ask the
   university again as a free-text box.
 - Rubrik: company link redirects to rubrik.com; use the embed URL. Asks for a typed-name
@@ -74,7 +89,17 @@ General:
 - "Job not found" = closed.
 
 ## Eightfold (Qualcomm, PayPal, NetApp)
-- Apply needs a sign-in (email or Google): hand over.
+- Apply needs a sign-in (email or Google): hand over. PayPal (2026-10-21) needed none: one long page
+  at `/careers/apply?pid=<id>`.
+- PayPal: upload the resume first, accept the "Data Privacy Agreement" popup, and wait ~10 s: the parse
+  fills name/email/phone late and appends to anything typed ("SudhanshuSudhanshu"); select-all and
+  retype. Picking Country = India reveals a second block (given/family name, address, phone code, phone
+  device type, phone). "Direct Source Candidates" reveals a radio (PayPal Career site). Six
+  conflict-of-interest Yes/No questions, a declaration dated today (calendar picker), privacy and
+  candidate-NDA checkboxes. The first Submit can answer "Please try again later"; the next one worked
+  (POST `/api/application/v2/submit` 201, then a "Thank you" popup).
+- Comboboxes: click the input, then click a visible `[role=option]`; read values back as JSON (output
+  shaped like `key=value; ...` gets blocked by the browser tool).
 - Qualcomm: after the first application, address, gender and state prefill. Submit sometimes
   needs a second click.
 
@@ -107,6 +132,19 @@ General:
 - "Highest level of education you have completed" means completed: a student answers
   High School and "pursuing further education: Yes".
 
+## HPE (`careers.hpe.com`, Phenom like Cisco)
+- careers.hpe.com job pages have their own form with no account (`/us/en/apply?jobSeqNo=...`), unlike
+  HPE's Workday links: open `careers.hpe.com/us/en/job/<req number>` (the number in the Workday link)
+  and Apply Now. The page renders blank for ~10 s first. A full-time role asks work experience instead
+  of education (tick "I currently work here" for the internship).
+- Resume upload goes through a real `<input type=file>`, then a native alert blocks the tab (as on Cisco):
+  ask the person to click OK. The parse fills names in CAPITALS: retype them.
+- Native selects: set with JS (`value` + `change`). Step 1 has optional AI-screening, SMS and email
+  consents (left unticked) and a required personal-data agreement. Education dates are year pickers
+  (2027 allowed for "To"). 9 screening questions (US government work, sanctioned-country citizenship,
+  conflicts, restrictive agreements, government ties, sponsorship text "N/A", work/residency permit).
+  Success page: `/applythankyou?status=success`.
+
 ## LinkedIn Easy Apply
 - Check the signed-in name first (this Chrome was once signed in as someone else).
 - The resume picker can't be automated: if the right resume isn't already on the profile, hand
@@ -118,7 +156,10 @@ General:
 
 ## Others
 - Internshala: sign-in (Google or email) needed: hand over.
-- Screenloop (e.g. AryaXAI): the resume button creates its file input on click: hand over.
+- Screenloop (e.g. AryaXAI): the resume button creates its file input on click: fill everything else,
+  then hand the Browse click over. The job page can hang blank on first load; navigating again fixed it.
+  Phone country is a native select (`form_input` works); Location and currency are react-selects
+  (type, pick); expected CTC takes a number only (no "per month"). Success page: `/submit/success`.
 - Google Forms: uploads go through the Drive picker: hand over.
 - mokahr (Tesla): needs an account.
 
@@ -153,9 +194,23 @@ General:
   Application Questions reveal follow-ups only after Save and Continue (sponsorship, three Cuba/Iran/North
   Korea/Syria/Crimea trade-control questions, "citizen of the job's country"): answer the new empty dropdowns
   and click again until the step changes. Answers on that step are not kept if the tab closes mid-step.
-  Gender has "Wish to not disclose".
+  Gender has "Wish to not disclose". Step 4 once threw "Something went wrong" and a reload logged the
+  session out (answers on the step were lost).
 - Cisco: a second application on careers.cisco.com prefills step 1 and step 2 (job, education, skills) from
   the last one. Typing into a prefilled field inserts at the cursor: select all first. An email shown in the
   field may not be registered ("Please enter email address"): clear and retype it. A `file_upload` to
   step 2 "Additional attachments" works but the native "uploaded" alert then freezes the tab until the person
   clicks OK; the file shows under Attachments on Review.
+- Cisco (careers.cisco.com): some reqs add a Step 3 with more questions than the usual three: highest education
+  completed (High School Diploma/GED), pursuing further education (Yes, then tick Bachelor's), internship vs
+  full-time, earliest start (type digits into the date field), office days per week. Answering one select can
+  reveal follow-ups: set selects one at a time and read each answer back.
+- Mastercard: "How did you hear" is Mastercard Website > Mastercard Careers Site; Work/Education can stay empty
+  when a resume is uploaded.
+- HPE (`careers.hpe.com`): phone device type options are Dormitory/Home/Main/Other/Pagers/Personal Mobile.
+  The job page can stay blank for 20+ s: reload it once.
+- Rippling: Turnstile blocked the Apply click again; the person clicked it.
+- Qualcomm: after sign-in the form is prefilled from earlier applications; swap in a fresh resume with the
+  file input. The job page takes ~20 s to render.
+- IBM (`careers.ibm.com`): closed postings redirect to `/closedjob`. Wellfound: Apply needs a Wellfound account.
+- Citi (`jobs.citi.com`): a closed posting shows "Job Not Found".
