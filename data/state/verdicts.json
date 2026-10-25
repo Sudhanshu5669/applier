@@ -3790,5 +3790,13 @@
 "wd:synchronyfinancial:2602880|2027": [
 "reject",
 "asks for 15+ years"
+],
+"wd:cisco:2028667|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:cisco:2027271|2027": [
+"reject",
+"asks for 2+ years"
 ]
 }
