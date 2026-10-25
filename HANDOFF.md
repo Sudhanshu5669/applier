@@ -4,7 +4,7 @@ Where the project stands, for the next session (yours, a teammate's, or the clou
 Read this first; update it before you finish. Personal resume status lives in `me/NOTES.md`
 on each person's machine, never here.
 
-_Last updated: 2026-10-24 (cloud watcher scan: 0 new, 0 closed, 0 to review, 0 board errors; PhonePe, Postman, Urban Company pages are JS-rendered and unreadable by WebFetch; Juspay shows none open)._
+_Last updated: 2026-10-25 (cloud watcher scan: 0 new, 1 closed (S&P Global EDM), 0 to review, 0 board errors; Navi 403, Zepto/UKG/ZS/CarDekho/Flipkart pages list no jobs to WebFetch (Darwinbox / TurboHire portals), Synopsys no entry-level visible)._
 
 ## IDs
 
