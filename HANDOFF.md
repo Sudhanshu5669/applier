@@ -132,3 +132,7 @@ Not yet confirmed:
   1st-degree connections per company; 6 current employees at 4 companies, 3 with an email. Plain
   people search finds ~no emails (LinkedIn hides them from non-connections). `scripts/referrals_daily.ps1`
   runs it headless for new rows; it is meant for a local Windows scheduled task (needs Chrome open).
+
+## 2026-10-25 applying (Abhinav)
+- New rows from the 10-23 scan (212-216): 4 applied (Qualcomm, Mastercard, Nasdaq, Cisco Cloud Engineer), 1 skipped (HPE).
+- Board notes added for Mastercard and Nasdaq Workday, and Cisco step 1/2 quirks.

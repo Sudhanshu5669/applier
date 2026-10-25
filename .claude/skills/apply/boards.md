@@ -143,3 +143,19 @@ General:
 - Cisco: step 1 now has a required "I acknowledge & agree to my personal data..." checkbox. Typing into
   name/email by ref click can silently fail; click the field by coordinate. A submit during Workday
   downtime returns `status=offline-success` (queued).
+
+## Notes from 2026-10-25
+- Mastercard (`mastercard.wd1`, account needed): 6 steps. Application Questions 1: work auth, sponsorship,
+  restrictive covenant/NDA, Gender (has "Prefer Not To Self-Identify"), ever worked there, free-text desired
+  salary. Questions 2: six conflict-of-interest yes/no questions. One terms checkbox on Voluntary Disclosures.
+  Success page: "Application Received".
+- Nasdaq (`nasdaq.wd1`, account needed): "How did you hear" search "Nasdaq" gives "Nasdaq Corporate Website".
+  Application Questions reveal follow-ups only after Save and Continue (sponsorship, three Cuba/Iran/North
+  Korea/Syria/Crimea trade-control questions, "citizen of the job's country"): answer the new empty dropdowns
+  and click again until the step changes. Answers on that step are not kept if the tab closes mid-step.
+  Gender has "Wish to not disclose".
+- Cisco: a second application on careers.cisco.com prefills step 1 and step 2 (job, education, skills) from
+  the last one. Typing into a prefilled field inserts at the cursor: select all first. An email shown in the
+  field may not be registered ("Please enter email address"): clear and retype it. A `file_upload` to
+  step 2 "Additional attachments" works but the native "uploaded" alert then freezes the tab until the person
+  clicks OK; the file shows under Attachments on Review.
