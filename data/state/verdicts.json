@@ -3798,5 +3798,13 @@
 "wd:cisco:2027271|2027": [
 "reject",
 "asks for 2+ years"
+],
+"wd:salesforce:JR355204|2027": [
+"unclear",
+"no experience level stated"
+],
+"ef:microsoft.com:200063228|2027": [
+"reject",
+"asks for 2+ years"
 ]
 }
