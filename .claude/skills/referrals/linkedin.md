@@ -32,3 +32,8 @@ Notes on LinkedIn's pages, learned while finding referral contacts. Nothing pers
 - Off-LinkedIn search (2026-10-26, 69 people at large companies): general web search mostly returns people-search
   aggregators (not allowed); GitHub's public profile email (api.github.com/users/<LinkedIn handle>) matched 3 people
   and showed no email for any. Not worth it for big-company engineers; LinkedIn About is the source that works.
+- Post search by exact name (`search/results/content/?keywords="First Last"`) costs no profile views. 69 people:
+  1 usable email (a hiring post saying "drop me an email at …"); 7 more were same-name strangers, so always
+  check the post's headline (company/title) against the contact. Adding the company to the query hides most posts.
+- The Connect popup's email box (when shown) asks you to type the member's email; it does not reveal it.
+  Menu "Connect" clicked by script from a background tab opened nothing and sent nothing.
