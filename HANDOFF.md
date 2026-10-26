@@ -136,3 +136,5 @@ Not yet confirmed:
 ## 2026-10-25 applying (Abhinav)
 - New rows from the 10-23 scan (212-216): 4 applied (Qualcomm, Mastercard, Nasdaq, Cisco Cloud Engineer), 1 skipped (HPE).
 - Board notes added for Mastercard and Nasdaq Workday, and Cisco step 1/2 quirks.
+- 2026-10-26: 3 new rows (217-219) applied by Abhinav (Equifax SE I, TransUnion Associate Data Engineer x2).
+  Referral tab: Abhinav's two templates filled, so his 121 drafts are complete.

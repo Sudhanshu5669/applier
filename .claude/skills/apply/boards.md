@@ -214,3 +214,12 @@ General:
   file input. The job page takes ~20 s to render.
 - IBM (`careers.ibm.com`): closed postings redirect to `/closedjob`. Wellfound: Apply needs a Wellfound account.
 - Citi (`jobs.citi.com`): a closed posting shows "Job Not Found".
+- Equifax (`equifax.wd5`, account needed): State list uses "Mahārāshtra" (match /Mah.r.shtra/); source option
+  "Corporate Site". My Experience needs a job and an education entry typed in (no resume parse); Degree has
+  "Bachelor's or Equivalent Degree". Application Questions are free-text boxes (years, notice days, current and
+  expected salary per annum) plus based-at-location / notice buy-out / SMS dropdowns. Its only gender decline is
+  merged with "Other, Non Binary"; gender is optional there. A submitted application lists as "In Progress".
+- TransUnion (`transunion.wd5`, account needed): address is Building / Door Number / Street Number (all
+  required). The compensation box is free text; type into it via `find` (a focused-element type once landed in
+  another input and left a stray character). Gender is required ("Not declared" exists) and Primary Nationality
+  too. `useMyLastApplication` works for a second role. Success page: "Application Received".
