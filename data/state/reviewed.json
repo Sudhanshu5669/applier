@@ -1143,5 +1143,25 @@
     "verdict": "reject",
     "why": "Product security, leading investigations; senior",
     "date": "2026-10-26"
+  },
+  "ef:qualcomm.com:3097334": {
+    "verdict": "reject",
+    "why": "audio hardware systems role",
+    "date": "2026-10-26"
+  },
+  "ashby:sarvam:f09b6a35-e2d1-4833-8bc5-2b495991d882": {
+    "verdict": "reject",
+    "why": "2-5 years infra/SRE",
+    "date": "2026-10-26"
+  },
+  "gh:harnessinc:5264297007": {
+    "verdict": "reject",
+    "why": "forward deployed, prior consulting experience",
+    "date": "2026-10-26"
+  },
+  "wd:lnw:R323058": {
+    "verdict": "reject",
+    "why": "senior AI governance / CFO org",
+    "date": "2026-10-26"
   }
 }

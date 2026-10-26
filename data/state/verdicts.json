@@ -3806,5 +3806,97 @@
 "ef:microsoft.com:200063228|2027": [
 "reject",
 "asks for 2+ years"
+],
+"wd:salesforce:JR363217|2027": [
+"reject",
+"asks for 5+ years"
+],
+"lever:cred:9a746e68-0858-4190-9144-54b19a2cbf2c|2027": [
+"reject",
+"asks for 2+ years"
+],
+"lever:cred:b3da0ae4-d0a8-45ce-a1e5-73be12b4bfe3|2027": [
+"reject",
+"asks for 2+ years"
+],
+"ashby:sarvam:f09b6a35-e2d1-4833-8bc5-2b495991d882|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:intel:JR0287938|2027": [
+"reject",
+"asks for 3+ years"
+],
+"wd:target:R0000453035|2027": [
+"reject",
+"asks for 2+ years"
+],
+"ef:paypal.com:R0138209|2027": [
+"reject",
+"asks for 2+ years"
+],
+"gh:harnessinc:5264297007|2027": [
+"unclear",
+"no experience level stated"
+],
+"ef:paypal.com:R0137506|2027": [
+"reject",
+"asks for 3+ years"
+],
+"sr:ServiceNow:744000157740014|2027": [
+"reject",
+"asks for 4+ years"
+],
+"sr:ServiceNow:744000157722179|2027": [
+"reject",
+"asks for 2+ years"
+],
+"ohcm:amex:26014558|2027": [
+"reject",
+"asks for 3+ years"
+],
+"wd:lnw:R323058|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:cisco:2026767|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:cisco:2021631|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:cisco:2027586|2027": [
+"reject",
+"asks for 4+ years"
+],
+"wd:transunion:19043016|2027": [
+"ok",
+"0-1 years"
+],
+"wd:transunion:19043015|2027": [
+"ok",
+"0-1 years"
+],
+"wd:equifax:J00179300|2027": [
+"ok",
+"1 year"
+],
+"ohcm:jpmc:210801606|2027": [
+"reject",
+"asks for 7+ years"
+],
+"wd:wf:R-557386|2027": [
+"reject",
+"for 2028 graduates"
+],
+"ef:netapp.com:136651|2027": [
+"reject",
+"asks for 5+ years"
+],
+"ef:qualcomm.com:3097334|2027": [
+"unclear",
+"no experience level stated"
 ]
 }
