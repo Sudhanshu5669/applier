@@ -22,3 +22,10 @@ Notes on LinkedIn's pages, learned while finding referral contacts. Nothing pers
 - Company inboxes found 2026-10-23 on company pages: Plane (plane.so/careers), Matrice (careers page),
   Smytten (pyjamahr job post), iRage (job page), IsoCode (careers site, Cloudflare-encoded), SapientPriors
   (/team). Lever/Greenhouse/Ashby job pages and big-company careers sites list none.
+- 2026-10-26, 52 contacts from the Sheet's Referral tab (5 large companies, almost all 3rd degree): 8 had an
+  email they wrote themselves (About text, or their own post asking for resumes). Several are listed "for
+  collaborations"; say so to the person. Profile text loads lazily: scroll before reading. Repost text can
+  carry someone else's address: check whose post it is.
+- Gmail drafts with an attachment work in Chrome: Compose, focus `input[aria-label="To recipients"]` /
+  `input[name=subjectbox]` / `div[aria-label="Message Body"]` by script and type; ref clicks put text in the
+  wrong field. The compose's hidden `input[type=file]` takes `file_upload`. "Save & close" keeps the draft.
