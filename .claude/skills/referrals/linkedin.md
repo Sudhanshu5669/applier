@@ -29,3 +29,6 @@ Notes on LinkedIn's pages, learned while finding referral contacts. Nothing pers
 - Gmail drafts with an attachment work in Chrome: Compose, focus `input[aria-label="To recipients"]` /
   `input[name=subjectbox]` / `div[aria-label="Message Body"]` by script and type; ref clicks put text in the
   wrong field. The compose's hidden `input[type=file]` takes `file_upload`. "Save & close" keeps the draft.
+- Off-LinkedIn search (2026-10-26, 69 people at large companies): general web search mostly returns people-search
+  aggregators (not allowed); GitHub's public profile email (api.github.com/users/<LinkedIn handle>) matched 3 people
+  and showed no email for any. Not worth it for big-company engineers; LinkedIn About is the source that works.
