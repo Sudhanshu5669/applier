@@ -4,7 +4,7 @@ Where the project stands, for the next session (yours, a teammate's, or the clou
 Read this first; update it before you finish. Personal resume status lives in `me/NOTES.md`
 on each person's machine, never here.
 
-_Last updated: 2026-10-27 (title rules + email digest, see end; earlier, cloud watcher scan: 1 new on Live (Salesforce Software Engineering MTS, Hyderabad), 4 closed (Pure Storage MTS-Exa, Salesforce MTS Backend, HPE WLAN Engineer, TI Applications Engineer not in Sheet), 2 review-list roles rejected (Highradius SRE, Barclays Devops Engineer), 0 board errors; web_checks rotated for 8 companies: Apple and athenahealth postings gone, Cornerstone page blank, AryaXAI intern page unverified)._
+_Last updated: 2026-10-27 (HTML email digest; title rules + email digest, see end; earlier, cloud watcher scan: 1 new on Live (Salesforce Software Engineering MTS, Hyderabad), 4 closed (Pure Storage MTS-Exa, Salesforce MTS Backend, HPE WLAN Engineer, TI Applications Engineer not in Sheet), 2 review-list roles rejected (Highradius SRE, Barclays Devops Engineer), 0 board errors; web_checks rotated for 8 companies: Apple and athenahealth postings gone, Cornerstone page blank, AryaXAI intern page unverified)._
 
 ## IDs
 
@@ -149,8 +149,13 @@ Not yet confirmed:
 - `scripts/digest.py`: per-member email of open roles not yet applied (Sheet Applied by) or emailed
   (`data/state/emailed.json`), focus matches first (`prefer`), with a referral nudge. The watcher sends it via
   Gmail (scan-jobs step 6). Recipient address lives only in the routine prompt.
-- **Pending**: attach the Gmail connector to the routine at claude.ai/code/routines (the API needs a connector
-  UUID). Until then the watcher reports "Digest skipped". First digest lists every open fitting role (~61).
+- Gmail connector is attached to the routine: the 18:00 IST run on 27 Oct sent the first digest (19 roles).
+- Digest is now an HTML email (`html` in `digest.json`, sent as Gmail `htmlBody`, plain-text `body` kept as the
+  fallback): role cards with a pay pill coloured by tier, type, short location, posted/found age, an Apply button
+  and a LinkedIn "People you know there" link (1st + 2nd connections at the company); subject names the top-paying
+  companies. Capped at 70 roles per email (`MAX_ROLES`) to stay under Gmail's ~100 KB clipping; the rest go in
+  the next one. A 6-role preview was mailed to Sudhanshu on 27 Oct. If the routine prompt itself says
+  "plain-text body", update it at claude.ai/code/routines to follow scan-jobs step 6.
 
 ## 2026-10-27 (18:00 IST watcher run)
 - Scan: 3 new (KLA Full Stack added to Live row 222; Salesforce MTS Backend and Monotype Research Engineer already in Sheet), 4 closed (already Closed in Sheet), 0 board errors. Razorpay AI Builder rejected. web_checks rotated for 8 companies (all manual postings consistent; Zycus AI Intern still open). First digest sent via Gmail (19 roles to Sudhanshu).

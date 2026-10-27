@@ -38,7 +38,8 @@ and `references/sheets.md` before the first Sheet call.
    - `python3 scripts/digest.py --member <id> --applied <file> --out digest.json`.
    - If its `ids` list is empty, send nothing. Otherwise send one email with Gmail `send_message`:
      `to` = the member's address given in the routine prompt (never stored in the repo),
-     `subject` and plain-text `body` exactly as in `digest.json`. Never email anyone else.
+     `subject`, `htmlBody` = its `html` and `body` = its plain-text `body`, all exactly as in
+     `digest.json` (don't rewrite or summarise them). Never email anyone else.
    - After it is sent, `python3 scripts/digest.py --member <id> --sent digest.json` so those roles
      are not emailed again. Don't commit `digest.json`.
 7. Commit and push: `git add data && git commit -m "Scan <date>: <n> new, <m> closed" && git push`.
