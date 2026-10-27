@@ -154,8 +154,8 @@ Not yet confirmed:
   fallback): role cards with a pay pill coloured by tier, type, short location, posted/found age, an Apply button
   and a LinkedIn "People you know there" link (1st + 2nd connections at the company); subject names the top-paying
   companies. Capped at 70 roles per email (`MAX_ROLES`) to stay under Gmail's ~100 KB clipping; the rest go in
-  the next one. A 6-role preview was mailed to Sudhanshu on 27 Oct. If the routine prompt itself says
-  "plain-text body", update it at claude.ai/code/routines to follow scan-jobs step 6.
+  the next one. A 6-role preview was mailed to Sudhanshu on 27 Oct. The routine prompt (step 4) was
+  updated the same day to send `htmlBody` + plain-text `body`; first HTML run is 28 Oct 08:00 IST.
 
 ## 2026-10-27 (18:00 IST watcher run)
 - Scan: 3 new (KLA Full Stack added to Live row 222; Salesforce MTS Backend and Monotype Research Engineer already in Sheet), 4 closed (already Closed in Sheet), 0 board errors. Razorpay AI Builder rejected. web_checks rotated for 8 companies (all manual postings consistent; Zycus AI Intern still open). First digest sent via Gmail (19 roles to Sudhanshu).
