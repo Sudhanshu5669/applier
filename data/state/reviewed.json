@@ -1173,5 +1173,10 @@
     "verdict": "reject",
     "why": "Analyst-level, leads/supervises, no entry-level signal",
     "date": "2026-10-27"
+  },
+  "gh:razorpaysoftwareprivatelimited:4744950005": {
+    "verdict": "reject",
+    "why": "Product/business AI builder, not SDE; wants founder experience",
+    "date": "2026-10-27"
   }
 }

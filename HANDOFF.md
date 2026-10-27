@@ -151,3 +151,6 @@ Not yet confirmed:
   Gmail (scan-jobs step 6). Recipient address lives only in the routine prompt.
 - **Pending**: attach the Gmail connector to the routine at claude.ai/code/routines (the API needs a connector
   UUID). Until then the watcher reports "Digest skipped". First digest lists every open fitting role (~61).
+
+## 2026-10-27 (18:00 IST watcher run)
+- Scan: 3 new (KLA Full Stack added to Live row 222; Salesforce MTS Backend and Monotype Research Engineer already in Sheet), 4 closed (already Closed in Sheet), 0 board errors. Razorpay AI Builder rejected. web_checks rotated for 8 companies (all manual postings consistent; Zycus AI Intern still open). First digest sent via Gmail (19 roles to Sudhanshu).
