@@ -3942,5 +3942,45 @@
 "ef:netapp.com:136778|2027": [
 "reject",
 "asks for 12+ years"
+],
+"gh:zscaler:5269094007|2027": [
+"reject",
+"asks for 8+ years"
+],
+"gh:razorpaysoftwareprivatelimited:4744950005|2027": [
+"unclear",
+"no experience level stated"
+],
+"amazon:10375342|2027": [
+"reject",
+"asks for 3+ years"
+],
+"ef:paypal.com:R0138359|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:cisco:2026410|2027": [
+"reject",
+"asks for 3+ years"
+],
+"wd:cisco:2025932|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:monotype:R0004917|2027": [
+"ok",
+"fresh graduates"
+],
+"wd:blackrock:R264572|2027": [
+"reject",
+"asks for 4+ years"
+],
+"wd:micron:JR114208|2027": [
+"reject",
+"asks for 2+ years"
+],
+"ef:qualcomm.com:3096435|2027": [
+"reject",
+"asks for 3+ years"
 ]
 }

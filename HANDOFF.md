@@ -139,6 +139,10 @@ Not yet confirmed:
 - 2026-10-26: 3 new rows (217-219) applied by Abhinav (Equifax SE I, TransUnion Associate Data Engineer x2).
   Referral tab: Abhinav's two templates filled, so his 121 drafts are complete.
 
+## 2026-10-27: cloud watcher run
+- Scan: 1 new (Monotype Research Engineer, Abhinav), 4 closed (Qualcomm Engineer, Mastercard SE I Java, Equifax SE I, Salesforce MTS JR363690). Razorpay AI Builder rejected from the review list (founder-style role). 8 unscanned companies checked: 7 postings gone (Global Payments, Intentwise, Kapture, PowerSchool, Siemens EDA, SymphonyAI, Thermo Fisher), Harman 404 (not verified, gone). No open entry-level roles found there.
+- Sheet synced (Live: 1 row appended, 4 closed; Changelog: 5 rows). Digest sent to Sudhanshu: 17 roles.
+
 ## 2026-10-27: title rules and email digest
 - Per-member title rules: `title_require` / `title_exclude` in `team.toml` (checked in `filters.classify`).
   Sudhanshu now gets SDE-type titles only (SDE, aSDE, SDE-1, SDE intern, software engineer/developer, MTS,
