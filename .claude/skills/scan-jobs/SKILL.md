@@ -31,6 +31,16 @@ and `references/sheets.md` before the first Sheet call.
      header order. Set `Posting` to `Closed` for closed ids (find the row by Job ID).
    - Append changelog rows to `Changelog`.
    - Never touch `Applied by` or any `Resume:` column.
-6. Commit and push: `git add data && git commit -m "Scan <date>: <n> new, <m> closed" && git push`.
-7. Report in 5 lines or fewer: new roles (company, role, who it fits), closed, errors.
+6. **Email digest** (only for members with `email_digest = true` in `team.toml`, and only when
+   Gmail tools are available; otherwise say "Digest skipped: Gmail connector not attached"):
+   - From the Live and Backup values read in step 5, write the Job IDs whose `Applied by` contains
+     the member's display name to a file, one per line.
+   - `python3 scripts/digest.py --member <id> --applied <file> --out digest.json`.
+   - If its `ids` list is empty, send nothing. Otherwise send one email with Gmail `send_message`:
+     `to` = the member's address given in the routine prompt (never stored in the repo),
+     `subject` and plain-text `body` exactly as in `digest.json`. Never email anyone else.
+   - After it is sent, `python3 scripts/digest.py --member <id> --sent digest.json` so those roles
+     are not emailed again. Don't commit `digest.json`.
+7. Commit and push: `git add data && git commit -m "Scan <date>: <n> new, <m> closed" && git push`.
+8. Report in 5 lines or fewer: new roles (company, role, who it fits), closed, errors, digest sent.
    If a board errored twice in a row, say so; its API settings in `companies.json` may be stale.

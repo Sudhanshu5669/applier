@@ -40,7 +40,7 @@ DEFAULT_TECH = [
     r"\bprogrammer\b",  # Citi's entry developer title is "Applications Development Programmer Analyst"
 ]
 DEFAULT_NONTECH = [
-    r"\bnon[- ]?tech", r"\bquantitative research", r"\bresearch scientist\b", r"\baccount", r"\bfinance\b", r"\bsales\b", r"\bmarketing\b", r"\brecruit", r"\btalent\b", r"\bhr\b",
+    r"\bnon[- ]?tech", r"\bquantitative research", r"\bresearch scientist\b", r"\baccount", r"\bfinance\b", r"\bsales\b", r"\bmarketing\b", r"\brecruit", r"\btalent (partner|manag|sourc|acquisition (partner|specialist|lead|coordinator|associate))", r"\bhr\b",
     r"\blegal\b", r"\bcounsel\b", r"\bproduct design", r"\bux\b", r"\bui designer", r"\bsupport engineer",
     r"\bcustomer\b", r"\bbusiness analyst\b", r"\bpayroll\b", r"\btax\b", r"\baudit", r"\bcompliance\b",
     r"\bhardware\b", r"\bphysical design\b", r"\bverification\b", r"\banalog\b", r"\brtl\b", r"\bvlsi\b",
@@ -108,6 +108,11 @@ def classify(title, prefs, early=False):
     nontech = prefs.get("nontech_patterns") or DEFAULT_NONTECH
     if _any(nontech, t):
         return None, "non-tech"
+    # A member can narrow titles further in team.toml (title_require / title_exclude).
+    if prefs.get("title_require") and not _any(prefs["title_require"], t):
+        return None, "not a role type this member wants"
+    if _any(prefs.get("title_exclude", []), t):
+        return None, "area this member excludes"
     if re.search(r"\b(phd|ph\.d|mba|postdoc\w*)\b", t, re.I):
         return None, "needs a PhD or MBA"
     grad = prefs.get("graduation_year")

@@ -19,6 +19,29 @@ pay_floor_lpa = 12           # roles below this go to the Backup tab
 include_backup = true
 include_startups = true
 focus = ["Backend", "Distributed systems", "GenAI"]
+# Since 2026-10-27: only SDE-type titles (SDE, aSDE, SDE-1, SDE intern, software engineer/developer,
+# MTS, backend/full-stack/AI engineer). No cloud, DevOps/SRE, hardware/embedded, data/BI, security,
+# CRM or research roles. Regexes, matched case-insensitively against the job title.
+title_require = [
+    '\bsoftware\b', '\bsde\b', '\bswe\b', '\bsw\b', '\bdeveloper\b', '\bprogrammer\b',
+    '\bback[- ]?end\b', '\bfull[- ]?stack\b', '\bfront[- ]?end\b', '\breact\b', '\bnode(\.?js)?\b',
+    '\bmember of technical staff\b', '\bmts\b', '\bproduct engineer', '\bai\s*/\s*ml\b',
+    '\b(ai|ml|genai|llm|machine learning|agentic|agents?|applied ai)\s+(engineer|developer)',
+    '\b(ai|genai|llm|agentic)\b.*\bintern\b', '\btechnology graduate', '\bgraduate .*\btechnology\b',
+]
+title_exclude = [
+    '\bcloud\b', '\bdevops\b', '\bsre\b', '\bsite reliability\b', '\breliability\b', '\bplatform enablement\b',
+    '\bembedded\b', '\bfirmware\b', '\bdsp\b', '\bmodem\b', '\bcamera\b', '\bwlan\b', '\bwireless\b',
+    '\bautomotive\b', '\bkernel\b', '\bdrivers?\b', '\bbsp\b', '\blinker\b', '\bcompiler', '\bgpu\b',
+    '\brocm\b', '\bhpc\b', '\bperformance engineer', '\bsystems? engineer', '\bnetwork',
+    '\bdata engineer', '\bbi\b', '\bdatabase engineer', '\bdba\b', '\betl\b', '\bsecurity\b',
+    '\bresearch engineer', '\bsalesforce\b', '\bsap\b', '\bservicenow\b', '\bmainframe\b', '\bcrm\b',
+    '\berp\b', '\bimplementation\b', '\bsoftware analyst\b',
+]
+# Titles matching these come first in the email digest.
+prefer = ['\bback[- ]?end\b', '\bfull[- ]?stack\b', '\bnode(\.?js)?\b', '\bjava\b', '\bpython\b', '\bgo(lang)?\b',
+          '\bai\b', '\bagent', '\bgenai\b', '\bllm\b', '\bml\b', '\bdistributed\b']
+email_digest = true          # the watcher emails new roles that fit (scripts/digest.py)
 
 [[members]]
 id = "abhinav"

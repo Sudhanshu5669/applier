@@ -31,6 +31,7 @@ exists, `me/NOTES.md` (this machine's person: resume queue, personal rules).
 | `data/state/reviewed.json` | Hand decisions on review-list roles (`ok` / `reject`); the scanner honours them |
 | `scripts/scan.py` | Scan all boards for all members (stdlib only) |
 | `scripts/sheet_rows.py` | Turn state into Sheet rows |
+| `scripts/digest.py` | Email digest of open roles for a member (`email_digest = true`); sent by the watcher |
 | `scripts/jd.py <job id>` | Print a job description |
 | `scripts/probe.py "Company"` | Find which job board a company uses |
 | `scripts/build_resume.py me/resumes/x.tex` | Compile with Tectonic, check one page |
@@ -68,6 +69,8 @@ the Drive connector alone can only create files.
 ## Search rules
 
 - India only. Each member's `exclude_cities` applies (a role in "Bengaluru / Hyderabad" passes).
+- A member's `title_require` / `title_exclude` in `team.toml` narrow titles further (Sudhanshu:
+  SDE-type only, no cloud/DevOps/hardware/data/security).
 - Entry level: intern, new grad, SDE-1, 0–2 years. Plain titles are judged from the
   description (largest stated minimum years; "new grad"/"freshers"/"0–2 years" wins).
 - Interns/new-grad roles naming a graduating batch other than the member's are dropped.

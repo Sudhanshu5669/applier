@@ -4,7 +4,7 @@ Where the project stands, for the next session (yours, a teammate's, or the clou
 Read this first; update it before you finish. Personal resume status lives in `me/NOTES.md`
 on each person's machine, never here.
 
-_Last updated: 2026-10-27 (cloud watcher scan: 1 new on Live (Salesforce Software Engineering MTS, Hyderabad), 4 closed (Pure Storage MTS-Exa, Salesforce MTS Backend, HPE WLAN Engineer, TI Applications Engineer not in Sheet), 2 review-list roles rejected (Highradius SRE, Barclays Devops Engineer), 0 board errors; web_checks rotated for 8 companies: Apple and athenahealth postings gone, Cornerstone page blank, AryaXAI intern page unverified)._
+_Last updated: 2026-10-27 (title rules + email digest, see end; earlier, cloud watcher scan: 1 new on Live (Salesforce Software Engineering MTS, Hyderabad), 4 closed (Pure Storage MTS-Exa, Salesforce MTS Backend, HPE WLAN Engineer, TI Applications Engineer not in Sheet), 2 review-list roles rejected (Highradius SRE, Barclays Devops Engineer), 0 board errors; web_checks rotated for 8 companies: Apple and athenahealth postings gone, Cornerstone page blank, AryaXAI intern page unverified)._
 
 ## IDs
 
@@ -138,3 +138,16 @@ Not yet confirmed:
 - Board notes added for Mastercard and Nasdaq Workday, and Cisco step 1/2 quirks.
 - 2026-10-26: 3 new rows (217-219) applied by Abhinav (Equifax SE I, TransUnion Associate Data Engineer x2).
   Referral tab: Abhinav's two templates filled, so his 121 drafts are complete.
+
+## 2026-10-27: title rules and email digest
+- Per-member title rules: `title_require` / `title_exclude` in `team.toml` (checked in `filters.classify`).
+  Sudhanshu now gets SDE-type titles only (SDE, aSDE, SDE-1, SDE intern, software engineer/developer, MTS,
+  backend/full-stack/AI engineer); no cloud, DevOps/SRE, hardware/embedded, data/BI, security, CRM or research.
+  Abhinav's filters are unchanged. Of Sudhanshu's 111 open fits on 27 Oct, 67 pass. Existing Sheet rows keep
+  their old Fits until refreshed. Global non-tech rule `talent` narrowed to recruiting titles (Amazon SDE intern
+  "University Talent Acquisition" and UBS "Graduate Talent Program" were being dropped).
+- `scripts/digest.py`: per-member email of open roles not yet applied (Sheet Applied by) or emailed
+  (`data/state/emailed.json`), focus matches first (`prefer`), with a referral nudge. The watcher sends it via
+  Gmail (scan-jobs step 6). Recipient address lives only in the routine prompt.
+- **Pending**: attach the Gmail connector to the routine at claude.ai/code/routines (the API needs a connector
+  UUID). Until then the watcher reports "Digest skipped". First digest lists every open fitting role (~61).
