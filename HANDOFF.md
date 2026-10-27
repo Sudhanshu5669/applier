@@ -4,7 +4,7 @@ Where the project stands, for the next session (yours, a teammate's, or the clou
 Read this first; update it before you finish. Personal resume status lives in `me/NOTES.md`
 on each person's machine, never here.
 
-_Last updated: 2026-10-26 (cloud watcher scan: 3 new on Live (Equifax SE I, TransUnion ×2), 2 closed (Cisco SE, Nasdaq), 4 review-list roles rejected, 0 board errors; Sheets connector worked: omit value_input_option on update_values/append_values; web_checks rotated for 5 companies, inconclusive)._
+_Last updated: 2026-10-27 (cloud watcher scan: 1 new on Live (Salesforce Software Engineering MTS, Hyderabad), 4 closed (Pure Storage MTS-Exa, Salesforce MTS Backend, HPE WLAN Engineer, TI Applications Engineer not in Sheet), 2 review-list roles rejected (Highradius SRE, Barclays Devops Engineer), 0 board errors; web_checks rotated for 8 companies: Apple and athenahealth postings gone, Cornerstone page blank, AryaXAI intern page unverified)._
 
 ## IDs
 

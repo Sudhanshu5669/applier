@@ -3898,5 +3898,49 @@
 "ef:qualcomm.com:3097334|2027": [
 "unclear",
 "no experience level stated"
+],
+"wd:salesforce:JR363690|2027": [
+"unclear",
+"no experience level stated"
+],
+"amazon:10589519|2027": [
+"reject",
+"asks for 3+ years"
+],
+"amazon:10589217|2027": [
+"reject",
+"asks for 3+ years"
+],
+"amazon:10589212|2027": [
+"reject",
+"asks for 3+ years"
+],
+"amazon:10589205|2027": [
+"reject",
+"asks for 3+ years"
+],
+"amazon:10589203|2027": [
+"reject",
+"asks for 3+ years"
+],
+"amazon:10589197|2027": [
+"reject",
+"asks for 3+ years"
+],
+"gh:highradius:7511614003|2027": [
+"unclear",
+"no experience level stated"
+],
+"ohcm:jpmc:210798802|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:barclays:JR-0000118118|2027": [
+"unclear",
+"no experience level stated"
+],
+"ef:netapp.com:136778|2027": [
+"reject",
+"asks for 12+ years"
 ]
 }
