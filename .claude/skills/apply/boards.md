@@ -69,6 +69,11 @@ General:
   'uploadFile')", Commvault), the embed URL's uploader works.
 - The School list rarely has Indian colleges: pick "Other". Company questions often ask the
   university again as a free-text box.
+- Stripe (board `stripe`): stripe.com/careers/apply/... wraps the form in an iframe; open
+  `job-boards.greenhouse.io/embed/job_app?for=stripe&token=<job id>` directly. No login, no visible CAPTCHA.
+  Indian colleges (e.g. Chitkara University) are in the School list. Yes/No dropdowns: a real click opens them,
+  then typing a few letters and clicking the option works; a script click on the combobox does not open the menu.
+  Required extras: offer-deadline textarea, start quarter (New Grad) or cohort checkboxes (Intern), WhatsApp opt-in (Intern).
 - Rubrik: company link redirects to rubrik.com; use the embed URL. Asks for a typed-name
   candidate NDA; graduation-year list stopped at 2026 (Other works).
 
