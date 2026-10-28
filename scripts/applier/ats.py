@@ -401,7 +401,42 @@ def jibe(cfg):
     return out
 
 
+def ibm(cfg):
+    """IBM careers search API (www-api.ibm.com/search/api/v2). Asks only for India roles IBM tags
+    "Entry Level" or "Internship", so every result is entry level by IBM's own filter ("early": True):
+    job pages sit behind a bot check, so descriptions can't be read to judge the rest. The API's
+    description is a ~250-character teaser, kept as the description."""
+    out = []
+    for level in cfg.get("levels", ["Entry Level", "Internship"]):
+        start = 0
+        while start < 1000:
+            d = http("https://www-api.ibm.com/search/api/v2", {
+                "appId": "careers", "scopes": ["careers2"], "lang": "zz", "size": 100, "from": start,
+                "query": {"bool": {"must": [], "filter": [{"term": {"field_keyword_05": "India"}},
+                                                          {"term": {"field_keyword_18": level}}]}},
+                "_source": ["title", "url", "description", "field_keyword_17", "field_keyword_18", "field_keyword_19"]})
+            hits = (d.get("hits") or {}).get("hits") or []
+            for h in hits:
+                j = h["_source"]
+                jid = urllib.parse.parse_qs(urllib.parse.urlparse(j["url"]).query).get("jobId", [h["_id"][:16]])[0]
+                out.append({
+                    "id": f"ibm:{jid}",
+                    "title": (j.get("title") or "").strip(),
+                    "location": j.get("field_keyword_19") or "India",
+                    "url": j["url"],
+                    "posted": "",
+                    "kind": "intern" if level == "Internship" else "",
+                    "early": True,
+                    "_desc": plain(j.get("description") or ""),
+                })
+            if len(hits) < 100:
+                break
+            start += 100
+    return out
+
+
 FETCHERS = {
+    "ibm": ibm,
     "jibe": jibe,
     "rippling": rippling,
     "oracle_hcm": oracle_hcm,

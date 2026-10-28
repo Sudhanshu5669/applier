@@ -2994,9 +2994,11 @@
   "pay": "Reported pay under the bar; see the role's note.",
   "tags": [],
   "where": "Bangalore",
-  "careers": "https://careers.ibm.com/en_US/careers/JobDetail/Software-Developer-Intern/134098",
-  "ats": null,
-  "notes": "From Abhinav's tracker.",
+  "careers": "https://www.ibm.com/careers/search?field_keyword_05[0]=India",
+  "ats": {
+   "type": "ibm"
+  },
+  "notes": "From Abhinav's tracker. Scanned since 29 Oct 2026: India roles IBM tags Entry Level or Internship (job pages are behind a bot check, so other levels can't be judged).",
   "startup": false
  },
  {

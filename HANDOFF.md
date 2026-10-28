@@ -221,3 +221,8 @@ Not yet confirmed:
   (`send` in digest.json, not `ids`). `--sent` also marks inbox entries, prep notes and events.
 - Routine prompt updated the same day (Gmail is Sudhanshu's mailbox; search only with inbox.py's queries;
   hackathons/news in the 08:00 IST run only). scan-jobs SKILL steps 6-9 describe the flow.
+- IBM is now scanned (`ats: {"type": "ibm"}`, adapter in `scripts/applier/ats.py`): IBM's careers search API
+  (www-api.ibm.com/search/api/v2, POST, filters `field_keyword_05` = country, `field_keyword_18` = level). Only
+  India roles IBM tags "Entry Level" or "Internship" are read; job pages are behind an AWS WAF bot check, so
+  descriptions can't be read to judge "Professional" roles (1,151 of 1,153 India roles on 29 Oct). On 29 Oct the
+  two entry-level roles were a quality analyst and an executive-referral requisition: nothing matched.
