@@ -326,24 +326,6 @@
   "startup": false
  },
  {
-  "id": "graviton",
-  "name": "Graviton Research Capital",
-  "segment": "main",
-  "tier": 3,
-  "pay": "High-frequency trading; reported well above ₹35 LPA.",
-  "tags": [
-   "Systems"
-  ],
-  "where": "Gurugram",
-  "careers": "https://www.gravitontrading.com/careers.html",
-  "ats": {
-   "type": "greenhouse",
-   "slug": "gravitonresearchcapital"
-  },
-  "notes": "The current intern posting is for 2028 graduates; watch for 2027 new-grad roles",
-  "startup": false
- },
- {
   "id": "rippling",
   "name": "Rippling",
   "segment": "main",

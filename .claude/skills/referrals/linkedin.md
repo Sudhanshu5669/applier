@@ -37,3 +37,4 @@ Notes on LinkedIn's pages, learned while finding referral contacts. Nothing pers
   check the post's headline (company/title) against the contact. Adding the company to the query hides most posts.
 - The Connect popup's email box (when shown) asks you to type the member's email; it does not reveal it.
   Menu "Connect" clicked by script from a background tab opened nothing and sent nothing.
+- Company people page (2026-10-26): `linkedin.com/company/<slug>/people/`, then type a keyword in "Search employees by title, keyword or school" and press Enter; the cards list current employees with degree and mutual connections, much cleaner than keyword search (HackerRank: 1 real employee in keyword search, 9+ via the people page). `find` returns the profile hrefs.

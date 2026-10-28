@@ -223,3 +223,7 @@ General:
   required). The compensation box is free text; type into it via `find` (a focused-element type once landed in
   another input and left a stray character). Gender is required ("Not declared" exists) and Primary Nationality
   too. `useMyLastApplication` works for a second role. Success page: "Application Received".
+
+### Greenhouse: Graviton (2026-10-26)
+- Form asks "All India Rank (JEE Advance)" and "Department Rank" (both free text, required); "NA - ..." was accepted.
+- School dropdown has no Chitkara; choose "Other". Degree "B.Tech", discipline "Computer Science". Country is a flag dropdown: type India, click "India +91".
