@@ -159,3 +159,7 @@ Not yet confirmed:
 
 ## 2026-10-27 (18:00 IST watcher run)
 - Scan: 3 new (KLA Full Stack added to Live row 222; Salesforce MTS Backend and Monotype Research Engineer already in Sheet), 4 closed (already Closed in Sheet), 0 board errors. Razorpay AI Builder rejected. web_checks rotated for 8 companies (all manual postings consistent; Zycus AI Intern still open). First digest sent via Gmail (19 roles to Sudhanshu).
+
+## 2026-10-28 (08:00 IST watcher run)
+- Scan: 2 new (Cisco Software Engineer, Rippling SWE I FullStack; Live rows 223-224), 3 Qualcomm rows set Closed, 0 board errors. Elastic AI Tool Admin, ServiceNow SE (2-5 yrs), Ubisoft R&D (C++), Arista SE (5+ yrs) rejected. web_checks rotated for 7 companies (PowerSchool, Global Payments already Closed; UBS/Walmart pages list nothing; D. E. Shaw only senior roles).
+- First HTML digest sent via Gmail (3 roles to Sudhanshu). Note: Google-Sheets update_values takes no value-input-option parameter in this connector (omit it).

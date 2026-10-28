@@ -3998,5 +3998,45 @@
 "ef:qualcomm.com:3096435|2027": [
 "reject",
 "asks for 3+ years"
+],
+"atlassian:26676|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:salesforce:JR363598|2027": [
+"reject",
+"asks for 3+ years"
+],
+"gh:elastic:8314336|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:ServiceNow:744000157856929|2027": [
+"unclear",
+"no experience level stated"
+],
+"rippling:rippling:acf82f7d-5595-47c4-8e08-45c9d9a93529|2027": [
+"ok",
+"1 year"
+],
+"wd:cisco:2028348|2027": [
+"ok",
+"1 year"
+],
+"sr:ubisoft2:744000158064694|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:aristanetworks:744000158051849|2027": [
+"reject",
+"asks for 5+ years"
+],
+"sr:aristanetworks:744000157964409|2027": [
+"unclear",
+"no experience level stated"
+],
+"ef:netapp.com:134290|2027": [
+"reject",
+"asks for 2+ years"
 ]
 }
