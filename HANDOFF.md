@@ -194,3 +194,30 @@ Not yet confirmed:
   Greenhouse board). Its Live row (applied) and Referral tab rows are kept as they are. Its job
   `gh:gravitonresearchcapital:8764240002` stays `open` in `jobs.json` because the scanner only closes jobs of companies it scans.
 - Nielsen was asked to be added; it was already tracked (tier 0, SmartRecruiters `TheNielsenCompany`), no change.
+
+## 2026-10-29: inbox tracking, prep notes, hackathons and news (Sudhanshu's machine)
+- `scripts/inbox.py`: the watcher reads hiring mail in the inbox of the member whose Gmail is attached
+  (`track_inbox = true`; only Sudhanshu, the routine's Gmail is his). Searches are built from
+  `data/email_senders.json` (job boards and test platforms; company domains from `companies.json`
+  careers hosts or an `email_domains` list; companies applied to, by name in the subject), with personal
+  mail providers excluded in every query and again in `triage`. State in `data/state/inbox.json`: threads
+  handled, and one entry per hiring email (company, role, Job ID, stage, due date, short note), never email
+  text or links. Stages fold per application into a `Status: <Name>` column on Live and Backup (added by
+  the watcher; `inbox.py column` gives the values, null cells are skipped).
+- Gmail notes: search results carry no date (`id_date` reads it from the message id); one thread can hold
+  many applications (Amazon), so stages are kept per message; read with MINIMAL (snippets) first,
+  PLAIN_TEXT only when needed (a 12-message Amazon thread is ~200 KB as PLAIN_TEXT).
+- Backfill run locally on 29 Oct over the last 30 days: 77 threads, 73 entries, statuses for 41 Job IDs.
+  Nothing is marked emailed yet, so the next digest carries all of it once.
+- `scripts/events.py`: open hackathons from lablab.ai (page's embedded event list), Devpost API, Devfolio
+  search API and Unstop public API, online or in India, 15 per source; `events_seen.json` stops repeats.
+  MLH redirects to mlh.com and isn't read. The watcher picks ≤6 and adds ≤4 news items from WebSearch,
+  morning run only (`events = true`).
+- Prep notes: for each OA/interview still ahead (`inbox.py prep`), the watcher researches the format and
+  writes a card into the digest (once per email).
+- `digest.py --extras extras.json`: new sections "Coming up" (red, OAs/interviews soonest first; ≤48 h
+  flagged in the subject), application updates (one line per application at its furthest stage;
+  rejections and confirmations as counts), prep cards, hackathons, news. Sends when anything is new
+  (`send` in digest.json, not `ids`). `--sent` also marks inbox entries, prep notes and events.
+- Routine prompt updated the same day (Gmail is Sudhanshu's mailbox; search only with inbox.py's queries;
+  hackathons/news in the 08:00 IST run only). scan-jobs SKILL steps 6-9 describe the flow.

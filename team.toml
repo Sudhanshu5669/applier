@@ -42,6 +42,8 @@ title_exclude = [
 prefer = ['\bback[- ]?end\b', '\bfull[- ]?stack\b', '\bnode(\.?js)?\b', '\bjava\b', '\bpython\b', '\bgo(lang)?\b',
           '\bai\b', '\bagent', '\bgenai\b', '\bllm\b', '\bml\b', '\bdistributed\b']
 email_digest = true          # the watcher emails new roles that fit (scripts/digest.py)
+track_inbox = true           # the watcher reads hiring mail in this member's Gmail (scripts/inbox.py)
+events = true                # hackathons and hiring news in the morning digest (scripts/events.py)
 
 [[members]]
 id = "abhinav"
