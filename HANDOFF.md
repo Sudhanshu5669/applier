@@ -4,7 +4,7 @@ Where the project stands, for the next session (yours, a teammate's, or the clou
 Read this first; update it before you finish. Personal resume status lives in `me/NOTES.md`
 on each person's machine, never here.
 
-_Last updated: 2026-10-28 (apply: Stripe ×2 via Greenhouse embed, board notes added; referrals: IBM 1 role, 5 contacts with email (RocketReach, Abhinav's choice), 8 Gmail drafts; LinkedIn monthly search limit reached; cloud watcher scan: 3 new on Live (Equifax SE I, TransUnion ×2), 2 closed (Cisco SE, Nasdaq), 4 review-list roles rejected, 0 board errors; Sheets connector worked: omit value_input_option on update_values/append_values; web_checks rotated for 5 companies, inconclusive)._
+_Last updated: 2026-10-28 (apply: Stripe ×2 via Greenhouse embed, board notes added; referrals: IBM 1 role, 5 contacts with email (RocketReach, Abhinav's choice), 8 Gmail drafts; LinkedIn monthly search limit reached; earlier 2026-10-27: HTML email digest; title rules + email digest, see end; earlier, cloud watcher scan: 1 new on Live (Salesforce Software Engineering MTS, Hyderabad), 4 closed (Pure Storage MTS-Exa, Salesforce MTS Backend, HPE WLAN Engineer, TI Applications Engineer not in Sheet), 2 review-list roles rejected (Highradius SRE, Barclays Devops Engineer), 0 board errors; web_checks rotated for 8 companies: Apple and athenahealth postings gone, Cornerstone page blank, AryaXAI intern page unverified)._
 
 ## IDs
 
@@ -18,7 +18,7 @@ _Last updated: 2026-10-28 (apply: Stripe ×2 via Greenhouse embed, board notes a
 ## Status
 
 Working:
-- `scripts/scan.py` scans 193 of the 262 companies in `companies.json`: Workday 67, Greenhouse 56,
+- `scripts/scan.py` scans 192 of the 261 companies in `companies.json`: Workday 67, Greenhouse 55,
   SmartRecruiters 26, Lever 15, Ashby 14, Eightfold 5 (NetApp on the older v2 API), Oracle
   Recruiting Cloud 5 (JPMorgan, Amex, TI, Akamai, Icertis), and one each for Google (careers-page
   data, early-career filter), Atlassian, Rippling, AMD (Jibe) and Amazon. A full scan takes
@@ -138,3 +138,59 @@ Not yet confirmed:
 - Board notes added for Mastercard and Nasdaq Workday, and Cisco step 1/2 quirks.
 - 2026-10-26: 3 new rows (217-219) applied by Abhinav (Equifax SE I, TransUnion Associate Data Engineer x2).
   Referral tab: Abhinav's two templates filled, so his 121 drafts are complete.
+
+## 2026-10-25 Referral tab (RocketReach)
+- New Sheet tab "Referral" (sheetId 6): one row per contact, 1 HR + 10 engineers per person per company, names and LinkedIn links only (no emails). Drafts in K:L are formulas over templates in P:R. Done 2026-10-25: Swiggy, Amazon, Microsoft, Adobe, Salesforce, PayPal, Mastercard, Cisco, Zepto, Flipkart, PhonePe (22 rows each; Rubrik dropped by request). Zepto, Flipkart and PhonePe link to careers pages, not specific postings. Free RocketReach shows page 1 only (10 results per search), so vary job-title filters to get more.
+- Abhinav must fill the [brackets] in his two templates (Referral!Q5:R6).
+
+## 2026-10-25 /apply run (Sudhanshu's machine)
+- Applied (7): Cisco x3 (2026386, 2026331, 2025418), Mastercard SWE I (R-294544), Rippling SWE I, HPE WLAN Engineer
+  (1217772), Qualcomm Automotive Display SWE. Live `Applied by` now includes Sudhanshu on those rows
+  (Rippling/Cisco/Mastercard/Qualcomm rows were Abhinav's, now `Sudhanshu + Abhinav`).
+- Closed this run: Light & Wonder R322949 (Live 209), Citi Core Java (Live 211, also `closed` in
+  `manual_jobs.json`), IBM x2 (Backup 3-4, also `closed` in `manual_jobs.json`).
+- Blocked/skipped: Nasdaq R0027120 (Workday error + logout), Magi (Wellfound account), Bosch CRM (Dynamics skills).
+- Board notes (Cisco extra questions, Mastercard/Nasdaq Workday, HPE, Qualcomm, IBM/Citi closed pages) are in
+  `.claude/skills/apply/boards.md`.
+
+## 2026-10-26 (Sudhanshu's machine)
+- Reviewed referral targets: the Referral tab's roles were mostly SDE I / 1+ yr postings. Early-career shortlist (2027 grad, intern, 0-yr) recorded in the chat only; new targets to be built into the tab.
+- Applied: Graviton Software Engineer (2027 Graduate) (Live row 3). Its Posting was wrongly `Closed`; set to Open after a successful submit. Greenhouse note: School list lacks Chitkara (use "Other"), degree "B.Tech".
+- Referrals: Graviton has 10 current engineers on LinkedIn (all 3rd+, no emails).
+- Referral tab (sheetId 6) rows 244-253: 10 Graviton engineers for Sudhanshu (LinkedIn only, no emails; status 'To email').
+- Applied: HackerRank SDE Intern (Live row 21). Referral tab rows 254-262: 9 HackerRank engineers for Sudhanshu (HackerRank's people page works better than keyword search).
+
+## 2026-10-27: title rules and email digest
+- Per-member title rules: `title_require` / `title_exclude` in `team.toml` (checked in `filters.classify`).
+  Sudhanshu now gets SDE-type titles only (SDE, aSDE, SDE-1, SDE intern, software engineer/developer, MTS,
+  backend/full-stack/AI engineer); no cloud, DevOps/SRE, hardware/embedded, data/BI, security, CRM or research.
+  Abhinav's filters are unchanged. Of Sudhanshu's 111 open fits on 27 Oct, 67 pass. Existing Sheet rows keep
+  their old Fits until refreshed. Global non-tech rule `talent` narrowed to recruiting titles (Amazon SDE intern
+  "University Talent Acquisition" and UBS "Graduate Talent Program" were being dropped).
+- `scripts/digest.py`: per-member email of open roles not yet applied (Sheet Applied by) or emailed
+  (`data/state/emailed.json`), focus matches first (`prefer`), with a referral nudge. The watcher sends it via
+  Gmail (scan-jobs step 6). Recipient address lives only in the routine prompt.
+- Gmail connector is attached to the routine: the 18:00 IST run on 27 Oct sent the first digest (19 roles).
+- Digest is now an HTML email (`html` in `digest.json`, sent as Gmail `htmlBody`, plain-text `body` kept as the
+  fallback): role cards with a pay pill coloured by tier, type, short location, posted/found age, an Apply button
+  and a LinkedIn "People you know there" link (1st + 2nd connections at the company); subject names the top-paying
+  companies. Capped at 70 roles per email (`MAX_ROLES`) to stay under Gmail's ~100 KB clipping; the rest go in
+  the next one. A 6-role preview was mailed to Sudhanshu on 27 Oct. The routine prompt (step 4) was
+  updated the same day to send `htmlBody` + plain-text `body`; first HTML run is 28 Oct 08:00 IST.
+
+## 2026-10-27 (18:00 IST watcher run)
+- Scan: 3 new (KLA Full Stack added to Live row 222; Salesforce MTS Backend and Monotype Research Engineer already in Sheet), 4 closed (already Closed in Sheet), 0 board errors. Razorpay AI Builder rejected. web_checks rotated for 8 companies (all manual postings consistent; Zycus AI Intern still open). First digest sent via Gmail (19 roles to Sudhanshu).
+
+## 2026-10-28 (08:00 IST watcher run)
+- Scan: 2 new (Cisco Software Engineer, Rippling SWE I FullStack; Live rows 223-224), 3 Qualcomm rows set Closed, 0 board errors. Elastic AI Tool Admin, ServiceNow SE (2-5 yrs), Ubisoft R&D (C++), Arista SE (5+ yrs) rejected. web_checks rotated for 7 companies (PowerSchool, Global Payments already Closed; UBS/Walmart pages list nothing; D. E. Shaw only senior roles).
+- First HTML digest sent via Gmail (3 roles to Sudhanshu). Note: Google-Sheets update_values takes no value-input-option parameter in this connector (omit it).
+
+## 2026-10-28 (18:00 IST watcher run)
+- Scan: 1 new on Live (Google Data and AI Engineer, row 225; Stripe/Salesforce/Rippling Data Infra/Equifax already in Sheet), 4 set Closed (Google Search, Morningstar, Rippling SWE I, Monotype Research Engineer), 0 board errors. Commvault, GitLab, AMD, Ubisoft rejected. web_checks rotated for Uber, Sapient Priors, Nutanix, IBM (pages give nothing readable). Digest: 5 roles emailed to Sudhanshu.
+- Note: running `scan.py` twice in a run makes the second run's "new/closed" empty (state already updated); sheet_rows works from jobs.json so it is still correct.
+
+## 2026-10-28 (Sudhanshu's machine)
+- Removed Graviton Research Capital from `data/companies.json` (now 261 companies; the scanner no longer reads its
+  Greenhouse board). Its Live row (applied) and Referral tab rows are kept as they are. Its job
+  `gh:gravitonresearchcapital:8764240002` stays `open` in `jobs.json` because the scanner only closes jobs of companies it scans.
+- Nielsen was asked to be added; it was already tracked (tier 0, SmartRecruiters `TheNielsenCompany`), no change.
