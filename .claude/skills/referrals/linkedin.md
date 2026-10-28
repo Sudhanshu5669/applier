@@ -37,3 +37,7 @@ Notes on LinkedIn's pages, learned while finding referral contacts. Nothing pers
   check the post's headline (company/title) against the contact. Adding the company to the query hides most posts.
 - The Connect popup's email box (when shown) asks you to type the member's email; it does not reveal it.
   Menu "Connect" clicked by script from a background tab opened nothing and sent nothing.
+- People search has a monthly cap on free accounts: after it, results show 3 named cards then "LinkedIn
+  Member" rows plus "You've reached the monthly limit for profile searches" (hit 2026-10-28). Post search and
+  1st-degree search may still work; the named cards' `/in/` links are readable from the DOM.
+- `currentCompany` id for IBM is 1009.
