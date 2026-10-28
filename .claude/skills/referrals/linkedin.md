@@ -46,3 +46,8 @@ Notes on LinkedIn's pages, learned while finding referral contacts. Nothing pers
   posting their own work email for referrals; most such posts are for experienced roles. Keep it to 2–4 keywords,
   because longer queries return nothing.
 - LinkedIn's CSP blocks `eval()` on a fresh page load, so a helper saved in localStorage can't be eval'ed. Inline the code.
+- Gmail drafts, safe flow (2026-10-28): open Compose, focus the To field by script and check it took focus, type the address,
+  focus the subject by script, type it, then focus `div[aria-label="Message Body"]` by script and check it took focus
+  BEFORE typing the body. Never use Tab to move between fields: a newline typed while Send has focus SENDS the mail.
+  Close a draft by clicking the dialog's `[aria-label="Save & close"]` by script, not with a coordinate click.
+  A collapsed "Recipients" line needs a real click before the To input can take focus.
