@@ -41,3 +41,8 @@ Notes on LinkedIn's pages, learned while finding referral contacts. Nothing pers
   Member" rows plus "You've reached the monthly limit for profile searches" (hit 2026-10-28). Post search and
   1st-degree search may still work; the named cards' `/in/` links are readable from the DOM.
 - `currentCompany` id for IBM is 1009.
+- Post search (`search/results/content/?keywords=...&sortBy="date_posted"`) still works after the monthly
+  people-search cap. Searches like `IBM referral "ibm.com" resume` or `"in.ibm.com" hiring` surface employees
+  posting their own work email for referrals; most such posts are for experienced roles. Keep it to 2–4 keywords,
+  because longer queries return nothing.
+- LinkedIn's CSP blocks `eval()` on a fresh page load, so a helper saved in localStorage can't be eval'ed. Inline the code.
