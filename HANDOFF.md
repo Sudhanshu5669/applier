@@ -163,3 +163,7 @@ Not yet confirmed:
 ## 2026-10-28 (08:00 IST watcher run)
 - Scan: 2 new (Cisco Software Engineer, Rippling SWE I FullStack; Live rows 223-224), 3 Qualcomm rows set Closed, 0 board errors. Elastic AI Tool Admin, ServiceNow SE (2-5 yrs), Ubisoft R&D (C++), Arista SE (5+ yrs) rejected. web_checks rotated for 7 companies (PowerSchool, Global Payments already Closed; UBS/Walmart pages list nothing; D. E. Shaw only senior roles).
 - First HTML digest sent via Gmail (3 roles to Sudhanshu). Note: Google-Sheets update_values takes no value-input-option parameter in this connector (omit it).
+
+## 2026-10-28 (18:00 IST watcher run)
+- Scan: 1 new on Live (Google Data and AI Engineer, row 225; Stripe/Salesforce/Rippling Data Infra/Equifax already in Sheet), 4 set Closed (Google Search, Morningstar, Rippling SWE I, Monotype Research Engineer), 0 board errors. Commvault, GitLab, AMD, Ubisoft rejected. web_checks rotated for Uber, Sapient Priors, Nutanix, IBM (pages give nothing readable). Digest: 5 roles emailed to Sudhanshu.
+- Note: running `scan.py` twice in a run makes the second run's "new/closed" empty (state already updated); sheet_rows works from jobs.json so it is still correct.

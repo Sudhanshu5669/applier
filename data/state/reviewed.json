@@ -1198,5 +1198,25 @@
     "verdict": "reject",
     "why": "5+ years",
     "date": "2026-10-28"
+  },
+  "gh:commvault:5441176008": {
+    "verdict": "reject",
+    "why": "test automation/cloud admin, not SDE",
+    "date": "2026-10-28"
+  },
+  "gh:gitlab:8916232002": {
+    "verdict": "reject",
+    "why": "release/delivery infra (DevOps), experienced",
+    "date": "2026-10-28"
+  },
+  "jibe:amd:84934": {
+    "verdict": "reject",
+    "why": "experienced GPU architecture modeling",
+    "date": "2026-10-28"
+  },
+  "sr:ubisoft2:744000158233839": {
+    "verdict": "reject",
+    "why": "game-testing automation, CI/CD experience",
+    "date": "2026-10-28"
   }
 }
