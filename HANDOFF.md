@@ -4,7 +4,7 @@ Where the project stands, for the next session (yours, a teammate's, or the clou
 Read this first; update it before you finish. Personal resume status lives in `me/NOTES.md`
 on each person's machine, never here.
 
-_Last updated: 2026-10-28 (referrals: IBM 1 role, 3 contacts, 0 emails, LinkedIn monthly search limit reached; cloud watcher scan: 3 new on Live (Equifax SE I, TransUnion ×2), 2 closed (Cisco SE, Nasdaq), 4 review-list roles rejected, 0 board errors; Sheets connector worked: omit value_input_option on update_values/append_values; web_checks rotated for 5 companies, inconclusive)._
+_Last updated: 2026-10-28 (referrals: IBM 1 role, 5 contacts with email (RocketReach, Abhinav's choice), 8 Gmail drafts; LinkedIn monthly search limit reached; cloud watcher scan: 3 new on Live (Equifax SE I, TransUnion ×2), 2 closed (Cisco SE, Nasdaq), 4 review-list roles rejected, 0 board errors; Sheets connector worked: omit value_input_option on update_values/append_values; web_checks rotated for 5 companies, inconclusive)._
 
 ## IDs
 
