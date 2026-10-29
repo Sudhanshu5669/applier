@@ -4142,5 +4142,77 @@
 "wd:lowes:JR-02651881|2027": [
 "reject",
 "asks for 2+ years"
+],
+"wd:salesforce:JR366273|2027": [
+"reject",
+"asks for 4+ years"
+],
+"wd:salesforce:JR307116|2027": [
+"reject",
+"for 2026 graduates"
+],
+"amazon:10592055|2027": [
+"reject",
+"asks for 3+ years"
+],
+"gh:commvault:5444879008|2027": [
+"reject",
+"asks for 3+ years"
+],
+"gh:commvault:5440365008|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:ServiceNow:744000158496239|2027": [
+"reject",
+"asks for 15+ years"
+],
+"wd:cisco:2028681|2027": [
+"ok",
+"1 year"
+],
+"wd:cisco:2026824|2027": [
+"reject",
+"asks for 6+ years"
+],
+"wd:cisco:2028519|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:cisco:2015025|2027": [
+"ok",
+"0-1 year"
+],
+"jibe:amd:93522|2027": [
+"reject",
+"asks for 5+ years"
+],
+"sr:boschgroup:744000158499259|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:nasdaq:R0026402|2027": [
+"reject",
+"asks for 12+ years"
+],
+"wd:ciena:R032028|2027": [
+"reject",
+"asks for 4+ years"
+],
+"ef:netapp.com:136791|2027": [
+"reject",
+"asks for 5+ years"
+],
+"ef:qualcomm.com:3095831|2027": [
+"ok",
+"1 year"
+],
+"ef:qualcomm.com:3097577|2027": [
+"reject",
+"asks for 2+ years"
+],
+"ef:microsoft.com:200064597|2027": [
+"unclear",
+"no experience level stated"
 ]
 }

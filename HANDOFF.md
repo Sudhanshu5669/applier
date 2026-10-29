@@ -231,3 +231,8 @@ Not yet confirmed:
 - Scan: 0 new, 1 closed (Salesforce Software Engineering MTS, already Closed in Sheet), 1 board error (Qualcomm HTTP 429, rate limit). No Sheet rows needed. Review list empty; web_checks not rotated this run.
 - Inbox: 4 threads, all already handled. Added `Status: Sudhanshu` column (Live col S) from `inbox.py column` (41 statuses). Prep note: Isocode Labs OA (format unpublished). Digest sent (1 coming up, 3 hackathons, 1 news).
 - Note: `inbox.py triage`/`column` take the file before the options (`triage FILE --member ...`).
+
+## 2026-10-29 (18:00 IST watcher run)
+- Scan: 3 new on Live (Cisco Software Engineer x2, Qualcomm Engineer- Camera; rows 226-229 with Microsoft Software Engineering approved from the review list), 2 TransUnion Associate Data Engineer set Closed (rows 218-219), 0 board errors. Commvault Software Engineer (Python) rejected.
+- Inbox: 2 updates (HackerRank SDE Intern interview invite, AI voice take-home, no date; Light & Wonder BI Developer rejected). Status cells S21, S82 updated. Prep note: HackerRank. Digest sent (2 roles). Hackathons/news skipped (evening run); web_checks not rotated.
+- Note: `scan.py --only X` still ran a long time (~10+ min) in the cloud; avoid it, edit reviewed.json and use sheet_rows.py instead.

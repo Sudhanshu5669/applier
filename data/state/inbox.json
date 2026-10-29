@@ -77,7 +77,9 @@
    "1a14894a8eb63133": "1a14894a8eb63133",
    "1a15859c89b27db1": "1a15859c89b27db1",
    "1a145e74f3518f18": "1a145e74f3518f18",
-   "1a146a8d5990d620": "1a146a8d5990d620"
+   "1a146a8d5990d620": "1a146a8d5990d620",
+   "1a186ab67d7b225d": "1a186ab67d7b225d",
+   "1a18697fb348509c": "1a18697fb348509c"
   },
   "messages": {
    "1a18325c5b27d4ed": {
@@ -953,6 +955,30 @@
     "stage": "oa",
     "due": null,
     "detail": "Next steps and their deadlines are in the Isocode Workspace",
+    "emailed": true,
+    "prepped": true
+   },
+   "1a186ab67d7b225d": {
+    "thread": "1a186ab67d7b225d",
+    "date": "2026-10-29",
+    "company": "Light & Wonder",
+    "role": "BI Developer",
+    "job_id": "wd:lnw:R322935",
+    "stage": "rejected",
+    "due": null,
+    "detail": "",
+    "emailed": true,
+    "prepped": false
+   },
+   "1a18697fb348509c": {
+    "thread": "1a18697fb348509c",
+    "date": "2026-10-29",
+    "company": "HackerRank",
+    "role": "Software Development Engineer Intern",
+    "job_id": "gh:hackerrank:8229735",
+    "stage": "interview",
+    "due": null,
+    "detail": "AI voice take-home interview (Chakra), 40 min, one sitting, no deadline stated",
     "emailed": true,
     "prepped": true
    }
