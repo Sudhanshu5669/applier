@@ -4114,5 +4114,33 @@
 "wd:hp:3169518|2027": [
 "reject",
 "asks for 2+ years"
+],
+"gh:singlestore:8052299|2027": [
+"reject",
+"asks for 4+ years"
+],
+"amazon:10591297|2027": [
+"reject",
+"asks for 8+ years"
+],
+"amazon:10591316|2027": [
+"reject",
+"asks for 3+ years"
+],
+"sr:grab:744000158286669|2027": [
+"reject",
+"asks for 3+ years"
+],
+"wd:cisco:2023169|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:transunion:19042765|2027": [
+"reject",
+"asks for 3+ years"
+],
+"wd:lowes:JR-02651881|2027": [
+"reject",
+"asks for 2+ years"
 ]
 }

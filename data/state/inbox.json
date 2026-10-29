@@ -89,7 +89,7 @@
     "stage": "applied",
     "due": null,
     "detail": "",
-    "emailed": false,
+    "emailed": true,
     "prepped": false
    },
    "1a1413285626cf87": {
@@ -101,7 +101,7 @@
     "stage": "applied",
     "due": null,
     "detail": "",
-    "emailed": false,
+    "emailed": true,
     "prepped": false
    },
    "1a17900c4248671c": {
@@ -113,7 +113,7 @@
     "stage": "applied",
     "due": null,
     "detail": "",
-    "emailed": false,
+    "emailed": true,
     "prepped": false
    },
    "1a173732f2c41fae": {
@@ -125,7 +125,7 @@
     "stage": "applied",
     "due": null,
     "detail": "",
-    "emailed": false,
+    "emailed": true,
     "prepped": false
    },
    "1a149ed130af4015": {
@@ -137,7 +137,7 @@
     "stage": "applied",
     "due": null,
     "detail": "",
-    "emailed": false,
+    "emailed": true,
     "prepped": false
    },
    "1a145f366e3e3be6": {
@@ -149,7 +149,7 @@
     "stage": "applied",
     "due": null,
     "detail": "",
-    "emailed": false,
+    "emailed": true,
     "prepped": false
    },
    "1a173697e196235a": {
@@ -161,7 +161,7 @@
     "stage": "applied",
     "due": null,
     "detail": "",
-    "emailed": false,
+    "emailed": true,
     "prepped": false
    },
    "1a15f66d8ddd324a": {
@@ -173,7 +173,7 @@
     "stage": "applied",
     "due": null,
     "detail": "",
-    "emailed": false,
+    "emailed": true,
     "prepped": false
    },
    "1a1498da3e3c4364": {
@@ -185,7 +185,7 @@
     "stage": "applied",
     "due": null,
     "detail": "",
-    "emailed": false,
+    "emailed": true,
     "prepped": false
    },
    "1a172fe25cbb1c8d": {
@@ -197,7 +197,7 @@
     "stage": "applied",
     "due": null,
     "detail": "",
-    "emailed": false,
+    "emailed": true,
     "prepped": false
    },
    "1a161af1b3340091": {
@@ -209,7 +209,7 @@
     "stage": "applied",
     "due": null,
     "detail": "",
-    "emailed": false,
+    "emailed": true,
     "prepped": false
    },
    "1a15abf34c04b94e": {
@@ -221,7 +221,7 @@
     "stage": "applied",
     "due": null,
     "detail": "",
-    "emailed": false,
+    "emailed": true,
     "prepped": false
    },
    "1a172e18be37828a": {
@@ -233,7 +233,7 @@
     "stage": "applied",
     "due": null,
     "detail": "",
-    "emailed": false,
+    "emailed": true,
     "prepped": false
    },
    "1a14924ea5753acd": {
@@ -245,7 +245,7 @@
     "stage": "applied",
     "due": null,
     "detail": "",
-    "emailed": false,
+    "emailed": true,
     "prepped": false
    },
    "1a15f2e4b99bd5a3": {
@@ -257,7 +257,7 @@
     "stage": "applied",
     "due": null,
     "detail": "",
-    "emailed": false,
+    "emailed": true,
     "prepped": false
    },
    "1a15ab6d7aa08478": {
@@ -269,7 +269,7 @@
     "stage": "applied",
     "due": null,
     "detail": "",
-    "emailed": false,
+    "emailed": true,
     "prepped": false
    },
    "1a14638bc0fc068a": {
@@ -281,7 +281,7 @@
     "stage": "applied",
     "due": null,
     "detail": "",
-    "emailed": false,
+    "emailed": true,
     "prepped": false
    },
    "1a13ec110754e6b2": {
@@ -293,7 +293,7 @@
     "stage": "applied",
     "due": null,
     "detail": "",
-    "emailed": false,
+    "emailed": true,
     "prepped": false
    },
    "1a15ae2c1889fbfa": {
@@ -305,7 +305,7 @@
     "stage": "applied",
     "due": null,
     "detail": "",
-    "emailed": false,
+    "emailed": true,
     "prepped": false
    },
    "1a15f429c974480d": {
@@ -317,7 +317,7 @@
     "stage": "applied",
     "due": null,
     "detail": "",
-    "emailed": false,
+    "emailed": true,
     "prepped": false
    },
    "1a14a0e667c249b5": {
@@ -329,7 +329,7 @@
     "stage": "applied",
     "due": null,
     "detail": "",
-    "emailed": false,
+    "emailed": true,
     "prepped": false
    },
    "1a14a0a326f1b5cd": {
@@ -341,7 +341,7 @@
     "stage": "applied",
     "due": null,
     "detail": "",
-    "emailed": false,
+    "emailed": true,
     "prepped": false
    },
    "1a14983117315d64": {
@@ -353,7 +353,7 @@
     "stage": "applied",
     "due": null,
     "detail": "",
-    "emailed": false,
+    "emailed": true,
     "prepped": false
    },
    "1a1491435ff80282": {
@@ -365,7 +365,7 @@
     "stage": "applied",
     "due": null,
     "detail": "",
-    "emailed": false,
+    "emailed": true,
     "prepped": false
    },
    "1a1490f48dbbccea": {
@@ -377,7 +377,7 @@
     "stage": "applied",
     "due": null,
     "detail": "",
-    "emailed": false,
+    "emailed": true,
     "prepped": false
    },
    "1a1490bfc3957b71": {
@@ -389,7 +389,7 @@
     "stage": "applied",
     "due": null,
     "detail": "",
-    "emailed": false,
+    "emailed": true,
     "prepped": false
    },
    "1a1466b2aae2c7a7": {
@@ -401,7 +401,7 @@
     "stage": "applied",
     "due": null,
     "detail": "",
-    "emailed": false,
+    "emailed": true,
     "prepped": false
    },
    "1a1466968a2e6226": {
@@ -413,7 +413,7 @@
     "stage": "applied",
     "due": null,
     "detail": "",
-    "emailed": false,
+    "emailed": true,
     "prepped": false
    },
    "1a1465b9bfbf7b3a": {
@@ -425,7 +425,7 @@
     "stage": "applied",
     "due": null,
     "detail": "",
-    "emailed": false,
+    "emailed": true,
     "prepped": false
    },
    "1a14642216ed2ef1": {
@@ -437,7 +437,7 @@
     "stage": "applied",
     "due": null,
     "detail": "",
-    "emailed": false,
+    "emailed": true,
     "prepped": false
    },
    "1a1463d8cc3dae4e": {
@@ -449,7 +449,7 @@
     "stage": "applied",
     "due": null,
     "detail": "",
-    "emailed": false,
+    "emailed": true,
     "prepped": false
    },
    "1a13eef02fbcfd71": {
@@ -461,7 +461,7 @@
     "stage": "applied",
     "due": null,
     "detail": "",
-    "emailed": false,
+    "emailed": true,
     "prepped": false
    },
    "1a148d52497adf88": {
@@ -473,7 +473,7 @@
     "stage": "applied",
     "due": null,
     "detail": "",
-    "emailed": false,
+    "emailed": true,
     "prepped": false
    },
    "1a145d578462f41a": {
@@ -485,7 +485,7 @@
     "stage": "applied",
     "due": null,
     "detail": "",
-    "emailed": false,
+    "emailed": true,
     "prepped": false
    },
    "1a1413e3d28a8b31": {
@@ -497,7 +497,7 @@
     "stage": "applied",
     "due": null,
     "detail": "",
-    "emailed": false,
+    "emailed": true,
     "prepped": false
    },
    "1a1831b85a7d835a": {
@@ -509,7 +509,7 @@
     "stage": "applied",
     "due": null,
     "detail": "",
-    "emailed": false,
+    "emailed": true,
     "prepped": false
    },
    "1a148a3955214f7e": {
@@ -521,7 +521,7 @@
     "stage": "applied",
     "due": null,
     "detail": "",
-    "emailed": false,
+    "emailed": true,
     "prepped": false
    },
    "1a1489ff07561c8c": {
@@ -533,7 +533,7 @@
     "stage": "applied",
     "due": null,
     "detail": "",
-    "emailed": false,
+    "emailed": true,
     "prepped": false
    },
    "1a172043888f9537": {
@@ -545,7 +545,7 @@
     "stage": "applied",
     "due": null,
     "detail": "",
-    "emailed": false,
+    "emailed": true,
     "prepped": false
    },
    "1a15ab32b8d0d3d0": {
@@ -557,7 +557,7 @@
     "stage": "applied",
     "due": null,
     "detail": "",
-    "emailed": false,
+    "emailed": true,
     "prepped": false
    },
    "1a149f30333778a6": {
@@ -569,7 +569,7 @@
     "stage": "applied",
     "due": null,
     "detail": "",
-    "emailed": false,
+    "emailed": true,
     "prepped": false
    },
    "1a164cb27b894177": {
@@ -581,7 +581,7 @@
     "stage": "applied",
     "due": null,
     "detail": "",
-    "emailed": false,
+    "emailed": true,
     "prepped": false
    },
    "1a15ac9cfa76afe9": {
@@ -593,7 +593,7 @@
     "stage": "applied",
     "due": null,
     "detail": "",
-    "emailed": false,
+    "emailed": true,
     "prepped": false
    },
    "1a13fee04e9b8a08": {
@@ -605,7 +605,7 @@
     "stage": "applied",
     "due": null,
     "detail": "",
-    "emailed": false,
+    "emailed": true,
     "prepped": false
    },
    "1a1790ffdd3ff06f": {
@@ -617,7 +617,7 @@
     "stage": "applied",
     "due": null,
     "detail": "",
-    "emailed": false,
+    "emailed": true,
     "prepped": false
    },
    "1a145e74f3518f18": {
@@ -629,7 +629,7 @@
     "stage": "applied",
     "due": null,
     "detail": "",
-    "emailed": false,
+    "emailed": true,
     "prepped": false
    },
    "1a14a3ab60766070": {
@@ -641,7 +641,7 @@
     "stage": "applied",
     "due": null,
     "detail": "",
-    "emailed": false,
+    "emailed": true,
     "prepped": false
    },
    "1a14894a8eb63133": {
@@ -653,7 +653,7 @@
     "stage": "applied",
     "due": null,
     "detail": "",
-    "emailed": false,
+    "emailed": true,
     "prepped": false
    },
    "1a172f982678e01b": {
@@ -665,7 +665,7 @@
     "stage": "applied",
     "due": null,
     "detail": "",
-    "emailed": false,
+    "emailed": true,
     "prepped": false
    },
    "1a15adef97b4d9aa": {
@@ -677,7 +677,7 @@
     "stage": "applied",
     "due": null,
     "detail": "",
-    "emailed": false,
+    "emailed": true,
     "prepped": false
    },
    "1a14c2140af45953": {
@@ -689,7 +689,7 @@
     "stage": "applied",
     "due": null,
     "detail": "",
-    "emailed": false,
+    "emailed": true,
     "prepped": false
    },
    "1a1488d1610cfc81": {
@@ -701,7 +701,7 @@
     "stage": "oa",
     "due": "2026-10-24",
     "detail": "Online assessment: 100 min coding (2 problems, one with an AI assistant), work simulation, work styl",
-    "emailed": false,
+    "emailed": true,
     "prepped": false
    },
    "1a14f3fb4a07de31": {
@@ -713,7 +713,7 @@
     "stage": "oa_done",
     "due": null,
     "detail": "",
-    "emailed": false,
+    "emailed": true,
     "prepped": false
    },
    "1a150899b210005f": {
@@ -725,7 +725,7 @@
     "stage": "rejected",
     "due": null,
     "detail": "Amazon treats this as an experienced-hire role",
-    "emailed": false,
+    "emailed": true,
     "prepped": false
    },
    "1a1508a84b8629aa": {
@@ -737,7 +737,7 @@
     "stage": "rejected",
     "due": null,
     "detail": "Amazon treats this as an experienced-hire role",
-    "emailed": false,
+    "emailed": true,
     "prepped": false
    },
    "1a1508b458e3316f": {
@@ -749,7 +749,7 @@
     "stage": "rejected",
     "due": null,
     "detail": "Amazon treats this as an experienced-hire role",
-    "emailed": false,
+    "emailed": true,
     "prepped": false
    },
    "1a1508c6a9b8fb8d": {
@@ -761,7 +761,7 @@
     "stage": "rejected",
     "due": null,
     "detail": "Amazon treats this as an experienced-hire role",
-    "emailed": false,
+    "emailed": true,
     "prepped": false
    },
    "1a1508d2dc07410d": {
@@ -773,7 +773,7 @@
     "stage": "rejected",
     "due": null,
     "detail": "Amazon treats this as an experienced-hire role",
-    "emailed": false,
+    "emailed": true,
     "prepped": false
    },
    "1a1508df35fc39c7": {
@@ -785,7 +785,7 @@
     "stage": "rejected",
     "due": null,
     "detail": "Amazon treats this as an experienced-hire role",
-    "emailed": false,
+    "emailed": true,
     "prepped": false
    },
    "1a1508ec9f9244ee": {
@@ -797,7 +797,7 @@
     "stage": "rejected",
     "due": null,
     "detail": "Amazon treats this as an experienced-hire role",
-    "emailed": false,
+    "emailed": true,
     "prepped": false
    },
    "1a14d82adec96eaf": {
@@ -809,7 +809,7 @@
     "stage": "rejected",
     "due": null,
     "detail": "",
-    "emailed": false,
+    "emailed": true,
     "prepped": false
    },
    "1a14d8e0fb0081a7": {
@@ -821,7 +821,7 @@
     "stage": "rejected",
     "due": null,
     "detail": "",
-    "emailed": false,
+    "emailed": true,
     "prepped": false
    },
    "1a14d8f232c2c885": {
@@ -833,7 +833,7 @@
     "stage": "rejected",
     "due": null,
     "detail": "",
-    "emailed": false,
+    "emailed": true,
     "prepped": false
    },
    "1a148f7e9cacdba4": {
@@ -845,7 +845,7 @@
     "stage": "rejected",
     "due": null,
     "detail": "",
-    "emailed": false,
+    "emailed": true,
     "prepped": false
    },
    "1a15f32ad7b2d212": {
@@ -857,7 +857,7 @@
     "stage": "rejected",
     "due": null,
     "detail": "",
-    "emailed": false,
+    "emailed": true,
     "prepped": false
    },
    "1a161a8b59128636": {
@@ -869,7 +869,7 @@
     "stage": "rejected",
     "due": null,
     "detail": "",
-    "emailed": false,
+    "emailed": true,
     "prepped": false
    },
    "1a15f7123b21b64e": {
@@ -881,7 +881,7 @@
     "stage": "rejected",
     "due": null,
     "detail": "",
-    "emailed": false,
+    "emailed": true,
     "prepped": false
    },
    "1a167f77b056fd8e": {
@@ -893,7 +893,7 @@
     "stage": "closed",
     "due": null,
     "detail": "",
-    "emailed": false,
+    "emailed": true,
     "prepped": false
    },
    "1a14f2b8e02e2e33": {
@@ -905,7 +905,7 @@
     "stage": "oa",
     "due": null,
     "detail": "AI recruiter screen, 15 min, logistics only",
-    "emailed": false,
+    "emailed": true,
     "prepped": false
    },
    "1a154852aad3f480": {
@@ -917,7 +917,7 @@
     "stage": "oa_done",
     "due": null,
     "detail": "AI recruiter screen done",
-    "emailed": false,
+    "emailed": true,
     "prepped": false
    },
    "1a154448d88b58bd": {
@@ -929,7 +929,7 @@
     "stage": "rejected",
     "due": null,
     "detail": "",
-    "emailed": false,
+    "emailed": true,
     "prepped": false
    },
    "1a167eb03ceb6f13": {
@@ -941,7 +941,7 @@
     "stage": "rejected",
     "due": null,
     "detail": "",
-    "emailed": false,
+    "emailed": true,
     "prepped": false
    },
    "1a162c1b013343d3": {
@@ -953,8 +953,8 @@
     "stage": "oa",
     "due": null,
     "detail": "Next steps and their deadlines are in the Isocode Workspace",
-    "emailed": false,
-    "prepped": false
+    "emailed": true,
+    "prepped": true
    }
   },
   "checked": "2026-10-29"

@@ -226,3 +226,8 @@ Not yet confirmed:
   India roles IBM tags "Entry Level" or "Internship" are read; job pages are behind an AWS WAF bot check, so
   descriptions can't be read to judge "Professional" roles (1,151 of 1,153 India roles on 29 Oct). On 29 Oct the
   two entry-level roles were a quality analyst and an executive-referral requisition: nothing matched.
+
+## 2026-10-29 (08:00 IST watcher run)
+- Scan: 0 new, 1 closed (Salesforce Software Engineering MTS, already Closed in Sheet), 1 board error (Qualcomm HTTP 429, rate limit). No Sheet rows needed. Review list empty; web_checks not rotated this run.
+- Inbox: 4 threads, all already handled. Added `Status: Sudhanshu` column (Live col S) from `inbox.py column` (41 statuses). Prep note: Isocode Labs OA (format unpublished). Digest sent (1 coming up, 3 hackathons, 1 news).
+- Note: `inbox.py triage`/`column` take the file before the options (`triage FILE --member ...`).
