@@ -55,3 +55,8 @@ Notes on LinkedIn's pages, learned while finding referral contacts. Nothing pers
 - Post search `<Company> referral resume` (sorted by date) can surface an employee's own post offering referrals
   for the exact role, with their criteria and preferred channel (HackerRank 2026-10-30: a senior SWE asked for a DM
   with resume + one proof). Read the whole post ("…more") and match the DM to what it asks for.
+- Off-LinkedIn source that works (2026-10-30, HackerRank 9 emails): the company's GitHub org public members
+  (`api.github.com/orgs/<org>/public_members`; HackerRank's org is `interviewstreet`) plus each member's profile README
+  (`raw.githubusercontent.com/<login>/<login>/main/README.md`) and personal site often carry an email the person published.
+  For names from elsewhere, GitHub user search by `"<name>" in:name`, kept only when company/bio names the employer.
+  Unauthenticated GitHub API: 60 core / 10 search requests per hour; space calls ~7 s.
