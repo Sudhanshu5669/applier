@@ -115,6 +115,13 @@ General:
 - Uses the Chrome profile's Google account; check it's the person's.
 - At most 3 applications per candidate per 30 days.
 - "Browse for résumé" creates its file input only on click: hand the upload to the person.
+- Before Apply, read the Review page: the Careers profile is parsed from an old resume and can carry a wrong
+  resume file, a wrong PIN, a project misread as a second job, and stray skills (e.g. "Salesforce", "Lead Generation").
+  Fix them under Edit profile → "Submit profile & continue". Phones saved as "+91…" in the number box fail
+  validation ("Invalid phone number"): keep one phone, digits only. Degree is required ("Missing response…" toast).
+  Skill chips: the Remove button works with a ref click; a JS check can still see hidden copies, so verify on screen.
+- Self-identification needs its consent box ticked even when every answer is "I choose not to disclose"; the
+  final Apply stays disabled until the privacy-consent box on Review is ticked. After Apply it lands on /dashboard.
 
 ## Amazon (`amazon.jobs`)
 - Needs sign-in. Apply via `/applicant/jobs/<id>/apply`.
@@ -128,12 +135,17 @@ General:
   straight to `careers.cisco.com/global/en/hvhapply?jobSeqNo=CISCISGLOBAL<id>EXTERNALENGLOBAL`.
 - After every file upload (step-1 parse and step-2 "Additional attachments") Cisco pops a native
   browser alert ("uploaded") that blocks the tab and looks like a freeze to the browser tools. Ask the
-  person to click OK on it, then carry on. The step-1 parse saves its data (step 2 comes back prefilled).
+  person to click OK on it, then carry on.
+  Better (2026-10-30): run `window.alert=function(m){window.__lastAlert=String(m)}` on the form page before
+  the upload; no native alert appears and nothing is handed over. Re-run it after each step change. The step-1 parse saves its data (step 2 comes back prefilled).
 - Native selects there ignore `form_input`; set them with JS (`value` + `change` event) one at a time and
   read them back: answering one can re-render or reveal others. The earliest-start date needs typing
   into the date field (dd-mm-yyyy digits); a JS-set value fails validation.
 - "Pursuing further education: Yes" reveals a checkbox list that can arrive with "Doctorate" ticked:
   untick it and tick Bachelor's. Check the Review page before Submit.
+- Step 1 asks "issued a Cisco Employee ID or email?" (Yes/No radios) and How-did-you-hear (form_input works on
+  that select). Step 3 also asks office days per week (0-1 / 2-4 / 5) after the start date; form_input sets the
+  step-3 selects fine. The step-2 skills box gets "Salesforce" from the parse: remove it.
 - "Highest level of education you have completed" means completed: a student answers
   High School and "pursuing further education: Yes".
 
