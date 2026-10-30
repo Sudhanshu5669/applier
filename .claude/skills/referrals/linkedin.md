@@ -52,3 +52,6 @@ Notes on LinkedIn's pages, learned while finding referral contacts. Nothing pers
   Close a draft by clicking the dialog's `[aria-label="Save & close"]` by script, not with a coordinate click.
   A collapsed "Recipients" line needs a real click before the To input can take focus.
 - Company people page (2026-10-26): `linkedin.com/company/<slug>/people/`, then type a keyword in "Search employees by title, keyword or school" and press Enter; the cards list current employees with degree and mutual connections, much cleaner than keyword search (HackerRank: 1 real employee in keyword search, 9+ via the people page). `find` returns the profile hrefs.
+- Post search `<Company> referral resume` (sorted by date) can surface an employee's own post offering referrals
+  for the exact role, with their criteria and preferred channel (HackerRank 2026-10-30: a senior SWE asked for a DM
+  with resume + one proof). Read the whole post ("…more") and match the DM to what it asks for.
