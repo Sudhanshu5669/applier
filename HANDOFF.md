@@ -236,3 +236,8 @@ Not yet confirmed:
 - Scan: 3 new on Live (Cisco Software Engineer x2, Qualcomm Engineer- Camera; rows 226-229 with Microsoft Software Engineering approved from the review list), 2 TransUnion Associate Data Engineer set Closed (rows 218-219), 0 board errors. Commvault Software Engineer (Python) rejected.
 - Inbox: 2 updates (HackerRank SDE Intern interview invite, AI voice take-home, no date; Light & Wonder BI Developer rejected). Status cells S21, S82 updated. Prep note: HackerRank. Digest sent (2 roles). Hackathons/news skipped (evening run); web_checks not rotated.
 - Note: `scan.py --only X` still ran a long time (~10+ min) in the cloud; avoid it, edit reviewed.json and use sheet_rows.py instead.
+
+## 2026-10-30 (08:00 IST watcher run)
+- Scan: 2 new (Google Software Engineer, Full Stack added to Live row 230; TransUnion Associate Data Engineer already Closed), 1 closed (Monotype Research Engineer, Live row 90 set Closed), 0 board errors. Atlassian Data Platform Engineer rejected (3+ yrs). web_checks: Intuit and Media.net (nothing listed); Arcesium (HTTP 429) and MakeMyTrip (503) not checked.
+- Inbox: 1 update (HackerRank SDE Intern test done). Fixed Status cells: Light & Wonder BI Developer is row 81 (Rejected 29 Oct); row 82 had been wrongly marked and is cleared. Digest sent (2 roles, 6 hackathons, 1 news).
+- Note: sheet_rows.py `closed_ids` lists every closed job ever; compare with the Sheet's Posting column and include Backup job ids in `--existing`. The checkout may be a detached HEAD; push with `git push origin HEAD:main`.

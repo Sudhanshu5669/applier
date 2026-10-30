@@ -1228,5 +1228,10 @@
   "verdict": "reject",
   "why": "test automation/QA, mentors peers, infra experience",
   "date": "2026-10-29"
+ },
+ "atlassian:27589": {
+  "verdict": "reject",
+  "why": "3+ years required",
+  "date": "2026-10-30"
  }
 }

@@ -4214,5 +4214,37 @@
 "ef:microsoft.com:200064597|2027": [
 "unclear",
 "no experience level stated"
+],
+"atlassian:27589|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:salesforce:JR362247|2027": [
+"reject",
+"asks for 3+ years"
+],
+"google:82108273099973318|2027": [
+"reject",
+"asks for 2+ years"
+],
+"google:126573622838862534|2027": [
+"ok",
+"1 year"
+],
+"google:108715629858431686|2027": [
+"reject",
+"asks for 5+ years"
+],
+"amazon:10592247|2027": [
+"reject",
+"asks for 3+ years"
+],
+"ef:netapp.com:136700|2027": [
+"reject",
+"asks for 2+ years"
+],
+"ef:netapp.com:136672|2027": [
+"reject",
+"asks for 2+ years"
 ]
 }
