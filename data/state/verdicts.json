@@ -4246,5 +4246,57 @@
 "ef:netapp.com:136672|2027": [
 "reject",
 "asks for 2+ years"
+],
+"gh:rubrik:8161018|2027": [
+"reject",
+"asks for 4+ years"
+],
+"wd:cisco:2027017|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:cisco:2026640|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:cisco:2030171|2027": [
+"ok",
+"1 year"
+],
+"wd:philips:590723|2027": [
+"unclear",
+"no experience level stated"
+],
+"ashby:plane:0076054c-1df5-4f73-88b0-2af635e20f51|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:ptc:JR112473|2027": [
+"ok",
+"1 year"
+],
+"wd:marvell:2602787|2027": [
+"reject",
+"asks for 8+ years"
+],
+"wd:nxp:R-10067579|2027": [
+"unclear",
+"no experience level stated"
+],
+"ef:qualcomm.com:3098386|2027": [
+"unclear",
+"no experience level stated"
+],
+"ef:qualcomm.com:3096158|2027": [
+"reject",
+"asks for 4+ years"
+],
+"ef:microsoft.com:200062621|2027": [
+"reject",
+"asks for 5+ years"
+],
+"ef:microsoft.com:200046578|2027": [
+"reject",
+"asks for 2+ years"
 ]
 }

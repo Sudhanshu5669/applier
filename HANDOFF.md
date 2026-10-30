@@ -241,3 +241,8 @@ Not yet confirmed:
 - Scan: 2 new (Google Software Engineer, Full Stack added to Live row 230; TransUnion Associate Data Engineer already Closed), 1 closed (Monotype Research Engineer, Live row 90 set Closed), 0 board errors. Atlassian Data Platform Engineer rejected (3+ yrs). web_checks: Intuit and Media.net (nothing listed); Arcesium (HTTP 429) and MakeMyTrip (503) not checked.
 - Inbox: 1 update (HackerRank SDE Intern test done). Fixed Status cells: Light & Wonder BI Developer is row 81 (Rejected 29 Oct); row 82 had been wrongly marked and is cleared. Digest sent (2 roles, 6 hackathons, 1 news).
 - Note: sheet_rows.py `closed_ids` lists every closed job ever; compare with the Sheet's Posting column and include Backup job ids in `--existing`. The checkout may be a detached HEAD; push with `git push origin HEAD:main`.
+
+## 2026-10-30 (18:00 IST watcher run)
+- Scan: 6 new (Live rows 231-236: Cisco SE x2, Google SWE Full Stack, PTC Associate Software Analyst, Philips Data Science/AI Intern, Qualcomm WLAN Firmware; Rubrik and Salesforce already in Sheet), 3 set Closed (Tower AI/ML intern row 8, Pure Storage MTS-Exa row 105, PTC JR112163 row 181), 0 board errors. Cisco 2026640 approved; Cisco 2027017 (5+ yrs), Plane DevOps, NXP Data Engineer rejected.
+- Inbox: 5 threads, all already handled, no updates. No prep notes. Digest sent (2 roles). Hackathons/news skipped (evening run).
+- web_checks: IQVIA (410 gone), Myntra (maintenance page), PhonePe, Eternal (no listings readable) rotated; Arcesium (429), MakeMyTrip (timeout), Oracle (403) not checked.

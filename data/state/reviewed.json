@@ -1233,5 +1233,25 @@
   "verdict": "reject",
   "why": "3+ years required",
   "date": "2026-10-30"
+ },
+ "wd:cisco:2027017": {
+  "verdict": "reject",
+  "why": "5+ yrs, mentoring, test engineering",
+  "date": "2026-10-30"
+ },
+ "wd:cisco:2026640": {
+  "verdict": "ok",
+  "why": "entry-level IOS XE C/Linux, academic experience ok",
+  "date": "2026-10-30"
+ },
+ "ashby:plane:0076054c-1df5-4f73-88b0-2af635e20f51": {
+  "verdict": "reject",
+  "why": "DevOps",
+  "date": "2026-10-30"
+ },
+ "wd:nxp:R-10067579": {
+  "verdict": "reject",
+  "why": "data engineer, chip maker",
+  "date": "2026-10-30"
  }
 }
