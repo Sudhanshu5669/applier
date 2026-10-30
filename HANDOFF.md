@@ -246,3 +246,6 @@ Not yet confirmed:
 - Scan: 6 new (Live rows 231-236: Cisco SE x2, Google SWE Full Stack, PTC Associate Software Analyst, Philips Data Science/AI Intern, Qualcomm WLAN Firmware; Rubrik and Salesforce already in Sheet), 3 set Closed (Tower AI/ML intern row 8, Pure Storage MTS-Exa row 105, PTC JR112163 row 181), 0 board errors. Cisco 2026640 approved; Cisco 2027017 (5+ yrs), Plane DevOps, NXP Data Engineer rejected.
 - Inbox: 5 threads, all already handled, no updates. No prep notes. Digest sent (2 roles). Hackathons/news skipped (evening run).
 - web_checks: IQVIA (410 gone), Myntra (maintenance page), PhonePe, Eternal (no listings readable) rotated; Arcesium (429), MakeMyTrip (timeout), Oracle (403) not checked.
+
+## 2026-10-31 (Sudhanshu's machine)
+- Applied: Microsoft Software Engineering (Live 228; Applied by now Sudhanshu + Abhinav). Board note: Microsoft's resume upload re-parses and overwrites contact fields (see boards.md).

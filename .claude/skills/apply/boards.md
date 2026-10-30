@@ -110,6 +110,10 @@ General:
 
 ## Microsoft (`apply.careers.microsoft.com`)
 - Sign-in wall (Microsoft, LinkedIn, Google or Facebook): hand over.
+- The sign-in can lapse between runs: hand it over again. One-page form: location, resume, contact, work
+  authorization, gender, 4 candidate questions, 3 acknowledgment boxes, Submit; success URL ends /apply/success.
+- Uploading a new resume re-parses it and overwrites Contact Information: first and last name both became the
+  joined full name, and address, country, state, city and PIN were cleared. Re-check and refill them after the upload.
 
 ## Google careers
 - Uses the Chrome profile's Google account; check it's the person's.
