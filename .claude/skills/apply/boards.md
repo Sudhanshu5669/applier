@@ -248,3 +248,29 @@ General:
 ### Greenhouse: Graviton (2026-10-26)
 - Form asks "All India Rank (JEE Advance)" and "Department Rank" (both free text, required); "NA - ..." was accepted.
 - School dropdown has no Chitkara; choose "Other". Degree "B.Tech", discipline "Computer Science". Country is a flag dropdown: type India, click "India +91".
+
+## Notes from 2026-10-31
+- PayPal (Eightfold): the "Data Privacy Agreement" modal after the resume upload can make screenshots time out
+  for a while (looks like a frozen tab); wait and take another screenshot, then click "I Agree". Given/Family
+  name typed while a stale "cannot be left blank" error shows: retype by real click + Tab to clear it. The
+  declaration date picker has a "Today" button. Comboboxes: a real click (by `find` ref) opens them, then a
+  script click on the `[role=option]` works.
+- Rippling: the CV parse can truncate the LinkedIn URL (dropped trailing digits); check it. A posting whose page
+  redirected to the openings list one day was live again the next: re-check before treating it as gone.
+- KLA (`kla.wd1`, account needed): "How did you hear" is a two-level prompt (Corporate Website > Company Career
+  Site). Typing in Workday's Country Phone Code search and pressing Enter can pick the wrong country (Albania);
+  remove the chip and search "+91". Application Questions: AI-matching opt-in/out, basic requirements, work
+  eligibility, sponsorship, years (No prior / 0-2 / ...), third-party KLA work. Workday Select One buttons: click,
+  type the option's first letters, Enter.
+- SmartRecruiters oneclick-ui (Bosch, 2026-10-31): the form is built from shadow-DOM web components; `find`,
+  `read_page` and `file_upload` can't reach the inputs and screenshots may time out for a few minutes after
+  load. Text inputs can be set by walking shadow roots (native value setter + composed input/change events);
+  the resume dropzone needs the person. Uploading the resume re-parses and clears LinkedIn/website: refill.
+  Bosch's screening page asks PAN (person types it), preferred location (Bangalore/Coimbatore/Hyderabad/Pune/
+  Other), qualification, notice, experience (Fresher/1-2/...), gender, current/expected annual INR.
+- DiscoverDollar (Keka, `discoverdollar.keka.com/careers/jobdetails/164757`): a Jobfound listing links here.
+  The form ends with a text CAPTCHA above Apply Now: hand it over. Keka's parse fills experience/education
+  but leaves phone code and gender empty, marks the current job as ended, and adds "Salesforce" to skills.
+- Wellfound (signed in): Apply opens a modal with a location box ("too broad": pick a city) and a required
+  "What interests you" textarea (React: after a script set, type a space + Backspace so it registers). Success
+  shows "Your application has been sent" plus an optional AI video interview (the person's choice).

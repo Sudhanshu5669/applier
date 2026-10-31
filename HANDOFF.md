@@ -362,3 +362,12 @@ stopped a duplicate submission.
   matches a member, but has no row in Live or Backup. Since it is no longer "new", a scan will
   not add it. Other applied-but-unrowed jobs may exist; a sheet_rows reconciliation pass against
   open jobs would find them.
+
+## 2026-10-31 /apply run (Abhinav's machine)
+- Applied 13 (10 Live incl. Graviton, PayPal x2, Cisco x2, Qualcomm, Rippling FullStack, KLA; Backup: Bosch,
+  DiscoverDollar, Magi). Live row 224 (Rippling SWE I FullStack) is live again although it 404'd on 30 Oct.
+- Board notes added in `.claude/skills/apply/boards.md`: PayPal modal/screenshot stall, Rippling LinkedIn
+  truncation, KLA Workday prompts, SmartRecruiters oneclick-ui shadow DOM (Bosch), Keka CAPTCHA (DiscoverDollar), Wellfound.
+- Referral method that worked without LinkedIn: RocketReach free name search, then GitHub user search in Chrome
+  (`github.com/search?type=users&q=<company> location:<city>`; the web UI isn't API-rate-limited) and each user's
+  own README (`raw.githubusercontent.com/<login>/<login>/main/README.md`) for an email they publish.
