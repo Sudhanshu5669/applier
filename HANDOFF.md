@@ -345,3 +345,20 @@ details are in each person's own `me/NOTES.md`.
 - Scan: 0 new, 0 closed, 0 board errors. Review list (Amazon Alexa for Shopping 3+ yrs, Jump HPC 5+ yrs, State Street Cloud Platform 10+ yrs) all rejected. No Sheet changes needed; Status column unchanged.
 - Inbox: HackerRank SDE Intern and SingleStore application confirmations recorded (SingleStore not in Sheet). Digest sent (2 coming up, 2 confirmations). Hackathons/news skipped (evening run); web_checks not rotated.
 - Fixed `scripts/digest.py`: `top` was undefined (NameError, from the 2026-10-31 reorder); now the roles matching the member's `prefer` focus.
+
+## 2026-10-31 /apply guard: the apply log can disagree with the Sheet and the inbox
+A `/apply` run on a Stripe URL turned out to be a role applied to two weeks earlier. Three
+records disagreed: the Sheet said applied, the inbox had the confirmation, and `me/apply_log.md`
+had no Stripe entry at all, so the log (which `/apply` reads to skip settled jobs) would not have
+stopped a duplicate submission.
+
+- Worth checking the Sheet's `Applied by` and the member's inbox state, not just the apply log,
+  before opening a form. The inbox confirmation is the strongest evidence: it comes from the
+  employer.
+- A confirmation email recorded with `job_id: null` hides which role it was for. Stripe's
+  28 Oct mail was stored as a generic "Stripe application"; the subject line named the role.
+  Worth having `inbox.py` keep the role from the body when the job id can't be matched.
+- Gap found: Stripe's "Software Engineer, New Grad" (gh:stripe:8130876) is open in jobs.json and
+  matches a member, but has no row in Live or Backup. Since it is no longer "new", a scan will
+  not add it. Other applied-but-unrowed jobs may exist; a sheet_rows reconciliation pass against
+  open jobs would find them.
