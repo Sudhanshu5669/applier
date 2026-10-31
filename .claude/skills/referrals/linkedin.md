@@ -60,3 +60,19 @@ Notes on LinkedIn's pages, learned while finding referral contacts. Nothing pers
   (`raw.githubusercontent.com/<login>/<login>/main/README.md`) and personal site often carry an email the person published.
   For names from elsewhere, GitHub user search by `"<name>" in:name`, kept only when company/bio names the employer.
   Unauthenticated GitHub API: 60 core / 10 search requests per hour; space calls ~7 s.
+- Follower count as a targeting filter (2026-10-31, HackerRank): the company People page
+  (`/company/<slug>/people/`) supports a "Where they live" facet (click India; it sets
+  `?facetGeoRegion=102713980`) plus the employee keyword box, and **the result cards print the
+  follower count** ("3K followers", "48K followers") for members who have a large one. So a
+  low-follower shortlist can be built from the cards, before opening any profile. "Show more
+  results" is a button at the end of the list; clicking it by script three times loaded 48 cards.
+- Reading a follower count off a profile: take the **first** `N followers` match in the page text.
+  Later matches are companies in "People also viewed"/"People also follow" (the recurring
+  5,698,205 / 15,208,861 / 34,645,246 numbers are those, not the person). A profile that shows no
+  follower count at all displays only "500+ connections"; that means a small following, but no
+  number is visible, so do not record one. Wait ~6 s after navigating: a 3 s wait returned nulls
+  on profiles that did have a count.
+- The People page's default (unfiltered) list is "associated members", not employees: it includes
+  HackerRank Campus Crew students, people with HackerRank badges ("5-star SQL") and ex-employees.
+  Filter card headlines for a segment naming the company that is not prefixed Ex-/Former and is
+  not a badge or campus-programme mention.

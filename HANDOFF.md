@@ -310,3 +310,23 @@ about a year, 8 with nothing stated. Those 27 were what the digest used to lead 
 Note: `scan.py` and `digest.py` need Python 3.11+ for `tomllib`; this Windows machine has 3.10,
 so neither runs locally here. Only the cloud watcher runs them. Verified instead with
 `py_compile` plus a standalone re-judge and a digest-order preview.
+
+## 2026-10-31 Referrals: low-follower targeting (method note)
+A second HackerRank pass asked for employees with a small following, on the theory that the
+3K-48K-follower people get far more referral requests. Worth reusing for other companies.
+
+- The company People page (`/company/<slug>/people/`) takes a "Where they live" facet (India sets
+  `?facetGeoRegion=102713980`) and a keyword box, and **its cards print follower counts**, so the
+  shortlist can be built before opening any profile. "Show more results" clicked 3 times by
+  script loaded 48 of 193 matches.
+- On a profile, the person's own follower count is the **first** "N followers" in the page text;
+  later ones belong to companies in the sidebar. Wait ~6 s after navigating, or the count reads
+  as absent. A profile showing no count displays only "500+ connections".
+- The default People list is "associated members", not employees: it mixes in Campus Crew
+  students, badge holders ("5-star SQL") and ex-employees, so filter headlines for a segment
+  naming the company that is not prefixed Ex-/Former.
+- Result for HackerRank: 8 profiles opened (cap is 15 per role), 5 contacts kept, 2 with a
+  confirmed count under 1000, 1 with an email already found by the 2026-10-30 GitHub-org pass.
+  Details and drafts stay in the person's own `me/`.
+
+These notes are in `.claude/skills/referrals/linkedin.md`.
