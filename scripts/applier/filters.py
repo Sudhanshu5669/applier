@@ -143,14 +143,80 @@ _FRESH = re.compile(
     r"\b(new grads?|new college grads?|university grads?|freshers?|fresh graduates?|recent graduates?|entry[- ]level|"
     r"0\s*(?:-|–|to)\s*[12]\s*(?:years?|yrs?)|no (?:prior )?experience (?:is )?required|early[- ]career (?:engineer|talent|program)|"
     r"campus hir\w*|graduating (?:in|students?|class)|university graduates?|recent grads?|final[- ]year students?)\b", re.I)
+# Years written as words ("a minimum of three years of experience").
+_WORD_NUM = {"one": 1, "two": 2, "three": 3, "four": 4, "five": 5, "six": 6, "seven": 7,
+             "eight": 8, "nine": 9, "ten": 10, "eleven": 11, "twelve": 12}
+_YEARS_WORD = re.compile(
+    r"(?:minimum|min\.?|at least|over)?\s*(" + "|".join(_WORD_NUM) + r")\s*(?:\+|plus)?\s*"
+    r"(?:years?|yrs?)(?:'|’)?\s*(?:of)?\s*(?:[\w/&,-]+\s){0,5}?(?:experience|exp\b|work|industry|professional)",
+    re.I)
+# "18 months of industry experience" is more than a year.
+_MONTHS = re.compile(
+    r"(?:minimum|min\.?|at least|over)?\s*(\d{1,3})\s*(?:\+|plus)?\s*months?\s*(?:of)?\s*"
+    r"(?:[\w/&,-]+\s){0,5}?(?:experience|exp\b|work|industry|professional)", re.I)
+# A years figure that the description itself marks as optional or satisfiable by study
+# ("internships count", "academic projects", "preferred") must not disqualify a student.
+_SOFTENED = re.compile(
+    r"\b(preferred|desirable|nice to have|a plus|internships?(?: and projects?)? count|academic|coursework|"
+    r"personal projects?|or equivalent)\b", re.I)
+# Wording that says the years must be real paid work, so nothing can soften them. Amazon's
+# "3+ years non-internship professional experience" is the case this exists for.
+_NEVER_SOFT = re.compile(
+    r"\bnon[- ]?intern(ship)?\b|\bexcluding internships?\b|\bpost[- ](graduation|degree|qualification)\b|"
+    r"\bfull[- ]time professional\b|\bpaid (work|professional)\b", re.I)
+# How far from a years figure a softening phrase still counts as attached to it. Searching the
+# whole description is wrong: job ads carry a "Preferred qualifications" heading far away from
+# the hard minimum in "Basic qualifications".
+_NEAR = 120
+# A ceiling, not a minimum, and usually a sign the role is meant for new graduates. Stripe's
+# new-grad posting says candidates "should have no more than 18 months of professional
+# experience"; read as a minimum that wrongly rejected the role.
+_CEILING = re.compile(
+    r"\b(no more than|not more than|no longer than|at most|fewer than|less than|under|up to|"
+    r"maximum of|max\.? of|within|only)\s*(?:a|an|the)?\s*$", re.I)
+
 _BATCH = re.compile(
     r"(?:graduat\w*|batch|class of|passing out|pass[- ]?out|completion|degree)\D{0,40}?\b(20[2-3]\d)\b"
     r"(?:\s*(?:/|,|or|and|&|-|–)\s*(20[2-3]\d))?", re.I)
 
 
+def minimums(text):
+    """Every stated minimum in a description, as (years, waivable) pairs.
+
+    A figure counts as waivable only when softening wording sits next to it, within _NEAR
+    characters. "Non-internship" or "post-graduation" next to the figure makes it hard
+    whatever else is nearby."""
+    out = []
+    for rx in (_YEARS, _YEARS_LABEL, _YEARS_WORD, _MONTHS):
+        for m in rx.finditer(text):
+            g = m.group(1)
+            if rx is _YEARS_WORD:
+                n = _WORD_NUM[g.lower()]
+            elif rx is _MONTHS:
+                v = int(g)
+                if not 12 < v <= 180:
+                    continue
+                n = round(v / 12)
+            else:
+                n = int(g)
+                if n > 15:
+                    continue
+            if _CEILING.search(text[max(0, m.start() - 40):m.start() + 1]):
+                continue  # "no more than 18 months" is an upper limit, not a requirement
+            near = text[max(0, m.start() - _NEAR):m.end() + _NEAR]
+            out.append((n, bool(_SOFTENED.search(near)) and not _NEVER_SOFT.search(near)))
+    return out
+
+
 def experience_verdict(text, grad_year=None):
     """Judge a job description for a graduating student.
-    Returns ("ok" | "reject" | "unclear", reason)."""
+    Returns ("ok" | "reject" | "unclear", reason).
+
+    A stated minimum wins over fresher wording: a description asking for 4+ years does not
+    become entry level because an EEO or culture line somewhere in it says "entry-level" or
+    "we also hire recent graduates". When the two genuinely conflict the answer is "unclear",
+    so the role reaches the review list instead of being silently accepted or silently dropped.
+    """
     if not text:
         return "unclear", "no description"
     if grad_year:
@@ -161,11 +227,67 @@ def experience_verdict(text, grad_year=None):
         if plausible and grad_year not in plausible:
             return "reject", f"for {'/'.join(map(str, sorted(plausible)))} graduates"
     # Use the largest stated minimum: "Bachelor's + 2 years OR Master's + 1 year" means 2 for a B.E.
-    mins = [int(m.group(1)) for rx in (_YEARS, _YEARS_LABEL) for m in rx.finditer(text) if int(m.group(1)) <= 15]
-    need = max(mins) if mins else None
+    mins = minimums(text)
+    need = max((n for n, _ in mins), default=None)
+    hard = max((n for n, soft in mins if not soft), default=None)
     fresh = _FRESH.search(text)
+    if hard is not None and hard >= 2:
+        # A real minimum of paid work. Fresher wording elsewhere in the ad does not undo it,
+        # but it does mean the ad contradicts itself, so a human should look rather than
+        # the role being dropped silently.
+        if fresh:
+            return "unclear", f"asks for {hard}+ years yet also says {fresh.group(0).strip()!r}"
+        return "reject", f"asks for {hard}+ years"
+    if need is not None and need >= 2:
+        # Only figures the ad itself marks as waivable are left ("or equivalent", "preferred",
+        # "internships count"). With fresher wording too, it is a real entry-level posting:
+        # Stripe's "Software Engineer, New Grad" asks for 2 years "or equivalent".
+        if fresh:
+            return "ok", fresh.group(0).strip()
+        return "unclear", f"asks for {need}+ years but says it can be waived"
     if fresh:
         return "ok", fresh.group(0).strip()
     if need is not None:
-        return ("ok", f"{need} year{'' if need == 1 else 's'}") if need <= 1 else ("reject", f"asks for {need}+ years")
+        return "ok", f"{need} year{'' if need == 1 else 's'}"
     return "unclear", "no experience level stated"
+
+
+# Titles that name the level outright, so the description's silence doesn't matter:
+# "Interim Engineering Intern_2027_SW" and "2027 Campus Hire_Engineer_SW" are campus roles
+# whatever their description says. Deliberately excludes "SDE I" / "Engineer I" / "Associate",
+# which big companies also use for roles that screen for a year of paid work.
+STRONG_ENTRY = [
+    r"\bintern(ship)?\b", r"\btrainee\b", r"\bapprentice", r"\bco-?op\b", r"\bcampus\b",
+    r"\bnew grad", r"\bnew college grad", r"\bfresher", r"\bgraduate\b", r"\bgrad hir",
+    r"\buniversity\b", r"\bcollege\b", r"\bentry[- ]level\b", r"\bearly career\b",
+    r"\bleadership development program\b", r"\bgraduate program\b",
+]
+
+
+def entry_grade(why, title=None, kind=None, grad_year=None):
+    """How entry level a matched role really is.
+    0 = plainly entry level or an intern role, 1 = asks for about a year of professional
+    experience (a stretch for someone still graduating), 2 = the description never said.
+    The digest orders roles by this so real entry-level postings come first.
+
+    The title wins when it names the level: a 2027 campus or intern posting is entry level
+    even though its description gives no years, which is the common case on Qualcomm's and
+    ION's boards and used to sink those roles to the bottom of the digest."""
+    t = (title or "").replace("_", " ")
+    if kind == "intern" or (t and _any(STRONG_ENTRY, t)):
+        return 0
+    if t and grad_year and re.search(rf"\b{grad_year}\b", t):
+        return 0
+    w = (why or "").strip().lower()
+    if not w:
+        return 2
+    if any(k in w for k in ("no experience level", "no years", "no level stated", "no description",
+                            "not stated", "asks for", "conflict")):
+        return 2
+    # Explicitly waivable or study-satisfiable: treat as entry level.
+    if any(k in w for k in ("preferred", "internships", "projects count", "academic", "equivalent",
+                            "intern", "fresher", "new grad", "graduate", "campus", "entry")):
+        return 0
+    if re.match(r"^(1\s*(?:\+|year)|0\s*(?:-|–|to)\s*1\s*year|1\s*(?:-|–|to)\s*\d)", w):
+        return 1
+    return 0

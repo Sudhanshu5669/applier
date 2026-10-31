@@ -253,3 +253,60 @@ Not yet confirmed:
 ## 2026-10-31 (08:00 IST watcher run)
 - Scan: 4 new (PayPal Backend (Java) and iOS added to Live rows 237-238; PayPal Data Engineer is Abhinav-only; Rippling SWE I FullStack reappeared, Live row 224 set back to Open), 3 closed (PTC Associate Software Analyst row 234 and Philips Data Science/AI Intern row 235 set Closed; Salesforce MTS Backend already Closed), 0 board errors, review list empty. Qualcomm WLAN Firmware (row 236) was already in the Sheet.
 - Inbox: Microsoft Software Engineering application confirmed (Live S228 = Applied 31 Oct); two HackerRank Orchestrate marketing mails ignored. No prep notes. Digest sent (3 roles, 6 hackathons, 2 news). web_checks not rotated.
+## 2026-10-31 sweep and /apply run
+- Full scan: 193 boards, 85 matching open roles, 4 new (PayPal x3, Rippling FullStack), 3 closed. 68 companies have no scanned board; career pages checked by hand, mostly dead or JS-only.
+- Entry-level roles checked against JDs: most fail on years or tier-college rules. Applied outside the Sheet: Pramana, iRage, Quantbox, SingleStore. Hevo x2 and ION were already applied on Oct 15-16.
+- Leads not yet checked: Flipkart (turbohire), Navi (turbohire), CarDekho (darwinbox), Synopsys software-engineering list, Nutanix India full list, PhonePe openings, Amazon SDE I.
+
+## 2026-10-31 Experience filter: four bugs found and fixed (Sudhanshu's machine)
+Prompted by the digest being full of roles that want 1-4 years. The scans were never the
+problem: they finish twice a day, 0 board errors, and descriptions are read (1082 cached
+verdicts, none empty, 683 rejected on years). The filter and the digest order were wrong.
+
+1. **A fresher phrase anywhere beat a stated minimum.** `_FRESH` was checked before the years
+   figure, so an ad asking for 4+ years was accepted whole because an EEO or culture line said
+   "entry-level" or "we also hire recent graduates". This contradicted the rule in CLAUDE.md
+   ("largest stated minimum years wins"). Now the minimum is computed first; a real minimum of
+   2+ years rejects, and fresher wording alongside it makes the role `unclear` (review list)
+   rather than an accept or a silent drop.
+2. **Years written as words or months were invisible.** "a minimum of three years" and
+   "18 months of industry experience" both read as "no experience level stated" and were
+   accepted blind. Added `_YEARS_WORD` and `_MONTHS`.
+3. **"Preferred" anywhere made a hard minimum look waivable.** Job ads carry a "Preferred
+   qualifications" heading far from the hard minimum in "Basic qualifications", so a global
+   check softened nearly every Amazon ad. Softening now only counts within `_NEAR` (120 chars)
+   of the figure, and `_NEVER_SOFT` ("non-internship", "post-graduation") blocks it outright.
+   Amazon's "SDE, Alexa For Shopping" (3+ years non-internship) correctly rejects again, which
+   matches the hand decision to skip it on 2026-10-21.
+4. **A ceiling read as a minimum.** Stripe's new-grad ad says candidates "should have no more
+   than 18 months of professional experience"; that parsed as a 2-year minimum and would have
+   demoted a genuine new-grad role. `_CEILING` now skips upper limits ("no more than", "at
+   most", "up to", "fewer than").
+
+`minimums(text)` is the new helper returning (years, waivable) pairs; `experience_verdict`
+keeps its ("ok" | "reject" | "unclear", reason) contract, so `verdicts.json` entries stay
+2-element lists.
+
+**Digest order (`scripts/digest.py`).** It sorted by pay tier alone, so tier-3 "SDE I, 1 year"
+roles led every email and real entry-level postings were pushed past `MAX_ROLES`. New key:
+`entry_grade` first, then interns, then the member's `prefer` focus, then pay. Sections are now
+"Entry level and interns" / "Asks for about a year" / "Level not stated".
+
+`entry_grade(why, title, kind, grad_year)` in `filters.py` grades a matched role 0/1/2. The
+title wins when it names the level: "Interim Engineering Intern_2027_SW" and "2027 Campus
+Hire_Engineer_SW" give no years in their descriptions, so they used to be graded "level not
+stated" and sank to the bottom of the digest. `STRONG_ENTRY` deliberately excludes "SDE I",
+"Engineer I" and "Associate", which big companies use for roles screening for a year of work.
+
+**State.** All 97 open postings on readable boards were re-judged against the fixed rules
+(descriptions refetched; `data/state/verdicts.json` rewritten). 302 stale accept/unclear cache
+entries for postings not currently open were dropped, so **the next scan will refetch those
+descriptions and run longer than usual**. The 683 year-based rejects were kept as they are; a
+full re-judge of those is optional cleanup, and would only ever add candidates back.
+
+Result for Sudhanshu's 57 open fits: 22 genuinely entry level (8 of them interns), 27 that want
+about a year, 8 with nothing stated. Those 27 were what the digest used to lead with.
+
+Note: `scan.py` and `digest.py` need Python 3.11+ for `tomllib`; this Windows machine has 3.10,
+so neither runs locally here. Only the cloud watcher runs them. Verified instead with
+`py_compile` plus a standalone re-judge and a digest-order preview.

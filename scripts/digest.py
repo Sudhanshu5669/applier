@@ -32,7 +32,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
-from applier.filters import classify  # noqa: E402
+from applier.filters import classify, entry_grade  # noqa: E402
 from sheet_rows import TIER_LABEL, TYPE_LABEL, load, same_title, same_url  # noqa: E402
 import inbox  # noqa: E402
 
@@ -386,13 +386,20 @@ def main():
 
     prefer = m.get("prefer", [])
     tier = lambda j: (companies.get(j.get("company_id")) or {}).get("tier", 0)
-    roles.sort(key=lambda j: (-tier(j), j["company"], j["title"]))
+    grade = lambda j: entry_grade((j.get("fits") or {}).get(a.member), j.get("title"),
+                                  j.get("type"), m.get("graduation_year"))
+    focus = lambda j: 0 if any(re.search(p, j["title"], re.I) for p in prefer) else 1
+    interns_first = lambda j: 0 if j.get("type") == "intern" else 1
+    # How entry level the role really is comes first, then interns, then the member's focus,
+    # and only then pay. Sorting by pay alone buried the 2027 intern and new-grad postings
+    # under big-name "SDE I" roles that screen for a year of professional experience.
+    roles.sort(key=lambda j: (grade(j), interns_first(j), focus(j), -tier(j), j["company"], j["title"]))
     roles = roles[:MAX_ROLES]   # the rest are not marked emailed, so the next digest has them
-    top = [j for j in roles if any(re.search(p, j["title"], re.I) for p in prefer)]
-    rest = [j for j in roles if j not in top]
+    at_grade = lambda n: [j for j in roles if grade(j) == n]
     sections = [(t, sub, js) for t, sub, js in (
-        ("Best fit for you", "Backend, full-stack and AI titles", top),
-        ("Other SDE roles", "Still entry level and in India, just outside your focus", rest)) if js]
+        ("Entry level and interns", "Interns first, then new-grad and 0-2 year postings", at_grade(0)),
+        ("Asks for about a year", "Worth a shot, but these screen for a year of paid work", at_grade(1)),
+        ("Level not stated", "The description never said; check the posting before spending time", at_grade(2))) if js]
 
     extra = json.loads(Path(a.extras).read_text(encoding="utf-8")) if a.extras else {}
     x = inbox_news(a.member, extra)
