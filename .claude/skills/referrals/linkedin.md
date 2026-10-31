@@ -63,8 +63,11 @@ Notes on LinkedIn's pages, learned while finding referral contacts. Nothing pers
 - Follower count as a targeting filter (2026-10-31, HackerRank): the company People page
   (`/company/<slug>/people/`) supports a "Where they live" facet (click India; it sets
   `?facetGeoRegion=102713980`) plus the employee keyword box, and **the result cards print the
-  follower count** ("3K followers", "48K followers") for members who have a large one. So a
-  low-follower shortlist can be built from the cards, before opening any profile. "Show more
+  follower count** ("3K followers", "48K followers") for SOME members. **Do not treat a card
+  with no follower count as a low-follower person**: at Stripe (2026-10-31) two cards showed no
+  count whose profiles had 16,722 and 15,123 followers, and the same happened at HackerRank
+  (5,661). The cards are a useful first pass for excluding obviously large accounts, but a real
+  follower filter needs the profile opened. "Show more
   results" is a button at the end of the list; clicking it by script three times loaded 48 cards.
 - Reading a follower count off a profile: take the **first** `N followers` match in the page text.
   Later matches are companies in "People also viewed"/"People also follow" (the recurring

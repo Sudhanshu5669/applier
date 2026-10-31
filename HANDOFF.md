@@ -316,8 +316,8 @@ A second HackerRank pass asked for employees with a small following, on the theo
 3K-48K-follower people get far more referral requests. Worth reusing for other companies.
 
 - The company People page (`/company/<slug>/people/`) takes a "Where they live" facet (India sets
-  `?facetGeoRegion=102713980`) and a keyword box, and **its cards print follower counts**, so the
-  shortlist can be built before opening any profile. "Show more results" clicked 3 times by
+  ?facetGeoRegion=102713980) and a keyword box, and its cards print follower counts for SOME
+  people. A card with no count does NOT mean a small following (Stripe 2026-10-31: two such cards had 16,722 and 15,123 followers), so a real follower filter still needs the profile opened. "Show more results" clicked 3 times by
   script loaded 48 of 193 matches.
 - On a profile, the person's own follower count is the **first** "N followers" in the page text;
   later ones belong to companies in the sidebar. Wait ~6 s after navigating, or the count reads
