@@ -249,3 +249,7 @@ Not yet confirmed:
 
 ## 2026-10-31 (Sudhanshu's machine)
 - Applied: Microsoft Software Engineering (Live 228; Applied by now Sudhanshu + Abhinav). Board note: Microsoft's resume upload re-parses and overwrites contact fields (see boards.md).
+
+## 2026-10-31 (08:00 IST watcher run)
+- Scan: 4 new (PayPal Backend (Java) and iOS added to Live rows 237-238; PayPal Data Engineer is Abhinav-only; Rippling SWE I FullStack reappeared, Live row 224 set back to Open), 3 closed (PTC Associate Software Analyst row 234 and Philips Data Science/AI Intern row 235 set Closed; Salesforce MTS Backend already Closed), 0 board errors, review list empty. Qualcomm WLAN Firmware (row 236) was already in the Sheet.
+- Inbox: Microsoft Software Engineering application confirmed (Live S228 = Applied 31 Oct); two HackerRank Orchestrate marketing mails ignored. No prep notes. Digest sent (3 roles, 6 hackathons, 2 news). web_checks not rotated.

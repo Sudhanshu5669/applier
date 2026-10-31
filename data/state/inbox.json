@@ -80,7 +80,10 @@
    "1a146a8d5990d620": "1a146a8d5990d620",
    "1a186ab67d7b225d": "1a186ab67d7b225d",
    "1a18697fb348509c": "1a18697fb348509c",
-   "1a18852e944b3c85": "1a18852e944b3c85"
+   "1a18852e944b3c85": "1a18852e944b3c85",
+   "1a18d27102abd6c4": "1a18d27102abd6c4",
+   "1a18d47524af4b0a": "1a18d47524af4b0a",
+   "1a18ed4eb366c9dd": "1a18ed4eb366c9dd"
   },
   "messages": {
    "1a18325c5b27d4ed": {
@@ -994,8 +997,44 @@
     "detail": "Chakra round completed",
     "emailed": true,
     "prepped": false
+   },
+   "1a18ed4eb366c9dd": {
+    "thread": "1a18ed4eb366c9dd",
+    "date": "2026-10-31",
+    "company": "Microsoft",
+    "role": "Software Engineering",
+    "job_id": "ef:microsoft.com:200064597",
+    "stage": "applied",
+    "due": null,
+    "detail": "",
+    "emailed": true,
+    "prepped": false
+   },
+   "1a18d27102abd6c4": {
+    "thread": "1a18d27102abd6c4",
+    "date": "2026-10-30",
+    "company": "HackerRank",
+    "role": null,
+    "job_id": null,
+    "stage": "ignore",
+    "due": null,
+    "detail": "",
+    "emailed": false,
+    "prepped": false
+   },
+   "1a18d47524af4b0a": {
+    "thread": "1a18d47524af4b0a",
+    "date": "2026-10-30",
+    "company": "HackerRank",
+    "role": null,
+    "job_id": null,
+    "stage": "ignore",
+    "due": null,
+    "detail": "",
+    "emailed": false,
+    "prepped": false
    }
   },
-  "checked": "2026-10-30"
+  "checked": "2026-10-31"
  }
 }

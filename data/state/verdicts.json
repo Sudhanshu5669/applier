@@ -4298,5 +4298,29 @@
 "ef:microsoft.com:200046578|2027": [
 "reject",
 "asks for 2+ years"
+],
+"amazon:10593656|2027": [
+"reject",
+"asks for 3+ years"
+],
+"amazon:10593690|2027": [
+"reject",
+"asks for 3+ years"
+],
+"ef:paypal.com:R0138270|2027": [
+"ok",
+"1 year"
+],
+"ef:paypal.com:R0138550|2027": [
+"ok",
+"1 year"
+],
+"sr:ubisoft2:744000158789335|2027": [
+"reject",
+"asks for 5+ years"
+],
+"ef:netapp.com:136914|2027": [
+"reject",
+"asks for 8+ years"
 ]
 }
