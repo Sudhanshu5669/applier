@@ -330,3 +330,13 @@ A second HackerRank pass asked for employees with a small following, on the theo
   Details and drafts stay in the person's own `me/`.
 
 These notes are in `.claude/skills/referrals/linkedin.md`.
+
+## 2026-10-31 Resume pipeline can go stale silently
+If someone updates their resume PDF outside the repo, `me/resume.tex` keeps its old content and
+every file `/tailor-resume` produces inherits it, with nothing warning that the generated resume
+is older than the PDF being attached by hand. Found on this machine: the base .tex was 11 days
+behind the PDF, and all 22 tailored .tex files were missing a bullet the PDF had.
+
+Worth adding to `/tailor-resume`: compare the mtime (and ideally the extracted text) of
+`me/resume.pdf` against `me/resume.tex` and stop if the PDF is newer. No personal content here;
+details are in each person's own `me/NOTES.md`.
