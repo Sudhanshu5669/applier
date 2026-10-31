@@ -1253,5 +1253,20 @@
   "verdict": "reject",
   "why": "data engineer, chip maker",
   "date": "2026-10-30"
+ },
+ "amazon:10478388": {
+  "verdict": "reject",
+  "why": "3+ yrs non-internship",
+  "date": "2026-10-31"
+ },
+ "gh:jumptrading:5555988": {
+  "verdict": "reject",
+  "why": "5+ yrs HPC sysadmin",
+  "date": "2026-10-31"
+ },
+ "wd:statestreet:R-794846": {
+  "verdict": "reject",
+  "why": "10+ yrs cloud API",
+  "date": "2026-10-31"
  }
 }

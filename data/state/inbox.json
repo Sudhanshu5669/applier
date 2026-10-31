@@ -83,7 +83,9 @@
    "1a18852e944b3c85": "1a18852e944b3c85",
    "1a18d27102abd6c4": "1a18d27102abd6c4",
    "1a18d47524af4b0a": "1a18d47524af4b0a",
-   "1a18ed4eb366c9dd": "1a18ed4eb366c9dd"
+   "1a18ed4eb366c9dd": "1a18ed4eb366c9dd",
+   "1a1917941135e2ae": "1a1917941135e2ae",
+   "1a191558b1a108ab": "1a191558b1a108ab"
   },
   "messages": {
    "1a18325c5b27d4ed": {
@@ -1032,6 +1034,30 @@
     "due": null,
     "detail": "",
     "emailed": false,
+    "prepped": false
+   },
+   "1a1917941135e2ae": {
+    "thread": "1a1917941135e2ae",
+    "date": "2026-10-31",
+    "company": "HackerRank",
+    "role": "Software Development Engineer Intern",
+    "job_id": null,
+    "stage": "applied",
+    "due": null,
+    "detail": "application received",
+    "emailed": true,
+    "prepped": false
+   },
+   "1a191558b1a108ab": {
+    "thread": "1a191558b1a108ab",
+    "date": "2026-10-31",
+    "company": "SingleStore",
+    "role": "unspecified",
+    "job_id": null,
+    "stage": "applied",
+    "due": null,
+    "detail": "application received",
+    "emailed": true,
     "prepped": false
    }
   },

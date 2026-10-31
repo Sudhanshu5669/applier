@@ -406,6 +406,7 @@ def main():
     x["events"] = (extra.get("events") or [])[:MAX_EVENTS]
     x["news"] = (extra.get("news") or [])[:MAX_NEWS]
 
+    top = [j for j in roles if focus(j) == 0]
     n = len(roles)
     names = list(dict.fromkeys(short_company(j["company"]) for j in roles))
     by_pay = [short_company(j["company"]) for j in sorted(roles, key=lambda j: -tier(j))]

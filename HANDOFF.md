@@ -340,3 +340,8 @@ behind the PDF, and all 22 tailored .tex files were missing a bullet the PDF had
 Worth adding to `/tailor-resume`: compare the mtime (and ideally the extracted text) of
 `me/resume.pdf` against `me/resume.tex` and stop if the PDF is newer. No personal content here;
 details are in each person's own `me/NOTES.md`.
+
+## 2026-10-31 (18:00 IST watcher run)
+- Scan: 0 new, 0 closed, 0 board errors. Review list (Amazon Alexa for Shopping 3+ yrs, Jump HPC 5+ yrs, State Street Cloud Platform 10+ yrs) all rejected. No Sheet changes needed; Status column unchanged.
+- Inbox: HackerRank SDE Intern and SingleStore application confirmations recorded (SingleStore not in Sheet). Digest sent (2 coming up, 2 confirmations). Hackathons/news skipped (evening run); web_checks not rotated.
+- Fixed `scripts/digest.py`: `top` was undefined (NameError, from the 2026-10-31 reorder); now the roles matching the member's `prefer` focus.
