@@ -296,4 +296,6 @@ General:
   (select2 dropdowns; real clicks, options open above the box): <12 months experience, enrolled, expect degree within 6 months, highest degree,
   course, CGPA>=7. The course list had 9 options all labelled "Yes" (bug). Then 4 legal Yes/No radios (script click works) and Submit;
   success page `/Success`. Talent community, SMS consent: No.
+- Deutsche Bank (`careers.db.com`, 2026-11-01): navigating to the site twice disconnected the Claude in Chrome extension and closed the browser window.
+  Avoid it in the browser; read it with WebSearch or curl instead. Its India graduate and technology programmes are campus-only (apply through the college placement cell).
 
