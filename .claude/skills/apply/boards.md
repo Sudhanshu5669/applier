@@ -274,3 +274,10 @@ General:
 - Wellfound (signed in): Apply opens a modal with a location box ("too broad": pick a city) and a required
   "What interests you" textarea (React: after a script set, type a space + Backspace so it registers). Success
   shows "Your application has been sent" plus an optional AI video interview (the person's choice).
+- TransUnion Associate Developer (`transunion.wd5`, 2026-11-01): 6 steps, no account-free path (Create Account first; the person does it).
+  My Information: "How did you hear" is two-level (Corporate Website > TransUnion Careers Site); address is Building / Door
+  Number / Street Number. Work and Education can stay empty with a resume uploaded. Application Questions: PwC work, contractual
+  obligations, prior TransUnion work (Yes/No), compensation (free text with currency), notice period (Yes reveals a "Please specify"
+  box). Questions 2: years excluding internships (bands, "0 - 2 years"), open to relocation. Voluntary Disclosures: Gender, Primary
+  Nationality (long list: scroll the list to India, typing doesn't jump) and a terms checkbox. Dropdown options were not found by a
+  script `[role=option]` search on the Questions 2 page: real clicks via `find` refs worked. Success: "Application Submitted" popup.

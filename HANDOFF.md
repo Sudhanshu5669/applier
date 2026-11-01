@@ -384,3 +384,11 @@ stopped a duplicate submission.
 - Expect the next watcher run to report a burst of new roles (dry-run found 9 new, 77 to review by hand, mostly HPE, Citi,
   Nvidia) and not a normal day's count. Work the review list as usual; Mastercard still has no entry-level India title
   (only "Software Engineer II", which `classify` treats as senior).
+
+## 2026-11-01 /apply run (Sudhanshu's machine)
+- Applied: TransUnion Associate Developer (Workday req 19042914, Bengaluru; `wd:transunion:19042914`). It was not in Live or
+  Backup and not in `jobs.json` when applied (posted ~30 Oct), so there is no Sheet row to mark; the next scan may add one
+  with an empty Applied by.
+- Board note for TransUnion's questionnaire added to `.claude/skills/apply/boards.md` (nationality list needs a scrolled click; script
+  option lookup failed on Questions 2, real clicks worked).
+
