@@ -85,7 +85,8 @@
    "1a18d47524af4b0a": "1a18d47524af4b0a",
    "1a18ed4eb366c9dd": "1a18ed4eb366c9dd",
    "1a1917941135e2ae": "1a1917941135e2ae",
-   "1a191558b1a108ab": "1a191558b1a108ab"
+   "1a191558b1a108ab": "1a191558b1a108ab",
+   "1a193dc0ddb999af": "1a193dc0ddb999af"
   },
   "messages": {
    "1a18325c5b27d4ed": {
@@ -1059,8 +1060,20 @@
     "detail": "application received",
     "emailed": true,
     "prepped": false
+   },
+   "1a193dc0ddb999af": {
+    "thread": "1a193dc0ddb999af",
+    "date": "2026-11-01",
+    "company": "HackerRank",
+    "role": "Software Development Engineer Intern",
+    "job_id": "gh:hackerrank:8229735",
+    "stage": "interview",
+    "due": null,
+    "detail": "AI voice recruiter screen (Chakra), ~15 min, logistics only, self-paced",
+    "emailed": true,
+    "prepped": true
    }
   },
-  "checked": "2026-10-31"
+  "checked": "2026-11-01"
  }
 }

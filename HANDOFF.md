@@ -371,3 +371,8 @@ stopped a duplicate submission.
 - Referral method that worked without LinkedIn: RocketReach free name search, then GitHub user search in Chrome
   (`github.com/search?type=users&q=<company> location:<city>`; the web UI isn't API-rate-limited) and each user's
   own README (`raw.githubusercontent.com/<login>/<login>/main/README.md`) for an email they publish.
+
+## 2026-11-01 (08:00 IST watcher run)
+- Scan: 0 new, 0 closed, 0 board errors, review list empty. No new Live/Backup rows.
+- Inbox: HackerRank SDE Intern got an AI recruiter-screen invite (Live S21 = "Interview invite 1 Nov"); other threads already handled. Prep note written. Digest sent (1 coming up, 5 hackathons, 2 news).
+- web_checks: Juspay, Urban Company, Postman (nothing listed); Arcesium (429), Navi/Oracle (403), MakeMyTrip (timeout) not checked.
