@@ -79,3 +79,7 @@ Notes on LinkedIn's pages, learned while finding referral contacts. Nothing pers
   HackerRank Campus Crew students, people with HackerRank badges ("5-star SQL") and ex-employees.
   Filter card headlines for a segment naming the company that is not prefixed Ex-/Former and is
   not a badge or campus-programme mention.
+- Personal-site links on a profile are wrapped as `linkedin.com/safety/go?url=<encoded>`; read them with `new URL(a.href).searchParams.get('url')`
+  on `a[href*="safety/go"]` (printing the raw decoded href gets blocked by the browser tool). Free-tier Render sites can sit on a
+  cold-start page for minutes.
+- GitHub name search for engineers at large employers (TransUnion, 2026-11-01, 5 people): same-name accounts only, 0 emails, 0 confirmed matches.
