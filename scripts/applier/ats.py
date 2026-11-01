@@ -145,11 +145,14 @@ def workday(cfg):
     Sweeps searchText 'India' (Workday's full-text search covers location), up to 1000 postings."""
     host, tenant, site = cfg["host"], cfg["tenant"], cfg["site"]
     api = f"https://{host}/wday/cxs/{tenant}/{site}/jobs"
-    out, seen, offset = [], set(), 0
+    out, seen = [], set()
     for query in cfg.get("queries", ["India"]):
-        offset = 0
+        offset, total = 0, None
         while offset < 1000:
             d = http(api, data={"appliedFacets": {}, "limit": 20, "offset": offset, "searchText": query})
+            # Workday sends `total` on the first page only (0 on every later page), so keep that one.
+            if total is None:
+                total = d.get("total", 0)
             posts = d.get("jobPostings", [])
             for j in posts:
                 path = j.get("externalPath", "")
@@ -174,7 +177,7 @@ def workday(cfg):
                     "_ref": path,
                 })
             offset += 20
-            if not posts or offset >= d.get("total", 0):
+            if not posts or offset >= total:
                 break
     return out
 
