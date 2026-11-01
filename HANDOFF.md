@@ -397,3 +397,4 @@ stopped a duplicate submission.
   linkedin.com/ (looked like a logout, was not).
 - 2026-11-01 /apply (Sudhanshu): Magi Engineering Intern applied via Wellfound (Backup row 5, Applied by set). Wellfound onboarding notes in boards.md;
   its Pune intern search lists ~72 jobs, an unscanned source.
+- 2026-11-01 /apply (Sudhanshu): Intuit Software Engineer 1 (Bangalore, Avature) applied from a link he supplied; not in the Sheet. Avature form notes in boards.md.

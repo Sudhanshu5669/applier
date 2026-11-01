@@ -288,4 +288,12 @@ General:
   Resume (optional; the upload is parsed, then "Skip for now" avoids adding 31 parsed items), then the job page. Open
   `<job url>?autoOpenApplication=true` to get the modal: one custom question, then "Send application". Option lists need real clicks on screenshots.
   Success shows an optional AI video interview upsell. The Wellfound jobs page for Pune interns shows ~72 results (a supply source).
+- Intuit (`jobs.intuit.com` -> `intuit.avature.net`, Avature, 2026-11-01): Apply Now goes to `/externalCareers/JobApplication?pipelineId=<id>`. "First time here" resume
+  upload: `file_upload` onto the "My Computer" file input works, but its Continue is hidden; click the second `button[type=submit]` of
+  `#manualRegisterMethodsForm` by script. The parse fills most of the Register page (name, email, city, school, job); fix Major (it wrote the degree
+  name), set Mobile phone, zip, LinkedIn, Degree/graduated, Current position. A password (10+ chars, no personal info, no 4 sequential
+  characters, no common words) is required: the person types it, and a rejected one only shows after Next. Then 5 screening questions
+  (select2 dropdowns; real clicks, options open above the box): <12 months experience, enrolled, expect degree within 6 months, highest degree,
+  course, CGPA>=7. The course list had 9 options all labelled "Yes" (bug). Then 4 legal Yes/No radios (script click works) and Submit;
+  success page `/Success`. Talent community, SMS consent: No.
 
