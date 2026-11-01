@@ -86,7 +86,12 @@
    "1a18ed4eb366c9dd": "1a18ed4eb366c9dd",
    "1a1917941135e2ae": "1a1917941135e2ae",
    "1a191558b1a108ab": "1a191558b1a108ab",
-   "1a193dc0ddb999af": "1a193dc0ddb999af"
+   "1a193dc0ddb999af": "1a193dc0ddb999af",
+   "1a196612fe6e43c2": "1a196612fe6e43c2",
+   "1a1968c7c008238c": "1a1968c7c008238c",
+   "1a19664cbb2b739a": "1a19664cbb2b739a",
+   "1a1964392624db28": "1a1964392624db28",
+   "1a1968f816290574": "1a1968f816290574"
   },
   "messages": {
    "1a18325c5b27d4ed": {
@@ -1072,6 +1077,66 @@
     "detail": "AI voice recruiter screen (Chakra), ~15 min, logistics only, self-paced",
     "emailed": true,
     "prepped": true
+   },
+   "1a196612fe6e43c2": {
+    "thread": "1a196612fe6e43c2",
+    "date": "2026-11-01",
+    "company": "Intuit",
+    "role": "Software Engineer 1",
+    "job_id": null,
+    "stage": "applied",
+    "due": null,
+    "detail": "",
+    "emailed": true,
+    "prepped": false
+   },
+   "1a1968c7c008238c": {
+    "thread": "1a1968c7c008238c",
+    "date": "2026-11-01",
+    "company": "AITAINMENT",
+    "role": null,
+    "job_id": null,
+    "stage": "applied",
+    "due": null,
+    "detail": "",
+    "emailed": true,
+    "prepped": false
+   },
+   "1a19664cbb2b739a": {
+    "thread": "1a19664cbb2b739a",
+    "date": "2026-11-01",
+    "company": "Timbre",
+    "role": null,
+    "job_id": null,
+    "stage": "applied",
+    "due": null,
+    "detail": "",
+    "emailed": true,
+    "prepped": false
+   },
+   "1a1964392624db28": {
+    "thread": "1a1964392624db28",
+    "date": "2026-11-01",
+    "company": "Magi",
+    "role": "Engineering Intern (Frontend + AI)",
+    "job_id": "manual:magi:engineering-intern-frontend-ai",
+    "stage": "applied",
+    "due": null,
+    "detail": "",
+    "emailed": true,
+    "prepped": false
+   },
+   "1a1968f816290574": {
+    "thread": "1a1968f816290574",
+    "date": "2026-11-01",
+    "company": "Runmivo",
+    "role": null,
+    "job_id": null,
+    "stage": "applied",
+    "due": null,
+    "detail": "",
+    "emailed": true,
+    "prepped": false
    }
   },
   "checked": "2026-11-01"

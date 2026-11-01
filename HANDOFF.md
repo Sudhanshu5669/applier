@@ -398,3 +398,9 @@ stopped a duplicate submission.
 - 2026-11-01 /apply (Sudhanshu): Magi Engineering Intern applied via Wellfound (Backup row 5, Applied by set). Wellfound onboarding notes in boards.md;
   its Pune intern search lists ~72 jobs, an unscanned source.
 - 2026-11-01 /apply (Sudhanshu): Intuit Software Engineer 1 (Bangalore, Avature) applied from a link he supplied; not in the Sheet. Avature form notes in boards.md.
+
+## 2026-11-01 (18:00 IST watcher run)
+- Scan (first after the Workday pagination fix): 9 new on Live (rows 239-247: Applied Materials Python Cloud Developer, Citi Mainframe C10, HPE Cloud Developer / Software Systems Engineer-Devops / Systems-Software Engineer I, Intel Software Application Development Engineer, JioStar intern, TransUnion Associate Developer, eBay MTS 1 Backend), 1 closed (Rubrik Cloud: Azure, row 5), 0 board errors. 80 on the review list, 15 judged (14 reject, HPE Fullstack Developer 1210369 ok; it enters the Sheet on the next scan). 65 review roles still unjudged (HPE, Citi, NVIDIA, Deutsche Bank, Intel...).
+- TransUnion Associate Developer (row 247): Sudhanshu applied on 1 Nov outside the Sheet; Applied by left empty (belongs to the people), so the digest listed it.
+- Inbox: 5 application confirmations (Intuit SE1, Wellfound: Magi, AITAINMENT, Timbre, Runmivo), no tests or interviews. Fixed None-role crash in `inbox.py`/`digest.py` for confirmations without a role. Backup has no Status column. Digest sent (4 roles). Hackathons/news skipped (evening run).
+- web_checks: Synopsys, Zepto, UKG (nothing readable).

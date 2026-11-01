@@ -232,7 +232,7 @@ def applications(member):
     for mid, t in sorted(msgs.items(), key=lambda kv: (kv[1].get("date", ""), kv[0])):
         if t["stage"] in ("other", "ignore"):
             continue
-        key = t.get("job_id") or (t["company"].lower(), re.sub(r"\W+", " ", t.get("role", "").lower()).strip())
+        key = t.get("job_id") or (t["company"].lower(), re.sub(r"\W+", " ", (t.get("role") or "").lower()).strip())
         cur = apps.get(key)
         if cur and cur["stage"] in FINAL and t["stage"] not in FINAL:
             continue

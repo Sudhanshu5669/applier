@@ -1268,5 +1268,85 @@
   "verdict": "reject",
   "why": "10+ yrs cloud API",
   "date": "2026-10-31"
+ },
+ "wd:hpe:1210369": {
+  "verdict": "ok",
+  "why": "no years stated, UI/full stack, nothing senior",
+  "date": "2026-11-01"
+ },
+ "wd:hpe:1213673": {
+  "verdict": "reject",
+  "why": "6-9 yrs",
+  "date": "2026-11-01"
+ },
+ "wd:hpe:1212231": {
+  "verdict": "reject",
+  "why": "3-6 yrs",
+  "date": "2026-11-01"
+ },
+ "wd:hpe:1210111": {
+  "verdict": "reject",
+  "why": "4-6 yrs",
+  "date": "2026-11-01"
+ },
+ "wd:hpe:1216890": {
+  "verdict": "reject",
+  "why": "4-7 yrs",
+  "date": "2026-11-01"
+ },
+ "wd:hpe:1216503": {
+  "verdict": "reject",
+  "why": "6+ yrs",
+  "date": "2026-11-01"
+ },
+ "wd:hpe:1216505": {
+  "verdict": "reject",
+  "why": "6+ yrs",
+  "date": "2026-11-01"
+ },
+ "wd:hpe:1214721": {
+  "verdict": "reject",
+  "why": "5-8 yrs",
+  "date": "2026-11-01"
+ },
+ "wd:lseg:R0122852": {
+  "verdict": "reject",
+  "why": "proven experience, design docs",
+  "date": "2026-11-01"
+ },
+ "wd:transunion:19042881": {
+  "verdict": "reject",
+  "why": "3 yrs minimum",
+  "date": "2026-11-01"
+ },
+ "wd:analogdevices:R266038": {
+  "verdict": "reject",
+  "why": "2-5 yrs",
+  "date": "2026-11-01"
+ },
+ "wd:citi:26996227": {
+  "verdict": "reject",
+  "why": "4+ yrs",
+  "date": "2026-11-01"
+ },
+ "wd:citi:26995604": {
+  "verdict": "reject",
+  "why": "2-5 yrs",
+  "date": "2026-11-01"
+ },
+ "wd:citi:26998982": {
+  "verdict": "reject",
+  "why": "experienced Java/Kafka/microservices stack",
+  "date": "2026-11-01"
+ },
+ "wd:hpe:1216822": {
+  "verdict": "reject",
+  "why": "5-7 yrs",
+  "date": "2026-11-01"
+ },
+ "wd:hpe:1216317": {
+  "verdict": "reject",
+  "why": "3+ yrs",
+  "date": "2026-11-01"
  }
 }

@@ -117,7 +117,7 @@ def inbox_news(member, extra):
     latest = {}
     rank = lambda t: (t["stage"] in inbox.FINAL, inbox.RANK.get(t["stage"], 0), t.get("date", ""))
     for t in fresh:
-        key = t.get("job_id") or (t["company"].lower(), t.get("role", "").lower(), t["message"] if not t.get("role") else "")
+        key = t.get("job_id") or (t["company"].lower(), (t.get("role") or "").lower(), t["message"] if not t.get("role") else "")
         if key not in latest or rank(t) > rank(latest[key]):
             latest[key] = t
     news = list(latest.values())
