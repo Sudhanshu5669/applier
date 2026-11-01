@@ -392,3 +392,6 @@ stopped a duplicate submission.
 - Board note for TransUnion's questionnaire added to `.claude/skills/apply/boards.md` (nationality list needs a scrolled click; script
   option lookup failed on Questions 2, real clicks worked).
 
+- 2026-11-01 referrals: TransUnion Associate Developer, 5 profiles opened, 0 emails, 5 LinkedIn drafts (no Sheet row to update).
+  Company People page `?facetGeoRegion=102713980&keywords=software%20engineer` worked again; a navigation briefly bounced via
+  linkedin.com/ (looked like a logout, was not).
