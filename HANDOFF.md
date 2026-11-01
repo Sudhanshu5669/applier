@@ -395,3 +395,5 @@ stopped a duplicate submission.
 - 2026-11-01 referrals: TransUnion Associate Developer, 5 profiles opened, 0 emails, 5 LinkedIn drafts (no Sheet row to update).
   Company People page `?facetGeoRegion=102713980&keywords=software%20engineer` worked again; a navigation briefly bounced via
   linkedin.com/ (looked like a logout, was not).
+- 2026-11-01 /apply (Sudhanshu): Magi Engineering Intern applied via Wellfound (Backup row 5, Applied by set). Wellfound onboarding notes in boards.md;
+  its Pune intern search lists ~72 jobs, an unscanned source.

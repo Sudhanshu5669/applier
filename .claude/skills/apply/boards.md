@@ -281,3 +281,11 @@ General:
   box). Questions 2: years excluding internships (bands, "0 - 2 years"), open to relocation. Voluntary Disclosures: Gender, Primary
   Nationality (long list: scroll the list to India, typing doesn't jump) and a terms checkbox. Dropdown options were not found by a
   script `[role=option]` search on the Questions 2 page: real clicks via `find` refs worked. Success: "Application Submitted" popup.
+- Wellfound new account (Magi, 2026-11-01): Apply Now opens a sign-up modal that sets a password: hand over (Log in / Google / Create account).
+  After sign-up it runs a 5-step onboarding before applying: Profile (location, role chip, years-in-role chip, student Yes reveals school /
+  graduation month+year / major / degree; the current-employer boxes disappear), Preferences (interest level, job type, remote tick, two
+  REQUIRED US work-authorization / visa Yes-No questions: ask the person), Culture (only the 300-character "next job" blurb is required),
+  Resume (optional; the upload is parsed, then "Skip for now" avoids adding 31 parsed items), then the job page. Open
+  `<job url>?autoOpenApplication=true` to get the modal: one custom question, then "Send application". Option lists need real clicks on screenshots.
+  Success shows an optional AI video interview upsell. The Wellfound jobs page for Pune interns shows ~72 results (a supply source).
+
