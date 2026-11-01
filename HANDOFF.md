@@ -376,3 +376,11 @@ stopped a duplicate submission.
 - Scan: 0 new, 0 closed, 0 board errors, review list empty. No new Live/Backup rows.
 - Inbox: HackerRank SDE Intern got an AI recruiter-screen invite (Live S21 = "Interview invite 1 Nov"); other threads already handled. Prep note written. Digest sent (1 coming up, 5 hackathons, 2 news).
 - web_checks: Juspay, Urban Company, Postman (nothing listed); Arcesium (429), Navi/Oracle (403), MakeMyTrip (timeout) not checked.
+
+## 2026-11-01 (Workday pagination fix)
+- Bug: `ats.workday()` read `total` from every page, but Workday sends it on page one only (0 after), so every Workday
+  board stopped at 2 pages = 40 postings. 30 of 67 Workday boards were capped (Mastercard 233 India postings, Citi 933,
+  HPE 408, Target, Deutsche Bank, Nvidia, Salesforce, Visa, Morgan Stanley, Wells Fargo...). Fixed in `ats.py` (commit 4f91f8e).
+- Expect the next watcher run to report a burst of new roles (dry-run found 9 new, 77 to review by hand, mostly HPE, Citi,
+  Nvidia) and not a normal day's count. Work the review list as usual; Mastercard still has no entry-level India title
+  (only "Software Engineer II", which `classify` treats as senior).
