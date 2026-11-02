@@ -1348,5 +1348,80 @@
   "verdict": "reject",
   "why": "3+ yrs",
   "date": "2026-11-01"
+ },
+ "wd:hpe:1209935": {
+  "verdict": "reject",
+  "why": "2-4 yrs",
+  "date": "2026-11-02"
+ },
+ "wd:hpe:1215220": {
+  "verdict": "reject",
+  "why": "2-5 yrs",
+  "date": "2026-11-02"
+ },
+ "wd:hpe:1209758": {
+  "verdict": "reject",
+  "why": "4-9 yrs",
+  "date": "2026-11-02"
+ },
+ "wd:hpe:1209757": {
+  "verdict": "reject",
+  "why": "4-9 yrs",
+  "date": "2026-11-02"
+ },
+ "wd:hpe:1215532": {
+  "verdict": "reject",
+  "why": "QA, 2-4 yrs",
+  "date": "2026-11-02"
+ },
+ "wd:citi:261001542": {
+  "verdict": "reject",
+  "why": "intermediate programmer analyst, mentors juniors",
+  "date": "2026-11-02"
+ },
+ "wd:citi:261002618": {
+  "verdict": "reject",
+  "why": "4-8 yrs",
+  "date": "2026-11-02"
+ },
+ "wd:citi:25897406": {
+  "verdict": "reject",
+  "why": "4-8 yrs",
+  "date": "2026-11-02"
+ },
+ "wd:citi:26987499": {
+  "verdict": "reject",
+  "why": "experienced, leads testing",
+  "date": "2026-11-02"
+ },
+ "wd:ebay:R0076364": {
+  "verdict": "reject",
+  "why": "3+ yrs Java",
+  "date": "2026-11-02"
+ },
+ "wd:intel:JR0287957": {
+  "verdict": "reject",
+  "why": "BE +10 yrs",
+  "date": "2026-11-02"
+ },
+ "wd:nvidia:JR2008156": {
+  "verdict": "reject",
+  "why": "2+ yrs, MS/PhD",
+  "date": "2026-11-02"
+ },
+ "wd:amat:R2631067": {
+  "verdict": "reject",
+  "why": "MS + 2 yrs",
+  "date": "2026-11-02"
+ },
+ "wd:db:R0449344": {
+  "verdict": "reject",
+  "why": "seasoned technical leader, AVP",
+  "date": "2026-11-02"
+ },
+ "wd:hpe:1216894": {
+  "verdict": "reject",
+  "why": "4-7 yrs",
+  "date": "2026-11-02"
  }
 }

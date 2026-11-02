@@ -404,3 +404,7 @@ stopped a duplicate submission.
 - TransUnion Associate Developer (row 247): Sudhanshu applied on 1 Nov outside the Sheet; Applied by left empty (belongs to the people), so the digest listed it.
 - Inbox: 5 application confirmations (Intuit SE1, Wellfound: Magi, AITAINMENT, Timbre, Runmivo), no tests or interviews. Fixed None-role crash in `inbox.py`/`digest.py` for confirmations without a role. Backup has no Status column. Digest sent (4 roles). Hackathons/news skipped (evening run).
 - web_checks: Synopsys, Zepto, UKG (nothing readable).
+
+## 2026-11-02 (08:00 IST watcher run)
+- Scan: 1 new (HPE Fullstack Developer, Live row 248), Cisco IT Software Engineer (row 161) set Closed, 1 board error on the rescan (Microsoft HTTP 429; first scan clean). 15 review-list roles rejected (HPE x5, Citi x4, eBay, Intel, NVIDIA, Applied Materials, Deutsche Bank); 51 still unjudged (mostly HPE embedded/firmware, NVIDIA, Citi).
+- Inbox: HackerRank SDE Intern AI screen completed (1 Nov); Status cell S21 left as "Interview invite 1 Nov". No prep notes. Digest sent (1 role, 5 hackathons, 2 news). web_checks not rotated.

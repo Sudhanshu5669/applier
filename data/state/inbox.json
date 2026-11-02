@@ -91,7 +91,8 @@
    "1a1968c7c008238c": "1a1968c7c008238c",
    "1a19664cbb2b739a": "1a19664cbb2b739a",
    "1a1964392624db28": "1a1964392624db28",
-   "1a1968f816290574": "1a1968f816290574"
+   "1a1968f816290574": "1a1968f816290574",
+   "1a1985a5378c321c": "1a1985a5378c321c"
   },
   "messages": {
    "1a18325c5b27d4ed": {
@@ -1137,8 +1138,20 @@
     "detail": "",
     "emailed": true,
     "prepped": false
+   },
+   "1a1985a5378c321c": {
+    "thread": "1a1985a5378c321c",
+    "date": "2026-11-01",
+    "company": "HackerRank",
+    "role": "Software Development Engineer Intern",
+    "job_id": "gh:hackerrank:8229735",
+    "stage": "oa_done",
+    "due": null,
+    "detail": "AI TA Screen (recruiter-screen round) completed 1 Nov",
+    "emailed": true,
+    "prepped": false
    }
   },
-  "checked": "2026-11-01"
+  "checked": "2026-11-02"
  }
 }
