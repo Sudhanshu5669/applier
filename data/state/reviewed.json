@@ -1423,5 +1423,80 @@
   "verdict": "reject",
   "why": "4-7 yrs",
   "date": "2026-11-02"
+ },
+ "wd:nvidia:JR2027703": {
+  "verdict": "reject",
+  "why": "5+ yrs",
+  "date": "2026-11-02"
+ },
+ "wd:nvidia:JR2022682": {
+  "verdict": "reject",
+  "why": "3+ yrs",
+  "date": "2026-11-02"
+ },
+ "wd:nvidia:JR2024017": {
+  "verdict": "reject",
+  "why": "3+ yrs",
+  "date": "2026-11-02"
+ },
+ "wd:cadence:R56428": {
+  "verdict": "reject",
+  "why": "6+ yrs",
+  "date": "2026-11-02"
+ },
+ "wd:db:R0447438": {
+  "verdict": "reject",
+  "why": "ops/DevOps, experienced",
+  "date": "2026-11-02"
+ },
+ "wd:hpe:1208898": {
+  "verdict": "reject",
+  "why": "5+ yrs",
+  "date": "2026-11-02"
+ },
+ "wd:hpe:1211171": {
+  "verdict": "reject",
+  "why": "4 yrs / 2+ yrs C++",
+  "date": "2026-11-02"
+ },
+ "wd:hpe:1210836": {
+  "verdict": "reject",
+  "why": "4 yrs / 2+ yrs C++",
+  "date": "2026-11-02"
+ },
+ "wd:hpe:1211172": {
+  "verdict": "reject",
+  "why": "4 yrs / 2+ yrs C++",
+  "date": "2026-11-02"
+ },
+ "wd:hpe:1211994": {
+  "verdict": "reject",
+  "why": "8-12 yrs",
+  "date": "2026-11-02"
+ },
+ "wd:hpe:1211388": {
+  "verdict": "reject",
+  "why": "6-9 yrs",
+  "date": "2026-11-02"
+ },
+ "wd:hpe:1210657": {
+  "verdict": "reject",
+  "why": "6-10 yrs",
+  "date": "2026-11-02"
+ },
+ "wd:hpe:1214830": {
+  "verdict": "reject",
+  "why": "10+ yrs",
+  "date": "2026-11-02"
+ },
+ "wd:hpe:1214828": {
+  "verdict": "reject",
+  "why": "storage systems role, senior (no entry signal)",
+  "date": "2026-11-02"
+ },
+ "wd:hpe:1215455": {
+  "verdict": "reject",
+  "why": "5+ yrs",
+  "date": "2026-11-02"
  }
 }

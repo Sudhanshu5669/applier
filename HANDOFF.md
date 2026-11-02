@@ -408,3 +408,7 @@ stopped a duplicate submission.
 ## 2026-11-02 (08:00 IST watcher run)
 - Scan: 1 new (HPE Fullstack Developer, Live row 248), Cisco IT Software Engineer (row 161) set Closed, 1 board error on the rescan (Microsoft HTTP 429; first scan clean). 15 review-list roles rejected (HPE x5, Citi x4, eBay, Intel, NVIDIA, Applied Materials, Deutsche Bank); 51 still unjudged (mostly HPE embedded/firmware, NVIDIA, Citi).
 - Inbox: HackerRank SDE Intern AI screen completed (1 Nov); Status cell S21 left as "Interview invite 1 Nov". No prep notes. Digest sent (1 role, 5 hackathons, 2 news). web_checks not rotated.
+
+## 2026-11-02 (18:00 IST watcher run)
+- Scan: 6 new (Cisco SE x2, Google SWE Security/Privacy/Detection (Abhinav only), Philips Software Technologist I added to Live rows 249-252; Rubrik Cloud: Azure row 5 set back to Open; Microsoft SE already in Sheet), Qualcomm Camera Firmware (row 109) and Google SWE Full Stack (rows 230, 233) set Closed, 0 board errors. 15 review-list roles rejected (NVIDIA x3, Cadence, Deutsche Bank, HPE x10); 38 still unjudged (HPE embedded/firmware, NVIDIA, Intel, Deutsche Bank...).
+- Inbox: 12 threads, all already handled, no updates; no prep notes. Digest sent (3 roles, 2 coming up). Hackathons/news skipped (evening run); web_checks not rotated.

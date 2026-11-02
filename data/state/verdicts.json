@@ -4058,5 +4058,129 @@
 "wd:transunion:19042891|2027": [
 "unclear",
 "no experience level stated"
+],
+"google:118745886028112582|2027": [
+"ok",
+"1 year"
+],
+"amazon:10592249|2027": [
+"reject",
+"asks for 3+ years"
+],
+"wd:intel:JR0288104|2027": [
+"reject",
+"asks for 3+ years"
+],
+"wd:intel:JR0288827|2027": [
+"unclear",
+"no experience level stated"
+],
+"gh:databricks:8878946002|2027": [
+"reject",
+"asks for 5+ years"
+],
+"gh:twilio:8319386|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:cisco:2023746|2027": [
+"ok",
+"1 year"
+],
+"wd:cisco:2023748|2027": [
+"ok",
+"0 years"
+],
+"wd:cisco:2027027|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:cisco:2027270|2027": [
+"reject",
+"asks for 5+ years"
+],
+"jibe:amd:92144|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:db:R0454139|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:db:R0447438|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:db:R0440541|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:db:R0414777|2027": [
+"reject",
+"asks for 10+ years"
+],
+"ohcm:jpmc:210805378|2027": [
+"reject",
+"asks for 2+ years"
+],
+"sr:aristanetworks:744000159085630|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:hpe:1216378|2027": [
+"reject",
+"asks for 4+ years"
+],
+"wd:philips:593980|2027": [
+"ok",
+"No prior experience required"
+],
+"wd:transunion:19043112|2027": [
+"reject",
+"asks for 5+ years"
+],
+"ef:netapp.com:136876|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:thomsonreuters:JREQ204719|2027": [
+"reject",
+"asks for 4+ years"
+],
+"wd:thomsonreuters:JREQ204720|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:lowes:JR-02675264|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:blackrock:R264031|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:micron:JR115271|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:statestreet:R-800344|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:citi:261000784|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:citi:261002939|2027": [
+"reject",
+"asks for 6+ years"
+],
+"wd:citi:261004654|2027": [
+"reject",
+"asks for 7+ years"
+],
+"wd:citi:261003825|2027": [
+"reject",
+"asks for 2+ years"
 ]
 }
