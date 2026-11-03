@@ -4210,5 +4210,125 @@
 "ef:netapp.com:136877|2027": [
 "reject",
 "asks for 4+ years"
+],
+"gh:rubrik:8166537|2027": [
+"unclear",
+"no experience level stated"
+],
+"gh:razorpaysoftwareprivatelimited:4731054005|2027": [
+"ok",
+"1 year"
+],
+"ohcm:amex:26014442|2027": [
+"reject",
+"asks for 3+ years"
+],
+"amazon:10595059|2027": [
+"reject",
+"asks for 3+ years"
+],
+"amazon:10590907|2027": [
+"reject",
+"asks for 3+ years"
+],
+"wd:cisco:2022835|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:intel:JR0288631|2027": [
+"ok",
+"0-1 years"
+],
+"wd:db:R0455256|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:db:R0430265|2027": [
+"unclear",
+"asks for 9+ years but says it can be waived"
+],
+"gh:commvault:5275524008|2027": [
+"reject",
+"asks for 2+ years"
+],
+"gh:purestorage:8131756|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:ServiceNow:744000159295769|2027": [
+"unclear",
+"asks for 4+ years but says it can be waived"
+],
+"wd:intel:JR0288723|2027": [
+"reject",
+"asks for 4+ years"
+],
+"ibm:138994|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:philips:590732|2027": [
+"ok",
+"No prior experience required"
+],
+"sr:boschgroup:744000159295609|2027": [
+"reject",
+"asks for 12+ years"
+],
+"wd:transunion:19042393|2027": [
+"reject",
+"asks for 3+ years"
+],
+"ef:netapp.com:136840|2027": [
+"reject",
+"asks for 8+ years"
+],
+"wd:lseg:R0124055|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:ebay:R0076062|2027": [
+"unclear",
+"asks for 6+ years but says it can be waived"
+],
+"wd:amat:R2631258|2027": [
+"reject",
+"asks for 4+ years"
+],
+"wd:boeing:JR2026526048|2027": [
+"reject",
+"asks for 4+ years"
+],
+"wd:boeing:JR2026526047|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:hp:3170446|2027": [
+"unclear",
+"asks for 3+ years but says it can be waived"
+],
+"wd:autodesk:26WD96776|2027": [
+"unclear",
+"asks for 2+ years but says it can be waived"
+],
+"wd:analogdevices:R267361|2027": [
+"unclear",
+"asks for 2+ years but says it can be waived"
+],
+"wd:micron:JR108803|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:citi:26992887|2027": [
+"reject",
+"asks for 4+ years"
+],
+"wd:citi:261004212|2027": [
+"reject",
+"asks for 10+ years"
+],
+"ef:microsoft.com:200041360|2027": [
+"reject",
+"asks for 2+ years"
 ]
 }

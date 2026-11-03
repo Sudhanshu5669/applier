@@ -1573,5 +1573,80 @@
   "verdict": "reject",
   "why": "hardware logic design",
   "date": "2026-11-03"
+ },
+ "wd:lseg:R0124055": {
+  "verdict": "reject",
+  "why": "Salesforce dev 3-5 yrs",
+  "date": "2026-11-03"
+ },
+ "wd:ebay:R0076062": {
+  "verdict": "reject",
+  "why": "analytics/AI products, experienced",
+  "date": "2026-11-03"
+ },
+ "wd:hp:3170446": {
+  "verdict": "reject",
+  "why": "3-5 yrs",
+  "date": "2026-11-03"
+ },
+ "wd:autodesk:26WD96776": {
+  "verdict": "reject",
+  "why": "Senior, 2-5 yrs",
+  "date": "2026-11-03"
+ },
+ "wd:db:R0455256": {
+  "verdict": "reject",
+  "why": "Adobe AEP specialist, not entry",
+  "date": "2026-11-03"
+ },
+ "wd:hpe:1215505": {
+  "verdict": "reject",
+  "why": "7+ yrs",
+  "date": "2026-11-03"
+ },
+ "wd:hpe:1214836": {
+  "verdict": "reject",
+  "why": "6+ yrs",
+  "date": "2026-11-03"
+ },
+ "wd:micron:JR108803": {
+  "verdict": "reject",
+  "why": "Senior, 5+ yrs",
+  "date": "2026-11-03"
+ },
+ "wd:hpe:1208460": {
+  "verdict": "reject",
+  "why": "Senior embedded",
+  "date": "2026-11-03"
+ },
+ "wd:nvidia:JR2018297": {
+  "verdict": "reject",
+  "why": "hardware",
+  "date": "2026-11-03"
+ },
+ "wd:intel:JR0288179": {
+  "verdict": "reject",
+  "why": "lab/hardware",
+  "date": "2026-11-03"
+ },
+ "wd:intel:JR0288827": {
+  "verdict": "reject",
+  "why": "hardware quality",
+  "date": "2026-11-03"
+ },
+ "wd:hpe:1210975": {
+  "verdict": "reject",
+  "why": "firmware",
+  "date": "2026-11-03"
+ },
+ "wd:hpe:1211374": {
+  "verdict": "reject",
+  "why": "firmware",
+  "date": "2026-11-03"
+ },
+ "sr:ServiceNow:744000159295769": {
+  "verdict": "reject",
+  "why": "4+ yrs",
+  "date": "2026-11-03"
  }
 }
