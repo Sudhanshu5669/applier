@@ -4182,5 +4182,33 @@
 "wd:citi:261003825|2027": [
 "reject",
 "asks for 2+ years"
+],
+"ef:paypal.com:R0138414|2027": [
+"ok",
+"1 year"
+],
+"rippling:rippling:277b7caf-3092-44a7-9e8c-45769e5a3ea5|2027": [
+"ok",
+"0-2 years"
+],
+"gh:enterpret:7723230003|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:target:R0000479586|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:hpe:1210035|2027": [
+"reject",
+"asks for 7+ years"
+],
+"ef:netapp.com:136696|2027": [
+"reject",
+"asks for 5+ years"
+],
+"ef:netapp.com:136877|2027": [
+"reject",
+"asks for 4+ years"
 ]
 }

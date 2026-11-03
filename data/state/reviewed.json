@@ -1498,5 +1498,80 @@
   "verdict": "reject",
   "why": "5+ yrs",
   "date": "2026-11-02"
+ },
+ "jibe:amd:92144": {
+  "verdict": "reject",
+  "why": "MTS storage/DPU systems role, architect-level",
+  "date": "2026-11-03"
+ },
+ "wd:hpe:1214833": {
+  "verdict": "reject",
+  "why": "6+ yrs",
+  "date": "2026-11-03"
+ },
+ "wd:hpe:1215497": {
+  "verdict": "reject",
+  "why": "7+ yrs UI",
+  "date": "2026-11-03"
+ },
+ "wd:hpe:1215453": {
+  "verdict": "reject",
+  "why": "automation/test, guides junior engineers, experienced",
+  "date": "2026-11-03"
+ },
+ "wd:citi:26965522": {
+  "verdict": "reject",
+  "why": "experienced Vermilion developer",
+  "date": "2026-11-03"
+ },
+ "wd:statestreet:R-800344": {
+  "verdict": "reject",
+  "why": "strong Snowflake/dbt, data role",
+  "date": "2026-11-03"
+ },
+ "wd:philips:591151": {
+  "verdict": "reject",
+  "why": "4-9 yrs embedded",
+  "date": "2026-11-03"
+ },
+ "wd:db:R0424309": {
+  "verdict": "reject",
+  "why": "AVP, extensive experience",
+  "date": "2026-11-03"
+ },
+ "wd:hpe:1211967": {
+  "verdict": "reject",
+  "why": "Level 3 network engineer",
+  "date": "2026-11-03"
+ },
+ "wd:hpe:1201127": {
+  "verdict": "reject",
+  "why": "L3 technical support",
+  "date": "2026-11-03"
+ },
+ "wd:hpe:1211952": {
+  "verdict": "reject",
+  "why": "hardware design",
+  "date": "2026-11-03"
+ },
+ "wd:db:R0393294": {
+  "verdict": "reject",
+  "why": "service analyst, ops",
+  "date": "2026-11-03"
+ },
+ "wd:db:R0454139": {
+  "verdict": "reject",
+  "why": "AIOps/ops role",
+  "date": "2026-11-03"
+ },
+ "wd:db:R0448537": {
+  "verdict": "reject",
+  "why": "SRE, excluded by title rules",
+  "date": "2026-11-03"
+ },
+ "wd:intel:JR0288325": {
+  "verdict": "reject",
+  "why": "hardware logic design",
+  "date": "2026-11-03"
  }
 }

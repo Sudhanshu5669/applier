@@ -412,3 +412,7 @@ stopped a duplicate submission.
 ## 2026-11-02 (18:00 IST watcher run)
 - Scan: 6 new (Cisco SE x2, Google SWE Security/Privacy/Detection (Abhinav only), Philips Software Technologist I added to Live rows 249-252; Rubrik Cloud: Azure row 5 set back to Open; Microsoft SE already in Sheet), Qualcomm Camera Firmware (row 109) and Google SWE Full Stack (rows 230, 233) set Closed, 0 board errors. 15 review-list roles rejected (NVIDIA x3, Cadence, Deutsche Bank, HPE x10); 38 still unjudged (HPE embedded/firmware, NVIDIA, Intel, Deutsche Bank...).
 - Inbox: 12 threads, all already handled, no updates; no prep notes. Digest sent (3 roles, 2 coming up). Hackathons/news skipped (evening run); web_checks not rotated.
+
+## 2026-11-03 (08:00 IST watcher run)
+- Scan: 3 new (Enterpret ML Intern (Abhinav only), PayPal Software Engineer Android, Rippling Software Engineer-1; Live rows 253-255), HPE WLAN Engineer (row 203) and TransUnion Associate Developer (row 246) set Closed, 0 board errors on the first scan (1 on the rescan). 15 review-list roles rejected (AMD, HPE x5, Citi, State Street, Philips, Deutsche Bank x4, Intel, NVIDIA-style hardware); 24 still unjudged (HPE embedded/firmware, NVIDIA, Intel, JioStar, S&P, NXP...).
+- Inbox: 12 threads, all already handled, no updates; no prep notes. Digest sent (3 roles, 2 coming up, 5 hackathons, 2 news). web_checks not rotated.
