@@ -4330,5 +4330,21 @@
 "ef:microsoft.com:200041360|2027": [
 "reject",
 "asks for 2+ years"
+],
+"wd:mastercard:R-293896|2027": [
+"reject",
+"asks for 4+ years"
+],
+"wd:boeing:JR2026507843|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:hp:3165880|2027": [
+"reject",
+"asks for 4+ years"
+],
+"ef:qualcomm.com:3097763|2027": [
+"ok",
+"1 year"
 ]
 }

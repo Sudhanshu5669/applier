@@ -1648,5 +1648,80 @@
   "verdict": "reject",
   "why": "4+ yrs",
   "date": "2026-11-03"
+ },
+ "wd:db:R0430265": {
+  "verdict": "reject",
+  "why": "title is devops/security/embedded/data/AVP, not SDE entry level",
+  "date": "2026-11-04"
+ },
+ "wd:hpe:1213661": {
+  "verdict": "reject",
+  "why": "title is devops/security/embedded/data/AVP, not SDE entry level",
+  "date": "2026-11-04"
+ },
+ "wd:hpe:1214651": {
+  "verdict": "reject",
+  "why": "title is devops/security/embedded/data/AVP, not SDE entry level",
+  "date": "2026-11-04"
+ },
+ "wd:hpe:1216124": {
+  "verdict": "reject",
+  "why": "title is devops/security/embedded/data/AVP, not SDE entry level",
+  "date": "2026-11-04"
+ },
+ "wd:hpe:1207483": {
+  "verdict": "reject",
+  "why": "title is devops/security/embedded/data/AVP, not SDE entry level",
+  "date": "2026-11-04"
+ },
+ "wd:jiostar:JR10173": {
+  "verdict": "reject",
+  "why": "title is devops/security/embedded/data/AVP, not SDE entry level",
+  "date": "2026-11-04"
+ },
+ "wd:jiostar:JR10373": {
+  "verdict": "reject",
+  "why": "title is devops/security/embedded/data/AVP, not SDE entry level",
+  "date": "2026-11-04"
+ },
+ "wd:spgi:332492": {
+  "verdict": "reject",
+  "why": "title is devops/security/embedded/data/AVP, not SDE entry level",
+  "date": "2026-11-04"
+ },
+ "wd:spgi:332493": {
+  "verdict": "reject",
+  "why": "title is devops/security/embedded/data/AVP, not SDE entry level",
+  "date": "2026-11-04"
+ },
+ "wd:lseg:R0112072": {
+  "verdict": "reject",
+  "why": "title is devops/security/embedded/data/AVP, not SDE entry level",
+  "date": "2026-11-04"
+ },
+ "wd:transunion:19042810": {
+  "verdict": "reject",
+  "why": "title is devops/security/embedded/data/AVP, not SDE entry level",
+  "date": "2026-11-04"
+ },
+ "wd:analogdevices:R267361": {
+  "verdict": "reject",
+  "why": "title is devops/security/embedded/data/AVP, not SDE entry level",
+  "date": "2026-11-04"
+ },
+ "wd:nxp:R-10066215": {
+  "verdict": "reject",
+  "why": "title is devops/security/embedded/data/AVP, not SDE entry level",
+  "date": "2026-11-04"
+ },
+ "wd:nxp:R-10064796": {
+  "verdict": "reject",
+  "why": "title is devops/security/embedded/data/AVP, not SDE entry level",
+  "date": "2026-11-04"
+ },
+ "wd:blackrock:R264031": {
+  "verdict": "reject",
+  "why": "title is devops/security/embedded/data/AVP, not SDE entry level",
+  "date": "2026-11-04"
  }
 }
