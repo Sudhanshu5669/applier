@@ -94,7 +94,8 @@
    "1a1968f816290574": "1a1968f816290574",
    "1a1985a5378c321c": "1a1985a5378c321c",
    "1a19fad20c2ddaba": "1a19fad20c2ddaba",
-   "1a1a084d4ac0de53": "1a1a084d4ac0de53"
+   "1a1a084d4ac0de53": "1a1a084d4ac0de53",
+   "1a1a5a324133c8ab": "1a1a5a324133c8ab"
   },
   "messages": {
    "1a18325c5b27d4ed": {
@@ -1176,8 +1177,20 @@
     "detail": "Orchestrate marketing",
     "emailed": false,
     "prepped": false
+   },
+   "1a1a5a324133c8ab": {
+    "thread": "1a1a5a324133c8ab",
+    "date": "2026-11-04",
+    "company": "HackerRank",
+    "role": "Software Development Engineer Intern",
+    "job_id": "gh:hackerrank:8229735",
+    "stage": "interview",
+    "due": null,
+    "detail": "Next round: AI voice take-home interview (Chakra), 40 min, one sitting, no deadline stated",
+    "emailed": true,
+    "prepped": true
    }
   },
-  "checked": "2026-11-03"
+  "checked": "2026-11-04"
  }
 }

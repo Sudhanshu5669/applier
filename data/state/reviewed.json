@@ -1723,5 +1723,80 @@
   "verdict": "reject",
   "why": "title is devops/security/embedded/data/AVP, not SDE entry level",
   "date": "2026-11-04"
+ },
+ "ef:microsoft.com:200063426": {
+  "verdict": "ok",
+  "why": "no years stated; works alongside experienced engineers, scoped features",
+  "date": "2026-11-04"
+ },
+ "wd:intel:JR0287292": {
+  "verdict": "reject",
+  "why": "significant experience, AI platform architect",
+  "date": "2026-11-04"
+ },
+ "wd:target:R0000451028": {
+  "verdict": "reject",
+  "why": "virtualization/infra, 6+ months infra experience",
+  "date": "2026-11-04"
+ },
+ "wd:db:R0447059": {
+  "verdict": "reject",
+  "why": "AVP full stack, senior",
+  "date": "2026-11-04"
+ },
+ "wd:db:R0447433": {
+  "verdict": "reject",
+  "why": "requirements engineer, not SDE",
+  "date": "2026-11-04"
+ },
+ "gh:purestorage:8330275": {
+  "verdict": "reject",
+  "why": "ServiceNow platform support",
+  "date": "2026-11-04"
+ },
+ "gh:purestorage:8330285": {
+  "verdict": "reject",
+  "why": "ServiceNow platform support",
+  "date": "2026-11-04"
+ },
+ "ohcm:ti:25019732": {
+  "verdict": "reject",
+  "why": "embedded/assembly software",
+  "date": "2026-11-04"
+ },
+ "sr:boschgroup:744000159550959": {
+  "verdict": "reject",
+  "why": "Linux kernel/driver, embedded",
+  "date": "2026-11-04"
+ },
+ "sr:boschgroup:744000159550250": {
+  "verdict": "reject",
+  "why": "Linux kernel/driver, embedded",
+  "date": "2026-11-04"
+ },
+ "sr:boschgroup:744000159545819": {
+  "verdict": "reject",
+  "why": "embedded DevOps, strong experience",
+  "date": "2026-11-04"
+ },
+ "wd:transunion:19042662": {
+  "verdict": "reject",
+  "why": "ITSM platform admin",
+  "date": "2026-11-04"
+ },
+ "wd:amat:R2628901": {
+  "verdict": "reject",
+  "why": "2-4 years",
+  "date": "2026-11-04"
+ },
+ "wd:statestreet:R-800191": {
+  "verdict": "reject",
+  "why": "5+ years cloud",
+  "date": "2026-11-04"
+ },
+ "wd:citi:26998717": {
+  "verdict": "reject",
+  "why": "microservices/NoSQL/K8s hands-on stack, analyst level unclear",
+  "date": "2026-11-04"
  }
 }

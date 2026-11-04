@@ -4346,5 +4346,117 @@
 "ef:qualcomm.com:3097763|2027": [
 "ok",
 "1 year"
+],
+"wd:salesforce:JR350272|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:intel:JR0287292|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:cisco:2027387|2027": [
+"reject",
+"asks for 2+ years"
+],
+"gh:purestorage:8330275|2027": [
+"unclear",
+"no experience level stated"
+],
+"gh:purestorage:8330285|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:db:R0439027|2027": [
+"reject",
+"asks for 7+ years"
+],
+"wd:db:R0447059|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:db:R0447433|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:db:R0447430|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:target:R0000451028|2027": [
+"unclear",
+"no experience level stated"
+],
+"ibm:139920|2027": [
+"unclear",
+"no experience level stated"
+],
+"gh:gleanwork:4746981005|2027": [
+"reject",
+"asks for 7+ years"
+],
+"sr:boschgroup:744000159550959|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:boschgroup:744000159550250|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:boschgroup:744000159545819|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:spgi:331906|2027": [
+"reject",
+"asks for 10+ years"
+],
+"wd:transunion:19042662|2027": [
+"unclear",
+"no experience level stated"
+],
+"ohcm:ti:25019732|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:amat:R2628901|2027": [
+"unclear",
+"asks for 2+ years but says it can be waived"
+],
+"wd:ebay:R0076563|2027": [
+"reject",
+"asks for 3+ years"
+],
+"ef:microsoft.com:200064816|2027": [
+"reject",
+"asks for 4+ years"
+],
+"wd:blackrock:R265073|2027": [
+"reject",
+"asks for 5+ years"
+],
+"ef:qualcomm.com:3096005|2027": [
+"unclear",
+"asks for 2+ years yet also says '0 - 1 years'"
+],
+"wd:fmr:2134762|2027": [
+"ok",
+"1 year"
+],
+"ef:microsoft.com:200063426|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:citi:261000354|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:citi:261000875|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:citi:26998717|2027": [
+"unclear",
+"no experience level stated"
 ]
 }
