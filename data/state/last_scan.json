@@ -1,27 +1,86 @@
 {
- "date": "2026-11-04",
+ "date": "2026-11-05",
  "new": [
   {
-   "id": "ef:microsoft.com:200063426",
-   "title": "Software Engineer",
-   "location": "India, Karnataka, Bangalore",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557045581",
-   "posted": "2026-11-04",
+   "id": "wd:philips:593980",
+   "title": "Software Technologist I - C# & WPF",
+   "location": "Bangalore",
+   "url": "https://philips.wd3.myworkdayjobs.com/en-US/jobs-and-careers/job/Bangalore/Software-Technologist-I_593980-1",
+   "posted": "Posted Today",
    "kind": "",
-   "_ref": 1970393557045581,
+   "_ref": "/job/Bangalore/Software-Technologist-I_593980-1",
    "type": "fulltime",
-   "company_id": "microsoft",
-   "company": "Microsoft",
+   "company_id": "philips",
+   "company": "Philips",
    "fits": {
-    "sudhanshu": "no years stated; works alongside experienced engineers, scoped features",
-    "abhinav": "no years stated; works alongside experienced engineers, scoped features"
+    "sudhanshu": "No prior experience required",
+    "abhinav": "No prior experience required"
    },
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-11-05",
    "status": "open",
-   "first_seen": "2026-11-04"
+   "first_seen": "2026-11-02"
   }
  ],
- "closed": [],
+ "closed": [
+  {
+   "id": "ef:paypal.com:R0138414",
+   "title": "Software Engineer, Android",
+   "location": "Bangalore, Karnataka, India",
+   "url": "https://paypal.eightfold.ai/careers/job/274922911270",
+   "posted": "2026-11-02",
+   "kind": "",
+   "_ref": 274922911270,
+   "type": "fulltime",
+   "company_id": "paypal",
+   "company": "PayPal",
+   "fits": {
+    "sudhanshu": "1 year",
+    "abhinav": "1 year"
+   },
+   "last_seen": "2026-11-04",
+   "status": "closed",
+   "first_seen": "2026-11-03",
+   "closed_on": "2026-11-05"
+  },
+  {
+   "id": "ibm:139920",
+   "title": "Associate system Engineer",
+   "location": "Kolkata, IN",
+   "url": "https://careers.ibm.com/careers/JobDetail?jobId=139920",
+   "posted": "",
+   "kind": "",
+   "early": true,
+   "type": "fulltime",
+   "company_id": "ibm",
+   "company": "IBM",
+   "fits": {
+    "abhinav": "no experience level stated"
+   },
+   "last_seen": "2026-11-04",
+   "status": "closed",
+   "first_seen": "2026-11-04",
+   "closed_on": "2026-11-05"
+  },
+  {
+   "id": "wd:fmr:2134762",
+   "title": "Associate Systems Engineer",
+   "location": "Bangalore Karnataka (Bangalore, Karnataka)",
+   "url": "https://fmr.wd1.myworkdayjobs.com/en-US/FidelityCareers/job/Bangalore-Karnataka/Associate-Systems-Engineer_2134762-1",
+   "posted": "Posted Today",
+   "kind": "",
+   "_ref": "/job/Bangalore-Karnataka/Associate-Systems-Engineer_2134762-1",
+   "type": "fulltime",
+   "company_id": "fidelity-investments",
+   "company": "Fidelity Investments",
+   "fits": {
+    "abhinav": "1 year"
+   },
+   "last_seen": "2026-11-04",
+   "status": "closed",
+   "first_seen": "2026-11-04",
+   "closed_on": "2026-11-05"
+  }
+ ],
  "open": [
   {
    "id": "gh:rubrik:8258200",
@@ -36,7 +95,7 @@
    "fits": {
     "abhinav": "0-2 years"
    },
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-11-05",
    "status": "open",
    "first_seen": "2026-10-15"
   },
@@ -54,7 +113,7 @@
     "sudhanshu": "no experience level stated",
     "abhinav": "no experience level stated"
    },
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-11-05",
    "status": "open",
    "first_seen": "2026-10-15"
   },
@@ -72,7 +131,7 @@
     "sudhanshu": "no experience level stated",
     "abhinav": "no experience level stated"
    },
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-11-05",
    "status": "open",
    "first_seen": "2026-10-15"
   },
@@ -91,45 +150,117 @@
     "sudhanshu": "2027 campus intern (software)",
     "abhinav": "2027 campus intern (software)"
    },
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-11-05",
    "status": "open",
    "first_seen": "2026-10-16"
   },
   {
-   "id": "ef:qualcomm.com:3086600",
-   "title": "Engineer - AI Orchestration (Windows)",
-   "location": "Bangalore, India",
-   "url": "https://careers.qualcomm.com/careers/job/446717035100",
-   "posted": "2026-03-03",
+   "id": "ef:qualcomm.com:3095831",
+   "title": "Engineer- Camera",
+   "location": "Hyderabad, Telangāna, India",
+   "url": "https://careers.qualcomm.com/careers/job/446720848924",
+   "posted": "2026-10-29",
    "kind": "",
-   "_ref": 446717035100,
+   "_ref": 446720848924,
    "type": "fulltime",
    "company_id": "qualcomm",
    "company": "Qualcomm",
    "fits": {
     "abhinav": "1 year"
    },
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-11-05",
    "status": "open",
-   "first_seen": "2026-10-15"
+   "first_seen": "2026-10-29"
   },
   {
-   "id": "ef:qualcomm.com:3088862",
-   "title": "Engineer - Linker Developer",
-   "location": "Hyderabad, Telangāna, India",
-   "url": "https://careers.qualcomm.com/careers/job/446717801058",
-   "posted": "2026-07-08",
+   "id": "ef:qualcomm.com:3097117",
+   "title": "WLAN- Engineer",
+   "location": "Bangalore, India",
+   "url": "https://careers.qualcomm.com/careers/job/446721334036",
+   "posted": "2026-09-30",
    "kind": "",
-   "_ref": 446717801058,
+   "_ref": 446721334036,
    "type": "fulltime",
    "company_id": "qualcomm",
    "company": "Qualcomm",
    "fits": {
-    "abhinav": "1–3 years"
+    "abhinav": "1 year"
    },
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-11-05",
+   "status": "open",
+   "first_seen": "2026-10-15"
+  },
+  {
+   "id": "ef:qualcomm.com:3096628",
+   "title": "Automotive Display Software Engineer",
+   "location": "Bangalore, India",
+   "url": "https://careers.qualcomm.com/careers/job/446721164775",
+   "posted": "2026-10-23",
+   "kind": "",
+   "_ref": 446721164775,
+   "type": "fulltime",
+   "company_id": "qualcomm",
+   "company": "Qualcomm",
+   "fits": {
+    "abhinav": "1 year"
+   },
+   "last_seen": "2026-11-05",
+   "status": "open",
+   "first_seen": "2026-10-23"
+  },
+  {
+   "id": "ef:qualcomm.com:3096456",
+   "title": "Engineer",
+   "location": "Bangalore, India",
+   "url": "https://careers.qualcomm.com/careers/job/446721093420",
+   "posted": "2026-09-25",
+   "kind": "",
+   "_ref": 446721093420,
+   "type": "fulltime",
+   "company_id": "qualcomm",
+   "company": "Qualcomm",
+   "fits": {
+    "abhinav": "no years stated; Qualcomm's entry Engineer level"
+   },
+   "last_seen": "2026-11-05",
    "status": "open",
    "first_seen": "2026-10-16"
+  },
+  {
+   "id": "ef:qualcomm.com:3096962",
+   "title": "Engineer- Modem Development",
+   "location": "Hyderabad, Telangāna, India",
+   "url": "https://careers.qualcomm.com/careers/job/446721275984",
+   "posted": "2026-09-28",
+   "kind": "",
+   "_ref": 446721275984,
+   "type": "fulltime",
+   "company_id": "qualcomm",
+   "company": "Qualcomm",
+   "fits": {
+    "abhinav": "1 year"
+   },
+   "last_seen": "2026-11-05",
+   "status": "open",
+   "first_seen": "2026-10-16"
+  },
+  {
+   "id": "ef:qualcomm.com:3097329",
+   "title": "2027 Campus Hire_ System Engineer",
+   "location": "Bangalore, India",
+   "url": "https://careers.qualcomm.com/careers/job/446721334828",
+   "posted": "2026-09-30",
+   "kind": "",
+   "_ref": 446721334828,
+   "type": "fulltime",
+   "company_id": "qualcomm",
+   "company": "Qualcomm",
+   "fits": {
+    "abhinav": "1 year"
+   },
+   "last_seen": "2026-11-05",
+   "status": "open",
+   "first_seen": "2026-10-15"
   },
   {
    "id": "ef:qualcomm.com:3094022",
@@ -146,7 +277,7 @@
     "sudhanshu": "no experience level stated",
     "abhinav": "no experience level stated"
    },
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-11-05",
    "status": "open",
    "first_seen": "2026-10-16"
   },
@@ -165,7 +296,7 @@
     "sudhanshu": "no experience level stated",
     "abhinav": "no experience level stated"
    },
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-11-05",
    "status": "open",
    "first_seen": "2026-10-15"
   },
@@ -183,106 +314,52 @@
    "fits": {
     "abhinav": "no experience level stated"
    },
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-11-05",
    "status": "open",
    "first_seen": "2026-10-30"
   },
   {
-   "id": "ef:qualcomm.com:3096628",
-   "title": "Automotive Display Software Engineer",
+   "id": "ef:qualcomm.com:3086600",
+   "title": "Engineer - AI Orchestration (Windows)",
    "location": "Bangalore, India",
-   "url": "https://careers.qualcomm.com/careers/job/446721164775",
-   "posted": "2026-10-23",
+   "url": "https://careers.qualcomm.com/careers/job/446717035100",
+   "posted": "2026-03-03",
    "kind": "",
-   "_ref": 446721164775,
+   "_ref": 446717035100,
    "type": "fulltime",
    "company_id": "qualcomm",
    "company": "Qualcomm",
    "fits": {
     "abhinav": "1 year"
    },
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-11-05",
    "status": "open",
-   "first_seen": "2026-10-23"
+   "first_seen": "2026-10-15"
   },
   {
-   "id": "ef:qualcomm.com:3096456",
-   "title": "Engineer",
-   "location": "Bangalore, India",
-   "url": "https://careers.qualcomm.com/careers/job/446721093420",
-   "posted": "2026-09-25",
-   "kind": "",
-   "_ref": 446721093420,
-   "type": "fulltime",
-   "company_id": "qualcomm",
-   "company": "Qualcomm",
-   "fits": {
-    "abhinav": "no years stated; Qualcomm's entry Engineer level"
-   },
-   "last_seen": "2026-11-04",
-   "status": "open",
-   "first_seen": "2026-10-16"
-  },
-  {
-   "id": "ef:qualcomm.com:3096962",
-   "title": "Engineer- Modem Development",
+   "id": "ef:qualcomm.com:3088862",
+   "title": "Engineer - Linker Developer",
    "location": "Hyderabad, Telangāna, India",
-   "url": "https://careers.qualcomm.com/careers/job/446721275984",
-   "posted": "2026-09-28",
+   "url": "https://careers.qualcomm.com/careers/job/446717801058",
+   "posted": "2026-07-08",
    "kind": "",
-   "_ref": 446721275984,
+   "_ref": 446717801058,
    "type": "fulltime",
    "company_id": "qualcomm",
    "company": "Qualcomm",
    "fits": {
-    "abhinav": "1 year"
+    "abhinav": "1–3 years"
    },
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-11-05",
    "status": "open",
    "first_seen": "2026-10-16"
-  },
-  {
-   "id": "ef:qualcomm.com:3097329",
-   "title": "2027 Campus Hire_ System Engineer",
-   "location": "Bangalore, India",
-   "url": "https://careers.qualcomm.com/careers/job/446721334828",
-   "posted": "2026-09-30",
-   "kind": "",
-   "_ref": 446721334828,
-   "type": "fulltime",
-   "company_id": "qualcomm",
-   "company": "Qualcomm",
-   "fits": {
-    "abhinav": "1 year"
-   },
-   "last_seen": "2026-11-04",
-   "status": "open",
-   "first_seen": "2026-10-15"
-  },
-  {
-   "id": "ef:qualcomm.com:3097117",
-   "title": "WLAN- Engineer",
-   "location": "Bangalore, India",
-   "url": "https://careers.qualcomm.com/careers/job/446721334036",
-   "posted": "2026-09-30",
-   "kind": "",
-   "_ref": 446721334036,
-   "type": "fulltime",
-   "company_id": "qualcomm",
-   "company": "Qualcomm",
-   "fits": {
-    "abhinav": "1 year"
-   },
-   "last_seen": "2026-11-04",
-   "status": "open",
-   "first_seen": "2026-10-15"
   },
   {
    "id": "ef:qualcomm.com:3095428",
    "title": "Engineer - Audio DSP",
    "location": "Hyderabad, Telangāna, India",
    "url": "https://careers.qualcomm.com/careers/job/446720545289",
-   "posted": "2026-09-01",
+   "posted": "2026-11-05",
    "kind": "",
    "_ref": 446720545289,
    "type": "fulltime",
@@ -291,27 +368,9 @@
    "fits": {
     "abhinav": "1 year"
    },
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-11-05",
    "status": "open",
    "first_seen": "2026-10-16"
-  },
-  {
-   "id": "ef:qualcomm.com:3095831",
-   "title": "Engineer- Camera",
-   "location": "Hyderabad, Telangāna, India",
-   "url": "https://careers.qualcomm.com/careers/job/446720848924",
-   "posted": "2026-10-29",
-   "kind": "",
-   "_ref": 446720848924,
-   "type": "fulltime",
-   "company_id": "qualcomm",
-   "company": "Qualcomm",
-   "fits": {
-    "abhinav": "1 year"
-   },
-   "last_seen": "2026-11-04",
-   "status": "open",
-   "first_seen": "2026-10-29"
   },
   {
    "id": "ef:qualcomm.com:3096005",
@@ -327,47 +386,9 @@
    "fits": {
     "abhinav": "asks for 2+ years yet also says '0 - 1 years'"
    },
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-11-05",
    "status": "open",
    "first_seen": "2026-11-04"
-  },
-  {
-   "id": "ef:microsoft.com:200063426",
-   "title": "Software Engineer",
-   "location": "India, Karnataka, Bangalore",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557045581",
-   "posted": "2026-11-04",
-   "kind": "",
-   "_ref": 1970393557045581,
-   "type": "fulltime",
-   "company_id": "microsoft",
-   "company": "Microsoft",
-   "fits": {
-    "sudhanshu": "no years stated; works alongside experienced engineers, scoped features",
-    "abhinav": "no years stated; works alongside experienced engineers, scoped features"
-   },
-   "last_seen": "2026-11-04",
-   "status": "open",
-   "first_seen": "2026-11-04"
-  },
-  {
-   "id": "ef:microsoft.com:200064597",
-   "title": "Software Engineering",
-   "location": "India, Multiple Locations, Multiple Locations",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557050388",
-   "posted": "2026-10-29",
-   "kind": "",
-   "_ref": 1970393557050388,
-   "type": "fulltime",
-   "company_id": "microsoft",
-   "company": "Microsoft",
-   "fits": {
-    "sudhanshu": "SWE, learn-under-guidance, 1+ yr preferred only",
-    "abhinav": "SWE, learn-under-guidance, 1+ yr preferred only"
-   },
-   "last_seen": "2026-11-04",
-   "status": "open",
-   "first_seen": "2026-10-29"
   },
   {
    "id": "gh:hackerrank:8229735",
@@ -383,7 +404,7 @@
     "sudhanshu": "no experience level stated",
     "abhinav": "no experience level stated"
    },
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-11-05",
    "status": "open",
    "first_seen": "2026-10-15"
   },
@@ -401,7 +422,7 @@
     "sudhanshu": "1 year",
     "abhinav": "1 year"
    },
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-11-05",
    "status": "open",
    "first_seen": "2026-10-15"
   },
@@ -419,7 +440,7 @@
     "sudhanshu": "New grad",
     "abhinav": "New grad"
    },
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-11-05",
    "status": "open",
    "first_seen": "2026-10-28"
   },
@@ -437,7 +458,7 @@
     "sudhanshu": "University Graduates",
     "abhinav": "University Graduates"
    },
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-11-05",
    "status": "open",
    "first_seen": "2026-10-15"
   },
@@ -455,7 +476,7 @@
     "sudhanshu": "University Graduates",
     "abhinav": "University Graduates"
    },
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-11-05",
    "status": "open",
    "first_seen": "2026-10-15"
   },
@@ -473,28 +494,9 @@
     "sudhanshu": "no experience level stated",
     "abhinav": "no experience level stated"
    },
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-11-05",
    "status": "open",
    "first_seen": "2026-10-16"
-  },
-  {
-   "id": "ef:paypal.com:R0138414",
-   "title": "Software Engineer, Android",
-   "location": "Bangalore, Karnataka, India",
-   "url": "https://paypal.eightfold.ai/careers/job/274922911270",
-   "posted": "2026-11-02",
-   "kind": "",
-   "_ref": 274922911270,
-   "type": "fulltime",
-   "company_id": "paypal",
-   "company": "PayPal",
-   "fits": {
-    "sudhanshu": "1 year",
-    "abhinav": "1 year"
-   },
-   "last_seen": "2026-11-04",
-   "status": "open",
-   "first_seen": "2026-11-03"
   },
   {
    "id": "rippling:rippling:acf82f7d-5595-47c4-8e08-45c9d9a93529",
@@ -510,7 +512,7 @@
     "sudhanshu": "1 year",
     "abhinav": "1 year"
    },
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-11-05",
    "status": "open",
    "first_seen": "2026-10-28"
   },
@@ -528,7 +530,7 @@
     "sudhanshu": "0-2 years",
     "abhinav": "0-2 years"
    },
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-11-05",
    "status": "open",
    "first_seen": "2026-11-03"
   },
@@ -547,7 +549,7 @@
     "sudhanshu": "no experience level stated",
     "abhinav": "no experience level stated"
    },
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-11-05",
    "status": "open",
    "first_seen": "2026-10-16"
   },
@@ -565,7 +567,7 @@
    "fits": {
     "abhinav": "1 year"
    },
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-11-05",
    "status": "open",
    "first_seen": "2026-11-02"
   },
@@ -583,7 +585,7 @@
    "fits": {
     "abhinav": "no experience level stated"
    },
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-11-05",
    "status": "open",
    "first_seen": "2026-10-16"
   },
@@ -602,7 +604,7 @@
     "sudhanshu": "no experience level stated",
     "abhinav": "no experience level stated"
    },
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-11-05",
    "status": "open",
    "first_seen": "2026-10-28"
   },
@@ -621,14 +623,14 @@
     "sudhanshu": "1 year",
     "abhinav": "1 year"
    },
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-11-05",
    "status": "open",
    "first_seen": "2026-10-16"
   },
   {
    "id": "google:105109659337007814",
    "title": "Cloud AI Engineer (English)",
-   "location": "Bengaluru, Karnataka, India / Gurugram, Haryana, India / Hyderabad, Telangana, India / Pune, Maharashtra, India",
+   "location": "Bengaluru, Karnataka, India / Gurugram, Haryana, India / Pune, Maharashtra, India",
    "url": "https://www.google.com/about/careers/applications/jobs/results/105109659337007814-cloud-ai-engineer-english",
    "posted": "2026-09-09",
    "kind": "",
@@ -639,7 +641,7 @@
    "fits": {
     "abhinav": "no experience level stated"
    },
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-11-05",
    "status": "open",
    "first_seen": "2026-10-16"
   },
@@ -657,7 +659,7 @@
    "fits": {
     "abhinav": "1 year"
    },
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-11-05",
    "status": "open",
    "first_seen": "2026-10-16"
   },
@@ -675,7 +677,7 @@
     "sudhanshu": "1 year",
     "abhinav": "1 year"
    },
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-11-05",
    "status": "open",
    "first_seen": "2026-10-16"
   },
@@ -693,7 +695,7 @@
     "sudhanshu": "1 year",
     "abhinav": "1 year"
    },
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-11-05",
    "status": "open",
    "first_seen": "2026-10-16"
   },
@@ -711,7 +713,7 @@
     "sudhanshu": "1 year",
     "abhinav": "1 year"
    },
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-11-05",
    "status": "open",
    "first_seen": "2026-10-16"
   },
@@ -729,7 +731,7 @@
     "sudhanshu": "1 year",
     "abhinav": "1 year"
    },
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-11-05",
    "status": "open",
    "first_seen": "2026-10-16"
   },
@@ -747,7 +749,7 @@
     "sudhanshu": "1 year",
     "abhinav": "1 year"
    },
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-11-05",
    "status": "open",
    "first_seen": "2026-10-16"
   },
@@ -765,7 +767,7 @@
     "sudhanshu": "1 year",
     "abhinav": "1 year"
    },
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-11-05",
    "status": "open",
    "first_seen": "2026-10-16"
   },
@@ -783,7 +785,7 @@
     "sudhanshu": "1 year",
     "abhinav": "1 year"
    },
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-11-05",
    "status": "open",
    "first_seen": "2026-10-16"
   },
@@ -801,7 +803,7 @@
     "sudhanshu": "1 year",
     "abhinav": "1 year"
    },
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-11-05",
    "status": "open",
    "first_seen": "2026-10-15"
   },
@@ -819,7 +821,7 @@
     "sudhanshu": "1 year",
     "abhinav": "1 year"
    },
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-11-05",
    "status": "open",
    "first_seen": "2026-10-15"
   },
@@ -838,7 +840,7 @@
     "sudhanshu": "1 year",
     "abhinav": "1 year"
    },
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-11-05",
    "status": "open",
    "first_seen": "2026-11-02"
   },
@@ -857,7 +859,7 @@
     "sudhanshu": "0 years",
     "abhinav": "0 years"
    },
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-11-05",
    "status": "open",
    "first_seen": "2026-11-02"
   },
@@ -876,7 +878,7 @@
     "sudhanshu": "entry-level IOS XE C/Linux, academic experience ok",
     "abhinav": "entry-level IOS XE C/Linux, academic experience ok"
    },
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-11-05",
    "status": "open",
    "first_seen": "2026-10-30"
   },
@@ -895,7 +897,7 @@
     "sudhanshu": "1 year",
     "abhinav": "1 year"
    },
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-11-05",
    "status": "open",
    "first_seen": "2026-10-30"
   },
@@ -914,7 +916,7 @@
     "sudhanshu": "0-1 year",
     "abhinav": "0-1 year"
    },
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-11-05",
    "status": "open",
    "first_seen": "2026-10-29"
   },
@@ -932,7 +934,7 @@
    "fits": {
     "abhinav": "1 year"
    },
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-11-05",
    "status": "open",
    "first_seen": "2026-10-23"
   },
@@ -951,7 +953,7 @@
     "sudhanshu": "1 year",
     "abhinav": "1 year"
    },
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-11-05",
    "status": "open",
    "first_seen": "2026-10-22"
   },
@@ -970,7 +972,7 @@
     "sudhanshu": "0-2 years",
     "abhinav": "0-2 years"
    },
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-11-05",
    "status": "open",
    "first_seen": "2026-10-22"
   },
@@ -989,7 +991,7 @@
     "sudhanshu": "1 year",
     "abhinav": "1 year"
    },
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-11-05",
    "status": "open",
    "first_seen": "2026-10-15"
   },
@@ -1008,7 +1010,7 @@
     "sudhanshu": "1 year",
     "abhinav": "1 year"
    },
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-11-05",
    "status": "open",
    "first_seen": "2026-10-15"
   },
@@ -1026,7 +1028,7 @@
    "fits": {
     "abhinav": "0-1 years"
    },
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-11-05",
    "status": "open",
    "first_seen": "2026-11-03"
   },
@@ -1045,7 +1047,7 @@
     "sudhanshu": "fresh graduate",
     "abhinav": "fresh graduate"
    },
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-11-05",
    "status": "open",
    "first_seen": "2026-11-01"
   },
@@ -1063,7 +1065,7 @@
     "sudhanshu": "1–5 years",
     "abhinav": "1–5 years"
    },
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-11-05",
    "status": "open",
    "first_seen": "2026-10-16"
   },
@@ -1081,7 +1083,7 @@
     "sudhanshu": "Freshers",
     "abhinav": "Freshers"
    },
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-11-05",
    "status": "open",
    "first_seen": "2026-10-15"
   },
@@ -1099,7 +1101,7 @@
     "sudhanshu": "0-1 years",
     "abhinav": "0-1 years"
    },
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-11-05",
    "status": "open",
    "first_seen": "2026-10-15"
   },
@@ -1116,7 +1118,25 @@
    "fits": {
     "abhinav": "1–3 years"
    },
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-11-05",
+   "status": "open",
+   "first_seen": "2026-10-16"
+  },
+  {
+   "id": "gh:purestorage:8131754",
+   "title": "MTS-Exa",
+   "location": "Bangalore, India",
+   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8131754",
+   "posted": "2026-11-01",
+   "kind": "",
+   "type": "fulltime",
+   "company_id": "pure-storage",
+   "company": "Pure Storage",
+   "fits": {
+    "sudhanshu": "no experience level stated",
+    "abhinav": "no experience level stated"
+   },
+   "last_seen": "2026-11-05",
    "status": "open",
    "first_seen": "2026-10-16"
   },
@@ -1134,7 +1154,7 @@
     "sudhanshu": "no experience level stated",
     "abhinav": "no experience level stated"
    },
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-11-05",
    "status": "open",
    "first_seen": "2026-10-16"
   },
@@ -1152,27 +1172,9 @@
     "sudhanshu": "no experience level stated",
     "abhinav": "no experience level stated"
    },
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-11-05",
    "status": "open",
    "first_seen": "2026-11-03"
-  },
-  {
-   "id": "gh:purestorage:8131754",
-   "title": "MTS-Exa",
-   "location": "Bangalore, India",
-   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8131754",
-   "posted": "2026-11-01",
-   "kind": "",
-   "type": "fulltime",
-   "company_id": "pure-storage",
-   "company": "Pure Storage",
-   "fits": {
-    "sudhanshu": "no experience level stated",
-    "abhinav": "no experience level stated"
-   },
-   "last_seen": "2026-11-04",
-   "status": "open",
-   "first_seen": "2026-10-16"
   },
   {
    "id": "gh:purestorage:8242551",
@@ -1187,7 +1189,7 @@
    "fits": {
     "abhinav": "no experience level stated"
    },
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-11-05",
    "status": "open",
    "first_seen": "2026-10-16"
   },
@@ -1204,7 +1206,7 @@
    "fits": {
     "abhinav": "no experience level stated"
    },
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-11-05",
    "status": "open",
    "first_seen": "2026-10-16"
   },
@@ -1222,7 +1224,7 @@
     "sudhanshu": "no experience level stated",
     "abhinav": "no experience level stated"
    },
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-11-05",
    "status": "open",
    "first_seen": "2026-10-16"
   },
@@ -1240,7 +1242,7 @@
     "sudhanshu": "no experience level stated",
     "abhinav": "no experience level stated"
    },
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-11-05",
    "status": "open",
    "first_seen": "2026-10-16"
   },
@@ -1257,7 +1259,7 @@
    "fits": {
     "abhinav": "no experience level stated"
    },
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-11-05",
    "status": "open",
    "first_seen": "2026-11-03"
   },
@@ -1275,7 +1277,7 @@
     "sudhanshu": "1–5 years; internships and projects count",
     "abhinav": "1–5 years; internships and projects count"
    },
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-11-05",
    "status": "open",
    "first_seen": "2026-10-16"
   },
@@ -1293,7 +1295,7 @@
     "sudhanshu": "no experience level stated",
     "abhinav": "no experience level stated"
    },
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-11-05",
    "status": "open",
    "first_seen": "2026-10-16"
   },
@@ -1310,7 +1312,7 @@
    "fits": {
     "abhinav": "no experience level stated"
    },
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-11-05",
    "status": "open",
    "first_seen": "2026-10-16"
   },
@@ -1328,7 +1330,7 @@
     "sudhanshu": "no experience level stated",
     "abhinav": "no experience level stated"
    },
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-11-05",
    "status": "open",
    "first_seen": "2026-10-16"
   },
@@ -1346,7 +1348,7 @@
     "sudhanshu": "1 year",
     "abhinav": "1 year"
    },
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-11-05",
    "status": "open",
    "first_seen": "2026-10-16"
   },
@@ -1364,7 +1366,7 @@
    "fits": {
     "abhinav": "Entry Level"
    },
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-11-05",
    "status": "open",
    "first_seen": "2026-11-01"
   },
@@ -1382,7 +1384,7 @@
    "fits": {
     "abhinav": "1 year"
    },
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-11-05",
    "status": "open",
    "first_seen": "2026-11-01"
   },
@@ -1401,7 +1403,7 @@
     "sudhanshu": "no years stated, UI/full stack, nothing senior",
     "abhinav": "no years stated, UI/full stack, nothing senior"
    },
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-11-05",
    "status": "open",
    "first_seen": "2026-11-02"
   },
@@ -1420,7 +1422,7 @@
     "sudhanshu": "no experience level stated",
     "abhinav": "no experience level stated"
    },
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-11-05",
    "status": "open",
    "first_seen": "2026-11-01"
   },
@@ -1438,7 +1440,7 @@
    "fits": {
     "abhinav": "No prior experience required"
    },
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-11-05",
    "status": "open",
    "first_seen": "2026-11-01"
   },
@@ -1456,7 +1458,7 @@
    "fits": {
     "abhinav": "1 year"
    },
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-11-05",
    "status": "open",
    "first_seen": "2026-10-16"
   },
@@ -1475,7 +1477,7 @@
     "sudhanshu": "IT application developer; no years stated",
     "abhinav": "IT application developer; no years stated"
    },
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-11-05",
    "status": "open",
    "first_seen": "2026-10-16"
   },
@@ -1494,27 +1496,28 @@
     "sudhanshu": "1 year",
     "abhinav": "1 year"
    },
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-11-05",
    "status": "open",
    "first_seen": "2026-10-16"
   },
   {
-   "id": "ibm:139920",
-   "title": "Associate system Engineer",
-   "location": "Kolkata, IN",
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=139920",
-   "posted": "",
+   "id": "wd:philips:593980",
+   "title": "Software Technologist I - C# & WPF",
+   "location": "Bangalore",
+   "url": "https://philips.wd3.myworkdayjobs.com/en-US/jobs-and-careers/job/Bangalore/Software-Technologist-I_593980-1",
+   "posted": "Posted Today",
    "kind": "",
-   "early": true,
+   "_ref": "/job/Bangalore/Software-Technologist-I_593980-1",
    "type": "fulltime",
-   "company_id": "ibm",
-   "company": "IBM",
+   "company_id": "philips",
+   "company": "Philips",
    "fits": {
-    "abhinav": "no experience level stated"
+    "sudhanshu": "No prior experience required",
+    "abhinav": "No prior experience required"
    },
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-11-05",
    "status": "open",
-   "first_seen": "2026-11-04"
+   "first_seen": "2026-11-02"
   },
   {
    "id": "ashby:plane:188f905e-3f6f-4569-9a32-d8ec48dfe656",
@@ -1530,7 +1533,7 @@
     "sudhanshu": "no level stated; wants shipped production work",
     "abhinav": "no level stated; wants shipped production work"
    },
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-11-05",
    "status": "open",
    "first_seen": "2026-10-16"
   },
@@ -1548,7 +1551,7 @@
     "sudhanshu": "no level stated; wants shipped production work",
     "abhinav": "no level stated; wants shipped production work"
    },
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-11-05",
    "status": "open",
    "first_seen": "2026-10-16"
   },
@@ -1566,7 +1569,7 @@
     "sudhanshu": "no level stated; wants shipped production work",
     "abhinav": "no level stated; wants shipped production work"
    },
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-11-05",
    "status": "open",
    "first_seen": "2026-10-16"
   },
@@ -1583,7 +1586,7 @@
    "fits": {
     "abhinav": "1 year"
    },
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-11-05",
    "status": "open",
    "first_seen": "2026-10-21"
   },
@@ -1601,7 +1604,7 @@
     "sudhanshu": "1 year",
     "abhinav": "1 year"
    },
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-11-05",
    "status": "open",
    "first_seen": "2026-10-16"
   },
@@ -1618,7 +1621,7 @@
    "fits": {
     "abhinav": "1 year"
    },
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-11-05",
    "status": "open",
    "first_seen": "2026-10-16"
   },
@@ -1636,7 +1639,7 @@
    "fits": {
     "abhinav": "Entry level"
    },
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-11-05",
    "status": "open",
    "first_seen": "2026-11-01"
   },
@@ -1655,7 +1658,7 @@
     "sudhanshu": "0 years",
     "abhinav": "0 years"
    },
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-11-05",
    "status": "open",
    "first_seen": "2026-10-27"
   },
@@ -1673,7 +1676,7 @@
    "fits": {
     "abhinav": "1 year"
    },
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-11-05",
    "status": "open",
    "first_seen": "2026-10-16"
   },
@@ -1692,7 +1695,7 @@
     "sudhanshu": "asks for 7+ years but says it can be waived",
     "abhinav": "asks for 7+ years but says it can be waived"
    },
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-11-05",
    "status": "open",
    "first_seen": "2026-11-01"
   },
@@ -1710,27 +1713,9 @@
    "fits": {
     "abhinav": "1 year"
    },
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-11-05",
    "status": "open",
    "first_seen": "2026-10-16"
-  },
-  {
-   "id": "wd:fmr:2134762",
-   "title": "Associate Systems Engineer",
-   "location": "Bangalore Karnataka (Bangalore, Karnataka)",
-   "url": "https://fmr.wd1.myworkdayjobs.com/en-US/FidelityCareers/job/Bangalore-Karnataka/Associate-Systems-Engineer_2134762-1",
-   "posted": "Posted Today",
-   "kind": "",
-   "_ref": "/job/Bangalore-Karnataka/Associate-Systems-Engineer_2134762-1",
-   "type": "fulltime",
-   "company_id": "fidelity-investments",
-   "company": "Fidelity Investments",
-   "fits": {
-    "abhinav": "1 year"
-   },
-   "last_seen": "2026-11-04",
-   "status": "open",
-   "first_seen": "2026-11-04"
   },
   {
    "id": "wd:citi:25845547",
@@ -1746,13 +1731,27 @@
    "fits": {
     "abhinav": "0-2 years"
    },
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-11-05",
    "status": "open",
    "first_seen": "2026-11-01"
   }
  ],
- "review": [],
- "errors": {},
+ "review": [
+  {
+   "id": "wd:citi:261000674",
+   "title": "Full Stack Developer AVP",
+   "location": "Chennai Tamil Nadu India",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Chennai-Tamil-Nadu-India/Full-Stack-Developer-AVP_261000674",
+   "posted": "Posted Today",
+   "kind": "",
+   "_ref": "/job/Chennai-Tamil-Nadu-India/Full-Stack-Developer-AVP_261000674",
+   "company_id": "citi",
+   "company": "Citi"
+  }
+ ],
+ "errors": {
+  "microsoft": "HTTP 429 https://apply.careers.microsoft.com/api/pcsx/search?domain=microsoft.com&query=software+engineer&location=India&start=10"
+ },
  "unscanned": [
   "ubs",
   "goldman-sachs",

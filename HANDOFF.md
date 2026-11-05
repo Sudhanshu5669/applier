@@ -431,3 +431,8 @@ stopped a duplicate submission.
 - Inbox: 1 update (HackerRank SDE Intern: new Chakra voice take-home interview invite, 40 min, no date; Live S21 = "Interview invite 4 Nov"), 2 HackerRank Orchestrate mails ignored. Prep note written from the invite itself (no web research). Digest sent (Microsoft role, 2 coming up, 1 prep). Hackathons/news skipped (evening run).
 - web_checks: CarDekho (careers page lists no roles; Darwinbox portal not readable) and ZS (nothing listed) rotated; Arcesium (429), MakeMyTrip (timeout), Navi (403) not checked.
 - The checkout was a detached HEAD; push with `git push origin HEAD:main`.
+
+## 2026-11-05 (08:00 IST watcher run)
+- Scan: 1 new (Philips Software Technologist I, already in Sheet; row 252 set back to Open), PayPal Software Engineer Android (row 254) and Fidelity Associate Systems Engineer (row 261) set Closed, IBM Associate system Engineer gone (no Live row), 1 board error (Microsoft HTTP 429). Citi Full Stack Developer AVP rejected; review list empty.
+- Inbox: 9 threads, all already handled, no updates; no prep notes. Digest sent (1 coming up, 3 hackathons, 1 news). web_checks not rotated.
+- The checkout was a detached HEAD; push with `git push origin HEAD:main`.
