@@ -1803,5 +1803,45 @@
   "verdict": "reject",
   "why": "AVP grade, senior",
   "date": "2026-11-05"
+ },
+ "wd:salesforce:JR359537": {
+  "verdict": "reject",
+  "why": "no level stated; builds multi-tier apps from scratch, senior-leaning",
+  "date": "2026-11-05"
+ },
+ "wd:cisco:2030159": {
+  "verdict": "reject",
+  "why": "networking/demo engineering, CCNP",
+  "date": "2026-11-05"
+ },
+ "wd:target:R0000452883": {
+  "verdict": "reject",
+  "why": "1+ years",
+  "date": "2026-11-05"
+ },
+ "wd:db:R0442366": {
+  "verdict": "reject",
+  "why": "10+ years",
+  "date": "2026-11-05"
+ },
+ "jibe:amd:92826": {
+  "verdict": "reject",
+  "why": "6+ years DevOps",
+  "date": "2026-11-05"
+ },
+ "sr:ubisoft2:744000159824028": {
+  "verdict": "reject",
+  "why": "5-8 years",
+  "date": "2026-11-05"
+ },
+ "wd:blackrock:R266920": {
+  "verdict": "reject",
+  "why": "4+ years",
+  "date": "2026-11-05"
+ },
+ "wd:citi:26998282": {
+  "verdict": "reject",
+  "why": "5+ years",
+  "date": "2026-11-05"
  }
 }

@@ -436,3 +436,7 @@ stopped a duplicate submission.
 - Scan: 1 new (Philips Software Technologist I, already in Sheet; row 252 set back to Open), PayPal Software Engineer Android (row 254) and Fidelity Associate Systems Engineer (row 261) set Closed, IBM Associate system Engineer gone (no Live row), 1 board error (Microsoft HTTP 429). Citi Full Stack Developer AVP rejected; review list empty.
 - Inbox: 9 threads, all already handled, no updates; no prep notes. Digest sent (1 coming up, 3 hackathons, 1 news). web_checks not rotated.
 - The checkout was a detached HEAD; push with `git push origin HEAD:main`.
+
+## 2026-11-05 (18:00 IST watcher run)
+- Scan: 7 new on the first scan (Live rows 263-268: NXP Instructional Design & Training Developer, Qualcomm Associate Engineer - RF SW, State Street Technology Early Career Entry Program (Abhinav only), Swiggy Software Dev Engineer I, TransUnion Associate Developer SQL/UNIX, Zebra Software Engineer I; Cisco Software Engineer already in Sheet), 7 set Closed (Rubrik Cloud: Azure row 5, Salesforce MTS Backend 206, Cisco 227/249/250, Google 251, Qualcomm 262), 0 board errors. 8 review-list roles rejected (Salesforce Full-Stack AI-Native, Cisco Technical Projects SE, Target Engineer 1+ yrs, Deutsche Bank 10+, AMD DevOps 6+, Ubisoft 5-8, BlackRock 4+, Citi 5+); review list empty.
+- Inbox: 9 threads, all already handled, no updates; no prep notes. Digest sent (6 roles, 1 coming up). Hackathons/news skipped (evening run); web_checks not rotated.

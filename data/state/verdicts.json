@@ -4474,5 +4474,125 @@
 "wd:citi:261000674|2027": [
 "unclear",
 "no experience level stated"
+],
+"wd:salesforce:JR359537|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:swiggy:6000000001552647|2027": [
+"ok",
+"1 year"
+],
+"ohcm:amex:26015800|2027": [
+"reject",
+"asks for 4+ years"
+],
+"wd:cisco:2030159|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:cisco:2029065|2027": [
+"reject",
+"asks for 3+ years"
+],
+"wd:cisco:2026312|2027": [
+"ok",
+"1 year"
+],
+"jibe:amd:92826|2027": [
+"unclear",
+"asks for 6+ years but says it can be waived"
+],
+"jibe:amd:93743|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:db:R0442366|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:db:R0420712|2027": [
+"reject",
+"asks for 10+ years"
+],
+"wd:target:R0000452883|2027": [
+"unclear",
+"asks for 4+ years but says it can be waived"
+],
+"sr:ubisoft2:744000159824028|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:hpe:1218028|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:transunion:19043143|2027": [
+"ok",
+"1 year"
+],
+"wd:spgi:332726|2027": [
+"reject",
+"asks for 7+ years"
+],
+"wd:kla:2643047|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:zebra:JR103443|2027": [
+"ok",
+"0-1 years"
+],
+"wd:wf:R-580137|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:blackrock:R266920|2027": [
+"unclear",
+"asks for 4+ years but says it can be waived"
+],
+"wd:nxp:R-10065731|2027": [
+"ok",
+"1 year"
+],
+"wd:statestreet:R-800791|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:statestreet:R-798927|2027": [
+"reject",
+"asks for 8+ years"
+],
+"wd:statestreet:R-800796|2027": [
+"reject",
+"asks for 8+ years"
+],
+"ef:qualcomm.com:3095630|2027": [
+"ok",
+"0-1 yrs"
+],
+"wd:citi:26999005|2027": [
+"reject",
+"asks for 6+ years"
+],
+"wd:citi:261001418|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:citi:26997202|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:citi:26998282|2027": [
+"unclear",
+"asks for 5+ years but says it can be waived"
+],
+"wd:citi:261002941|2027": [
+"reject",
+"asks for 6+ years"
+],
+"ef:microsoft.com:200064824|2027": [
+"reject",
+"asks for 3+ years"
 ]
 }
