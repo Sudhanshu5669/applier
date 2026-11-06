@@ -445,3 +445,9 @@ stopped a duplicate submission.
 - Scan: 1 new (Cisco Software Engineer 2023746, already in Sheet; row 249 set back to Open, row 162 also reopened), Pure Storage MTS-Exa (row 258) set Closed, 0 board errors. Sophos SRE and S&P Talent System Administrator rejected; review list empty.
 - Inbox: 9 threads, all already handled, no updates; no prep notes. Digest sent (1 coming up, 4 hackathons, 2 news). web_checks: Flipkart (TurboHire page, nothing readable); Arcesium (429), Tcs (403), MakeMyTrip (timeout) not checked.
 - The checkout was a detached HEAD; push with `git push origin HEAD:main`.
+
+## 2026-11-06 (18:00 IST watcher run)
+- Scan: 8 new, 6 added to Live rows 268-273 (Amex Infrastructure Engineer I (Abhinav), Cisco SE 2027198, JPMorgan BI Developer, NetApp Enterprise App Programmer, Sophos SE 1, Zebra SE-1; Microsoft SE and Salesforce MTS Backend already in Sheet), 150 Live and 4 Backup Posting cells set Closed from scanner state, 0 board errors. 10 review-list roles rejected (Qualcomm Voice AI, Morgan Stanley ED, Deutsche Bank AS, Redis SRE, Bosch x2, Zebra Prof I, Thomson Reuters 3-5 yrs, Wells Fargo 2+ yrs, Citi NetSuite); review list empty.
+- Inbox: 9 threads, all already handled, no updates; no prep notes. Digest sent (6 roles, 1 coming up). Hackathons/news skipped (evening run); web_checks not rotated. Inbox queries ran without --applied-companies (no file built).
+- Tip: write closed ids with null for untouched cells (update_values skips nulls) instead of reading the Posting column back.
+- The checkout was a detached HEAD; push with `git push origin HEAD:main`.

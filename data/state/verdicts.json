@@ -4614,5 +4614,109 @@
 "wd:spgi:330730|2027": [
 "unclear",
 "no experience level stated"
+],
+"wd:ms:JR046341|2027": [
+"unclear",
+"no experience level stated"
+],
+"ohcm:amex:26016004|2027": [
+"unclear",
+"no experience level stated"
+],
+"ohcm:amex:26014624|2027": [
+"reject",
+"asks for 3+ years"
+],
+"ohcm:amex:26015354|2027": [
+"reject",
+"asks for 3+ years"
+],
+"amazon:10597850|2027": [
+"reject",
+"asks for 3+ years"
+],
+"wd:intel:JR0288900|2027": [
+"reject",
+"asks for 6+ years"
+],
+"wd:cisco:2027198|2027": [
+"ok",
+"0 years"
+],
+"wd:db:R0424787|2027": [
+"unclear",
+"no experience level stated"
+],
+"ashby:redis:ff937e95-aa8e-4f41-a8a1-11da9de029c8|2027": [
+"unclear",
+"no experience level stated"
+],
+"ohcm:jpmc:210805766|2027": [
+"ok",
+"1 year"
+],
+"sr:aristanetworks:744000160116794|2027": [
+"reject",
+"asks for 3+ years"
+],
+"lever:sophos:d196359a-0eb8-4991-93c3-6a92da22b919|2027": [
+"ok",
+"1 year"
+],
+"sr:boschgroup:744000160127819|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:boschgroup:744000160126673|2027": [
+"unclear",
+"no experience level stated"
+],
+"ef:netapp.com:137028|2027": [
+"ok",
+"1 year"
+],
+"wd:zebra:JR103559|2027": [
+"ok",
+"1 year"
+],
+"wd:zebra:JR103784|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:thomsonreuters:JREQ199695|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:wf:R-584424|2027": [
+"unclear",
+"asks for 2+ years but says it can be waived"
+],
+"wd:micron:JR112270|2027": [
+"reject",
+"asks for 3+ years"
+],
+"ef:qualcomm.com:3099122|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:citi:261002921|2027": [
+"reject",
+"asks for 4+ years"
+],
+"wd:citi:261000758|2027": [
+"reject",
+"asks for 3+ years"
+],
+"wd:citi:261000714|2027": [
+"unclear",
+"asks for 5+ years but says it can be waived"
+],
+"wd:citi:26997033|2027": [
+"reject",
+"asks for 5+ years"
+],
+"ef:microsoft.com:200050103|2027": [
+"ok",
+"early-career engineer"
 ]
 }
