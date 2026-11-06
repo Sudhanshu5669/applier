@@ -4594,5 +4594,25 @@
 "ef:microsoft.com:200064824|2027": [
 "reject",
 "asks for 3+ years"
+],
+"sr:ServiceNow:744000159896784|2027": [
+"reject",
+"asks for 2+ years"
+],
+"sr:ServiceNow:744000159899389|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:cisco:2026395|2027": [
+"reject",
+"asks for 2+ years"
+],
+"lever:sophos:97f645e5-3400-40a9-b161-9980b2915289|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:spgi:330730|2027": [
+"unclear",
+"no experience level stated"
 ]
 }

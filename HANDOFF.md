@@ -440,3 +440,8 @@ stopped a duplicate submission.
 ## 2026-11-05 (18:00 IST watcher run)
 - Scan: 7 new on the first scan (Live rows 263-268: NXP Instructional Design & Training Developer, Qualcomm Associate Engineer - RF SW, State Street Technology Early Career Entry Program (Abhinav only), Swiggy Software Dev Engineer I, TransUnion Associate Developer SQL/UNIX, Zebra Software Engineer I; Cisco Software Engineer already in Sheet), 7 set Closed (Rubrik Cloud: Azure row 5, Salesforce MTS Backend 206, Cisco 227/249/250, Google 251, Qualcomm 262), 0 board errors. 8 review-list roles rejected (Salesforce Full-Stack AI-Native, Cisco Technical Projects SE, Target Engineer 1+ yrs, Deutsche Bank 10+, AMD DevOps 6+, Ubisoft 5-8, BlackRock 4+, Citi 5+); review list empty.
 - Inbox: 9 threads, all already handled, no updates; no prep notes. Digest sent (6 roles, 1 coming up). Hackathons/news skipped (evening run); web_checks not rotated.
+
+## 2026-11-06 (08:00 IST watcher run)
+- Scan: 1 new (Cisco Software Engineer 2023746, already in Sheet; row 249 set back to Open, row 162 also reopened), Pure Storage MTS-Exa (row 258) set Closed, 0 board errors. Sophos SRE and S&P Talent System Administrator rejected; review list empty.
+- Inbox: 9 threads, all already handled, no updates; no prep notes. Digest sent (1 coming up, 4 hackathons, 2 news). web_checks: Flipkart (TurboHire page, nothing readable); Arcesium (429), Tcs (403), MakeMyTrip (timeout) not checked.
+- The checkout was a detached HEAD; push with `git push origin HEAD:main`.
