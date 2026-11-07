@@ -41,7 +41,7 @@
  },
  "ef:qualcomm.com:3088862": {
   "verdict": "ok",
-  "why": "1–3 years",
+  "why": "1\u20133 years",
   "date": "2026-10-16"
  },
  "ef:microsoft.com:200062074": {
@@ -201,7 +201,7 @@
  },
  "gh:observeai:5432596008": {
   "verdict": "ok",
-  "why": "1–5 years",
+  "why": "1\u20135 years",
   "date": "2026-10-16"
  },
  "sr:interviewbit:108121718": {
@@ -231,7 +231,7 @@
  },
  "lever:mindtickle:d62b36db-b088-48c7-a606-4ed458e30208": {
   "verdict": "ok",
-  "why": "1–3 years",
+  "why": "1\u20133 years",
   "date": "2026-10-16"
  },
  "sr:unacademy:743999672726735": {
@@ -301,7 +301,7 @@
  },
  "ashby:Meraki-Labs:958edd0a-edca-4da9-b65e-2aac4c6564fe": {
   "verdict": "ok",
-  "why": "1–5 years; internships and projects count",
+  "why": "1\u20135 years; internships and projects count",
   "date": "2026-10-16"
  },
  "ashby:Meraki-Labs:a4cf68d9-40c1-43f8-84cd-7ec262fc1bd6": {
@@ -1903,5 +1903,35 @@
   "verdict": "reject",
   "why": "3-5 years",
   "date": "2026-11-06"
+ },
+ "wd:salesforce:JR367595": {
+  "verdict": "reject",
+  "why": "accessibility/UX role, not SDE-type",
+  "date": "2026-11-07"
+ },
+ "wd:salesforce:JR367594": {
+  "verdict": "reject",
+  "why": "IT systems analyst, 0-3 yrs admin",
+  "date": "2026-11-07"
+ },
+ "ohcm:amex:26015945": {
+  "verdict": "reject",
+  "why": "tech ops/SRE",
+  "date": "2026-11-07"
+ },
+ "ohcm:amex:26015921": {
+  "verdict": "reject",
+  "why": "tech ops/SRE",
+  "date": "2026-11-07"
+ },
+ "ohcm:amex:26015922": {
+  "verdict": "reject",
+  "why": "tech ops/SRE",
+  "date": "2026-11-07"
+ },
+ "wd:statestreet:R-794702": {
+  "verdict": "reject",
+  "why": "experienced Azure infra/DevOps",
+  "date": "2026-11-07"
  }
 }

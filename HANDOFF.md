@@ -451,3 +451,8 @@ stopped a duplicate submission.
 - Inbox: 9 threads, all already handled, no updates; no prep notes. Digest sent (6 roles, 1 coming up). Hackathons/news skipped (evening run); web_checks not rotated. Inbox queries ran without --applied-companies (no file built).
 - Tip: write closed ids with null for untouched cells (update_values skips nulls) instead of reading the Posting column back.
 - The checkout was a detached HEAD; push with `git push origin HEAD:main`.
+
+## 2026-11-07 (08:00 IST watcher run)
+- Scan: 2 new (Google Software Engineer, Payments and Zebra Software Engineer I added to Live rows 274-275; Salesforce Software Engineering AMTS reopened, row 118 set Open), Google SWE II Cloud (row 146) and Sophos SE 1 (row 272) set Closed, 0 board errors. 6 review-list roles rejected (Salesforce Accessibility Engineer and System Analyst, Amex Tech Ops x3, State Street Cloud Platform); review list empty.
+- Inbox: Cisco Software Engineer 2022199 rejected (Live S17 = "Rejected 7 Nov"); other threads already handled. No prep notes. Digest sent (2 roles, 1 coming up, 5 hackathons, 2 news). web_checks: Atlassian (page unreadable) rotated; Arcesium (429) and MakeMyTrip (timeout) not checked.
+- The checkout was on main; push with `git push origin HEAD:main` if detached.

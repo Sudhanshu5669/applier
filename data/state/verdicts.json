@@ -4718,5 +4718,45 @@
 "ef:microsoft.com:200050103|2027": [
 "ok",
 "early-career engineer"
+],
+"wd:salesforce:JR356580|2027": [
+"ok",
+"graduating in"
+],
+"wd:salesforce:JR367595|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:salesforce:JR367594|2027": [
+"unclear",
+"no experience level stated"
+],
+"google:143561253581660870|2027": [
+"ok",
+"1 year"
+],
+"ohcm:amex:26015945|2027": [
+"unclear",
+"no experience level stated"
+],
+"ohcm:amex:26015921|2027": [
+"unclear",
+"no experience level stated"
+],
+"ohcm:amex:26015922|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:cisco:2030978|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:statestreet:R-794702|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:statestreet:R-798939|2027": [
+"reject",
+"asks for 15+ years"
 ]
 }
