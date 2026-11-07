@@ -299,3 +299,18 @@ General:
 - Deutsche Bank (`careers.db.com`, 2026-11-01): navigating to the site twice disconnected the Claude in Chrome extension and closed the browser window.
   Avoid it in the browser; read it with WebSearch or curl instead. Its India graduate and technology programmes are campus-only (apply through the college placement cell).
 
+
+## Salesforce (`salesforce.wd12.myworkdayjobs.com/External_Career_Site`, 2026-11-07)
+- Apply opens a modal (Autofill with Resume / Apply Manually / Use My Last Application); Apply Manually goes to
+  Create Account (one account per candidate; the person makes it). Posting asks for max 3 roles in 12 months.
+- My Information: "How Did You Hear" is a nested list: typing "Career" + Enter picks "Salesforce Careers Website".
+  Name/address/phone inputs take a JS native-setter value; State is a listbox (type to jump); phone code defaults India.
+- My Experience: Degree list is US-only (GED/HS/AA/BA/BS/MA/...): no B.E./B.Tech. Field of Study search + Enter
+  shows "Computer Science". A Work History entry filled via JS setter showed "No Response" on Review: type it instead.
+- Application Questions 1: right to work, sponsorship, export-control countries, future-contact (pick the "No, please
+  do not contact me" option), truthfulness acknowledgement; optional preferred-location textarea (typed text was lost).
+- Application Questions 2 (Futureforce): university name/location/degree/major are textareas; level-of-education
+  and ASEAN-language checkboxes; anticipated graduation date (MM/DD/YYYY, type digits); 3 preferred locations;
+  Salesforce event attended; skills; two 250-500 word essays (why Salesforce, why this role); postgrad intent.
+  A JS `.click()` on Save and Continue did nothing on this page; a coordinate click worked.
+- Voluntary Disclosures: gender (required) + terms consent checkbox. Submit lands on Candidate Home with "Application Submitted".
