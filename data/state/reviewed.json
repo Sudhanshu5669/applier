@@ -1933,5 +1933,10 @@
   "verdict": "reject",
   "why": "experienced Azure infra/DevOps",
   "date": "2026-11-07"
+ },
+ "wd:analogdevices:R267367": {
+  "verdict": "reject",
+  "why": "embedded, 2+ yrs",
+  "date": "2026-11-07"
  }
 }

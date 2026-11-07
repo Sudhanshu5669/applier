@@ -456,3 +456,9 @@ stopped a duplicate submission.
 - Scan: 2 new (Google Software Engineer, Payments and Zebra Software Engineer I added to Live rows 274-275; Salesforce Software Engineering AMTS reopened, row 118 set Open), Google SWE II Cloud (row 146) and Sophos SE 1 (row 272) set Closed, 0 board errors. 6 review-list roles rejected (Salesforce Accessibility Engineer and System Analyst, Amex Tech Ops x3, State Street Cloud Platform); review list empty.
 - Inbox: Cisco Software Engineer 2022199 rejected (Live S17 = "Rejected 7 Nov"); other threads already handled. No prep notes. Digest sent (2 roles, 1 coming up, 5 hackathons, 2 news). web_checks: Atlassian (page unreadable) rotated; Arcesium (429) and MakeMyTrip (timeout) not checked.
 - The checkout was on main; push with `git push origin HEAD:main` if detached.
+
+## 2026-11-07 (18:00 IST watcher run)
+- Scan: 0 new, 0 closed, 0 board errors. Analog Devices Embedded Software rejected (2+ yrs); review list empty. No Sheet rows to add.
+- Inbox: Salesforce Software Engineering AMTS application confirmed (Live S118 = "Applied 7 Nov"); Cisco 2022199 and HackerRank threads already handled. No prep notes. Hackathons/news skipped (evening run); web_checks not rotated.
+- Digest NOT sent: the Applied-by list could not be rebuilt from the Sheet in this run, and without it the digest listed 39 roles, most already applied. Nothing marked emailed, so the next run's digest carries the Salesforce confirmation.
+- Checkout was a detached HEAD; push with `git push origin HEAD:main`.
