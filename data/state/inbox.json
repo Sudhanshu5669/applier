@@ -1213,7 +1213,7 @@
     "stage": "applied",
     "due": null,
     "detail": "",
-    "emailed": false,
+    "emailed": true,
     "prepped": false
    }
   },
