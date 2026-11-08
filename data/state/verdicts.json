@@ -4766,5 +4766,9 @@
 "wd:citi:261008772|2027": [
 "ok",
 "entry-level"
+],
+"wd:cisco:2028523|2027": [
+"reject",
+"asks for 2+ years"
 ]
 }

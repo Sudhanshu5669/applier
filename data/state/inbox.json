@@ -97,7 +97,8 @@
    "1a1a084d4ac0de53": "1a1a084d4ac0de53",
    "1a1a5a324133c8ab": "1a1a5a324133c8ab",
    "1a1b2976a622b1d0": "1a1b2976a622b1d0",
-   "1a1b54344fe28f81": "1a1b54344fe28f81"
+   "1a1b54344fe28f81": "1a1b54344fe28f81",
+   "1a1ba3609bfe4cf6": "1a1ba3609bfe4cf6"
   },
   "messages": {
    "1a18325c5b27d4ed": {
@@ -1215,8 +1216,20 @@
     "detail": "",
     "emailed": true,
     "prepped": false
+   },
+   "1a1ba3609bfe4cf6": {
+    "thread": "1a1ba3609bfe4cf6",
+    "date": "2026-11-08",
+    "company": "Equifax",
+    "role": "Site Reliability Engineer - I",
+    "job_id": "wd:equifax:J00179407",
+    "stage": "rejected",
+    "due": null,
+    "detail": "",
+    "emailed": true,
+    "prepped": false
    }
   },
-  "checked": "2026-11-07"
+  "checked": "2026-11-08"
  }
 }

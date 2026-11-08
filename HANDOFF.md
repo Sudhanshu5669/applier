@@ -467,3 +467,8 @@ stopped a duplicate submission.
 - Scan: 1 new (Citi Frontend and Backend Disputes Analyst, Live row 276), Salesforce Software Engineering AMTS (row 118, Sudhanshu applied 7 Nov) and Zebra Software Engineer I (row 275) set Closed; Microsoft Software Engineer gone (row 228 still Open in Sheet, its id was not in the closed list). 1 board error (NXP HTTP 422). Review list empty.
 - Inbox: 3 threads, all already handled, no updates; no prep notes. Digest sent (1 role, 1 coming up, Salesforce confirmation, 4 hackathons, 2 news). web_checks not rotated.
 - Checkout was a detached HEAD; push with `git push origin HEAD:main`.
+
+## 2026-11-08 (18:00 IST watcher run)
+- Scan: 0 new, 1 closed (Amazon SDE I 10580013, Live row 156 set Closed), 1 board error (NXP HTTP 422, second day running). Review list empty.
+- Inbox: Equifax Site Reliability Engineer - I rejected (Live S171 = "Rejected 8 Nov"); other threads already handled. No prep notes. Digest sent (1 coming up, 1 decision). Hackathons/news skipped (evening run); web_checks not rotated.
+- Checkout was a detached HEAD; push with `git push origin HEAD:main`.
