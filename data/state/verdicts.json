@@ -4770,5 +4770,9 @@
 "wd:cisco:2028523|2027": [
 "reject",
 "asks for 2+ years"
+],
+"wd:micron:JR117033|2027": [
+"reject",
+"asks for 15+ years"
 ]
 }
