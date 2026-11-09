@@ -4774,5 +4774,61 @@
 "wd:micron:JR117033|2027": [
 "reject",
 "asks for 15+ years"
+],
+"ef:paypal.com:R0138921|2027": [
+"reject",
+"for 2028 graduates"
+],
+"wd:cisco:2027972|2027": [
+"reject",
+"asks for 3+ years"
+],
+"wd:cisco:2028173|2027": [
+"reject",
+"asks for 8+ years"
+],
+"wd:db:R0457218|2027": [
+"reject",
+"asks for 12+ years"
+],
+"wd:db:R0444838|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:target:R0000451665|2027": [
+"unclear",
+"asks for 4+ years but says it can be waived"
+],
+"ohcm:ti:25019710|2027": [
+"reject",
+"asks for 3+ years"
+],
+"sr:boschgroup:744000160600719|2027": [
+"unclear",
+"asks for 3+ years but says it can be waived"
+],
+"wd:wf:R-579867|2027": [
+"unclear",
+"asks for 2+ years but says it can be waived"
+],
+"wd:wf:R-580200|2027": [
+"unclear",
+"asks for 2+ years but says it can be waived"
+],
+"wd:hp:3170250|2027": [
+"unclear",
+"asks for 3+ years but says it can be waived"
+],
+"wd:fmr:2137914|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:citi:26973636|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:citi:26982305|2027": [
+"reject",
+"asks for 5+ years"
 ]
 }

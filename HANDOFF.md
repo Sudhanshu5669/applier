@@ -477,3 +477,8 @@ stopped a duplicate submission.
 - Scan: 0 new, 1 closed (Zebra Software Engineer -1, Live row 273 set Closed), 1 board error (NXP HTTP 422, third day running; its API settings may be stale). Review list empty.
 - Inbox: 3 threads (Equifax SRE rejection, Salesforce AMTS confirmation, Cisco 2022199 rejection), all already handled; no prep notes. Digest sent (1 coming up, 6 hackathons). News: searches turned up only aggregator posts and background IT-headcount stories, nothing from this week, so none picked. web_checks not rotated.
 - Checkout was a detached HEAD; push with `git push origin HEAD:main`.
+
+## 2026-11-09 (18:00 IST watcher run)
+- Scan: 1 new (Cisco Software Engineer 2015025, already Live row 227; set back to Open), 4 closed (Rippling SWE I FullStack row 224, Swiggy SDE I row 266, Cisco 2027198 row 269 set Closed; Micron technician not in Sheet), 1 board error (NXP HTTP 422, fourth day running; its API settings are likely stale). 5 review-list roles rejected (Bosch Full Stack 3-6 yrs, Wells Fargo x2 2+ yrs, HP SDE Frontend 3-8 yrs, Target Engineer 1+ yrs); review list empty.
+- Inbox: 3 threads, all already handled, no updates; no prep notes. Digest not sent (nothing new). Hackathons/news skipped (evening run); web_checks not rotated.
+- Checkout was a detached HEAD; push with `git push origin HEAD:main`.

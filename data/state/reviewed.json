@@ -1938,5 +1938,30 @@
   "verdict": "reject",
   "why": "embedded, 2+ yrs",
   "date": "2026-11-07"
+ },
+ "sr:boschgroup:744000160600719": {
+  "verdict": "reject",
+  "why": "3-6 yrs",
+  "date": "2026-11-09"
+ },
+ "wd:wf:R-579867": {
+  "verdict": "reject",
+  "why": "2+ yrs",
+  "date": "2026-11-09"
+ },
+ "wd:wf:R-580200": {
+  "verdict": "reject",
+  "why": "2+ yrs",
+  "date": "2026-11-09"
+ },
+ "wd:hp:3170250": {
+  "verdict": "reject",
+  "why": "3-8 yrs",
+  "date": "2026-11-09"
+ },
+ "wd:target:R0000451665": {
+  "verdict": "reject",
+  "why": "1+ yrs",
+  "date": "2026-11-09"
  }
 }
