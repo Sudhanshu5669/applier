@@ -4,7 +4,7 @@ Where the project stands, for the next session (yours, a teammate's, or the clou
 Read this first; update it before you finish. Personal resume status lives in `me/NOTES.md`
 on each person's machine, never here.
 
-_Last updated: 2026-11-10 (apply: Visa Intern REF083787W via Workday, 1 applied; Visa interns live on the `Visa_Talent_Portal` Workday site, which the scanner does not read, see 2026-11-10 note); earlier 2026-11-07 (apply: Salesforce AMTS JR356580 via Workday, 1 applied; Salesforce Workday notes in boards.md; jobs.json had JR356580 closed since 17 Oct though it was live with an 8 Nov deadline, so the scanner may misread Salesforce postings as closed); earlier 2026-11-04 (evening watcher run, see end); earlier 2026-10-30 (apply: 6 applied, 2 closed, 1 waiting on sign-in; Cisco alert can be silenced, Google profile checks noted in boards.md; earlier 2026-10-28: apply: Stripe ×2 via Greenhouse embed, board notes added; referrals: IBM 1 role, 5 contacts with email (RocketReach, Abhinav's choice), 8 Gmail drafts; LinkedIn monthly search limit reached; earlier 2026-10-27: HTML email digest; title rules + email digest, see end; earlier, cloud watcher scan: 1 new on Live (Salesforce Software Engineering MTS, Hyderabad), 4 closed (Pure Storage MTS-Exa, Salesforce MTS Backend, HPE WLAN Engineer, TI Applications Engineer not in Sheet), 2 review-list roles rejected (Highradius SRE, Barclays Devops Engineer), 0 board errors; web_checks rotated for 8 companies: Apple and athenahealth postings gone, Cornerstone page blank, AryaXAI intern page unverified)._
+_Last updated: 2026-11-10 (Workday `extra_sites` added, Visa now scans Visa_Talent_Portal: 6 Live rows 277-282; new filter drops internships naming a past program year; apply: Visa ×2; referrals: Visa, 2 emails from posts); earlier 2026-11-07 (apply: Salesforce AMTS JR356580 via Workday, 1 applied; Salesforce Workday notes in boards.md; jobs.json had JR356580 closed since 17 Oct though it was live with an 8 Nov deadline, so the scanner may misread Salesforce postings as closed); earlier 2026-11-04 (evening watcher run, see end); earlier 2026-10-30 (apply: 6 applied, 2 closed, 1 waiting on sign-in; Cisco alert can be silenced, Google profile checks noted in boards.md; earlier 2026-10-28: apply: Stripe ×2 via Greenhouse embed, board notes added; referrals: IBM 1 role, 5 contacts with email (RocketReach, Abhinav's choice), 8 Gmail drafts; LinkedIn monthly search limit reached; earlier 2026-10-27: HTML email digest; title rules + email digest, see end; earlier, cloud watcher scan: 1 new on Live (Salesforce Software Engineering MTS, Hyderabad), 4 closed (Pure Storage MTS-Exa, Salesforce MTS Backend, HPE WLAN Engineer, TI Applications Engineer not in Sheet), 2 review-list roles rejected (Highradius SRE, Barclays Devops Engineer), 0 board errors; web_checks rotated for 8 companies: Apple and athenahealth postings gone, Cornerstone page blank, AryaXAI intern page unverified)._
 
 ## IDs
 
@@ -494,3 +494,17 @@ stopped a duplicate submission.
   second site, `Visa_Talent_Portal` (same tenant `visa`, wd5; the API there lists the Bengaluru Intern). Add that site
   (the scanner may need multi-site support for Workday) so these roles reach the Sheet.
 - Visa Workday form notes added to boards.md.
+
+## 2026-11-10 scanner: Workday extra sites + past-program filter (Sudhanshu's machine)
+- `ats.workday` takes optional `"extra_sites": [...]` in a company's `ats` block; jobs from an extra site carry `_site`
+  so `describe()`/`jd.py` ask the right site. A requisition listed on two sites (Visa has 13) is kept once, main site first.
+  Visa now has `"extra_sites": ["Visa_Talent_Portal"]`.
+- `filters.past_program()`: an internship ad naming only programs already over ("2026 Summer Internship Program" in
+  Nov 2026) is rejected (`experience_verdict` reason "names the 2026 Summer internship program, already over").
+  Without it, Visa_Talent_Portal would have added ~70 per-campus intern reqs that all carry last year's text.
+- Ran `scan.py --only visa`: 6 Live rows (277-282): 3 New Grad SW Engineer 2027, SW Engineer REF087844W (reviewed ok),
+  Software Engineer REF081660W, Software Engineering Intern REF087685W (2027 Summer). REF082722W rejected (prefers 2+ yrs).
+  `last_scan.json` holds that Visa-only run until the next full scan.
+- Visa's summer internship is for penultimate-year students (a Visa employee's 2026-program post: 2027 batch), so the
+  2027 Summer intern row likely targets the 2028 batch.
+- Referrals (Visa, Sudhanshu): 15 profiles, 0 About emails; 2 emails from employees' own posts. Method note in referrals/linkedin.md.
