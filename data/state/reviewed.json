@@ -1973,5 +1973,11 @@
   "verdict": "reject",
   "why": "Bachelor's OR 3+ years; prefers 2+ years of work, ML and microservices",
   "date": "2026-11-10"
+ },
+ "wd:visa:REF083787W": {
+  "verdict": "ok",
+  "why": "Software Engineering Intern (per description), posted Nov 2026; '2026 Summer' text is last year's copy",
+  "date": "2026-11-10",
+  "title_ok": true
  }
 }

@@ -508,3 +508,6 @@ stopped a duplicate submission.
 - Visa's summer internship is for penultimate-year students (a Visa employee's 2026-program post: 2027 batch), so the
   2027 Summer intern row likely targets the 2028 batch.
 - Referrals (Visa, Sudhanshu): 15 profiles, 0 About emails; 2 emails from employees' own posts. Method note in referrals/linkedin.md.
+- `reviewed.json` decisions can carry `"title_ok": true`: an "ok" then passes a member's title rules too (for vague titles
+  like Visa's plain "Intern" whose description is a Software Engineering Intern). Used for wd:visa:REF083787W (Live row 283).
+- Visa: Sudhanshu applied to New Grad SWE REF083852W too; 2 referral drafts in his Gmail.

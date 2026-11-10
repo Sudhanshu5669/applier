@@ -16,7 +16,9 @@ which members it fits) and data/state/last_scan.json:
 "review" holds plain titles whose description gave no experience level; judge those by hand
 and record each decision in data/state/reviewed.json ({job id: {"verdict": "ok" | "reject",
 "why": "...", "date": "YYYY-MM-DD"}}). Reviewed jobs never return to "review"; "ok" ones are
-kept like any other match (and closed when the posting comes down).
+kept like any other match (and closed when the posting comes down). Add "title_ok": true to an
+"ok" decision when the title is too vague for a member's title rules (Visa's plain "Intern") but
+the description shows the role fits.
 "unscanned" lists companies with no supported board; check those with WebFetch.
 """
 
@@ -63,6 +65,10 @@ def judge(job, c, members, verdicts, reviewed=None):
             continue
         level, kind = classify(job["title"], m, early=job.get("early", False))
         if decision:
+            # "title_ok": the title is too vague for the member's title rules (Visa's plain "Intern"),
+            # but the description shows the role is one they want.
+            if decision["verdict"] == "ok" and level is None and decision.get("title_ok"):
+                level, kind = "entry", "intern" if re.search(r"\bintern", job["title"], re.I) else "fulltime"
             if decision["verdict"] == "ok" and level is not None:
                 job["type"] = kind
                 fits[m["id"]] = decision.get("why", "reviewed by hand")

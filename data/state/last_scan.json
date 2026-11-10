@@ -2,20 +2,20 @@
  "date": "2026-11-10",
  "new": [
   {
-   "id": "wd:visa:REF087844W",
-   "title": "SW Engineer",
+   "id": "wd:visa:REF083787W",
+   "title": "Intern",
    "location": "IN   Bengaluru India (IN - Bengaluru, India)",
-   "url": "https://visa.wd5.myworkdayjobs.com/en-US/Visa_Talent_Portal/job/IN---Bengaluru-India/SW-Engineer_REF087844W-2",
-   "posted": "Posted 18 Days Ago",
+   "url": "https://visa.wd5.myworkdayjobs.com/en-US/Visa_Talent_Portal/job/IN---Bengaluru-India/Intern_REF083787W",
+   "posted": "Posted 2 Days Ago",
    "kind": "",
-   "_ref": "/job/IN---Bengaluru-India/SW-Engineer_REF087844W-2",
+   "_ref": "/job/IN---Bengaluru-India/Intern_REF083787W",
    "_site": "Visa_Talent_Portal",
-   "type": "fulltime",
+   "type": "intern",
    "company_id": "visa",
    "company": "Visa",
    "fits": {
-    "sudhanshu": "Bachelor's OR 6 months-2 years; plays a minor role in features",
-    "abhinav": "Bachelor's OR 6 months-2 years; plays a minor role in features"
+    "sudhanshu": "Software Engineering Intern (per description), posted Nov 2026; '2026 Summer' text is last year's copy",
+    "abhinav": "Software Engineering Intern (per description), posted Nov 2026; '2026 Summer' text is last year's copy"
    },
    "last_seen": "2026-11-10",
    "status": "open",
@@ -24,6 +24,26 @@
  ],
  "closed": [],
  "open": [
+  {
+   "id": "wd:visa:REF083787W",
+   "title": "Intern",
+   "location": "IN   Bengaluru India (IN - Bengaluru, India)",
+   "url": "https://visa.wd5.myworkdayjobs.com/en-US/Visa_Talent_Portal/job/IN---Bengaluru-India/Intern_REF083787W",
+   "posted": "Posted 2 Days Ago",
+   "kind": "",
+   "_ref": "/job/IN---Bengaluru-India/Intern_REF083787W",
+   "_site": "Visa_Talent_Portal",
+   "type": "intern",
+   "company_id": "visa",
+   "company": "Visa",
+   "fits": {
+    "sudhanshu": "Software Engineering Intern (per description), posted Nov 2026; '2026 Summer' text is last year's copy",
+    "abhinav": "Software Engineering Intern (per description), posted Nov 2026; '2026 Summer' text is last year's copy"
+   },
+   "last_seen": "2026-11-10",
+   "status": "open",
+   "first_seen": "2026-11-10"
+  },
   {
    "id": "wd:visa:REF087844W",
    "title": "SW Engineer",
