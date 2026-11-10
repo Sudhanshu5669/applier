@@ -4838,5 +4838,105 @@
 "ef:microsoft.com:200065358|2027": [
 "reject",
 "asks for 3+ years"
+],
+"wd:visa:REF084029W|2027": [
+"reject",
+"names the 2026 Summer internship program, already over"
+],
+"wd:visa:REF087844W|2027": [
+"unclear",
+"asks for 2+ years but says it can be waived"
+],
+"wd:visa:REF083852W|2027": [
+"ok",
+"New Grad"
+],
+"wd:visa:REF084568W|2027": [
+"reject",
+"names the 2026 Summer internship program, already over"
+],
+"wd:visa:REF084566W|2027": [
+"reject",
+"names the 2026 Summer internship program, already over"
+],
+"wd:visa:REF084562W|2027": [
+"reject",
+"names the 2026 Summer internship program, already over"
+],
+"wd:visa:REF084558W|2027": [
+"reject",
+"names the 2026 Summer internship program, already over"
+],
+"wd:visa:REF084548W|2027": [
+"reject",
+"names the 2026 Summer internship program, already over"
+],
+"wd:visa:REF084546W|2027": [
+"reject",
+"names the 2026 Summer internship program, already over"
+],
+"wd:visa:REF084526W|2027": [
+"reject",
+"names the 2026 Summer internship program, already over"
+],
+"wd:visa:REF084518W|2027": [
+"reject",
+"names the 2026 Summer internship program, already over"
+],
+"wd:visa:REF084520W|2027": [
+"reject",
+"names the 2026 Summer internship program, already over"
+],
+"wd:visa:REF084514W|2027": [
+"reject",
+"names the 2026 Summer internship program, already over"
+],
+"wd:visa:REF084512W|2027": [
+"reject",
+"names the 2026 Summer internship program, already over"
+],
+"wd:visa:REF084010W|2027": [
+"reject",
+"names the 2026 Summer internship program, already over"
+],
+"wd:visa:REF084006W|2027": [
+"reject",
+"names the 2026 Summer internship program, already over"
+],
+"wd:visa:REF083990W|2027": [
+"reject",
+"names the 2026 Summer internship program, already over"
+],
+"wd:visa:REF083986W|2027": [
+"reject",
+"names the 2026 Summer internship program, already over"
+],
+"wd:visa:REF083972W|2027": [
+"reject",
+"names the 2026 Summer internship program, already over"
+],
+"wd:visa:REF082722W|2027": [
+"unclear",
+"asks for 3+ years but says it can be waived"
+],
+"wd:visa:REF084471W|2027": [
+"ok",
+"New Grad"
+],
+"wd:visa:REF083987W|2027": [
+"ok",
+"New Grad"
+],
+"wd:visa:REF087623W|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:visa:REF081660W|2027": [
+"ok",
+"1 year"
+],
+"wd:visa:REF087685W|2027": [
+"unclear",
+"no experience level stated"
 ]
 }

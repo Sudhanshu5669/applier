@@ -140,12 +140,25 @@ def smartrecruiters(cfg):
             return out
 
 
+def _workday_sites(cfg):
+    """A tenant can run several career sites (Visa: "Visa" and "Visa_Talent_Portal" for interns).
+    cfg "site" is the main one; optional "extra_sites" lists the others."""
+    return [cfg["site"], *cfg.get("extra_sites", [])]
+
+
 def workday(cfg):
-    """cfg: host (e.g. nvidia.wd5.myworkdayjobs.com), tenant, site.
-    Sweeps searchText 'India' (Workday's full-text search covers location), up to 1000 postings."""
-    host, tenant, site = cfg["host"], cfg["tenant"], cfg["site"]
-    api = f"https://{host}/wday/cxs/{tenant}/{site}/jobs"
+    """cfg: host (e.g. nvidia.wd5.myworkdayjobs.com), tenant, site, optional extra_sites.
+    Sweeps searchText 'India' (Workday's full-text search covers location), up to 1000 postings per site."""
+    host, tenant = cfg["host"], cfg["tenant"]
     out, seen = [], set()
+    for site in _workday_sites(cfg):
+        out.extend(_workday_site(cfg, host, tenant, site, seen))
+    return out
+
+
+def _workday_site(cfg, host, tenant, site, seen):
+    api = f"https://{host}/wday/cxs/{tenant}/{site}/jobs"
+    out = []
     for query in cfg.get("queries", ["India"]):
         offset, total = 0, None
         while offset < 1000:
@@ -167,7 +180,11 @@ def workday(cfg):
                 ref = (j.get("bulletFields") or [""])[0]
                 if not re.fullmatch(r"[A-Za-z0-9_.-]*\d[A-Za-z0-9_.-]*", ref or ""):
                     ref = path.rsplit("_", 1)[-1] if "_" in path else path
-                out.append({
+                # A requisition can be on several sites under slightly different paths; keep the first.
+                if f"wd:{tenant}:{ref}" in seen:
+                    continue
+                seen.add(f"wd:{tenant}:{ref}")
+                rec = {
                     "id": f"wd:{tenant}:{ref}",
                     "title": j.get("title", "").strip(),
                     "location": f"{primary} ({loc})" if primary and primary not in loc else loc,
@@ -175,7 +192,10 @@ def workday(cfg):
                     "posted": j.get("postedOn", ""),
                     "kind": "",
                     "_ref": path,
-                })
+                }
+                if site != cfg["site"]:
+                    rec["_site"] = site  # describe() must ask the site that lists it
+                out.append(rec)
             offset += 20
             if not posts or offset >= total:
                 break
@@ -477,7 +497,8 @@ def describe(ats_cfg, job):
         secs = (d.get("jobAd") or {}).get("sections") or {}
         return plain("\n".join((s or {}).get("text", "") for s in secs.values()))
     if kind == "workday" and job.get("_ref"):
-        d = http(f"https://{ats_cfg['host']}/wday/cxs/{ats_cfg['tenant']}/{ats_cfg['site']}{job['_ref']}")
+        site = job.get("_site") or ats_cfg["site"]
+        d = http(f"https://{ats_cfg['host']}/wday/cxs/{ats_cfg['tenant']}/{site}{job['_ref']}")
         return plain((d.get("jobPostingInfo") or {}).get("jobDescription", ""))
     if kind == "rippling":
         d = http(f"https://ats.rippling.com/api/v2/board/{ats_cfg['slug']}/jobs/{jid}")

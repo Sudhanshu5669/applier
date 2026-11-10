@@ -489,9 +489,12 @@
    "type": "workday",
    "host": "visa.wd5.myworkdayjobs.com",
    "tenant": "visa",
-   "site": "Visa"
+   "site": "Visa",
+   "extra_sites": [
+    "Visa_Talent_Portal"
+   ]
   },
-  "notes": "Its 2027 new-grad roles so far are in the US; watch the early-careers portal for Bengaluru",
+  "notes": "Bengaluru interns/early-career roles are on the Visa_Talent_Portal site (scanned as an extra site)",
   "startup": false
  },
  {

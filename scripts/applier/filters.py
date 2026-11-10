@@ -2,6 +2,7 @@
 keyword lists (see profiles/_template/profile.toml)."""
 
 import re
+import time
 
 INDIA_PLACES = [
     "india", "bengaluru", "bangalore", "pune", "gurugram", "gurgaon", "noida", "delhi", "mumbai",
@@ -208,6 +209,28 @@ def minimums(text):
     return out
 
 
+# "2026 Summer Internship Program" / "Summer Internship 2026": a program that has already run.
+# Visa keeps dozens of per-campus intern requisitions open with last year's program text.
+_PROGRAM = re.compile(
+    r"\b(20[2-3]\d)\s+(spring|summer|fall|autumn|winter)\s+intern"
+    r"|\b(spring|summer|fall|autumn|winter)\s+intern\w*(?:\s+program\w*)?\s+(?:of\s+|for\s+)?(20[2-3]\d)\b", re.I)
+# Last month of each season's program; winter runs into the next year.
+_SEASON_END = {"spring": (0, 5), "summer": (0, 8), "fall": (0, 12), "autumn": (0, 12), "winter": (1, 3)}
+
+
+def past_program(text, today=None):
+    """The program named in an internship ad, e.g. "2026 Summer", if every one named is over."""
+    y, m = today or time.localtime()[:2]
+    named = []
+    for mt in _PROGRAM.finditer(text or ""):
+        year, season = (mt.group(1), mt.group(2)) if mt.group(1) else (mt.group(4), mt.group(3))
+        extra, end = _SEASON_END[season.lower()]
+        named.append(((int(year) + extra, end) < (y, m), f"{year} {season.title()}"))
+    if named and all(over for over, _ in named):
+        return named[0][1]
+    return None
+
+
 def experience_verdict(text, grad_year=None):
     """Judge a job description for a graduating student.
     Returns ("ok" | "reject" | "unclear", reason).
@@ -219,6 +242,9 @@ def experience_verdict(text, grad_year=None):
     """
     if not text:
         return "unclear", "no description"
+    gone = past_program(text)
+    if gone:
+        return "reject", f"names the {gone} internship program, already over"
     if grad_year:
         years = set()
         for m in _BATCH.finditer(text):
