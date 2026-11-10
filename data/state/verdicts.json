@@ -4938,5 +4938,53 @@
 "wd:visa:REF087685W|2027": [
 "unclear",
 "no experience level stated"
+],
+"wd:salesforce:JR334858|2027": [
+"reject",
+"for 2026 graduates"
+],
+"ohcm:amex:26014545|2027": [
+"ok",
+"1 year"
+],
+"amazon:10590909|2027": [
+"reject",
+"asks for 3+ years"
+],
+"amazon:10464012|2027": [
+"reject",
+"asks for 3+ years"
+],
+"wd:cisco:2029284|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:db:R0425743|2027": [
+"reject",
+"asks for 8+ years"
+],
+"sr:boschgroup:744000160794268|2027": [
+"reject",
+"asks for 3+ years"
+],
+"sr:boschgroup:744000160790108|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:zebra:JR103371|2027": [
+"ok",
+"early-career engineer"
+],
+"wd:lowes:JR-02685691|2027": [
+"reject",
+"asks for 2+ years"
+],
+"ef:qualcomm.com:3095487|2027": [
+"unclear",
+"no experience level stated"
+],
+"ef:microsoft.com:200066569|2027": [
+"reject",
+"asks for 10+ years"
 ]
 }

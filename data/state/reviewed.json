@@ -1979,5 +1979,15 @@
   "why": "Software Engineering Intern (per description), posted Nov 2026; '2026 Summer' text is last year's copy",
   "date": "2026-11-10",
   "title_ok": true
+ },
+ "ef:qualcomm.com:3095487": {
+  "verdict": "reject",
+  "why": "graphics/embedded driver role, Linux/debug heavy, not SDE-type",
+  "date": "2026-11-10"
+ },
+ "sr:boschgroup:744000160790108": {
+  "verdict": "reject",
+  "why": "Azure/Databricks/DevOps-heavy, strong experience asked",
+  "date": "2026-11-10"
  }
 }

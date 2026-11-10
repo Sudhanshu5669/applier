@@ -98,7 +98,8 @@
    "1a1a5a324133c8ab": "1a1a5a324133c8ab",
    "1a1b2976a622b1d0": "1a1b2976a622b1d0",
    "1a1b54344fe28f81": "1a1b54344fe28f81",
-   "1a1ba3609bfe4cf6": "1a1ba3609bfe4cf6"
+   "1a1ba3609bfe4cf6": "1a1ba3609bfe4cf6",
+   "1a1c4170fd334e32": "1a1c46a727db291f"
   },
   "messages": {
    "1a18325c5b27d4ed": {
@@ -1228,8 +1229,44 @@
     "detail": "",
     "emailed": true,
     "prepped": false
+   },
+   "1a1c4170fd334e32": {
+    "thread": "1a1c4170fd334e32",
+    "date": "2026-11-10",
+    "company": "Visa",
+    "role": "Intern",
+    "job_id": "wd:visa:REF083787W",
+    "stage": "applied",
+    "due": null,
+    "detail": "application acknowledged",
+    "emailed": true,
+    "prepped": false
+   },
+   "1a1c450d44718349": {
+    "thread": "1a1c4170fd334e32",
+    "date": "2026-11-10",
+    "company": "Visa",
+    "role": "Software Engineering Intern",
+    "job_id": "wd:visa:REF087685W",
+    "stage": "applied",
+    "due": null,
+    "detail": "application acknowledged",
+    "emailed": true,
+    "prepped": false
+   },
+   "1a1c46a727db291f": {
+    "thread": "1a1c4170fd334e32",
+    "date": "2026-11-10",
+    "company": "Visa",
+    "role": "SW Engineer",
+    "job_id": "wd:visa:REF083852W",
+    "stage": "applied",
+    "due": null,
+    "detail": "application acknowledged",
+    "emailed": true,
+    "prepped": false
    }
   },
-  "checked": "2026-11-08"
+  "checked": "2026-11-10"
  }
 }

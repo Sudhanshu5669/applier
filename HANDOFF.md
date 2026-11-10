@@ -511,3 +511,7 @@ stopped a duplicate submission.
 - `reviewed.json` decisions can carry `"title_ok": true`: an "ok" then passes a member's title rules too (for vague titles
   like Visa's plain "Intern" whose description is a Software Engineering Intern). Used for wd:visa:REF083787W (Live row 283).
 - Visa: Sudhanshu applied to New Grad SWE REF083852W too; 2 referral drafts in his Gmail.
+
+## 2026-11-10 (18:00 IST watcher run)
+- Scan: 2 new on Live (rows 284-285: Amex Cybersecurity Engineer I (Abhinav only), Zebra Computer Vision Developer-1), 6 set Closed (Qualcomm 2027 Campus Hire row 27, Interim Intern 189, Camera 229, RF SW 264; AlphaGrep C++ 142; HPE Devops 242), 1 board error (NXP HTTP 422, sixth day running; settings likely stale). Qualcomm Graphics Development and Bosch Python Fullstack/Cloud rejected; review list empty.
+- Inbox: 3 Visa application acknowledgements (Live S277, S282, S283 = "Applied 10 Nov"); Equifax, Salesforce, Cisco threads already handled. No prep notes. Digest sent (3 roles, 1 coming up). Hackathons/news skipped (evening run); web_checks not rotated.
