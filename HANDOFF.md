@@ -4,7 +4,7 @@ Where the project stands, for the next session (yours, a teammate's, or the clou
 Read this first; update it before you finish. Personal resume status lives in `me/NOTES.md`
 on each person's machine, never here.
 
-_Last updated: 2026-11-07 (apply: Salesforce AMTS JR356580 via Workday, 1 applied; Salesforce Workday notes in boards.md; jobs.json had JR356580 closed since 17 Oct though it was live with an 8 Nov deadline, so the scanner may misread Salesforce postings as closed); earlier 2026-11-04 (evening watcher run, see end); earlier 2026-10-30 (apply: 6 applied, 2 closed, 1 waiting on sign-in; Cisco alert can be silenced, Google profile checks noted in boards.md; earlier 2026-10-28: apply: Stripe ×2 via Greenhouse embed, board notes added; referrals: IBM 1 role, 5 contacts with email (RocketReach, Abhinav's choice), 8 Gmail drafts; LinkedIn monthly search limit reached; earlier 2026-10-27: HTML email digest; title rules + email digest, see end; earlier, cloud watcher scan: 1 new on Live (Salesforce Software Engineering MTS, Hyderabad), 4 closed (Pure Storage MTS-Exa, Salesforce MTS Backend, HPE WLAN Engineer, TI Applications Engineer not in Sheet), 2 review-list roles rejected (Highradius SRE, Barclays Devops Engineer), 0 board errors; web_checks rotated for 8 companies: Apple and athenahealth postings gone, Cornerstone page blank, AryaXAI intern page unverified)._
+_Last updated: 2026-11-10 (apply: Visa Intern REF083787W via Workday, 1 applied; Visa interns live on the `Visa_Talent_Portal` Workday site, which the scanner does not read, see 2026-11-10 note); earlier 2026-11-07 (apply: Salesforce AMTS JR356580 via Workday, 1 applied; Salesforce Workday notes in boards.md; jobs.json had JR356580 closed since 17 Oct though it was live with an 8 Nov deadline, so the scanner may misread Salesforce postings as closed); earlier 2026-11-04 (evening watcher run, see end); earlier 2026-10-30 (apply: 6 applied, 2 closed, 1 waiting on sign-in; Cisco alert can be silenced, Google profile checks noted in boards.md; earlier 2026-10-28: apply: Stripe ×2 via Greenhouse embed, board notes added; referrals: IBM 1 role, 5 contacts with email (RocketReach, Abhinav's choice), 8 Gmail drafts; LinkedIn monthly search limit reached; earlier 2026-10-27: HTML email digest; title rules + email digest, see end; earlier, cloud watcher scan: 1 new on Live (Salesforce Software Engineering MTS, Hyderabad), 4 closed (Pure Storage MTS-Exa, Salesforce MTS Backend, HPE WLAN Engineer, TI Applications Engineer not in Sheet), 2 review-list roles rejected (Highradius SRE, Barclays Devops Engineer), 0 board errors; web_checks rotated for 8 companies: Apple and athenahealth postings gone, Cornerstone page blank, AryaXAI intern page unverified)._
 
 ## IDs
 
@@ -487,3 +487,10 @@ stopped a duplicate submission.
 - Scan: 0 new, 1 closed (Microsoft Software Engineer ef:microsoft.com:200063426, not in Sheet), 1 board error (NXP HTTP 422, fifth day running; its API settings are likely stale). Review list empty. No Sheet changes needed.
 - Inbox: 3 threads, all already handled, no updates; no prep notes. Digest sent (1 coming up, 5 hackathons). News: searches gave only aggregator posts and general IT-hiring background, nothing from this week, so none picked. web_checks not rotated.
 - Checkout was a detached HEAD; push with `git push origin HEAD:main`.
+
+## 2026-11-10 /apply (Sudhanshu's machine)
+- 1 applied: Visa Intern REF083787W (Bengaluru), given as a link; it was not in the Sheet.
+- Scanner gap: `companies.json` scans Visa's Workday site `Visa`, but India intern/early-career roles are posted on a
+  second site, `Visa_Talent_Portal` (same tenant `visa`, wd5; the API there lists the Bengaluru Intern). Add that site
+  (the scanner may need multi-site support for Workday) so these roles reach the Sheet.
+- Visa Workday form notes added to boards.md.

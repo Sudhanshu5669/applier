@@ -50,6 +50,13 @@ General:
 - Expedia (`expedia.wd108`): account needed. 9 questions, including a required background-check consent
   and a pledge not to use AI in assessments/interviews (the person answers that one). Single-select
   Gender (Female/Male/Undeclared) and a consent checkbox under Voluntary Disclosures.
+- Visa (`visa.wd5`, site `Visa_Talent_Portal` for interns/early careers): account needed. Step 1 "How Did You
+  Hear" is a two-level list: click "Career Site", then the "Career Site" leaf (a JS click on the category only
+  opens it). State is a long list: with it open, type the name and press Enter. Experience: no autofill from
+  the resume; Field of Study scrolls inside `[data-automation-id=activeListContainer]`. 5 questions (ID
+  verification, eligible, sponsorship, SMS opt-in/out, AI review opt-in/out); then Gender (required) and one
+  privacy + background-check consent checkbox. Opening several questionnaire dropdowns in one script skips
+  every other one: set them one at a time and read each back.
 
 ## Oracle Recruiting Cloud (`*.oraclecloud.com`, "ohcm"; JPMorgan, Amex, TI, Akamai, Icertis)
 - No password: the site emails a code. Ask the person for it.
