@@ -4830,5 +4830,13 @@
 "wd:citi:26982305|2027": [
 "reject",
 "asks for 5+ years"
+],
+"wd:nvidia:JR2029586|2027": [
+"reject",
+"asks for 5+ years"
+],
+"ef:microsoft.com:200065358|2027": [
+"reject",
+"asks for 3+ years"
 ]
 }
