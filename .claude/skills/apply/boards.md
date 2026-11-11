@@ -34,6 +34,15 @@ General:
   tenants Enter after typing does filter).
 - Barclays (`barclays.wd3`): search.jobs.barclays "Apply for job" links go here; one account covers all
   roles. Address Line 1 and Address Line 1 - Local are both required; 10 screening yes/no questions.
+  `useMyLastApplication` with no earlier Barclays application shows a "didn't autofill" alert but leaves
+  the empty form usable. "How Did You Hear" is two-level: Career Websites > Careers Site. Phone code
+  defaults to India (+91); State shows as "Mahārāshtra" (open the list, type, Enter). My Experience is the
+  resume upload only. Right-to-work options are long ("Yes - I am a citizen"). Voluntary Disclosures: DOB,
+  ethnicity, orientation, gender, pronoun, disability, military are all optional; only the terms box is
+  required. Submit lands on Candidate Home with an "Application Submitted" popup. (2026-11-11)
+- Matching questionnaire buttons by walking up to an ancestor whose text fits a pattern fails: the first
+  button's ancestors soon contain every question, so every pattern matches button 0. Answer by index
+  (after reading the question order) or stop at the nearest ancestor holding exactly one button.
 - PTC (`ptc.wd1`): "Sign in with Google" works. Sex (Male/Female only) is required under Voluntary
   Disclosures.
 - Monotype: 4 short steps after sign-in (info, resume + LinkedIn, a terms checkbox, review).
