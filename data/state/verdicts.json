@@ -4998,5 +4998,105 @@
 "wd:statestreet:R-798582|2027": [
 "unclear",
 "asks for 10+ years but says it can be waived"
+],
+"wd:salesforce:JR337715|2027": [
+"reject",
+"for 2028 graduates"
+],
+"amazon:10593781|2027": [
+"reject",
+"asks for 3+ years"
+],
+"gh:elastic:8247206|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:ServiceNow:744000161074019|2027": [
+"ok",
+"0 years"
+],
+"wd:cisco:2027719|2027": [
+"reject",
+"asks for 3+ years"
+],
+"wd:cisco:2026989|2027": [
+"reject",
+"asks for 6+ years"
+],
+"wd:cisco:2029100|2027": [
+"reject",
+"asks for 7+ years"
+],
+"sr:experian:744000161059610|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:hpe:1215796|2027": [
+"reject",
+"asks for 14+ years"
+],
+"wd:hpe:1217738|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:hpe:1217509|2027": [
+"reject",
+"asks for 4+ years"
+],
+"sr:boschgroup:744000161026409|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:hpe:1217520|2027": [
+"unclear",
+"asks for 10+ years but says it can be waived"
+],
+"wd:hpe:1206368|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:zebra:JR103928|2027": [
+"ok",
+"1 year"
+],
+"ef:netapp.com:137091|2027": [
+"unclear",
+"asks for 4+ years but says it can be waived"
+],
+"wd:thomsonreuters:JREQ204702|2027": [
+"reject",
+"asks for 3+ years"
+],
+"ef:netapp.com:136506|2027": [
+"unclear",
+"asks for 4+ years but says it can be waived"
+],
+"wd:lowes:JR-02678483|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:lowes:JR-02593479|2027": [
+"reject",
+"asks for 3+ years"
+],
+"wd:wf:R-584425|2027": [
+"unclear",
+"asks for 2+ years but says it can be waived"
+],
+"wd:fmr:2138085|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:citi:26999186|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:citi:261002622|2027": [
+"unclear",
+"asks for 4+ years but says it can be waived"
+],
+"wd:citi:26997694|2027": [
+"reject",
+"asks for 2+ years"
 ]
 }

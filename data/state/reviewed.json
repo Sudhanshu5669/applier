@@ -41,7 +41,7 @@
  },
  "ef:qualcomm.com:3088862": {
   "verdict": "ok",
-  "why": "1–3 years",
+  "why": "1\u20133 years",
   "date": "2026-10-16"
  },
  "ef:microsoft.com:200062074": {
@@ -201,7 +201,7 @@
  },
  "gh:observeai:5432596008": {
   "verdict": "ok",
-  "why": "1–5 years",
+  "why": "1\u20135 years",
   "date": "2026-10-16"
  },
  "sr:interviewbit:108121718": {
@@ -231,7 +231,7 @@
  },
  "lever:mindtickle:d62b36db-b088-48c7-a606-4ed458e30208": {
   "verdict": "ok",
-  "why": "1–3 years",
+  "why": "1\u20133 years",
   "date": "2026-10-16"
  },
  "sr:unacademy:743999672726735": {
@@ -301,7 +301,7 @@
  },
  "ashby:Meraki-Labs:958edd0a-edca-4da9-b65e-2aac4c6564fe": {
   "verdict": "ok",
-  "why": "1–5 years; internships and projects count",
+  "why": "1\u20135 years; internships and projects count",
   "date": "2026-10-16"
  },
  "ashby:Meraki-Labs:a4cf68d9-40c1-43f8-84cd-7ec262fc1bd6": {
@@ -1993,6 +1993,46 @@
  "wd:statestreet:R-798582": {
   "verdict": "reject",
   "why": "10-12 years",
+  "date": "2026-11-11"
+ },
+ "gh:elastic:8247206": {
+  "verdict": "reject",
+  "why": "senior, deep LLM expertise",
+  "date": "2026-11-11"
+ },
+ "wd:hpe:1217520": {
+  "verdict": "reject",
+  "why": "firmware, not SDE",
+  "date": "2026-11-11"
+ },
+ "ef:netapp.com:137091": {
+  "verdict": "reject",
+  "why": "4+ yrs",
+  "date": "2026-11-11"
+ },
+ "ef:netapp.com:136506": {
+  "verdict": "reject",
+  "why": "4+ yrs Oracle CPQ",
+  "date": "2026-11-11"
+ },
+ "sr:experian:744000161059610": {
+  "verdict": "reject",
+  "why": "BI, not SDE",
+  "date": "2026-11-11"
+ },
+ "wd:wf:R-584425": {
+  "verdict": "reject",
+  "why": "2+ yrs",
+  "date": "2026-11-11"
+ },
+ "wd:fmr:2138085": {
+  "verdict": "reject",
+  "why": "2-4 yrs",
+  "date": "2026-11-11"
+ },
+ "wd:citi:261002622": {
+  "verdict": "reject",
+  "why": "4+ yrs",
   "date": "2026-11-11"
  }
 }
