@@ -4986,5 +4986,17 @@
 "ef:microsoft.com:200066569|2027": [
 "reject",
 "asks for 10+ years"
+],
+"wd:spgi:330903|2027": [
+"reject",
+"asks for 5+ years"
+],
+"ef:netapp.com:137090|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:statestreet:R-798582|2027": [
+"unclear",
+"asks for 10+ years but says it can be waived"
 ]
 }
