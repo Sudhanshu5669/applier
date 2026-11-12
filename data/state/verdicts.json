@@ -5098,5 +5098,25 @@
 "wd:citi:26997694|2027": [
 "reject",
 "asks for 2+ years"
+],
+"wd:cadence:R56579|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:cisco:2026174|2027": [
+"ok",
+"1 year"
+],
+"wd:hpe:1216976|2027": [
+"reject",
+"asks for 3+ years"
+],
+"wd:hpe:1217550|2027": [
+"unclear",
+"asks for 2+ years but says it can be waived"
+],
+"wd:spgi:332253|2027": [
+"reject",
+"asks for 3+ years"
 ]
 }

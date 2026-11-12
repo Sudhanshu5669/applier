@@ -2034,5 +2034,10 @@
   "verdict": "reject",
   "why": "4+ yrs",
   "date": "2026-11-11"
+ },
+ "wd:hpe:1217550": {
+  "verdict": "reject",
+  "why": "2+ yrs",
+  "date": "2026-11-12"
  }
 }

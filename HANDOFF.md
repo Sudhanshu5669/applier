@@ -533,3 +533,8 @@ stopped a duplicate submission.
   rows, so nothing from Barclays is in the Sheet. Worth checking whether the scanner reads it or filters everything
   (most Barclays India reqs are AVP/VP grade; "Assistant Vice President Expectations" in a description marks them).
 - Workday notes added to boards.md: Barclays form details, and a questionnaire-matching pitfall.
+
+## 2026-11-12 (08:00 IST watcher run)
+- Scan: 2 new (Cadence Design Engineer I, Abhinav only, added to Live row 288; Cisco IT Software Engineer reopened, row 160 set Open), 0 closed, 1 board error (NXP HTTP 422, ninth day running; settings likely stale). HPE Firmware Developer (Security) rejected (2+ yrs); review list empty. The scan took ~5 min.
+- Inbox: 3 threads (Visa acks, Equifax, Salesforce), all already handled, no updates; no prep notes. Digest sent (1 role, 1 coming up, 5 hackathons). News: searches gave only aggregator posts and old stories, none picked. web_checks not rotated (step 4 skipped).
+- Sheet still shows Closed for rows the scanner has open (Qualcomm 27/236, JioStar 245, Cisco 249, Enterpret 253, Zebra 273); left as is, they were closed by hand or flap between scans.
