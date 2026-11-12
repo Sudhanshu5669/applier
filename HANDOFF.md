@@ -538,3 +538,8 @@ stopped a duplicate submission.
 - Scan: 2 new (Cadence Design Engineer I, Abhinav only, added to Live row 288; Cisco IT Software Engineer reopened, row 160 set Open), 0 closed, 1 board error (NXP HTTP 422, ninth day running; settings likely stale). HPE Firmware Developer (Security) rejected (2+ yrs); review list empty. The scan took ~5 min.
 - Inbox: 3 threads (Visa acks, Equifax, Salesforce), all already handled, no updates; no prep notes. Digest sent (1 role, 1 coming up, 5 hackathons). News: searches gave only aggregator posts and old stories, none picked. web_checks not rotated (step 4 skipped).
 - Sheet still shows Closed for rows the scanner has open (Qualcomm 27/236, JioStar 245, Cisco 249, Enterpret 253, Zebra 273); left as is, they were closed by hand or flap between scans.
+
+## 2026-11-12 (18:00 IST watcher run)
+- Scan: 10 new on the scan, 7 added to Live rows 289-295 (Amex Software Engineer I, Cisco Cloud Engineer (Abhinav), HPE PhD intern (Abhinav), Qualcomm Associate Engineer (Abhinav), Rubrik Cloud: Azure (Abhinav), Salesforce Software Engineering MTS, TransUnion Assoc Developer; Rippling x2 and Rubrik Product Infra were reopened, rows 197/205/224 set Open); Cadence 288, Cisco 213, Google 225, ServiceNow 286 set Closed. 1 board error (NXP HTTP 422, tenth day running; settings likely stale). 8 review-list roles rejected (Rubrik 2+ yrs, Sarvam Design Engineer, Target 1-3 yrs, Deutsche Bank AVP, Bosch HMI lead, BlackRock Data Engineer, Citi x2); review list empty.
+- Inbox: 3 threads (Visa acks, Equifax, Salesforce), all already handled, no updates; no prep notes. Digest sent (3 roles, 1 coming up). Hackathons/news and web_checks skipped (evening run).
+- Checkout was a detached HEAD; push with `git push origin HEAD:main`.

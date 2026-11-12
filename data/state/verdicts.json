@@ -5118,5 +5118,133 @@
 "wd:spgi:332253|2027": [
 "reject",
 "asks for 3+ years"
+],
+"gh:rubrik:8258201|2027": [
+"ok",
+"0-2 years"
+],
+"gh:rubrik:8327940|2027": [
+"unclear",
+"asks for 2+ years but says it can be waived"
+],
+"gh:rubrik:8282005|2027": [
+"ok",
+"1 year"
+],
+"wd:salesforce:JR368159|2027": [
+"reject",
+"asks for 3+ years"
+],
+"wd:salesforce:JR363864|2027": [
+"unclear",
+"no experience level stated"
+],
+"ohcm:amex:26015127|2027": [
+"unclear",
+"no experience level stated"
+],
+"ohcm:amex:26014689|2027": [
+"reject",
+"asks for 3+ years"
+],
+"ohcm:amex:26014690|2027": [
+"reject",
+"asks for 3+ years"
+],
+"ohcm:amex:26016309|2027": [
+"reject",
+"asks for 3+ years"
+],
+"ashby:sarvam:b3c328f9-39b2-4b60-b7f2-76253d1ec481|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:intel:JR0289184|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:cisco:2025380|2027": [
+"ok",
+"1 year"
+],
+"wd:cisco:2030936|2027": [
+"reject",
+"asks for 5+ years"
+],
+"sr:ServiceNow:744000161221879|2027": [
+"reject",
+"asks for 2+ years"
+],
+"sr:ServiceNow:744000161219059|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:db:R0422694|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:lnw:R322819|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:target:R0000476585|2027": [
+"unclear",
+"asks for 4+ years but says it can be waived"
+],
+"wd:philips:567161|2027": [
+"reject",
+"asks for 6+ years"
+],
+"sr:boschgroup:744000161245818|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:hpe:1191423|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:boschgroup:744000161220364|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:transunion:19043113|2027": [
+"ok",
+"entry-level"
+],
+"wd:ebay:R0076998|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:blackrock:R267160|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:blackrock:R266361|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:motorolasolutions:R70675|2027": [
+"reject",
+"asks for 3+ years"
+],
+"wd:statestreet:R-792624|2027": [
+"reject",
+"asks for 12+ years"
+],
+"wd:citi:261007175|2027": [
+"unclear",
+"asks for 5+ years but says it can be waived"
+],
+"wd:citi:261007453|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:citi:261007378|2027": [
+"unclear",
+"no experience level stated"
+],
+"ef:qualcomm.com:3098178|2027": [
+"unclear",
+"no experience level stated"
 ]
 }
