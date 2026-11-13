@@ -5246,5 +5246,45 @@
 "ef:qualcomm.com:3098178|2027": [
 "unclear",
 "no experience level stated"
+],
+"gh:rubrik:8377184|2027": [
+"reject",
+"asks for 5+ years"
+],
+"rippling:rippling:472ecc5e-9610-477b-bbb9-8b075c8f5a67|2027": [
+"ok",
+"1 year"
+],
+"amazon:10601867|2027": [
+"reject",
+"asks for 3+ years"
+],
+"amazon:10601866|2027": [
+"reject",
+"asks for 3+ years"
+],
+"amazon:10601876|2027": [
+"reject",
+"asks for 3+ years"
+],
+"sr:ServiceNow:744000161292240|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:cisco:2029080|2027": [
+"reject",
+"asks for 4+ years"
+],
+"wd:cisco:2029079|2027": [
+"reject",
+"asks for 4+ years"
+],
+"wd:target:R0000480538|2027": [
+"ok",
+"1 year"
+],
+"ef:netapp.com:137172|2027": [
+"reject",
+"asks for 2+ years"
 ]
 }
