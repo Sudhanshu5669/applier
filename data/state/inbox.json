@@ -99,7 +99,8 @@
    "1a1b2976a622b1d0": "1a1b2976a622b1d0",
    "1a1b54344fe28f81": "1a1b54344fe28f81",
    "1a1ba3609bfe4cf6": "1a1ba3609bfe4cf6",
-   "1a1c4170fd334e32": "1a1c46a727db291f"
+   "1a1c4170fd334e32": "1a1c46a727db291f",
+   "1a1d3e9bf188ab99": "1a1d3e9bf188ab99"
   },
   "messages": {
    "1a18325c5b27d4ed": {
@@ -1265,8 +1266,20 @@
     "detail": "application acknowledged",
     "emailed": true,
     "prepped": false
+   },
+   "1a1d3e9bf188ab99": {
+    "thread": "1a1d3e9bf188ab99",
+    "date": "2026-11-13",
+    "company": "Visa",
+    "role": "SW Engineer",
+    "job_id": "wd:visa:REF083852W",
+    "stage": "rejected",
+    "due": null,
+    "detail": "",
+    "emailed": true,
+    "prepped": false
    }
   },
-  "checked": "2026-11-10"
+  "checked": "2026-11-13"
  }
 }

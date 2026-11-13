@@ -2079,5 +2079,25 @@
   "verdict": "reject",
   "why": "5+ years",
   "date": "2026-11-12"
+ },
+ "wd:cisco:2029300": {
+  "verdict": "ok",
+  "why": "no years stated, no senior signals",
+  "date": "2026-11-13"
+ },
+ "sr:ServiceNow:744000161432929": {
+  "verdict": "reject",
+  "why": "3-5 years, mentoring",
+  "date": "2026-11-13"
+ },
+ "wd:thomsonreuters:JREQ204994-1": {
+  "verdict": "reject",
+  "why": "2-4 years",
+  "date": "2026-11-13"
+ },
+ "wd:trellix:JR0038063": {
+  "verdict": "reject",
+  "why": "5+ yrs security",
+  "date": "2026-11-13"
  }
 }

@@ -5286,5 +5286,57 @@
 "ef:netapp.com:137172|2027": [
 "reject",
 "asks for 2+ years"
+],
+"ashby:tekion:73d38f67-13bc-431e-b142-db93870a3822|2027": [
+"reject",
+"asks for 3+ years"
+],
+"ef:paypal.com:R0138600|2027": [
+"ok",
+"1 year"
+],
+"amazon:10582732|2027": [
+"ok",
+"1 year"
+],
+"amazon:10603992|2027": [
+"reject",
+"asks for 3+ years"
+],
+"sr:ServiceNow:744000161432929|2027": [
+"unclear",
+"asks for 3+ years but says it can be waived"
+],
+"wd:cisco:2029300|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:cisco:2027383|2027": [
+"reject",
+"asks for 5+ years"
+],
+"ohcm:akamai:4304|2027": [
+"ok",
+"1 year"
+],
+"wd:thomsonreuters:JREQ204994-1|2027": [
+"unclear",
+"asks for 2+ years but says it can be waived"
+],
+"wd:trellix:JR0038063|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:trellix:JR0038027|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:motorolasolutions:R69349|2027": [
+"unclear",
+"asks for 3+ years but says it can be waived"
+],
+"ef:qualcomm.com:3098955|2027": [
+"ok",
+"1 year"
 ]
 }

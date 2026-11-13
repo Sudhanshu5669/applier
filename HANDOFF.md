@@ -548,3 +548,8 @@ stopped a duplicate submission.
 - Scan: 3 new (Target Analyst Facility Engineering, Abhinav only, Live row 296; Rippling SWE I and SWE-1 reopened, rows 210/255 set Open), 6 gone (Google YouTube Salesforce App Eng row 143, Amazon SDE I 10580011 row 157, Rippling Data Infra 197, Rubrik Product Infra 205, Google Payments 274, TransUnion 295 set Closed). 1 board error on the rescan-free run (Microsoft HTTP 429) plus NXP HTTP 422 (eleventh day running; settings likely stale). Review list empty.
 - Inbox: 3 threads (Visa acks, Equifax, Salesforce), all already handled, no updates; no prep notes. Digest sent (1 coming up, 6 hackathons). News: searches gave only aggregator posts and old stories, none picked. web_checks not rotated (step 4 skipped).
 - Checkout was a detached HEAD; push with `git push origin HEAD:main`.
+
+## 2026-11-13 (18:00 IST watcher run)
+- Scan: 6 new (Live rows 297-301: Amazon Data Engineer I (Abhinav), Cisco Software Engineer – Full Stack (review ok), Motorola Solutions Software Engineer I, PayPal Software Engineer, Qualcomm Engineer (Abhinav); Akamai SE and Microsoft SE already in Sheet), 4 set Closed (Amazon SDE I FTC row 152, Rippling SWE-1 255, Visa SW Engineer REF083852W 277, Salesforce MTS 294). 1 board error (NXP HTTP 422, twelfth day running; settings likely stale). Review list: Cisco ok; ServiceNow SE (3-5 yrs), Thomson Reuters SE (2-4 yrs), Trellix Vuln Mgmt (5+ yrs) rejected.
+- Inbox: Visa SW Engineer REF083852W rejected (Live S277 = "Rejected 13 Nov"); other threads already handled. No prep notes. Digest sent (4 roles, 1 coming up, Visa rejection). Hackathons/news and web_checks skipped (evening run).
+- Checkout was a detached HEAD; push with `git push origin HEAD:main`.
