@@ -558,3 +558,7 @@ stopped a duplicate submission.
 - Scan: 0 new, 5 closed (Stripe New Grad, Amex Infrastructure Engineer I row 268 and Rubrik Cloud: Azure row 293 set Closed; Zebra SE -1 and Akamai SE already handled). **Workday outage: 56 of 193 boards returned HTTP 521** (origin down, not stale settings), plus NXP HTTP 422 (thirteenth day). Those boards were not scanned this run, so nothing from Workday could be seen as new or closed. Review list empty.
 - Inbox: 2 threads (Visa acks and rejection), all already handled; no prep notes. Digest sent (1 coming up, 4 hackathons). News: searches gave only aggregator posts and 2025 stories, none picked. web_checks not rotated (step 4 skipped).
 - Checkout was a detached HEAD; push with `git push origin HEAD:main`.
+
+## 2026-11-14 (18:00 IST watcher run)
+- Scan: 0 new, 0 closed. **Workday outage continues: 56 Workday boards returned JSONDecodeError (non-JSON response) plus NXP HTTP 422 (fourteenth day)**, so Workday roles could not be seen. Review list empty; Sheet needed no changes.
+- Inbox: 2 threads (Visa acks and rejection), already handled, no updates; no prep notes. Digest not sent (nothing new). Hackathons/news and web_checks skipped (evening run).
