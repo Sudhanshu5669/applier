@@ -21,6 +21,21 @@ class FetchError(Exception):
     pass
 
 
+# During a Workday outage or maintenance window every board redirects to one of these
+# (myworkdayjobs.com -> community.workday.com/maintenance-page or .../wday/drs/outage), or
+# Cloudflare answers 521 (origin down). Without this the scan reports a JSONDecodeError per board.
+DOWN_URL = re.compile(r"maintenance-page|/wday/drs/outage", re.I)
+DOWN_PREFIX = "SITE DOWN"
+
+
+def _down_error(url, final_url="", code=None):
+    """A FetchError naming the outage, or None when the reply isn't a maintenance/outage page."""
+    if DOWN_URL.search(final_url or "") or (code == 521 and "myworkdayjobs.com" in url):
+        why = "maintenance/outage page" if DOWN_URL.search(final_url or "") else "HTTP 521"
+        return FetchError(f"{DOWN_PREFIX} ({why}) {url}")
+    return None
+
+
 def http(url, data=None, headers=None, retries=2, raw=False):
     """GET (or POST JSON when data is given) and parse the JSON reply; raw=True returns the text."""
     hdrs = {"User-Agent": UA, "Accept": "text/html" if raw else "application/json"}
@@ -33,8 +48,14 @@ def http(url, data=None, headers=None, retries=2, raw=False):
             req = urllib.request.Request(url, data=data, headers=hdrs)
             with urllib.request.urlopen(req, timeout=TIMEOUT) as r:
                 body = r.read().decode("utf-8", "replace")
+                down = _down_error(url, r.geturl())
+                if down:
+                    raise down
                 return body if raw else json.loads(body)
         except urllib.error.HTTPError as e:
+            down = _down_error(url, e.geturl() or "", e.code)
+            if down:
+                raise down from e
             if e.code in (404, 400, 401, 403, 410, 422):
                 raise FetchError(f"HTTP {e.code} {url}") from e
             if attempt == retries:

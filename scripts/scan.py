@@ -185,8 +185,13 @@ def main():
         print(f"  GONE {j['company'][:20]:20} | {j['title'][:55]}")
     for j in review:
         print(f"  ?    {j['company'][:20]:20} | {j['title'][:55]:55} | {j['location'][:28]}")
+    down = [cid for cid, err in errors.items() if err.startswith(ats.DOWN_PREFIX)]
+    if down:
+        print(f"  DOWN {len(down)} boards are in a maintenance window or outage (their roles were left as they were): "
+              f"{', '.join(down)}")
     for cid, err in errors.items():
-        print(f"  ERR  {cid}: {err}")
+        if cid not in down:
+            print(f"  ERR  {cid}: {err}")
 
 
 if __name__ == "__main__":

@@ -4434,13 +4434,13 @@
   ],
   "where": "India",
   "careers": "https://nxp.wd3.myworkdayjobs.com/careers",
-  "ats": {
+  "ats_disabled": {
    "type": "workday",
    "host": "nxp.wd3.myworkdayjobs.com",
    "tenant": "nxp",
    "site": "careers"
   },
-  "notes": "",
+  "notes": "Workday API answers HTTP 422 to every search since about 2026-11-01 (site name is still right); checked by hand until it works. Rename ats_disabled back to ats to re-enable.",
   "startup": false,
   "software_titles_only": true
  },

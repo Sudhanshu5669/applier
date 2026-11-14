@@ -562,3 +562,14 @@ stopped a duplicate submission.
 ## 2026-11-14 (18:00 IST watcher run)
 - Scan: 0 new, 0 closed. **Workday outage continues: 56 Workday boards returned JSONDecodeError (non-JSON response) plus NXP HTTP 422 (fourteenth day)**, so Workday roles could not be seen. Review list empty; Sheet needed no changes.
 - Inbox: 2 threads (Visa acks and rejection), already handled, no updates; no prep notes. Digest not sent (nothing new). Hackathons/news and web_checks skipped (evening run).
+
+## 2026-11-14 scanner: Workday outage detection; NXP moved to hand checks (Sudhanshu's machine)
+- Today's 56 Workday board errors (HTTP 521 in the morning, JSONDecodeError in the evening) were a Workday outage:
+  the `wd1`/`wd5` boards redirect to `community.workday.com/maintenance-page` / `.../wday/drs/outage`
+  ("Workday is currently unavailable"). The scanner was fine and closed nothing wrongly (errored boards are skipped).
+- `ats.http` now raises `SITE DOWN (...)` for a redirect to a Workday maintenance/outage page, or HTTP 521 from
+  myworkdayjobs.com, and `scan.py` prints one `DOWN` line listing those boards instead of an `ERR` line for each.
+  Rerun `/scan-jobs` once the outage clears.
+- NXP: its Workday API has answered HTTP 422 to every search since about 1 Nov, while the `careers` site still lists
+  2026 postings. Its `ats` block is renamed `ats_disabled`, so NXP is now "unscanned" (step 4 web checks).
+  Rename it back to `ats` to try the API again. Its one open state row (wd:nxp:R-10065731, not a software role) stays as is.
