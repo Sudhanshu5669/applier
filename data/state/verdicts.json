@@ -5338,5 +5338,17 @@
 "ef:qualcomm.com:3098955|2027": [
 "ok",
 "1 year"
+],
+"amazon:10604005|2027": [
+"reject",
+"asks for 2+ years"
+],
+"amazon:10605092|2027": [
+"reject",
+"asks for 3+ years"
+],
+"ef:netapp.com:136823|2027": [
+"reject",
+"asks for 5+ years"
 ]
 }

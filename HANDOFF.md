@@ -553,3 +553,8 @@ stopped a duplicate submission.
 - Scan: 6 new (Live rows 297-301: Amazon Data Engineer I (Abhinav), Cisco Software Engineer – Full Stack (review ok), Motorola Solutions Software Engineer I, PayPal Software Engineer, Qualcomm Engineer (Abhinav); Akamai SE and Microsoft SE already in Sheet), 4 set Closed (Amazon SDE I FTC row 152, Rippling SWE-1 255, Visa SW Engineer REF083852W 277, Salesforce MTS 294). 1 board error (NXP HTTP 422, twelfth day running; settings likely stale). Review list: Cisco ok; ServiceNow SE (3-5 yrs), Thomson Reuters SE (2-4 yrs), Trellix Vuln Mgmt (5+ yrs) rejected.
 - Inbox: Visa SW Engineer REF083852W rejected (Live S277 = "Rejected 13 Nov"); other threads already handled. No prep notes. Digest sent (4 roles, 1 coming up, Visa rejection). Hackathons/news and web_checks skipped (evening run).
 - Checkout was a detached HEAD; push with `git push origin HEAD:main`.
+
+## 2026-11-14 (08:00 IST watcher run)
+- Scan: 0 new, 5 closed (Stripe New Grad, Amex Infrastructure Engineer I row 268 and Rubrik Cloud: Azure row 293 set Closed; Zebra SE -1 and Akamai SE already handled). **Workday outage: 56 of 193 boards returned HTTP 521** (origin down, not stale settings), plus NXP HTTP 422 (thirteenth day). Those boards were not scanned this run, so nothing from Workday could be seen as new or closed. Review list empty.
+- Inbox: 2 threads (Visa acks and rejection), all already handled; no prep notes. Digest sent (1 coming up, 4 hackathons). News: searches gave only aggregator posts and 2025 stories, none picked. web_checks not rotated (step 4 skipped).
+- Checkout was a detached HEAD; push with `git push origin HEAD:main`.
