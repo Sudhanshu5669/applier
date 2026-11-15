@@ -579,3 +579,8 @@ stopped a duplicate submission.
 - Inbox: Visa SW Engineer second rejection mail (14 Nov; role/req not named, job_id null; Status cells unchanged). No prep notes. Digest sent (1 coming up, Visa decision, 3 hackathons). News: only aggregator posts and old stories, none picked.
 - web_checks: NXP (500), Arcesium (429), MakeMyTrip (timeout), Navi/Oracle/TCS/Infosys (403) not checked; not rotated.
 - Checkout was a detached HEAD (git pull failed); push with `git push origin HEAD:main`.
+
+## 2026-11-15 (18:00 IST watcher run)
+- Scan: 0 new, 0 closed, 0 board errors (192 boards, 96 matching open roles); review list empty. No Sheet changes needed.
+- Inbox: 2 threads (Visa rejection mails, already handled), no updates; no prep notes. Digest not sent (nothing new; building the applied-ids file from the Sheet by hand was unreliable, and without it the digest wrongly lists applied roles, so it was skipped). Hackathons/news and web_checks skipped (evening run).
+- Checkout was a detached HEAD; push with `git push origin HEAD:main`.
