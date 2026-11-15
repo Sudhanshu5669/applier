@@ -5350,5 +5350,25 @@
 "ef:netapp.com:136823|2027": [
 "reject",
 "asks for 5+ years"
+],
+"wd:cisco:2030320|2027": [
+"reject",
+"asks for 4+ years"
+],
+"wd:cisco:2029412|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:hp:3164052|2027": [
+"unclear",
+"asks for 5+ years but says it can be waived"
+],
+"wd:hp:3170449|2027": [
+"unclear",
+"asks for 3+ years but says it can be waived"
+],
+"ef:qualcomm.com:3098072|2027": [
+"unclear",
+"no experience level stated"
 ]
 }

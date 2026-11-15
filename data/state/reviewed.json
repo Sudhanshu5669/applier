@@ -2099,5 +2099,20 @@
   "verdict": "reject",
   "why": "5+ yrs security",
   "date": "2026-11-13"
+ },
+ "ef:qualcomm.com:3098072": {
+  "verdict": "reject",
+  "why": "hardware/network test role, 1-5 yrs",
+  "date": "2026-11-15"
+ },
+ "wd:hp:3164052": {
+  "verdict": "reject",
+  "why": "senior data scientist, mentoring",
+  "date": "2026-11-15"
+ },
+ "wd:hp:3170449": {
+  "verdict": "reject",
+  "why": "3-5 yrs",
+  "date": "2026-11-15"
  }
 }

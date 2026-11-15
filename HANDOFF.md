@@ -573,3 +573,9 @@ stopped a duplicate submission.
 - NXP: its Workday API has answered HTTP 422 to every search since about 1 Nov, while the `careers` site still lists
   2026 postings. Its `ats` block is renamed `ats_disabled`, so NXP is now "unscanned" (step 4 web checks).
   Rename it back to `ats` to try the API again. Its one open state row (wd:nxp:R-10065731, not a software role) stays as is.
+
+## 2026-11-15 (08:00 IST watcher run)
+- Scan: 0 new, 0 closed, 0 board errors (Workday outage over: 192 boards scanned). 3 review-list roles rejected (Qualcomm WLAN Test, HP Data Scientist, HP AI and Automation Developer 3-5 yrs). No Sheet changes needed.
+- Inbox: Visa SW Engineer second rejection mail (14 Nov; role/req not named, job_id null; Status cells unchanged). No prep notes. Digest sent (1 coming up, Visa decision, 3 hackathons). News: only aggregator posts and old stories, none picked.
+- web_checks: NXP (500), Arcesium (429), MakeMyTrip (timeout), Navi/Oracle/TCS/Infosys (403) not checked; not rotated.
+- Checkout was a detached HEAD (git pull failed); push with `git push origin HEAD:main`.
