@@ -584,3 +584,8 @@ stopped a duplicate submission.
 - Scan: 0 new, 0 closed, 0 board errors (192 boards, 96 matching open roles); review list empty. No Sheet changes needed.
 - Inbox: 2 threads (Visa rejection mails, already handled), no updates; no prep notes. Digest not sent (nothing new; building the applied-ids file from the Sheet by hand was unreliable, and without it the digest wrongly lists applied roles, so it was skipped). Hackathons/news and web_checks skipped (evening run).
 - Checkout was a detached HEAD; push with `git push origin HEAD:main`.
+
+## 2026-11-16 (08:00 IST watcher run)
+- Scan: 0 new, 1 closed (Microsoft Software Engineer ef:microsoft.com:200063426, no Sheet row by that Job ID), 1 board error (Salesforce HTTP 429). HPE Linux System Support/Admin rejected; review list empty. No Sheet changes needed.
+- Inbox: Stripe SE Intern application confirmation (15 Nov, already Applied 16 Oct in Sheet; a Stripe security-code mail was handled, not recorded), Visa rejections already handled. Digest sent (1 confirmation, 3 hackathons). News: only aggregator posts, none picked. web_checks not rotated.
+- `inbox.py record|column` take the file before the options. Built applied-ids file from the Live sheet (Applied by contains Sudhanshu) for digest.py.

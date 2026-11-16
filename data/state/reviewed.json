@@ -2114,5 +2114,10 @@
   "verdict": "reject",
   "why": "3-5 yrs",
   "date": "2026-11-15"
+ },
+ "wd:hpe:1217852": {
+  "verdict": "reject",
+  "why": "Linux system support/admin, not SDE",
+  "date": "2026-11-16"
  }
 }

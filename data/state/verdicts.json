@@ -5378,5 +5378,21 @@
 "wd:boeing:JR2026528301|2027": [
 "reject",
 "asks for 5+ years"
+],
+"wd:cisco:2030558|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:hpe:1217852|2027": [
+"unclear",
+"asks for 4+ years but says it can be waived"
+],
+"sr:boschgroup:744000161679729|2027": [
+"reject",
+"asks for 5+ years"
+],
+"sr:boschgroup:744000161679689|2027": [
+"reject",
+"asks for 5+ years"
 ]
 }

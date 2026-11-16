@@ -101,7 +101,9 @@
    "1a1ba3609bfe4cf6": "1a1ba3609bfe4cf6",
    "1a1c4170fd334e32": "1a1c46a727db291f",
    "1a1d3e9bf188ab99": "1a1d3e9bf188ab99",
-   "1a1dac5bf7c8f8e3": "1a1dac5bf7c8f8e3"
+   "1a1dac5bf7c8f8e3": "1a1dac5bf7c8f8e3",
+   "1a1e01000d50a528": "1a1e01000d50a528",
+   "1a1e00f34476d526": "1a1e00f34476d526"
   },
   "messages": {
    "1a18325c5b27d4ed": {
@@ -1291,8 +1293,20 @@
     "detail": "second rejection mail, 14 Nov",
     "emailed": true,
     "prepped": false
+   },
+   "1a1e01000d50a528": {
+    "thread": "1a1e01000d50a528",
+    "date": "2026-11-15",
+    "company": "Stripe",
+    "role": "Software Engineer, Intern",
+    "job_id": "gh:stripe:8031833",
+    "stage": "applied",
+    "due": null,
+    "detail": "",
+    "emailed": true,
+    "prepped": false
    }
   },
-  "checked": "2026-11-15"
+  "checked": "2026-11-16"
  }
 }
