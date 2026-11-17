@@ -2139,5 +2139,75 @@
   "verdict": "reject",
   "why": "embedded firmware, not SDE",
   "date": "2026-11-17"
+ },
+ "ohcm:jpmc:210784897": {
+  "verdict": "reject",
+  "why": "3+ yrs",
+  "date": "2026-11-17"
+ },
+ "wd:intel:JR0289181": {
+  "verdict": "reject",
+  "why": "no level stated, JD empty, platform/firmware role",
+  "date": "2026-11-17"
+ },
+ "wd:intel:JR0289172": {
+  "verdict": "reject",
+  "why": "no level stated, JD empty, platform/firmware role",
+  "date": "2026-11-17"
+ },
+ "wd:intel:JR0289173": {
+  "verdict": "reject",
+  "why": "no level stated, JD empty, platform/firmware role",
+  "date": "2026-11-17"
+ },
+ "ashby:snowflake:a276eb40-644b-4384-9d9a-bae1c263baa6": {
+  "verdict": "reject",
+  "why": "3+ yrs",
+  "date": "2026-11-17"
+ },
+ "jibe:amd:96407": {
+  "verdict": "reject",
+  "why": "senior/test architect or kernel",
+  "date": "2026-11-17"
+ },
+ "jibe:amd:91875": {
+  "verdict": "reject",
+  "why": "senior/test architect or kernel",
+  "date": "2026-11-17"
+ },
+ "jibe:amd:96406": {
+  "verdict": "reject",
+  "why": "senior/test architect or kernel",
+  "date": "2026-11-17"
+ },
+ "jibe:amd:96405": {
+  "verdict": "reject",
+  "why": "senior/test architect or kernel",
+  "date": "2026-11-17"
+ },
+ "sr:boschgroup:744000162061415": {
+  "verdict": "reject",
+  "why": "7-12 yrs",
+  "date": "2026-11-17"
+ },
+ "sr:boschgroup:744000162034820": {
+  "verdict": "reject",
+  "why": "7-12 yrs",
+  "date": "2026-11-17"
+ },
+ "wd:zebra:JR103372": {
+  "verdict": "reject",
+  "why": "2-5 yrs",
+  "date": "2026-11-17"
+ },
+ "ef:microsoft.com:200066836": {
+  "verdict": "reject",
+  "why": "platform engineer, no entry-level signal",
+  "date": "2026-11-17"
+ },
+ "ef:microsoft.com:200066417": {
+  "verdict": "reject",
+  "why": "platform engineer, no entry-level signal",
+  "date": "2026-11-17"
  }
 }

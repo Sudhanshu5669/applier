@@ -403,8 +403,9 @@
   "company": "Amazon",
   "fits": {},
   "last_seen": "2026-10-31",
-  "status": "open",
-  "first_seen": "2026-10-15"
+  "status": "closed",
+  "first_seen": "2026-10-15",
+  "closed_on": "2026-11-17"
  },
  "amazon:10432823": {
   "id": "amazon:10432823",
@@ -1055,7 +1056,7 @@
   "fits": {
    "abhinav": "1 year"
   },
-  "last_seen": "2026-11-16",
+  "last_seen": "2026-11-17",
   "status": "open",
   "first_seen": "2026-10-16"
  },
@@ -1455,8 +1456,9 @@
   "company": "Jump Trading",
   "fits": {},
   "last_seen": "2026-10-31",
-  "status": "open",
-  "first_seen": "2026-10-16"
+  "status": "closed",
+  "first_seen": "2026-10-16",
+  "closed_on": "2026-11-17"
  },
  "sr:boschgroup:744000155444296": {
   "id": "sr:boschgroup:744000155444296",
@@ -3056,7 +3058,7 @@
    "sudhanshu": "SWE, learn-under-guidance, 1+ yr preferred only",
    "abhinav": "SWE, learn-under-guidance, 1+ yr preferred only"
   },
-  "last_seen": "2026-11-16",
+  "last_seen": "2026-11-17",
   "status": "open",
   "first_seen": "2026-10-29"
  },
@@ -3231,8 +3233,9 @@
    "abhinav": "fresh graduate"
   },
   "last_seen": "2026-11-16",
-  "status": "open",
-  "first_seen": "2026-11-01"
+  "status": "closed",
+  "first_seen": "2026-11-01",
+  "closed_on": "2026-11-17"
  },
  "wd:hpe:1209282": {
   "id": "wd:hpe:1209282",
@@ -3879,8 +3882,9 @@
    "abhinav": "1 year"
   },
   "last_seen": "2026-11-17",
-  "status": "open",
-  "first_seen": "2026-11-06"
+  "status": "closed",
+  "first_seen": "2026-11-06",
+  "closed_on": "2026-11-17"
  },
  "wd:cisco:2027198": {
   "id": "wd:cisco:2027198",
@@ -4164,7 +4168,7 @@
   "title": "Computer Vision Developer-1",
   "location": "Bengaluru India (Bengaluru, India)",
   "url": "https://zebra.wd501.myworkdayjobs.com/en-US/zebra_careers/job/Bengaluru-India/Computer-Vision-Developer-1_JR103371",
-  "posted": "Posted 6 Days Ago",
+  "posted": "Posted 7 Days Ago",
   "kind": "",
   "_ref": "/job/Bengaluru-India/Computer-Vision-Developer-1_JR103371",
   "type": "fulltime",
@@ -4201,7 +4205,7 @@
   "title": "Data engineer 1",
   "location": "Bengaluru India (Bengaluru, India)",
   "url": "https://zebra.wd501.myworkdayjobs.com/en-US/zebra_careers/job/Bengaluru-India/Data-engineer-1_JR103928",
-  "posted": "Posted 5 Days Ago",
+  "posted": "Posted 6 Days Ago",
   "kind": "",
   "_ref": "/job/Bengaluru-India/Data-engineer-1_JR103928",
   "type": "fulltime",
@@ -4561,6 +4565,24 @@
   "fits": {
    "sudhanshu": "no experience level stated",
    "abhinav": "no experience level stated"
+  },
+  "last_seen": "2026-11-17",
+  "status": "open",
+  "first_seen": "2026-11-17"
+ },
+ "amazon:10588285": {
+  "id": "amazon:10588285",
+  "title": "Software Development Engineer , UTR - Pick Stage",
+  "location": "Gurugram, Haryana, IND",
+  "url": "https://www.amazon.jobs/en/jobs/10588285/software-development-engineer-utr-pick-stage",
+  "posted": "October 25, 2026",
+  "kind": "full-time",
+  "type": "fulltime",
+  "company_id": "amazon",
+  "company": "Amazon",
+  "fits": {
+   "sudhanshu": "1 year",
+   "abhinav": "1 year"
   },
   "last_seen": "2026-11-17",
   "status": "open",

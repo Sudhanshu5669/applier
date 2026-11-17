@@ -5458,5 +5458,89 @@
 "ef:qualcomm.com:3095832|2027": [
 "ok",
 "1 year"
+],
+"gh:zscaler:5123489007|2027": [
+"reject",
+"asks for 8+ years"
+],
+"sr:swiggy:6000000001583572|2027": [
+"reject",
+"asks for 4+ years"
+],
+"amazon:10588285|2027": [
+"ok",
+"1 year"
+],
+"ohcm:jpmc:210784897|2027": [
+"unclear",
+"asks for 3+ years but says it can be waived"
+],
+"ohcm:jpmc:210803102|2027": [
+"reject",
+"asks for 2+ years"
+],
+"ashby:snowflake:a276eb40-644b-4384-9d9a-bae1c263baa6|2027": [
+"unclear",
+"asks for 3+ years but says it can be waived"
+],
+"wd:intel:JR0289180|2027": [
+"reject",
+"asks for 8+ years"
+],
+"jibe:amd:96407|2027": [
+"unclear",
+"asks for 12+ years but says it can be waived"
+],
+"jibe:amd:91875|2027": [
+"unclear",
+"asks for 14+ years but says it can be waived"
+],
+"jibe:amd:96406|2027": [
+"unclear",
+"asks for 15+ years but says it can be waived"
+],
+"jibe:amd:96405|2027": [
+"unclear",
+"asks for 15+ years but says it can be waived"
+],
+"wd:intel:JR0289181|2027": [
+"unclear",
+"no description"
+],
+"wd:intel:JR0289172|2027": [
+"unclear",
+"no description"
+],
+"sr:boschgroup:744000162062508|2027": [
+"reject",
+"asks for 6+ years"
+],
+"sr:boschgroup:744000162061415|2027": [
+"unclear",
+"asks for 7+ years but says it can be waived"
+],
+"sr:boschgroup:744000162034820|2027": [
+"unclear",
+"asks for 7+ years but says it can be waived"
+],
+"sr:boschgroup:744000162034219|2027": [
+"reject",
+"asks for 7+ years"
+],
+"wd:intel:JR0289173|2027": [
+"unclear",
+"no description"
+],
+"wd:zebra:JR103372|2027": [
+"unclear",
+"no experience level stated"
+],
+"ef:microsoft.com:200066836|2027": [
+"unclear",
+"no experience level stated"
+],
+"ef:microsoft.com:200066417|2027": [
+"unclear",
+"asks for 2+ years but says it can be waived"
 ]
 }

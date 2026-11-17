@@ -1,234 +1,7 @@
 {
  "date": "2026-11-17",
- "new": [
-  {
-   "id": "ef:qualcomm.com:3095832",
-   "title": "Engineer- Camera",
-   "location": "Hyderabad, Telangāna, India",
-   "url": "https://careers.qualcomm.com/careers/job/446720848928",
-   "posted": "2026-11-16",
-   "kind": "",
-   "_ref": 446720848928,
-   "type": "fulltime",
-   "company_id": "qualcomm",
-   "company": "Qualcomm",
-   "fits": {
-    "abhinav": "1 year"
-   },
-   "last_seen": "2026-11-17",
-   "status": "open",
-   "first_seen": "2026-11-17"
-  },
-  {
-   "id": "ohcm:jpmc:210809180",
-   "title": "Technology, Data and Product - India - 2027 ReEntry Program",
-   "location": "India / Bengaluru, Karnataka, India / Mumbai, Maharashtra, India / Hyderabad, Telangana, India",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809180",
-   "posted": "2026-11-16",
-   "kind": "",
-   "_ref": "210809180",
-   "type": "fulltime",
-   "company_id": "jpmorgan",
-   "company": "JPMorgan Chase",
-   "fits": {
-    "abhinav": "no experience level stated"
-   },
-   "last_seen": "2026-11-17",
-   "status": "open",
-   "first_seen": "2026-11-17"
-  },
-  {
-   "id": "google:96299220855595718",
-   "title": "Forward Deployed Engineer Intern, 2027",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://www.google.com/about/careers/applications/jobs/results/96299220855595718-forward-deployed-engineer-intern-2027",
-   "posted": "2026-11-16",
-   "kind": "",
-   "early": true,
-   "type": "intern",
-   "company_id": "google",
-   "company": "Google",
-   "fits": {
-    "abhinav": "no experience level stated"
-   },
-   "last_seen": "2026-11-17",
-   "status": "open",
-   "first_seen": "2026-11-17"
-  },
-  {
-   "id": "sr:boschgroup:744000161763598",
-   "title": "STIBO STEP Jr Developer",
-   "location": "bengaluru, India",
-   "url": "https://jobs.smartrecruiters.com/boschgroup/744000161763598",
-   "posted": "2026-11-16",
-   "kind": "Full-time",
-   "type": "fulltime",
-   "company_id": "bosch",
-   "company": "Bosch",
-   "fits": {
-    "sudhanshu": "no experience level stated",
-    "abhinav": "no experience level stated"
-   },
-   "last_seen": "2026-11-17",
-   "status": "open",
-   "first_seen": "2026-11-17"
-  }
- ],
- "closed": [
-  {
-   "id": "gh:singlestore:8212128",
-   "title": "Software Engineer",
-   "location": "India",
-   "url": "https://job-boards.greenhouse.io/singlestore/jobs/8212128",
-   "posted": "2026-09-17",
-   "kind": "",
-   "type": "fulltime",
-   "company_id": "singlestore",
-   "company": "SingleStore",
-   "fits": {
-    "sudhanshu": "University Graduates",
-    "abhinav": "University Graduates"
-   },
-   "last_seen": "2026-11-16",
-   "status": "closed",
-   "first_seen": "2026-10-15",
-   "closed_on": "2026-11-17"
-  },
-  {
-   "id": "gh:singlestore:8000966",
-   "title": "Software Engineer | Database Engine",
-   "location": "India ",
-   "url": "https://job-boards.greenhouse.io/singlestore/jobs/8000966",
-   "posted": "2026-08-21",
-   "kind": "",
-   "type": "fulltime",
-   "company_id": "singlestore",
-   "company": "SingleStore",
-   "fits": {
-    "sudhanshu": "University Graduates",
-    "abhinav": "University Graduates"
-   },
-   "last_seen": "2026-11-16",
-   "status": "closed",
-   "first_seen": "2026-10-15",
-   "closed_on": "2026-11-17"
-  },
-  {
-   "id": "amazon:10511883",
-   "title": "Software Development Engineer -I, IESP Merchant Tech",
-   "location": "Bengaluru, Karnataka, IND",
-   "url": "https://www.amazon.jobs/en/jobs/10511883/software-development-engineer-i-iesp-merchant-tech",
-   "posted": "August 24, 2026",
-   "kind": "full-time",
-   "type": "fulltime",
-   "company_id": "amazon",
-   "company": "Amazon",
-   "fits": {
-    "sudhanshu": "1 year",
-    "abhinav": "1 year"
-   },
-   "last_seen": "2026-11-16",
-   "status": "closed",
-   "first_seen": "2026-10-15",
-   "closed_on": "2026-11-17"
-  },
-  {
-   "id": "google:138674961899233990",
-   "title": "Software Engineer II, Corp Eng",
-   "location": "Hyderabad, Telangana, India",
-   "url": "https://www.google.com/about/careers/applications/jobs/results/138674961899233990-software-engineer-ii-corp-eng",
-   "posted": "2026-08-28",
-   "kind": "",
-   "early": true,
-   "type": "fulltime",
-   "company_id": "google",
-   "company": "Google",
-   "fits": {
-    "sudhanshu": "1 year",
-    "abhinav": "1 year"
-   },
-   "last_seen": "2026-11-16",
-   "status": "closed",
-   "first_seen": "2026-10-16",
-   "closed_on": "2026-11-17"
-  },
-  {
-   "id": "google:105109659337007814",
-   "title": "Cloud AI Engineer (English)",
-   "location": "Bengaluru, Karnataka, India / Gurugram, Haryana, India / Pune, Maharashtra, India",
-   "url": "https://www.google.com/about/careers/applications/jobs/results/105109659337007814-cloud-ai-engineer-english",
-   "posted": "2026-09-09",
-   "kind": "",
-   "early": true,
-   "type": "fulltime",
-   "company_id": "google",
-   "company": "Google",
-   "fits": {
-    "abhinav": "no experience level stated"
-   },
-   "last_seen": "2026-11-16",
-   "status": "closed",
-   "first_seen": "2026-10-16",
-   "closed_on": "2026-11-17"
-  },
-  {
-   "id": "amazon:10580014",
-   "title": "Software Development Engineer I",
-   "location": "Hyderabad, Telangana, IND",
-   "url": "https://www.amazon.jobs/en/jobs/10580014/software-development-engineer-i",
-   "posted": "October 15, 2026",
-   "kind": "full-time",
-   "type": "fulltime",
-   "company_id": "amazon",
-   "company": "Amazon",
-   "fits": {
-    "sudhanshu": "1 year",
-    "abhinav": "1 year"
-   },
-   "last_seen": "2026-11-16",
-   "status": "closed",
-   "first_seen": "2026-10-16",
-   "closed_on": "2026-11-17"
-  },
-  {
-   "id": "amazon:10580009",
-   "title": "Software Development Engineer I FTC",
-   "location": "Hyderabad, Telangana, IND",
-   "url": "https://www.amazon.jobs/en/jobs/10580009/software-development-engineer-i-ftc",
-   "posted": "October 15, 2026",
-   "kind": "full-time",
-   "type": "fulltime",
-   "company_id": "amazon",
-   "company": "Amazon",
-   "fits": {
-    "sudhanshu": "1 year",
-    "abhinav": "1 year"
-   },
-   "last_seen": "2026-11-16",
-   "status": "closed",
-   "first_seen": "2026-10-16",
-   "closed_on": "2026-11-17"
-  },
-  {
-   "id": "gh:observeai:5432596008",
-   "title": "AI Agent Engineer",
-   "location": "Bengaluru ",
-   "url": "https://www.observe.ai/position?gh_jid=5432596008",
-   "posted": "2026-11-08",
-   "kind": "",
-   "type": "fulltime",
-   "company_id": "observeai",
-   "company": "Observe.AI",
-   "fits": {
-    "sudhanshu": "1–5 years",
-    "abhinav": "1–5 years"
-   },
-   "last_seen": "2026-11-16",
-   "status": "closed",
-   "first_seen": "2026-10-16",
-   "closed_on": "2026-11-17"
-  }
- ],
+ "new": [],
+ "closed": [],
  "open": [
   {
    "id": "gh:rubrik:8166537",
@@ -267,6 +40,96 @@
    "first_seen": "2026-10-15"
   },
   {
+   "id": "ef:qualcomm.com:3088862",
+   "title": "Engineer - Linker Developer",
+   "location": "Hyderabad, Telangāna, India",
+   "url": "https://careers.qualcomm.com/careers/job/446717801058",
+   "posted": "2026-07-08",
+   "kind": "",
+   "_ref": 446717801058,
+   "type": "fulltime",
+   "company_id": "qualcomm",
+   "company": "Qualcomm",
+   "fits": {
+    "abhinav": "1–3 years"
+   },
+   "last_seen": "2026-11-17",
+   "status": "open",
+   "first_seen": "2026-10-16"
+  },
+  {
+   "id": "ef:qualcomm.com:3086600",
+   "title": "Engineer - AI Orchestration (Windows)",
+   "location": "Bangalore, India",
+   "url": "https://careers.qualcomm.com/careers/job/446717035100",
+   "posted": "2026-03-03",
+   "kind": "",
+   "_ref": 446717035100,
+   "type": "fulltime",
+   "company_id": "qualcomm",
+   "company": "Qualcomm",
+   "fits": {
+    "abhinav": "1 year"
+   },
+   "last_seen": "2026-11-17",
+   "status": "open",
+   "first_seen": "2026-10-15"
+  },
+  {
+   "id": "ef:qualcomm.com:3098386",
+   "title": "Associate Engineer - WLAN Firmware",
+   "location": "Bangalore, India",
+   "url": "https://careers.qualcomm.com/careers/job/446721778413",
+   "posted": "2026-10-30",
+   "kind": "",
+   "_ref": 446721778413,
+   "type": "fulltime",
+   "company_id": "qualcomm",
+   "company": "Qualcomm",
+   "fits": {
+    "abhinav": "no experience level stated"
+   },
+   "last_seen": "2026-11-17",
+   "status": "open",
+   "first_seen": "2026-10-30"
+  },
+  {
+   "id": "ef:qualcomm.com:3095428",
+   "title": "Engineer - Audio DSP",
+   "location": "Hyderabad, Telangāna, India",
+   "url": "https://careers.qualcomm.com/careers/job/446720545289",
+   "posted": "2026-11-05",
+   "kind": "",
+   "_ref": 446720545289,
+   "type": "fulltime",
+   "company_id": "qualcomm",
+   "company": "Qualcomm",
+   "fits": {
+    "abhinav": "1 year"
+   },
+   "last_seen": "2026-11-17",
+   "status": "open",
+   "first_seen": "2026-10-16"
+  },
+  {
+   "id": "ef:qualcomm.com:3098955",
+   "title": "Engineer",
+   "location": "Hyderabad, Telangāna, India",
+   "url": "https://careers.qualcomm.com/careers/job/446722076274",
+   "posted": "2026-11-13",
+   "kind": "",
+   "_ref": 446722076274,
+   "type": "fulltime",
+   "company_id": "qualcomm",
+   "company": "Qualcomm",
+   "fits": {
+    "abhinav": "1 year"
+   },
+   "last_seen": "2026-11-17",
+   "status": "open",
+   "first_seen": "2026-11-13"
+  },
+  {
    "id": "ef:qualcomm.com:3096456",
    "title": "Engineer",
    "location": "Bangalore, India",
@@ -283,42 +146,6 @@
    "last_seen": "2026-11-17",
    "status": "open",
    "first_seen": "2026-10-16"
-  },
-  {
-   "id": "ef:qualcomm.com:3097117",
-   "title": "WLAN- Engineer",
-   "location": "Bangalore, India",
-   "url": "https://careers.qualcomm.com/careers/job/446721334036",
-   "posted": "2026-09-30",
-   "kind": "",
-   "_ref": 446721334036,
-   "type": "fulltime",
-   "company_id": "qualcomm",
-   "company": "Qualcomm",
-   "fits": {
-    "abhinav": "1 year"
-   },
-   "last_seen": "2026-11-17",
-   "status": "open",
-   "first_seen": "2026-10-15"
-  },
-  {
-   "id": "ef:qualcomm.com:3098178",
-   "title": "Associate Engineer",
-   "location": "Bangalore, India",
-   "url": "https://careers.qualcomm.com/careers/job/446721997186",
-   "posted": "2026-11-12",
-   "kind": "",
-   "_ref": 446721997186,
-   "type": "fulltime",
-   "company_id": "qualcomm",
-   "company": "Qualcomm",
-   "fits": {
-    "abhinav": "no experience level stated"
-   },
-   "last_seen": "2026-11-17",
-   "status": "open",
-   "first_seen": "2026-11-12"
   },
   {
    "id": "ef:qualcomm.com:3096628",
@@ -357,31 +184,49 @@
    "first_seen": "2026-10-15"
   },
   {
-   "id": "ef:qualcomm.com:3088862",
-   "title": "Engineer - Linker Developer",
-   "location": "Hyderabad, Telangāna, India",
-   "url": "https://careers.qualcomm.com/careers/job/446717801058",
-   "posted": "2026-07-08",
+   "id": "ef:qualcomm.com:3097117",
+   "title": "WLAN- Engineer",
+   "location": "Bangalore, India",
+   "url": "https://careers.qualcomm.com/careers/job/446721334036",
+   "posted": "2026-09-30",
    "kind": "",
-   "_ref": 446717801058,
+   "_ref": 446721334036,
    "type": "fulltime",
    "company_id": "qualcomm",
    "company": "Qualcomm",
    "fits": {
-    "abhinav": "1–3 years"
+    "abhinav": "1 year"
+   },
+   "last_seen": "2026-11-17",
+   "status": "open",
+   "first_seen": "2026-10-15"
+  },
+  {
+   "id": "ef:qualcomm.com:3096962",
+   "title": "Engineer- Modem Development",
+   "location": "Hyderabad, Telangāna, India",
+   "url": "https://careers.qualcomm.com/careers/job/446721275984",
+   "posted": "2026-11-16",
+   "kind": "",
+   "_ref": 446721275984,
+   "type": "fulltime",
+   "company_id": "qualcomm",
+   "company": "Qualcomm",
+   "fits": {
+    "abhinav": "1 year"
    },
    "last_seen": "2026-11-17",
    "status": "open",
    "first_seen": "2026-10-16"
   },
   {
-   "id": "ef:qualcomm.com:3098386",
-   "title": "Associate Engineer - WLAN Firmware",
+   "id": "ef:qualcomm.com:3098178",
+   "title": "Associate Engineer",
    "location": "Bangalore, India",
-   "url": "https://careers.qualcomm.com/careers/job/446721778413",
-   "posted": "2026-10-30",
+   "url": "https://careers.qualcomm.com/careers/job/446721997186",
+   "posted": "2026-11-12",
    "kind": "",
-   "_ref": 446721778413,
+   "_ref": 446721997186,
    "type": "fulltime",
    "company_id": "qualcomm",
    "company": "Qualcomm",
@@ -390,7 +235,7 @@
    },
    "last_seen": "2026-11-17",
    "status": "open",
-   "first_seen": "2026-10-30"
+   "first_seen": "2026-11-12"
   },
   {
    "id": "ef:qualcomm.com:3094022",
@@ -431,78 +276,6 @@
    "first_seen": "2026-10-15"
   },
   {
-   "id": "ef:qualcomm.com:3086600",
-   "title": "Engineer - AI Orchestration (Windows)",
-   "location": "Bangalore, India",
-   "url": "https://careers.qualcomm.com/careers/job/446717035100",
-   "posted": "2026-03-03",
-   "kind": "",
-   "_ref": 446717035100,
-   "type": "fulltime",
-   "company_id": "qualcomm",
-   "company": "Qualcomm",
-   "fits": {
-    "abhinav": "1 year"
-   },
-   "last_seen": "2026-11-17",
-   "status": "open",
-   "first_seen": "2026-10-15"
-  },
-  {
-   "id": "ef:qualcomm.com:3098955",
-   "title": "Engineer",
-   "location": "Hyderabad, Telangāna, India",
-   "url": "https://careers.qualcomm.com/careers/job/446722076274",
-   "posted": "2026-11-13",
-   "kind": "",
-   "_ref": 446722076274,
-   "type": "fulltime",
-   "company_id": "qualcomm",
-   "company": "Qualcomm",
-   "fits": {
-    "abhinav": "1 year"
-   },
-   "last_seen": "2026-11-17",
-   "status": "open",
-   "first_seen": "2026-11-13"
-  },
-  {
-   "id": "ef:qualcomm.com:3095428",
-   "title": "Engineer - Audio DSP",
-   "location": "Hyderabad, Telangāna, India",
-   "url": "https://careers.qualcomm.com/careers/job/446720545289",
-   "posted": "2026-11-05",
-   "kind": "",
-   "_ref": 446720545289,
-   "type": "fulltime",
-   "company_id": "qualcomm",
-   "company": "Qualcomm",
-   "fits": {
-    "abhinav": "1 year"
-   },
-   "last_seen": "2026-11-17",
-   "status": "open",
-   "first_seen": "2026-10-16"
-  },
-  {
-   "id": "ef:qualcomm.com:3096962",
-   "title": "Engineer- Modem Development",
-   "location": "Hyderabad, Telangāna, India",
-   "url": "https://careers.qualcomm.com/careers/job/446721275984",
-   "posted": "2026-11-16",
-   "kind": "",
-   "_ref": 446721275984,
-   "type": "fulltime",
-   "company_id": "qualcomm",
-   "company": "Qualcomm",
-   "fits": {
-    "abhinav": "1 year"
-   },
-   "last_seen": "2026-11-17",
-   "status": "open",
-   "first_seen": "2026-10-16"
-  },
-  {
    "id": "ef:qualcomm.com:3095832",
    "title": "Engineer- Camera",
    "location": "Hyderabad, Telangāna, India",
@@ -519,6 +292,25 @@
    "last_seen": "2026-11-17",
    "status": "open",
    "first_seen": "2026-11-17"
+  },
+  {
+   "id": "ef:microsoft.com:200064597",
+   "title": "Software Engineering",
+   "location": "India, Multiple Locations, Multiple Locations",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557050388",
+   "posted": "2026-10-29",
+   "kind": "",
+   "_ref": 1970393557050388,
+   "type": "fulltime",
+   "company_id": "microsoft",
+   "company": "Microsoft",
+   "fits": {
+    "sudhanshu": "SWE, learn-under-guidance, 1+ yr preferred only",
+    "abhinav": "SWE, learn-under-guidance, 1+ yr preferred only"
+   },
+   "last_seen": "2026-11-17",
+   "status": "open",
+   "first_seen": "2026-10-29"
   },
   {
    "id": "gh:hackerrank:8229735",
@@ -667,25 +459,6 @@
    "first_seen": "2026-11-17"
   },
   {
-   "id": "ohcm:jpmc:210805766",
-   "title": "Research Modernization - Business Intelligence Developer",
-   "location": "Mumbai, Maharashtra, India",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210805766",
-   "posted": "2026-11-06",
-   "kind": "",
-   "_ref": "210805766",
-   "type": "fulltime",
-   "company_id": "jpmorgan",
-   "company": "JPMorgan Chase",
-   "fits": {
-    "sudhanshu": "1 year",
-    "abhinav": "1 year"
-   },
-   "last_seen": "2026-11-17",
-   "status": "open",
-   "first_seen": "2026-11-06"
-  },
-  {
    "id": "google:96299220855595718",
    "title": "Forward Deployed Engineer Intern, 2027",
    "location": "Bengaluru, Karnataka, India",
@@ -775,6 +548,24 @@
    "first_seen": "2026-10-16"
   },
   {
+   "id": "amazon:10588285",
+   "title": "Software Development Engineer , UTR - Pick Stage",
+   "location": "Gurugram, Haryana, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10588285/software-development-engineer-utr-pick-stage",
+   "posted": "October 25, 2026",
+   "kind": "full-time",
+   "type": "fulltime",
+   "company_id": "amazon",
+   "company": "Amazon",
+   "fits": {
+    "sudhanshu": "1 year",
+    "abhinav": "1 year"
+   },
+   "last_seen": "2026-11-17",
+   "status": "open",
+   "first_seen": "2026-11-17"
+  },
+  {
    "id": "lever:hevodata:993a3ed3-3014-432f-b0f4-28d300d58d9a",
    "title": "Associate Software Development Engineer (SDE) Intern",
    "location": "Bangalore, India",
@@ -828,11 +619,11 @@
    "first_seen": "2026-10-16"
   },
   {
-   "id": "gh:purestorage:8131772",
+   "id": "gh:purestorage:8131754",
    "title": "MTS-Exa",
    "location": "Bangalore, India",
-   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8131772",
-   "posted": "2026-11-01",
+   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8131754",
+   "posted": "2026-11-05",
    "kind": "",
    "type": "fulltime",
    "company_id": "pure-storage",
@@ -846,11 +637,11 @@
    "first_seen": "2026-10-16"
   },
   {
-   "id": "gh:purestorage:8131754",
+   "id": "gh:purestorage:8131772",
    "title": "MTS-Exa",
    "location": "Bangalore, India",
-   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8131754",
-   "posted": "2026-11-05",
+   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8131772",
+   "posted": "2026-11-01",
    "kind": "",
    "type": "fulltime",
    "company_id": "pure-storage",
@@ -1203,30 +994,11 @@
    "first_seen": "2026-10-16"
   },
   {
-   "id": "wd:transunion:19043143",
-   "title": "Associate Developer, SQL and UNIX operating system",
-   "location": "Hyderabad",
-   "url": "https://transunion.wd5.myworkdayjobs.com/en-US/transunion/job/Hyderabad/Associate-Developer--SQL-and-UNIX-operating-system_19043143",
-   "posted": "Posted 11 Days Ago",
-   "kind": "",
-   "_ref": "/job/Hyderabad/Associate-Developer--SQL-and-UNIX-operating-system_19043143",
-   "type": "fulltime",
-   "company_id": "transunion",
-   "company": "TransUnion",
-   "fits": {
-    "sudhanshu": "1 year",
-    "abhinav": "1 year"
-   },
-   "last_seen": "2026-11-17",
-   "status": "open",
-   "first_seen": "2026-11-05"
-  },
-  {
    "id": "wd:zebra:JR103928",
    "title": "Data engineer 1",
    "location": "Bengaluru India (Bengaluru, India)",
    "url": "https://zebra.wd501.myworkdayjobs.com/en-US/zebra_careers/job/Bengaluru-India/Data-engineer-1_JR103928",
-   "posted": "Posted 5 Days Ago",
+   "posted": "Posted 6 Days Ago",
    "kind": "",
    "_ref": "/job/Bengaluru-India/Data-engineer-1_JR103928",
    "type": "fulltime",
@@ -1244,7 +1016,7 @@
    "title": "Computer Vision Developer-1",
    "location": "Bengaluru India (Bengaluru, India)",
    "url": "https://zebra.wd501.myworkdayjobs.com/en-US/zebra_careers/job/Bengaluru-India/Computer-Vision-Developer-1_JR103371",
-   "posted": "Posted 6 Days Ago",
+   "posted": "Posted 7 Days Ago",
    "kind": "",
    "_ref": "/job/Bengaluru-India/Computer-Vision-Developer-1_JR103371",
    "type": "fulltime",
@@ -1261,50 +1033,30 @@
  ],
  "review": [
   {
-   "id": "gh:rubrik:8349847",
-   "title": "Software Engineer",
-   "location": "bangalore",
-   "url": "https://www.rubrik.com/company/careers/departments/job.8349847?gh_jid=8349847",
+   "id": "ef:microsoft.com:200066836",
+   "title": "Platform Engineer",
+   "location": "India, Multiple Locations, Multiple Locations",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557070761",
    "posted": "2026-11-16",
    "kind": "",
-   "company_id": "rubrik",
-   "company": "Rubrik"
+   "_ref": 1970393557070761,
+   "company_id": "microsoft",
+   "company": "Microsoft"
   },
   {
-   "id": "wd:expedia:R-109831",
-   "title": "Security Engineer , Application Security",
-   "location": "India   Gurgaon (India - Gurgaon)",
-   "url": "https://expedia.wd108.myworkdayjobs.com/en-US/search/job/India---Gurgaon/Security-Engineer---Application-Security_R-109831",
-   "posted": "Posted Today",
-   "kind": "",
-   "_ref": "/job/India---Gurgaon/Security-Engineer---Application-Security_R-109831",
-   "company_id": "expedia",
-   "company": "Expedia Group"
-  },
-  {
-   "id": "gh:commvault:5459809008",
-   "title": "Software Engineer (Python)- Product Development & Automation",
-   "location": "Bangalore, India; Hyderbad, India",
-   "url": "https://job-boards.greenhouse.io/commvault/jobs/5459809008",
+   "id": "ef:microsoft.com:200066417",
+   "title": "Software Engineering IC2",
+   "location": "India, Karnataka, Bangalore",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557069836",
    "posted": "2026-11-16",
    "kind": "",
-   "company_id": "dunzo",
-   "company": "Commvault"
-  },
-  {
-   "id": "sr:boschgroup:744000161785289",
-   "title": "Embedded SW engineer - EPT2",
-   "location": "bangalore, India",
-   "url": "https://jobs.smartrecruiters.com/boschgroup/744000161785289",
-   "posted": "2026-11-16",
-   "kind": "Full-time",
-   "company_id": "bosch",
-   "company": "Bosch"
+   "_ref": 1970393557069836,
+   "company_id": "microsoft",
+   "company": "Microsoft"
   }
  ],
  "errors": {
   "nvidia": "HTTP 429 https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs",
-  "microsoft": "HTTP 429 https://apply.careers.microsoft.com/api/pcsx/search?domain=microsoft.com&query=graduate&location=India&start=0",
   "adobe": "HTTP 429 https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs",
   "salesforce": "HTTP 429 https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/jobs",
   "cohesity": "HTTP 429 https://cohesity.wd5.myworkdayjobs.com/wday/cxs/cohesity/cohesity_careers/jobs",
@@ -1324,23 +1076,20 @@
   "hpe": "HTTP 429 https://hpe.wd5.myworkdayjobs.com/wday/cxs/hpe/Jobsathpe/jobs",
   "light-wonder": "HTTP 429 https://lnw.wd5.myworkdayjobs.com/wday/cxs/lnw/LightWonderExternalCareers/jobs",
   "red-hat": "HTTP 429 https://redhat.wd5.myworkdayjobs.com/wday/cxs/redhat/jobs/jobs",
-  "franklin-templeton": "HTTP 429 https://franklintempleton.wd5.myworkdayjobs.com/wday/cxs/franklintempleton/Primary-External-1/jobs",
   "ge-healthcare": "HTTP 429 https://gehc.wd5.myworkdayjobs.com/wday/cxs/gehc/GEHC_ExternalSite/jobs",
   "philips": "HTTP 429 https://philips.wd3.myworkdayjobs.com/wday/cxs/philips/jobs-and-careers/jobs",
   "monotype": "HTTP 429 https://monotype.wd1.myworkdayjobs.com/wday/cxs/monotype/Monotype/jobs",
   "cdk-global": "HTTP 429 https://cdk.wd1.myworkdayjobs.com/wday/cxs/cdk/CDK/jobs",
   "semtech": "HTTP 429 https://semtech.wd1.myworkdayjobs.com/wday/cxs/semtech/SemtechCareers/jobs",
-  "gap-inc": "HTTP 429 https://gapinc.wd1.myworkdayjobs.com/wday/cxs/gapinc/gapinc/jobs",
-  "nasdaq": "HTTP 429 https://nasdaq.wd1.myworkdayjobs.com/wday/cxs/nasdaq/Global_External_Site/jobs",
   "s-p-global": "HTTP 429 https://spgi.wd5.myworkdayjobs.com/wday/cxs/spgi/spgi_careers/jobs",
   "lseg": "HTTP 429 https://lseg.wd3.myworkdayjobs.com/wday/cxs/lseg/Careers/jobs",
+  "transunion": "HTTP 429 https://transunion.wd5.myworkdayjobs.com/wday/cxs/transunion/transunion/jobs",
   "applied-materials": "HTTP 429 https://amat.wd1.myworkdayjobs.com/wday/cxs/amat/External/jobs",
   "kla": "HTTP 429 https://kla.wd1.myworkdayjobs.com/wday/cxs/kla/Search/jobs",
   "microchip": "HTTP 429 https://microchiphr.wd5.myworkdayjobs.com/wday/cxs/microchiphr/External/jobs",
   "ciena": "HTTP 429 https://ciena.wd5.myworkdayjobs.com/wday/cxs/ciena/Careers/jobs",
   "sony": "HTTP 429 https://sonyglobal.wd1.myworkdayjobs.com/wday/cxs/sonyglobal/sonyglobalcareers/jobs",
   "ptc": "HTTP 429 https://ptc.wd1.myworkdayjobs.com/wday/cxs/ptc/ptc/jobs",
-  "morningstar": "HTTP 429 https://morningstar.wd5.myworkdayjobs.com/wday/cxs/morningstar/morningstar/jobs",
   "thomson-reuters": "HTTP 429 https://thomsonreuters.wd5.myworkdayjobs.com/wday/cxs/thomsonreuters/External_Career_Site/jobs",
   "sabre": "HTTP 429 https://sabre.wd1.myworkdayjobs.com/wday/cxs/sabre/SabreJobs/jobs",
   "equifax": "HTTP 429 https://equifax.wd5.myworkdayjobs.com/wday/cxs/equifax/External/jobs",
@@ -1353,7 +1102,6 @@
   "rakuten": "HTTP 429 https://rakuten.wd1.myworkdayjobs.com/wday/cxs/rakuten/RakutenInc/jobs",
   "trellix": "HTTP 429 https://trellix.wd1.myworkdayjobs.com/wday/cxs/trellix/EnterpriseCareers/jobs",
   "ebay": "HTTP 429 https://ebay.wd5.myworkdayjobs.com/wday/cxs/ebay/apply/jobs",
-  "workday": "HTTP 429 https://workday.wd5.myworkdayjobs.com/wday/cxs/workday/Workday/jobs",
   "hp": "HTTP 429 https://hp.wd5.myworkdayjobs.com/wday/cxs/hp/ExternalCareerSite/jobs",
   "broadcom": "HTTP 429 https://broadcom.wd1.myworkdayjobs.com/wday/cxs/broadcom/External_Career/jobs",
   "micron": "HTTP 429 https://micron.wd1.myworkdayjobs.com/wday/cxs/micron/External/jobs",
@@ -1364,8 +1112,7 @@
   "blackrock": "HTTP 429 https://blackrock.wd1.myworkdayjobs.com/wday/cxs/blackrock/BlackRock_Professional/jobs",
   "state-street": "HTTP 429 https://statestreet.wd1.myworkdayjobs.com/wday/cxs/statestreet/Global/jobs",
   "fidelity-investments": "HTTP 429 https://fmr.wd1.myworkdayjobs.com/wday/cxs/fmr/FidelityCareers/jobs",
-  "citi": "HTTP 429 https://citi.wd5.myworkdayjobs.com/wday/cxs/citi/2/jobs",
-  "autodesk": "HTTP 429 https://autodesk.wd1.myworkdayjobs.com/wday/cxs/autodesk/Ext/jobs"
+  "citi": "HTTP 429 https://citi.wd5.myworkdayjobs.com/wday/cxs/citi/2/jobs"
  },
  "unscanned": [
   "ubs",

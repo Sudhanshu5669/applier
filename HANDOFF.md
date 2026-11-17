@@ -594,3 +594,8 @@ stopped a duplicate submission.
 - Scan: 4 new (Bosch STIBO STEP Jr Developer, Backup row 9, fits Sudhanshu + Abhinav; Google Forward Deployed Engineer Intern 2027, JPMorgan 2027 ReEntry Program and Qualcomm Engineer- Camera, Live rows 302-304, all Abhinav only), 7 Live rows set Closed (Amazon x3, SingleStore x2, Google SWE II Corp Eng, Observe.AI). **63 of 192 boards errored with HTTP 429 (Workday rate limit, nearly every Workday tenant)**, so Workday roles were not seen this run. Review list: Rubrik SE, Expedia AppSec, Commvault SE (Python), Bosch Embedded rejected.
 - Inbox: HackerRank SDE Intern Chakra round complete (16 Nov, Live S21 left as "Interview invite 4 Nov"); Stripe SE Intern confirmation and Visa rejections already known. No prep notes. Digest sent (1 role, 3 hackathons). News: only aggregator posts and old stories, none picked. web_checks not rotated.
 - Checkout was a detached HEAD; push with `git push origin HEAD:main`.
+
+## 2026-11-17 (18:00 IST watcher run)
+- Scan: 1 new (Amazon SDE UTR - Pick Stage, 1 yr, added to Live row 305), 4 closed (Amazon Alexa for Shopping, Jump HPC, Intel SW App Dev, JPMorgan BI Developer; all already Closed or no row), **57 of 192 boards errored with HTTP 429 (Workday rate limit again)**. 13 review-list roles rejected (JPMorgan Python Analyst 3+ yrs, Intel x3, Snowflake FDE 3+, AMD x4, Bosch ServiceNow x2 7-12 yrs, Zebra CV Dev 2-5 yrs, Microsoft Platform Engineer).
+- Inbox: 4 threads, all already handled, no updates; no prep notes. Digest skipped: no reliable applied-ids file (it would re-list applied roles such as Stripe). Hackathons/news and web_checks skipped (evening run).
+- Checkout was a detached HEAD; push with `git push origin HEAD:main`.
