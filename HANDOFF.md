@@ -599,3 +599,14 @@ stopped a duplicate submission.
 - Scan: 1 new (Amazon SDE UTR - Pick Stage, 1 yr, added to Live row 305), 4 closed (Amazon Alexa for Shopping, Jump HPC, Intel SW App Dev, JPMorgan BI Developer; all already Closed or no row), **57 of 192 boards errored with HTTP 429 (Workday rate limit again)**. 13 review-list roles rejected (JPMorgan Python Analyst 3+ yrs, Intel x3, Snowflake FDE 3+, AMD x4, Bosch ServiceNow x2 7-12 yrs, Zebra CV Dev 2-5 yrs, Microsoft Platform Engineer).
 - Inbox: 4 threads, all already handled, no updates; no prep notes. Digest skipped: no reliable applied-ids file (it would re-list applied roles such as Stripe). Hackathons/news and web_checks skipped (evening run).
 - Checkout was a detached HEAD; push with `git push origin HEAD:main`.
+
+## 2026-11-17/18 (Abhinav's machine: /apply + /referrals)
+- Applied 16 roles over two days (PayPal, HPE x4, Amazon x2, Cisco x4, Qualcomm x3, Visa x2); marked in Live.
+- Set Closed in Live: Jump (173), Visa (279, 281), BlackRock (168), Intel (244), eBay (247), HPE Intern remote (69; also
+  `data/manual_jobs.json`). 19 roles wait on sign-ins (Workday accounts, Oracle codes, portals).
+- Referrals: 5 drafts (Visa, Google, Amex, Cisco, Amazon); Referrals/Referral status cells filled for Live 66, 278, 280,
+  289, 290, 297, 298, 305. LinkedIn post search by email domain (`"visa.com" referral`) is the method that found work emails.
+- Board notes added: Visa "Something went wrong" recovery, HPE alert/parse behaviour (boards.md); LinkedIn/Gmail (linkedin.md).
+- `scripts/build_resume.py`: page count uses pypdf when pdfinfo is missing (Windows).
+- `scripts/jd.py` on Windows needs `PYTHONUTF8=1`, and Workday returned HTTP 429 on 8 of 9 calls (same rate limit as the scanner).
+

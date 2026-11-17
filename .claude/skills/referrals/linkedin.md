@@ -90,3 +90,11 @@ Notes on LinkedIn's pages, learned while finding referral contacts. Nothing pers
   no profile views.
 - The browser tool blocks script output containing profile slugs or `miniProfileUrn` links ("Cookie/query string data").
   Get hrefs with `find` + `read_page` on each link ref, and print only counts/emails (write `@` as ` [at] `) from scripts.
+- Post search by email domain works well for big companies (2026-11-18): `search/results/content/?keywords="visa.com" referral`
+  (also aexp.com, cisco.com) surfaced employees' own referral posts with their work email and their subject-line rules.
+  A bare company word ("Visa") returns immigration posts. Read each post: some offers are for one role only, and reposts
+  carry other people's addresses. Output with `lnkd.in` links trips the extension's query-string filter: strip URLs first.
+- 1st-degree Contact info still gives emails for connections at the company (2 of 2 opened, 2026-11-18). The Contact info
+  link sometimes needs a coordinate click; a ref click can miss.
+- Gmail (2026-11-18): Compose clicked while Gmail shows "Loading..." queues up and opens several windows later; reload
+  `#drafts`, then click Compose by script. A new compose can open minimised: click its title bar before focusing To.

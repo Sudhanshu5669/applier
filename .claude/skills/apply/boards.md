@@ -66,6 +66,12 @@ General:
   verification, eligible, sponsorship, SMS opt-in/out, AI review opt-in/out); then Gender (required) and one
   privacy + background-check consent checkbox. Opening several questionnaire dropdowns in one script skips
   every other one: set them one at a time and read each back.
+- Visa (2026-11-18): "Save and Continue" on Application Questions can return "Something went wrong" (Error VPS|...)
+  and drop the session. Sign in again, then Candidate Home > the draft's Related Actions > Continue Application;
+  steps 1-2 are kept but the 5 questions must be set again. `/apply/useMyLastApplication` works only after one
+  submitted application (before that it errors too); afterwards it prefills steps 1-2 (re-pick "How did you hear").
+  A closed Visa posting shows "The page you are looking for doesn't exist". Success = "Application Submitted" popup
+  (`/jobTasks/completed/application`).
 
 ## Oracle Recruiting Cloud (`*.oraclecloud.com`, "ohcm"; JPMorgan, Amex, TI, Akamai, Icertis)
 - No password: the site emails a code. Ask the person for it.
@@ -181,6 +187,11 @@ General:
   (2027 allowed for "To"). 9 screening questions (US government work, sanctioned-country citizenship,
   conflicts, restrictive agreements, government ties, sponsorship text "N/A", work/residency permit).
   Success page: `/applythankyou?status=success`.
+- 2026-11-17/18: override `window.alert` before the upload and no one has to click OK. The resume parse runs ~15 s
+  after upload and can rewrite the phone (to 91...) and untick the personal-data consent: wait, then re-check both.
+  The Next button responds to a JS `.click()` more reliably than a coordinate click. Re-type the skills box from the
+  person's own skills list (the parse adds skills they don't claim). A filled job shows "the job you are trying to
+  apply for has been filled": mark it Closed.
 
 ## LinkedIn Easy Apply
 - Check the signed-in name first (this Chrome was once signed in as someone else).

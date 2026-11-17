@@ -26,6 +26,11 @@ def page_count(pdf):
         m = re.search(r"^Pages:\s+(\d+)", r.stdout, re.M)
         if m:
             return int(m.group(1))
+    try:  # no pdfinfo on Windows; pypdf reads compressed object streams correctly
+        import pypdf
+        return len(pypdf.PdfReader(str(pdf)).pages)
+    except Exception:
+        pass
     # XeTeX compresses page objects, so this fallback reads the page tree's /Count.
     counts = re.findall(rb"/Count\s+(\d+)", pdf.read_bytes())
     return max((int(c) for c in counts), default=0)
