@@ -589,3 +589,8 @@ stopped a duplicate submission.
 - Scan: 0 new, 1 closed (Microsoft Software Engineer ef:microsoft.com:200063426, no Sheet row by that Job ID), 1 board error (Salesforce HTTP 429). HPE Linux System Support/Admin rejected; review list empty. No Sheet changes needed.
 - Inbox: Stripe SE Intern application confirmation (15 Nov, already Applied 16 Oct in Sheet; a Stripe security-code mail was handled, not recorded), Visa rejections already handled. Digest sent (1 confirmation, 3 hackathons). News: only aggregator posts, none picked. web_checks not rotated.
 - `inbox.py record|column` take the file before the options. Built applied-ids file from the Live sheet (Applied by contains Sudhanshu) for digest.py.
+
+## 2026-11-17 (08:00 IST watcher run)
+- Scan: 4 new (Bosch STIBO STEP Jr Developer, Backup row 9, fits Sudhanshu + Abhinav; Google Forward Deployed Engineer Intern 2027, JPMorgan 2027 ReEntry Program and Qualcomm Engineer- Camera, Live rows 302-304, all Abhinav only), 7 Live rows set Closed (Amazon x3, SingleStore x2, Google SWE II Corp Eng, Observe.AI). **63 of 192 boards errored with HTTP 429 (Workday rate limit, nearly every Workday tenant)**, so Workday roles were not seen this run. Review list: Rubrik SE, Expedia AppSec, Commvault SE (Python), Bosch Embedded rejected.
+- Inbox: HackerRank SDE Intern Chakra round complete (16 Nov, Live S21 left as "Interview invite 4 Nov"); Stripe SE Intern confirmation and Visa rejections already known. No prep notes. Digest sent (1 role, 3 hackathons). News: only aggregator posts and old stories, none picked. web_checks not rotated.
+- Checkout was a detached HEAD; push with `git push origin HEAD:main`.

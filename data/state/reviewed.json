@@ -2119,5 +2119,25 @@
   "verdict": "reject",
   "why": "Linux system support/admin, not SDE",
   "date": "2026-11-16"
+ },
+ "gh:rubrik:8349847": {
+  "verdict": "reject",
+  "why": "deep Golang/identity expertise, not entry level",
+  "date": "2026-11-17"
+ },
+ "wd:expedia:R-109831": {
+  "verdict": "reject",
+  "why": "application security, excluded domain",
+  "date": "2026-11-17"
+ },
+ "gh:commvault:5459809008": {
+  "verdict": "reject",
+  "why": "mentoring/senior signals, test automation",
+  "date": "2026-11-17"
+ },
+ "sr:boschgroup:744000161785289": {
+  "verdict": "reject",
+  "why": "embedded firmware, not SDE",
+  "date": "2026-11-17"
  }
 }

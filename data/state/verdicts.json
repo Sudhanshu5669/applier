@@ -5394,5 +5394,69 @@
 "sr:boschgroup:744000161679689|2027": [
 "reject",
 "asks for 5+ years"
+],
+"gh:rubrik:8349847|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:expedia:R-109831|2027": [
+"unclear",
+"no experience level stated"
+],
+"google:96299220855595718|2027": [
+"unclear",
+"no experience level stated"
+],
+"amazon:10605712|2027": [
+"reject",
+"asks for 3+ years"
+],
+"ohcm:jpmc:210809180|2027": [
+"unclear",
+"no experience level stated"
+],
+"gh:commvault:5459809008|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:ServiceNow:744000161760969|2027": [
+"reject",
+"asks for 3+ years"
+],
+"sr:ServiceNow:744000161736459|2027": [
+"reject",
+"asks for 2+ years"
+],
+"ohcm:icertis:7664|2027": [
+"reject",
+"asks for 2+ years"
+],
+"ohcm:ti:25020282|2027": [
+"reject",
+"asks for 2+ years"
+],
+"sr:aristanetworks:744000161752934|2027": [
+"reject",
+"asks for 10+ years"
+],
+"sr:boschgroup:744000161785289|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:boschgroup:744000161763598|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:boschgroup:744000161731888|2027": [
+"reject",
+"asks for 5+ years"
+],
+"ef:qualcomm.com:3099255|2027": [
+"reject",
+"asks for 2+ years"
+],
+"ef:qualcomm.com:3095832|2027": [
+"ok",
+"1 year"
 ]
 }

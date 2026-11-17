@@ -103,7 +103,8 @@
    "1a1d3e9bf188ab99": "1a1d3e9bf188ab99",
    "1a1dac5bf7c8f8e3": "1a1dac5bf7c8f8e3",
    "1a1e01000d50a528": "1a1e01000d50a528",
-   "1a1e00f34476d526": "1a1e00f34476d526"
+   "1a1e00f34476d526": "1a1e00f34476d526",
+   "1a1e43d4422998d4": "1a1e43d4422998d4"
   },
   "messages": {
    "1a18325c5b27d4ed": {
@@ -1305,8 +1306,20 @@
     "detail": "",
     "emailed": true,
     "prepped": false
+   },
+   "1a1e43d4422998d4": {
+    "thread": "1a1e43d4422998d4",
+    "date": "2026-11-16",
+    "company": "HackerRank",
+    "role": "Software Development Engineer Intern",
+    "job_id": "gh:hackerrank:8229735",
+    "stage": "oa_done",
+    "due": null,
+    "detail": "Chakra round completed",
+    "emailed": true,
+    "prepped": false
    }
   },
-  "checked": "2026-11-16"
+  "checked": "2026-11-17"
  }
 }
