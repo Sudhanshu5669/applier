@@ -610,3 +610,8 @@ stopped a duplicate submission.
 - `scripts/build_resume.py`: page count uses pypdf when pdfinfo is missing (Windows).
 - `scripts/jd.py` on Windows needs `PYTHONUTF8=1`, and Workday returned HTTP 429 on 8 of 9 calls (same rate limit as the scanner).
 
+
+## 2026-11-18 (08:00 IST watcher run)
+- Scan: 1 new (Rubrik Software Engineer Product Infra: Core Services, already in Live row 205; set back to Open), 2 closed (Amex Cybersecurity Engineer I row 284, Zebra Data engineer 1 row 287 set Closed), **60 of 192 boards errored with HTTP 429 (Workday rate limit again)**, so Workday roles were not seen. Amazon SDE Agentic Data Infrastructure (3+ yrs) rejected; review list empty.
+- Inbox: Rubrik Software Engineer Product Infra rejected 17 Nov (Live S205 = "Rejected 17 Nov"); Stripe SE Intern and Visa mails already known. No prep notes. Digest sent (1 role, Rubrik decision, 3 hackathons). News: only aggregator posts, none picked. web_checks not rotated.
+- Checkout was main (pull ok); built applied-ids file from Live (Applied by contains Sudhanshu).

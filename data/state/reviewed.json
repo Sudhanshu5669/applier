@@ -2209,5 +2209,10 @@
   "verdict": "reject",
   "why": "platform engineer, no entry-level signal",
   "date": "2026-11-17"
+ },
+ "amazon:10602100": {
+  "verdict": "reject",
+  "why": "3+ years big data experience",
+  "date": "2026-11-18"
  }
 }

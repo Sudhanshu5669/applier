@@ -104,7 +104,8 @@
    "1a1dac5bf7c8f8e3": "1a1dac5bf7c8f8e3",
    "1a1e01000d50a528": "1a1e01000d50a528",
    "1a1e00f34476d526": "1a1e00f34476d526",
-   "1a1e43d4422998d4": "1a1e43d4422998d4"
+   "1a1e43d4422998d4": "1a1e43d4422998d4",
+   "1a1e9ebc1226f9e7": "1a1e9ebc1226f9e7"
   },
   "messages": {
    "1a18325c5b27d4ed": {
@@ -1318,8 +1319,20 @@
     "detail": "Chakra round completed",
     "emailed": true,
     "prepped": false
+   },
+   "1a1e9ebc1226f9e7": {
+    "thread": "1a1e9ebc1226f9e7",
+    "date": "2026-11-17",
+    "company": "Rubrik",
+    "role": "Software Engineer Product Infra: Core Services",
+    "job_id": "gh:rubrik:8282005",
+    "stage": "rejected",
+    "due": null,
+    "detail": "",
+    "emailed": true,
+    "prepped": false
    }
   },
-  "checked": "2026-11-17"
+  "checked": "2026-11-18"
  }
 }

@@ -5542,5 +5542,25 @@
 "ef:microsoft.com:200066417|2027": [
 "unclear",
 "asks for 2+ years but says it can be waived"
+],
+"amazon:10607252|2027": [
+"reject",
+"asks for 3+ years"
+],
+"amazon:10602100|2027": [
+"unclear",
+"no experience level stated"
+],
+"ef:microsoft.com:200064452|2027": [
+"reject",
+"asks for 2+ years"
+],
+"ef:netapp.com:137169|2027": [
+"reject",
+"asks for 5+ years"
+],
+"ef:netapp.com:137168|2027": [
+"reject",
+"asks for 5+ years"
 ]
 }
