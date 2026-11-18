@@ -341,3 +341,15 @@ General:
   Salesforce event attended; skills; two 250-500 word essays (why Salesforce, why this role); postgrad intent.
   A JS `.click()` on Save and Continue did nothing on this page; a coordinate click worked.
 - Voluntary Disclosures: gender (required) + terms consent checkbox. Submit lands on Candidate Home with "Application Submitted".
+
+## Zebra (`zebra.wd501.myworkdayjobs.com/zebra_careers`, 2026-11-18)
+- `/apply/applyManually` goes to Create Account (account needed). My Information: "How Did You Hear" is two-level
+  (Corporate Websites > Company Career Site); no State field; Address Line 1 - Local / City - Local are required
+  alongside the normal ones; phone code defaults to India (+91).
+- My Experience: no autofill; Degree list is US-style (pick Bachelors); Field of Study typed + Enter gave
+  "Computer and Information Science". Resume `file_upload` works.
+- Questions 1: 7 dropdowns (relocate, authorized, sponsorship, family at Zebra, non-compete, export-control country
+  citizenship, other citizenship/PR). Questions 2 (interns): enrolled, required major, graduation semester
+  (Fall/Spring/Summer + year), hybrid 3 days/week, prior Zebra internship. Answering by index with read-back worked.
+- Voluntary Disclosures: gender (Female/Male/Not declared, required) + terms checkbox. Submit lands on Candidate
+  Home with "Application Submitted".
