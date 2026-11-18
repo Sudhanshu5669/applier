@@ -3181,7 +3181,7 @@
   "title": "Software Engineer - Backend (Java)",
   "location": "Bangalore, Karnataka, India",
   "url": "https://paypal.eightfold.ai/careers/job/274922789363",
-  "posted": "2026-10-30",
+  "posted": "2026-11-18",
   "kind": "",
   "_ref": 274922789363,
   "type": "fulltime",
@@ -3191,17 +3191,16 @@
    "sudhanshu": "1 year",
    "abhinav": "1 year"
   },
-  "last_seen": "2026-11-03",
-  "status": "closed",
-  "first_seen": "2026-10-31",
-  "closed_on": "2026-11-04"
+  "last_seen": "2026-11-18",
+  "status": "open",
+  "first_seen": "2026-10-31"
  },
  "ef:paypal.com:R0138550": {
   "id": "ef:paypal.com:R0138550",
   "title": "Software Engineer - iOS",
   "location": "Bangalore, Karnataka, India / Chennai, Tamil Nadu, India",
   "url": "https://paypal.eightfold.ai/careers/job/274923120550",
-  "posted": "2026-10-30",
+  "posted": "2026-11-18",
   "kind": "",
   "_ref": 274923120550,
   "type": "fulltime",
@@ -3211,10 +3210,9 @@
    "sudhanshu": "1 year",
    "abhinav": "1 year"
   },
-  "last_seen": "2026-11-03",
-  "status": "closed",
-  "first_seen": "2026-10-31",
-  "closed_on": "2026-11-04"
+  "last_seen": "2026-11-18",
+  "status": "open",
+  "first_seen": "2026-10-31"
  },
  "wd:intel:JR0286984": {
   "id": "wd:intel:JR0286984",
@@ -3543,7 +3541,7 @@
   "title": "Frontend Engineer",
   "location": "Bengaluru",
   "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4731054005",
-  "posted": "2026-11-03",
+  "posted": "2026-11-18",
   "kind": "",
   "type": "fulltime",
   "company_id": "razorpay",
@@ -3552,10 +3550,9 @@
    "sudhanshu": "1 year",
    "abhinav": "1 year"
   },
-  "last_seen": "2026-11-04",
-  "status": "closed",
-  "first_seen": "2026-11-03",
-  "closed_on": "2026-11-04"
+  "last_seen": "2026-11-18",
+  "status": "open",
+  "first_seen": "2026-11-03"
  },
  "wd:intel:JR0288631": {
   "id": "wd:intel:JR0288631",
@@ -4168,7 +4165,7 @@
   "title": "Computer Vision Developer-1",
   "location": "Bengaluru India (Bengaluru, India)",
   "url": "https://zebra.wd501.myworkdayjobs.com/en-US/zebra_careers/job/Bengaluru-India/Computer-Vision-Developer-1_JR103371",
-  "posted": "Posted 7 Days Ago",
+  "posted": "Posted 8 Days Ago",
   "kind": "",
   "_ref": "/job/Bengaluru-India/Computer-Vision-Developer-1_JR103371",
   "type": "fulltime",
@@ -4586,7 +4583,250 @@
    "abhinav": "1 year"
   },
   "last_seen": "2026-11-18",
+  "status": "closed",
+  "first_seen": "2026-11-17",
+  "closed_on": "2026-11-18"
+ },
+ "ef:qualcomm.com:3095637": {
+  "id": "ef:qualcomm.com:3095637",
+  "title": "Engineer",
+  "location": "Hyderabad, Telangāna, India",
+  "url": "https://careers.qualcomm.com/careers/job/446720779608",
+  "posted": "2026-11-18",
+  "kind": "",
+  "_ref": 446720779608,
+  "type": "fulltime",
+  "company_id": "qualcomm",
+  "company": "Qualcomm",
+  "fits": {
+   "abhinav": "1 year"
+  },
+  "last_seen": "2026-11-18",
   "status": "open",
-  "first_seen": "2026-11-17"
+  "first_seen": "2026-11-18"
+ },
+ "amazon:10594150": {
+  "id": "amazon:10594150",
+  "title": "Software Development Engineer, Amazon International Seller Services",
+  "location": "Hyderabad, Telangana, IND",
+  "url": "https://www.amazon.jobs/en/jobs/10594150/software-development-engineer-amazon-international-seller-services",
+  "posted": "November  4, 2026",
+  "kind": "full-time",
+  "type": "fulltime",
+  "company_id": "amazon",
+  "company": "Amazon",
+  "fits": {
+   "sudhanshu": "1 year",
+   "abhinav": "1 year"
+  },
+  "last_seen": "2026-11-18",
+  "status": "open",
+  "first_seen": "2026-11-18"
+ },
+ "lever:hevodata:4eccaf98-ba19-42ea-b040-e0976d4dadfe": {
+  "id": "lever:hevodata:4eccaf98-ba19-42ea-b040-e0976d4dadfe",
+  "title": "Associate SDE",
+  "location": "Bangalore, India",
+  "url": "https://jobs.lever.co/hevodata/4eccaf98-ba19-42ea-b040-e0976d4dadfe",
+  "posted": "2026-11-18",
+  "kind": "Full time",
+  "type": "fulltime",
+  "company_id": "hevo",
+  "company": "Hevo Data",
+  "fits": {
+   "sudhanshu": "Freshers",
+   "abhinav": "Freshers"
+  },
+  "last_seen": "2026-11-18",
+  "status": "open",
+  "first_seen": "2026-11-18"
+ },
+ "gh:commvault:5455201008": {
+  "id": "gh:commvault:5455201008",
+  "title": "Engineer- Dev",
+  "location": "Bangalore, India; Hyderbad, India",
+  "url": "https://job-boards.greenhouse.io/commvault/jobs/5455201008",
+  "posted": "2026-11-18",
+  "kind": "",
+  "type": "fulltime",
+  "company_id": "dunzo",
+  "company": "Commvault",
+  "fits": {
+   "abhinav": "0–2 years"
+  },
+  "last_seen": "2026-11-18",
+  "status": "open",
+  "first_seen": "2026-11-18"
+ },
+ "wd:zebra:JR103859": {
+  "id": "wd:zebra:JR103859",
+  "title": "2027 (6 Month) Internship - (Bengaluru) Software Engineering",
+  "location": "Bengaluru India (Bengaluru, India)",
+  "url": "https://zebra.wd501.myworkdayjobs.com/en-US/zebra_careers/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR103859",
+  "posted": "Posted Today",
+  "kind": "",
+  "_ref": "/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR103859",
+  "type": "intern",
+  "company_id": "zebra-technologies",
+  "company": "Zebra Technologies",
+  "fits": {
+   "sudhanshu": "0 years",
+   "abhinav": "0 years"
+  },
+  "last_seen": "2026-11-18",
+  "status": "open",
+  "first_seen": "2026-11-18"
+ },
+ "wd:zebra:JR103778": {
+  "id": "wd:zebra:JR103778",
+  "title": "2027 (6 Month) Internship - (Bengaluru) Software Engineering",
+  "location": "Bengaluru India (Bengaluru, India)",
+  "url": "https://zebra.wd501.myworkdayjobs.com/en-US/zebra_careers/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR103778",
+  "posted": "Posted Today",
+  "kind": "",
+  "_ref": "/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR103778",
+  "type": "intern",
+  "company_id": "zebra-technologies",
+  "company": "Zebra Technologies",
+  "fits": {
+   "sudhanshu": "0 years",
+   "abhinav": "0 years"
+  },
+  "last_seen": "2026-11-18",
+  "status": "open",
+  "first_seen": "2026-11-18"
+ },
+ "wd:zebra:JR103864": {
+  "id": "wd:zebra:JR103864",
+  "title": "2027 (6 Month) Internship - (Bengaluru) Software Engineering",
+  "location": "Bengaluru India (Bengaluru, India)",
+  "url": "https://zebra.wd501.myworkdayjobs.com/en-US/zebra_careers/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR103864",
+  "posted": "Posted Today",
+  "kind": "",
+  "_ref": "/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR103864",
+  "type": "intern",
+  "company_id": "zebra-technologies",
+  "company": "Zebra Technologies",
+  "fits": {
+   "sudhanshu": "0 years",
+   "abhinav": "0 years"
+  },
+  "last_seen": "2026-11-18",
+  "status": "open",
+  "first_seen": "2026-11-18"
+ },
+ "wd:zebra:JR103863": {
+  "id": "wd:zebra:JR103863",
+  "title": "2027 (6 Month) Internship - (Bengaluru) Software Engineering",
+  "location": "Bengaluru India (Bengaluru, India)",
+  "url": "https://zebra.wd501.myworkdayjobs.com/en-US/zebra_careers/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR103863",
+  "posted": "Posted Today",
+  "kind": "",
+  "_ref": "/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR103863",
+  "type": "intern",
+  "company_id": "zebra-technologies",
+  "company": "Zebra Technologies",
+  "fits": {
+   "sudhanshu": "no description",
+   "abhinav": "no description"
+  },
+  "last_seen": "2026-11-18",
+  "status": "open",
+  "first_seen": "2026-11-18"
+ },
+ "wd:zebra:JR103862": {
+  "id": "wd:zebra:JR103862",
+  "title": "2027 (6 Month) Internship - (Bengaluru) Software Engineering",
+  "location": "Bengaluru India (Bengaluru, India)",
+  "url": "https://zebra.wd501.myworkdayjobs.com/en-US/zebra_careers/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR103862-1",
+  "posted": "Posted Today",
+  "kind": "",
+  "_ref": "/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR103862-1",
+  "type": "intern",
+  "company_id": "zebra-technologies",
+  "company": "Zebra Technologies",
+  "fits": {
+   "sudhanshu": "no description",
+   "abhinav": "no description"
+  },
+  "last_seen": "2026-11-18",
+  "status": "open",
+  "first_seen": "2026-11-18"
+ },
+ "wd:zebra:JR103480": {
+  "id": "wd:zebra:JR103480",
+  "title": "2027 (6 Month) Internship - (Bengaluru) Software Engineering",
+  "location": "Bengaluru India (Bengaluru, India)",
+  "url": "https://zebra.wd501.myworkdayjobs.com/en-US/zebra_careers/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR103480",
+  "posted": "Posted Today",
+  "kind": "",
+  "_ref": "/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR103480",
+  "type": "intern",
+  "company_id": "zebra-technologies",
+  "company": "Zebra Technologies",
+  "fits": {
+   "sudhanshu": "no description",
+   "abhinav": "no description"
+  },
+  "last_seen": "2026-11-18",
+  "status": "open",
+  "first_seen": "2026-11-18"
+ },
+ "wd:zebra:JR103606": {
+  "id": "wd:zebra:JR103606",
+  "title": "2027 (6 Month) Internship - (Bengaluru) Software Engineering",
+  "location": "Bengaluru India (Bengaluru, India)",
+  "url": "https://zebra.wd501.myworkdayjobs.com/en-US/zebra_careers/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR103606",
+  "posted": "Posted Today",
+  "kind": "",
+  "_ref": "/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR103606",
+  "type": "intern",
+  "company_id": "zebra-technologies",
+  "company": "Zebra Technologies",
+  "fits": {
+   "sudhanshu": "no description",
+   "abhinav": "no description"
+  },
+  "last_seen": "2026-11-18",
+  "status": "open",
+  "first_seen": "2026-11-18"
+ },
+ "wd:zebra:JR103704": {
+  "id": "wd:zebra:JR103704",
+  "title": "2027 (6 Month) Internship - (Bengaluru) Software Engineering",
+  "location": "Bengaluru India (Bengaluru, India)",
+  "url": "https://zebra.wd501.myworkdayjobs.com/en-US/zebra_careers/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR103704",
+  "posted": "Posted Today",
+  "kind": "",
+  "_ref": "/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR103704",
+  "type": "intern",
+  "company_id": "zebra-technologies",
+  "company": "Zebra Technologies",
+  "fits": {
+   "sudhanshu": "no description",
+   "abhinav": "no description"
+  },
+  "last_seen": "2026-11-18",
+  "status": "open",
+  "first_seen": "2026-11-18"
+ },
+ "wd:zebra:JR103671": {
+  "id": "wd:zebra:JR103671",
+  "title": "2027 (6 Month) Internship - (Bengaluru) Software Engineering",
+  "location": "Bengaluru India (Bengaluru, India)",
+  "url": "https://zebra.wd501.myworkdayjobs.com/en-US/zebra_careers/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR103671",
+  "posted": "Posted Today",
+  "kind": "",
+  "_ref": "/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR103671",
+  "type": "intern",
+  "company_id": "zebra-technologies",
+  "company": "Zebra Technologies",
+  "fits": {
+   "sudhanshu": "no description",
+   "abhinav": "no description"
+  },
+  "last_seen": "2026-11-18",
+  "status": "open",
+  "first_seen": "2026-11-18"
  }
 }

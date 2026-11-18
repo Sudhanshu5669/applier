@@ -2214,5 +2214,25 @@
   "verdict": "reject",
   "why": "3+ years big data experience",
   "date": "2026-11-18"
+ },
+ "ef:qualcomm.com:3099556": {
+  "verdict": "reject",
+  "why": "senior power integrity, 4-6+ yrs",
+  "date": "2026-11-18"
+ },
+ "gh:gitlab:8730125002": {
+  "verdict": "reject",
+  "why": "senior release engineer, DevOps",
+  "date": "2026-11-18"
+ },
+ "sr:boschgroup:744000162281758": {
+  "verdict": "reject",
+  "why": "embedded, 4-6 yrs",
+  "date": "2026-11-18"
+ },
+ "sr:ServiceNow:744000162226349": {
+  "verdict": "reject",
+  "why": "2+ yrs",
+  "date": "2026-11-18"
  }
 }

@@ -5562,5 +5562,105 @@
 "ef:netapp.com:137168|2027": [
 "reject",
 "asks for 5+ years"
+],
+"gh:rubrik:8398152|2027": [
+"reject",
+"asks for 5+ years"
+],
+"amazon:10607822|2027": [
+"reject",
+"asks for 3+ years"
+],
+"amazon:10594150|2027": [
+"ok",
+"1 year"
+],
+"ohcm:jpmc:210781971|2027": [
+"reject",
+"asks for 5+ years"
+],
+"ef:qualcomm.com:3099556|2027": [
+"unclear",
+"no experience level stated"
+],
+"ef:qualcomm.com:3095637|2027": [
+"ok",
+"1 year"
+],
+"gh:commvault:5455201008|2027": [
+"ok",
+"0–2 years"
+],
+"gh:gitlab:8730125002|2027": [
+"unclear",
+"asks for 7+ years but says it can be waived"
+],
+"lever:hevodata:4eccaf98-ba19-42ea-b040-e0976d4dadfe|2027": [
+"ok",
+"Freshers"
+],
+"sr:ServiceNow:744000162226349|2027": [
+"unclear",
+"asks for 2+ years but says it can be waived"
+],
+"sr:boschgroup:744000162281758|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:boschgroup:744000162247349|2027": [
+"reject",
+"asks for 7+ years"
+],
+"sr:boschgroup:744000162238059|2027": [
+"reject",
+"asks for 7+ years"
+],
+"sr:boschgroup:744000162235881|2027": [
+"reject",
+"asks for 7+ years"
+],
+"sr:boschgroup:744000162216780|2027": [
+"reject",
+"asks for 3+ years"
+],
+"sr:boschgroup:744000162216635|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:zebra:JR103859|2027": [
+"ok",
+"0 years"
+],
+"wd:zebra:JR103778|2027": [
+"ok",
+"0 years"
+],
+"wd:zebra:JR103864|2027": [
+"ok",
+"0 years"
+],
+"wd:zebra:JR103863|2027": [
+"unclear",
+"no description"
+],
+"wd:zebra:JR103862|2027": [
+"unclear",
+"no description"
+],
+"wd:zebra:JR103480|2027": [
+"unclear",
+"no description"
+],
+"wd:zebra:JR103606|2027": [
+"unclear",
+"no description"
+],
+"wd:zebra:JR103704|2027": [
+"unclear",
+"no description"
+],
+"wd:zebra:JR103671|2027": [
+"unclear",
+"no description"
 ]
 }
