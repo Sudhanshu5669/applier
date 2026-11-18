@@ -353,3 +353,7 @@ General:
   (Fall/Spring/Summer + year), hybrid 3 days/week, prior Zebra internship. Answering by index with read-back worked.
 - Voluntary Disclosures: gender (Female/Male/Not declared, required) + terms checkbox. Submit lands on Candidate
   Home with "Application Submitted".
+- `useMyLastApplication` after the first Zebra application prefills everything except "How Did You Hear" (open the list,
+  click Corporate Websites, wait ~2 s, then click the leaf; a fast second click misses). Questions and disclosures need
+  answering again each time. Zebra posts one title as many requisitions with different team descriptions: read each
+  (2026-11-18: one of nine "Software Engineering" interns was a Data Science role).
