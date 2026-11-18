@@ -98,3 +98,17 @@ Notes on LinkedIn's pages, learned while finding referral contacts. Nothing pers
   link sometimes needs a coordinate click; a ref click can miss.
 - Gmail (2026-11-18): Compose clicked while Gmail shows "Loading..." queues up and opens several windows later; reload
   `#drafts`, then click Compose by script. A new compose can open minimised: click its title bar before focusing To.
+- Lookup sites (2026-11-18, when the person asks for them):
+  - Apollo (signed in): the people search and the email unlock can be called from the app page with `fetch`
+    (`/api/v1/mixed_people/search` and `/api/v1/mixed_people/add_to_my_prospects`, header `x-csrf-token` = the
+    `X-CSRF-TOKEN` cookie). Filter `q_organization_domains_list`, `person_locations`, `person_titles`,
+    `contact_email_status_v2: ["verified"]`. One unlock = 1 credit (free plan: 75/month). Check that the unlocked
+    email is at the current employer (one came back at the person's old company).
+  - ContactOut free plan: the monthly email limit was hit after 1 reveal. URL filters: `?company=&location=&title=&page=1`.
+  - SignalHire free plan: 5 credits; its AI Smart Search box turns a sentence into title/company/location filters.
+  - RocketReach free plan runs out quickly. Hunter.io: the person finds it useless.
+- Gmail drafts in bulk: after one manual `file_upload`, keep the File objects (upload into a temporary
+  `<input type=file>` you add to the page), then attach to each compose with `DataTransfer` + a `change` event,
+  and set Subject/Body with `document.execCommand('insertText')`. Only the To field needs real typing.
+  If a batch's connection drops, it may still be running: check the draft count before repeating anything.
+
