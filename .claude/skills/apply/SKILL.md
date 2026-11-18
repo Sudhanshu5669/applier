@@ -45,7 +45,10 @@ if asked to apply for anyone else, refuse and say they should run `/apply` on th
    Skip only when the posting rules the person out: another graduating batch, more years than
    they have, a college list they're not on, a city they won't take, or a must-have they have
    none of. A weak fit is not a reason to skip. Not sure → ask. Log the reason.
-3. **Resume.** Use the file in the person's `Resume:` cell if there is one. Otherwise make a
+3. **Resume.** First run `python3 scripts/build_resume.py --check`. If it fails, the person replaced
+   `me/resume.pdf` by hand: read it, bring `me/resume.tex` up to it, rebuild with `--synced`, and
+   re-tailor any `Resume:` file built before that. Upload nothing until the check passes.
+   Use the file in the person's `Resume:` cell if there is one. Otherwise make a
    quick one with `/tailor-resume` steps 1–4 (reorder Skills and projects for this posting;
    skip the review summary) and fill the `Resume:` cell the way that skill says. If the build
    fails, use `me/resume.pdf`. Never upload anything from outside `me/`.

@@ -21,7 +21,9 @@ their own machine. Never read or write another person's resume.
 1. Get the description: `python3 scripts/jd.py <Job ID>`; for manual jobs, WebFetch the link.
    Note the must-have skills, nice-to-haves, the domain, and the batch/eligibility line.
    If the person isn't eligible (wrong batch, needs 2+ years), say so and skip it.
-2. Copy `me/resume.tex` to `me/resumes/<company-id>-<short-role>.tex` (lowercase, hyphens).
+2. Run `python3 scripts/build_resume.py --check`. If it fails, the person replaced `me/resume.pdf`
+   by hand: read it, bring `me/resume.tex` up to it, and build `me/resume.tex --synced` first.
+   Then copy `me/resume.tex` to `me/resumes/<company-id>-<short-role>.tex` (lowercase, hyphens).
 3. Tailor, using only facts in `me/resume.tex` and `[resume].defendable_skills`:
    - Reorder Skills so the posting's must-haves come first; drop irrelevant items to make room.
      Never add a skill outside `defendable_skills`; never add anything in `never_claim`.

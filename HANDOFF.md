@@ -620,3 +620,8 @@ stopped a duplicate submission.
 - Scan: 16 new on the first scan (Live rows 306-318: Amazon SDE International Seller Services, Commvault Engineer- Dev (Abhinav only), Hevo Data Associate SDE, Qualcomm Engineer (Abhinav only), 9 Zebra 2027 6-month Software Engineering interns; PayPal x2 and Razorpay Frontend were already in the Sheet), 3 set Closed (Amazon Alexa for Shopping row 9, JPMorgan row 270, Amazon UTR row 305), **59 of 192 boards errored with HTTP 429 (Workday rate limit again)**. Review list: Qualcomm Power Integrity, GitLab Release Engineer, ServiceNow SE (2+ yrs), Bosch Embedded all rejected.
 - Inbox: 4 threads, all already handled, no updates; no prep notes. Digest sent (3 roles); applied-ids built from Live+Backup Applied by. Hackathons/news and web_checks skipped (evening run).
 - 2026-11-18: apply: Zebra posted '2027 (6 Month) Internship - (Bengaluru) Software Engineering' as 9 reqs (Live 310-318); 8 applied, JR103671 skipped (its description is a Data Science intern despite the SWE title); Zebra Workday form notes added to boards.md. referrals: 1 role, 9 profiles, 3 emails, 6 drafts.
+- 2026-11-18: `scripts/build_resume.py` now guards against a hand-replaced `me/resume.pdf`: `--check` (run before any
+  resume is uploaded or attached; /apply, /tailor-resume and /referrals now do) fails when the PDF's hash differs from
+  `me/.resume.pdf.sha256`, and builds refuse until `me/resume.tex` is synced and rebuilt with `--synced` (the hand-made PDF is
+  kept as `me/resume-handmade-<date>.pdf`). **Each machine's first check fails** because no stamp exists yet: compare
+  `me/resume.pdf` with `me/resume.tex`, sync, then run `python3 scripts/build_resume.py --synced me/resume.tex`.

@@ -37,7 +37,7 @@ exists, `me/NOTES.md` (this machine's person: resume queue, personal rules).
 | `data/state/inbox.json` | Per member: Gmail threads handled and one entry per hiring email (company, role, Job ID, stage, dates; no email text) |
 | `scripts/jd.py <job id>` | Print a job description |
 | `scripts/probe.py "Company"` | Find which job board a company uses |
-| `scripts/build_resume.py me/resumes/x.tex` | Compile with Tectonic, check one page |
+| `scripts/build_resume.py me/resumes/x.tex` | Compile with Tectonic, check one page. `--check` before any resume is uploaded or attached: fails if `me/resume.pdf` was replaced by hand since `me/resume.tex` was built (sync the .tex, then rebuild with `--synced`) |
 | `templates/` | Resume preamble (Jake's layout) and the `me/` profile and answers templates |
 | `.claude/skills/apply/boards.md` | How each job board's application form behaves (for `/apply`) |
 | `.claude/skills/referrals/linkedin.md` | How LinkedIn's pages behave (for `/referrals`) |

@@ -24,6 +24,9 @@ Claude never sends an email, a LinkedIn message or a connection request. The per
 
 ## Before the first role
 
+0. Run `python3 scripts/build_resume.py --check` before attaching any resume to a draft. If it fails,
+   sync `me/resume.tex` to the hand-replaced `me/resume.pdf`, rebuild with `--synced`, and
+   re-tailor the variant you'll attach. Read the new PDF too: drafts should cite its newest points.
 1. Read `me/profile.toml`, `me/apply_answers.md`, the resume variant for the role (the person's
    `Resume:` cell, else `me/resumes/<closest variant>.tex`), and `me/referrals/log.csv`
    (create it with the header `date,job_id,company,role,name,title,profile,email,status` if missing).
