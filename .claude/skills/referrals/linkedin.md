@@ -112,3 +112,7 @@ Notes on LinkedIn's pages, learned while finding referral contacts. Nothing pers
   and set Subject/Body with `document.execCommand('insertText')`. Only the To field needs real typing.
   If a batch's connection drops, it may still be running: check the draft count before repeating anything.
 
+- 2026-11-19: LinkedIn signed the session out (password page) after three 1st-degree searches and one post search,
+  with no profiles opened. Hand over and carry on after sign-in. `"aexp.com" referral` (by date) gave a current
+  employee's own any-role referral offer; `"hevodata.com"` post search returns only SEO link-building spam, and
+  hevodata.com/careers lists only a marketing inbox.

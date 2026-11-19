@@ -357,3 +357,18 @@ General:
   click Corporate Websites, wait ~2 s, then click the leaf; a fast second click misses). Questions and disclosures need
   answering again each time. Zebra posts one title as many requisitions with different team descriptions: read each
   (2026-11-18: one of nine "Software Engineering" interns was a Data Science role).
+
+## Notes from 2026-11-19
+- Cisco (careers.cisco.com form): the browser tool blocks `javascript_tool` output on the apply pages (their URL carries
+  query strings): read fields with screenshots, `find` and `get_page_text` instead. Step-3 selects set by JS read back
+  "Please Select" in the same script but did stick (check with `find`). The Review page lists every answer as text.
+  Some Cisco Workday links (e.g. 2015025) show "We are not accepting new applications for this role": mark Closed.
+- Oracle (Amex, second application on the same email): every page comes prefilled from the earlier application,
+  including the screening answers and the old resume. "Remove Resume" under Supporting Documents, then the
+  "Upload Resume" file input there (not "Import your profile from resume") swaps the file without wiping fields.
+  Page 4 is optional demographics, two marketing boxes (leave unticked) and a typed-name e-signature. Success lands on
+  the profile page with "Application Submitted".
+- Visa `useMyLastApplication` also reattaches the previous application's resume: delete it on My Experience and
+  upload the current one.
+- Claude in Chrome: closing one tab of the session's group could drop the whole group (the other tab left the group).
+  Opening the same URL in a fresh group kept the Workday sign-in.
