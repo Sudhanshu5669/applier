@@ -1,42 +1,25 @@
 {
- "date": "2026-11-18",
- "new": [
+ "date": "2026-11-19",
+ "new": [],
+ "closed": [
   {
-   "id": "ef:qualcomm.com:3095637",
-   "title": "Engineer",
-   "location": "Hyderabad, Telangāna, India",
-   "url": "https://careers.qualcomm.com/careers/job/446720779608",
-   "posted": "2026-11-18",
+   "id": "gh:rubrik:8282005",
+   "title": "Software Engineer Product Infra: Core Services",
+   "location": "Bengaluru",
+   "url": "https://www.rubrik.com/company/careers/departments/job.8282005?gh_jid=8282005",
+   "posted": "2026-11-17",
    "kind": "",
-   "_ref": 446720779608,
    "type": "fulltime",
-   "company_id": "qualcomm",
-   "company": "Qualcomm",
-   "fits": {
-    "abhinav": "1 year"
-   },
-   "last_seen": "2026-11-18",
-   "status": "open",
-   "first_seen": "2026-11-18"
-  },
-  {
-   "id": "ef:paypal.com:R0138270",
-   "title": "Software Engineer - Backend (Java)",
-   "location": "Bangalore, Karnataka, India",
-   "url": "https://paypal.eightfold.ai/careers/job/274922789363",
-   "posted": "2026-11-18",
-   "kind": "",
-   "_ref": 274922789363,
-   "type": "fulltime",
-   "company_id": "paypal",
-   "company": "PayPal",
+   "company_id": "rubrik",
+   "company": "Rubrik",
    "fits": {
     "sudhanshu": "1 year",
     "abhinav": "1 year"
    },
    "last_seen": "2026-11-18",
-   "status": "open",
-   "first_seen": "2026-10-31"
+   "status": "closed",
+   "first_seen": "2026-10-21",
+   "closed_on": "2026-11-19"
   },
   {
    "id": "ef:paypal.com:R0138550",
@@ -54,62 +37,9 @@
     "abhinav": "1 year"
    },
    "last_seen": "2026-11-18",
-   "status": "open",
-   "first_seen": "2026-10-31"
-  },
-  {
-   "id": "gh:razorpaysoftwareprivatelimited:4731054005",
-   "title": "Frontend Engineer",
-   "location": "Bengaluru",
-   "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4731054005",
-   "posted": "2026-11-18",
-   "kind": "",
-   "type": "fulltime",
-   "company_id": "razorpay",
-   "company": "Razorpay",
-   "fits": {
-    "sudhanshu": "1 year",
-    "abhinav": "1 year"
-   },
-   "last_seen": "2026-11-18",
-   "status": "open",
-   "first_seen": "2026-11-03"
-  },
-  {
-   "id": "amazon:10594150",
-   "title": "Software Development Engineer, Amazon International Seller Services",
-   "location": "Hyderabad, Telangana, IND",
-   "url": "https://www.amazon.jobs/en/jobs/10594150/software-development-engineer-amazon-international-seller-services",
-   "posted": "November  4, 2026",
-   "kind": "full-time",
-   "type": "fulltime",
-   "company_id": "amazon",
-   "company": "Amazon",
-   "fits": {
-    "sudhanshu": "1 year",
-    "abhinav": "1 year"
-   },
-   "last_seen": "2026-11-18",
-   "status": "open",
-   "first_seen": "2026-11-18"
-  },
-  {
-   "id": "lever:hevodata:4eccaf98-ba19-42ea-b040-e0976d4dadfe",
-   "title": "Associate SDE",
-   "location": "Bangalore, India",
-   "url": "https://jobs.lever.co/hevodata/4eccaf98-ba19-42ea-b040-e0976d4dadfe",
-   "posted": "2026-11-18",
-   "kind": "Full time",
-   "type": "fulltime",
-   "company_id": "hevo",
-   "company": "Hevo Data",
-   "fits": {
-    "sudhanshu": "Freshers",
-    "abhinav": "Freshers"
-   },
-   "last_seen": "2026-11-18",
-   "status": "open",
-   "first_seen": "2026-11-18"
+   "status": "closed",
+   "first_seen": "2026-10-31",
+   "closed_on": "2026-11-19"
   },
   {
    "id": "gh:commvault:5455201008",
@@ -125,200 +55,9 @@
     "abhinav": "0–2 years"
    },
    "last_seen": "2026-11-18",
-   "status": "open",
-   "first_seen": "2026-11-18"
-  },
-  {
-   "id": "wd:zebra:JR103859",
-   "title": "2027 (6 Month) Internship - (Bengaluru) Software Engineering",
-   "location": "Bengaluru India (Bengaluru, India)",
-   "url": "https://zebra.wd501.myworkdayjobs.com/en-US/zebra_careers/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR103859",
-   "posted": "Posted Today",
-   "kind": "",
-   "_ref": "/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR103859",
-   "type": "intern",
-   "company_id": "zebra-technologies",
-   "company": "Zebra Technologies",
-   "fits": {
-    "sudhanshu": "0 years",
-    "abhinav": "0 years"
-   },
-   "last_seen": "2026-11-18",
-   "status": "open",
-   "first_seen": "2026-11-18"
-  },
-  {
-   "id": "wd:zebra:JR103778",
-   "title": "2027 (6 Month) Internship - (Bengaluru) Software Engineering",
-   "location": "Bengaluru India (Bengaluru, India)",
-   "url": "https://zebra.wd501.myworkdayjobs.com/en-US/zebra_careers/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR103778",
-   "posted": "Posted Today",
-   "kind": "",
-   "_ref": "/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR103778",
-   "type": "intern",
-   "company_id": "zebra-technologies",
-   "company": "Zebra Technologies",
-   "fits": {
-    "sudhanshu": "0 years",
-    "abhinav": "0 years"
-   },
-   "last_seen": "2026-11-18",
-   "status": "open",
-   "first_seen": "2026-11-18"
-  },
-  {
-   "id": "wd:zebra:JR103864",
-   "title": "2027 (6 Month) Internship - (Bengaluru) Software Engineering",
-   "location": "Bengaluru India (Bengaluru, India)",
-   "url": "https://zebra.wd501.myworkdayjobs.com/en-US/zebra_careers/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR103864",
-   "posted": "Posted Today",
-   "kind": "",
-   "_ref": "/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR103864",
-   "type": "intern",
-   "company_id": "zebra-technologies",
-   "company": "Zebra Technologies",
-   "fits": {
-    "sudhanshu": "0 years",
-    "abhinav": "0 years"
-   },
-   "last_seen": "2026-11-18",
-   "status": "open",
-   "first_seen": "2026-11-18"
-  },
-  {
-   "id": "wd:zebra:JR103863",
-   "title": "2027 (6 Month) Internship - (Bengaluru) Software Engineering",
-   "location": "Bengaluru India (Bengaluru, India)",
-   "url": "https://zebra.wd501.myworkdayjobs.com/en-US/zebra_careers/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR103863",
-   "posted": "Posted Today",
-   "kind": "",
-   "_ref": "/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR103863",
-   "type": "intern",
-   "company_id": "zebra-technologies",
-   "company": "Zebra Technologies",
-   "fits": {
-    "sudhanshu": "no description",
-    "abhinav": "no description"
-   },
-   "last_seen": "2026-11-18",
-   "status": "open",
-   "first_seen": "2026-11-18"
-  },
-  {
-   "id": "wd:zebra:JR103862",
-   "title": "2027 (6 Month) Internship - (Bengaluru) Software Engineering",
-   "location": "Bengaluru India (Bengaluru, India)",
-   "url": "https://zebra.wd501.myworkdayjobs.com/en-US/zebra_careers/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR103862-1",
-   "posted": "Posted Today",
-   "kind": "",
-   "_ref": "/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR103862-1",
-   "type": "intern",
-   "company_id": "zebra-technologies",
-   "company": "Zebra Technologies",
-   "fits": {
-    "sudhanshu": "no description",
-    "abhinav": "no description"
-   },
-   "last_seen": "2026-11-18",
-   "status": "open",
-   "first_seen": "2026-11-18"
-  },
-  {
-   "id": "wd:zebra:JR103480",
-   "title": "2027 (6 Month) Internship - (Bengaluru) Software Engineering",
-   "location": "Bengaluru India (Bengaluru, India)",
-   "url": "https://zebra.wd501.myworkdayjobs.com/en-US/zebra_careers/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR103480",
-   "posted": "Posted Today",
-   "kind": "",
-   "_ref": "/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR103480",
-   "type": "intern",
-   "company_id": "zebra-technologies",
-   "company": "Zebra Technologies",
-   "fits": {
-    "sudhanshu": "no description",
-    "abhinav": "no description"
-   },
-   "last_seen": "2026-11-18",
-   "status": "open",
-   "first_seen": "2026-11-18"
-  },
-  {
-   "id": "wd:zebra:JR103606",
-   "title": "2027 (6 Month) Internship - (Bengaluru) Software Engineering",
-   "location": "Bengaluru India (Bengaluru, India)",
-   "url": "https://zebra.wd501.myworkdayjobs.com/en-US/zebra_careers/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR103606",
-   "posted": "Posted Today",
-   "kind": "",
-   "_ref": "/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR103606",
-   "type": "intern",
-   "company_id": "zebra-technologies",
-   "company": "Zebra Technologies",
-   "fits": {
-    "sudhanshu": "no description",
-    "abhinav": "no description"
-   },
-   "last_seen": "2026-11-18",
-   "status": "open",
-   "first_seen": "2026-11-18"
-  },
-  {
-   "id": "wd:zebra:JR103704",
-   "title": "2027 (6 Month) Internship - (Bengaluru) Software Engineering",
-   "location": "Bengaluru India (Bengaluru, India)",
-   "url": "https://zebra.wd501.myworkdayjobs.com/en-US/zebra_careers/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR103704",
-   "posted": "Posted Today",
-   "kind": "",
-   "_ref": "/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR103704",
-   "type": "intern",
-   "company_id": "zebra-technologies",
-   "company": "Zebra Technologies",
-   "fits": {
-    "sudhanshu": "no description",
-    "abhinav": "no description"
-   },
-   "last_seen": "2026-11-18",
-   "status": "open",
-   "first_seen": "2026-11-18"
-  },
-  {
-   "id": "wd:zebra:JR103671",
-   "title": "2027 (6 Month) Internship - (Bengaluru) Software Engineering",
-   "location": "Bengaluru India (Bengaluru, India)",
-   "url": "https://zebra.wd501.myworkdayjobs.com/en-US/zebra_careers/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR103671",
-   "posted": "Posted Today",
-   "kind": "",
-   "_ref": "/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR103671",
-   "type": "intern",
-   "company_id": "zebra-technologies",
-   "company": "Zebra Technologies",
-   "fits": {
-    "sudhanshu": "no description",
-    "abhinav": "no description"
-   },
-   "last_seen": "2026-11-18",
-   "status": "open",
-   "first_seen": "2026-11-18"
-  }
- ],
- "closed": [
-  {
-   "id": "amazon:10588285",
-   "title": "Software Development Engineer , UTR - Pick Stage",
-   "location": "Gurugram, Haryana, IND",
-   "url": "https://www.amazon.jobs/en/jobs/10588285/software-development-engineer-utr-pick-stage",
-   "posted": "October 25, 2026",
-   "kind": "full-time",
-   "type": "fulltime",
-   "company_id": "amazon",
-   "company": "Amazon",
-   "fits": {
-    "sudhanshu": "1 year",
-    "abhinav": "1 year"
-   },
-   "last_seen": "2026-11-18",
    "status": "closed",
-   "first_seen": "2026-11-17",
-   "closed_on": "2026-11-18"
+   "first_seen": "2026-11-18",
+   "closed_on": "2026-11-19"
   }
  ],
  "open": [
@@ -336,27 +75,9 @@
     "sudhanshu": "no experience level stated",
     "abhinav": "no experience level stated"
    },
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-19",
    "status": "open",
    "first_seen": "2026-10-15"
-  },
-  {
-   "id": "gh:rubrik:8282005",
-   "title": "Software Engineer Product Infra: Core Services",
-   "location": "Bengaluru",
-   "url": "https://www.rubrik.com/company/careers/departments/job.8282005?gh_jid=8282005",
-   "posted": "2026-11-17",
-   "kind": "",
-   "type": "fulltime",
-   "company_id": "rubrik",
-   "company": "Rubrik",
-   "fits": {
-    "sudhanshu": "1 year",
-    "abhinav": "1 year"
-   },
-   "last_seen": "2026-11-18",
-   "status": "open",
-   "first_seen": "2026-10-21"
   },
   {
    "id": "lever:ion:6f66cbb4-c882-4234-b84e-68baea56e1ea",
@@ -372,27 +93,9 @@
     "sudhanshu": "no experience level stated",
     "abhinav": "no experience level stated"
    },
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-19",
    "status": "open",
    "first_seen": "2026-10-15"
-  },
-  {
-   "id": "ef:qualcomm.com:3095428",
-   "title": "Engineer - Audio DSP",
-   "location": "Hyderabad, Telangāna, India",
-   "url": "https://careers.qualcomm.com/careers/job/446720545289",
-   "posted": "2026-11-05",
-   "kind": "",
-   "_ref": 446720545289,
-   "type": "fulltime",
-   "company_id": "qualcomm",
-   "company": "Qualcomm",
-   "fits": {
-    "abhinav": "1 year"
-   },
-   "last_seen": "2026-11-18",
-   "status": "open",
-   "first_seen": "2026-10-16"
   },
   {
    "id": "ef:qualcomm.com:3098955",
@@ -408,27 +111,99 @@
    "fits": {
     "abhinav": "1 year"
    },
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-19",
    "status": "open",
    "first_seen": "2026-11-13"
   },
   {
-   "id": "ef:qualcomm.com:3097329",
-   "title": "2027 Campus Hire_ System Engineer",
+   "id": "ef:qualcomm.com:3086600",
+   "title": "Engineer - AI Orchestration (Windows)",
    "location": "Bangalore, India",
-   "url": "https://careers.qualcomm.com/careers/job/446721334828",
-   "posted": "2026-09-30",
+   "url": "https://careers.qualcomm.com/careers/job/446717035100",
+   "posted": "2026-03-03",
    "kind": "",
-   "_ref": 446721334828,
+   "_ref": 446717035100,
    "type": "fulltime",
    "company_id": "qualcomm",
    "company": "Qualcomm",
    "fits": {
     "abhinav": "1 year"
    },
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-19",
    "status": "open",
    "first_seen": "2026-10-15"
+  },
+  {
+   "id": "ef:qualcomm.com:3088862",
+   "title": "Engineer - Linker Developer",
+   "location": "Hyderabad, Telangāna, India",
+   "url": "https://careers.qualcomm.com/careers/job/446717801058",
+   "posted": "2026-07-08",
+   "kind": "",
+   "_ref": 446717801058,
+   "type": "fulltime",
+   "company_id": "qualcomm",
+   "company": "Qualcomm",
+   "fits": {
+    "abhinav": "1–3 years"
+   },
+   "last_seen": "2026-11-19",
+   "status": "open",
+   "first_seen": "2026-10-16"
+  },
+  {
+   "id": "ef:qualcomm.com:3095832",
+   "title": "Engineer- Camera",
+   "location": "Hyderabad, Telangāna, India",
+   "url": "https://careers.qualcomm.com/careers/job/446720848928",
+   "posted": "2026-11-16",
+   "kind": "",
+   "_ref": 446720848928,
+   "type": "fulltime",
+   "company_id": "qualcomm",
+   "company": "Qualcomm",
+   "fits": {
+    "abhinav": "1 year"
+   },
+   "last_seen": "2026-11-19",
+   "status": "open",
+   "first_seen": "2026-11-17"
+  },
+  {
+   "id": "ef:qualcomm.com:3096456",
+   "title": "Engineer",
+   "location": "Bangalore, India",
+   "url": "https://careers.qualcomm.com/careers/job/446721093420",
+   "posted": "2026-09-25",
+   "kind": "",
+   "_ref": 446721093420,
+   "type": "fulltime",
+   "company_id": "qualcomm",
+   "company": "Qualcomm",
+   "fits": {
+    "abhinav": "no years stated; Qualcomm's entry Engineer level"
+   },
+   "last_seen": "2026-11-19",
+   "status": "open",
+   "first_seen": "2026-10-16"
+  },
+  {
+   "id": "ef:qualcomm.com:3095428",
+   "title": "Engineer - Audio DSP",
+   "location": "Hyderabad, Telangāna, India",
+   "url": "https://careers.qualcomm.com/careers/job/446720545289",
+   "posted": "2026-11-05",
+   "kind": "",
+   "_ref": 446720545289,
+   "type": "fulltime",
+   "company_id": "qualcomm",
+   "company": "Qualcomm",
+   "fits": {
+    "abhinav": "1 year"
+   },
+   "last_seen": "2026-11-19",
+   "status": "open",
+   "first_seen": "2026-10-16"
   },
   {
    "id": "ef:qualcomm.com:3097117",
@@ -444,7 +219,25 @@
    "fits": {
     "abhinav": "1 year"
    },
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-19",
+   "status": "open",
+   "first_seen": "2026-10-15"
+  },
+  {
+   "id": "ef:qualcomm.com:3097329",
+   "title": "2027 Campus Hire_ System Engineer",
+   "location": "Bangalore, India",
+   "url": "https://careers.qualcomm.com/careers/job/446721334828",
+   "posted": "2026-09-30",
+   "kind": "",
+   "_ref": 446721334828,
+   "type": "fulltime",
+   "company_id": "qualcomm",
+   "company": "Qualcomm",
+   "fits": {
+    "abhinav": "1 year"
+   },
+   "last_seen": "2026-11-19",
    "status": "open",
    "first_seen": "2026-10-15"
   },
@@ -462,81 +255,9 @@
    "fits": {
     "abhinav": "1 year"
    },
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-19",
    "status": "open",
    "first_seen": "2026-10-23"
-  },
-  {
-   "id": "ef:qualcomm.com:3086600",
-   "title": "Engineer - AI Orchestration (Windows)",
-   "location": "Bangalore, India",
-   "url": "https://careers.qualcomm.com/careers/job/446717035100",
-   "posted": "2026-03-03",
-   "kind": "",
-   "_ref": 446717035100,
-   "type": "fulltime",
-   "company_id": "qualcomm",
-   "company": "Qualcomm",
-   "fits": {
-    "abhinav": "1 year"
-   },
-   "last_seen": "2026-11-18",
-   "status": "open",
-   "first_seen": "2026-10-15"
-  },
-  {
-   "id": "ef:qualcomm.com:3098178",
-   "title": "Associate Engineer",
-   "location": "Bangalore, India",
-   "url": "https://careers.qualcomm.com/careers/job/446721997186",
-   "posted": "2026-11-12",
-   "kind": "",
-   "_ref": 446721997186,
-   "type": "fulltime",
-   "company_id": "qualcomm",
-   "company": "Qualcomm",
-   "fits": {
-    "abhinav": "no experience level stated"
-   },
-   "last_seen": "2026-11-18",
-   "status": "open",
-   "first_seen": "2026-11-12"
-  },
-  {
-   "id": "ef:qualcomm.com:3088862",
-   "title": "Engineer - Linker Developer",
-   "location": "Hyderabad, Telangāna, India",
-   "url": "https://careers.qualcomm.com/careers/job/446717801058",
-   "posted": "2026-07-08",
-   "kind": "",
-   "_ref": 446717801058,
-   "type": "fulltime",
-   "company_id": "qualcomm",
-   "company": "Qualcomm",
-   "fits": {
-    "abhinav": "1–3 years"
-   },
-   "last_seen": "2026-11-18",
-   "status": "open",
-   "first_seen": "2026-10-16"
-  },
-  {
-   "id": "ef:qualcomm.com:3098386",
-   "title": "Associate Engineer - WLAN Firmware",
-   "location": "Bangalore, India",
-   "url": "https://careers.qualcomm.com/careers/job/446721778413",
-   "posted": "2026-10-30",
-   "kind": "",
-   "_ref": 446721778413,
-   "type": "fulltime",
-   "company_id": "qualcomm",
-   "company": "Qualcomm",
-   "fits": {
-    "abhinav": "no experience level stated"
-   },
-   "last_seen": "2026-11-18",
-   "status": "open",
-   "first_seen": "2026-10-30"
   },
   {
    "id": "ef:qualcomm.com:3094022",
@@ -553,7 +274,7 @@
     "sudhanshu": "no experience level stated",
     "abhinav": "no experience level stated"
    },
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-19",
    "status": "open",
    "first_seen": "2026-10-16"
   },
@@ -572,9 +293,45 @@
     "sudhanshu": "no experience level stated",
     "abhinav": "no experience level stated"
    },
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-19",
    "status": "open",
    "first_seen": "2026-10-15"
+  },
+  {
+   "id": "ef:qualcomm.com:3098386",
+   "title": "Associate Engineer - WLAN Firmware",
+   "location": "Bangalore, India",
+   "url": "https://careers.qualcomm.com/careers/job/446721778413",
+   "posted": "2026-10-30",
+   "kind": "",
+   "_ref": 446721778413,
+   "type": "fulltime",
+   "company_id": "qualcomm",
+   "company": "Qualcomm",
+   "fits": {
+    "abhinav": "no experience level stated"
+   },
+   "last_seen": "2026-11-19",
+   "status": "open",
+   "first_seen": "2026-10-30"
+  },
+  {
+   "id": "ef:qualcomm.com:3098178",
+   "title": "Associate Engineer",
+   "location": "Bangalore, India",
+   "url": "https://careers.qualcomm.com/careers/job/446721997186",
+   "posted": "2026-11-12",
+   "kind": "",
+   "_ref": 446721997186,
+   "type": "fulltime",
+   "company_id": "qualcomm",
+   "company": "Qualcomm",
+   "fits": {
+    "abhinav": "no experience level stated"
+   },
+   "last_seen": "2026-11-19",
+   "status": "open",
+   "first_seen": "2026-11-12"
   },
   {
    "id": "ef:qualcomm.com:3095637",
@@ -590,27 +347,9 @@
    "fits": {
     "abhinav": "1 year"
    },
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-19",
    "status": "open",
    "first_seen": "2026-11-18"
-  },
-  {
-   "id": "ef:qualcomm.com:3096456",
-   "title": "Engineer",
-   "location": "Bangalore, India",
-   "url": "https://careers.qualcomm.com/careers/job/446721093420",
-   "posted": "2026-09-25",
-   "kind": "",
-   "_ref": 446721093420,
-   "type": "fulltime",
-   "company_id": "qualcomm",
-   "company": "Qualcomm",
-   "fits": {
-    "abhinav": "no years stated; Qualcomm's entry Engineer level"
-   },
-   "last_seen": "2026-11-18",
-   "status": "open",
-   "first_seen": "2026-10-16"
   },
   {
    "id": "ef:qualcomm.com:3096962",
@@ -626,27 +365,9 @@
    "fits": {
     "abhinav": "1 year"
    },
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-19",
    "status": "open",
    "first_seen": "2026-10-16"
-  },
-  {
-   "id": "ef:qualcomm.com:3095832",
-   "title": "Engineer- Camera",
-   "location": "Hyderabad, Telangāna, India",
-   "url": "https://careers.qualcomm.com/careers/job/446720848928",
-   "posted": "2026-11-16",
-   "kind": "",
-   "_ref": 446720848928,
-   "type": "fulltime",
-   "company_id": "qualcomm",
-   "company": "Qualcomm",
-   "fits": {
-    "abhinav": "1 year"
-   },
-   "last_seen": "2026-11-18",
-   "status": "open",
-   "first_seen": "2026-11-17"
   },
   {
    "id": "ef:microsoft.com:200064597",
@@ -663,7 +384,7 @@
     "sudhanshu": "SWE, learn-under-guidance, 1+ yr preferred only",
     "abhinav": "SWE, learn-under-guidance, 1+ yr preferred only"
    },
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-19",
    "status": "open",
    "first_seen": "2026-10-29"
   },
@@ -681,7 +402,7 @@
     "sudhanshu": "no experience level stated",
     "abhinav": "no experience level stated"
    },
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-19",
    "status": "open",
    "first_seen": "2026-10-15"
   },
@@ -699,28 +420,9 @@
     "sudhanshu": "1 year",
     "abhinav": "1 year"
    },
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-19",
    "status": "open",
    "first_seen": "2026-10-15"
-  },
-  {
-   "id": "ef:paypal.com:R0138600",
-   "title": "Software Engineer",
-   "location": "Bangalore, Karnataka, India",
-   "url": "https://paypal.eightfold.ai/careers/job/274923287904",
-   "posted": "2026-11-13",
-   "kind": "",
-   "_ref": 274923287904,
-   "type": "fulltime",
-   "company_id": "paypal",
-   "company": "PayPal",
-   "fits": {
-    "sudhanshu": "1 year",
-    "abhinav": "1 year"
-   },
-   "last_seen": "2026-11-18",
-   "status": "open",
-   "first_seen": "2026-11-13"
   },
   {
    "id": "ef:paypal.com:R0138270",
@@ -737,18 +439,18 @@
     "sudhanshu": "1 year",
     "abhinav": "1 year"
    },
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-19",
    "status": "open",
    "first_seen": "2026-10-31"
   },
   {
-   "id": "ef:paypal.com:R0138550",
-   "title": "Software Engineer - iOS",
-   "location": "Bangalore, Karnataka, India / Chennai, Tamil Nadu, India",
-   "url": "https://paypal.eightfold.ai/careers/job/274923120550",
-   "posted": "2026-11-18",
+   "id": "ef:paypal.com:R0138600",
+   "title": "Software Engineer",
+   "location": "Bangalore, Karnataka, India",
+   "url": "https://paypal.eightfold.ai/careers/job/274923287904",
+   "posted": "2026-11-13",
    "kind": "",
-   "_ref": 274923120550,
+   "_ref": 274923287904,
    "type": "fulltime",
    "company_id": "paypal",
    "company": "PayPal",
@@ -756,9 +458,9 @@
     "sudhanshu": "1 year",
     "abhinav": "1 year"
    },
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-19",
    "status": "open",
-   "first_seen": "2026-10-31"
+   "first_seen": "2026-11-13"
   },
   {
    "id": "rippling:rippling:472ecc5e-9610-477b-bbb9-8b075c8f5a67",
@@ -774,7 +476,7 @@
     "sudhanshu": "1 year",
     "abhinav": "1 year"
    },
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-19",
    "status": "open",
    "first_seen": "2026-10-22"
   },
@@ -792,7 +494,7 @@
     "sudhanshu": "1 year",
     "abhinav": "1 year"
    },
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-19",
    "status": "open",
    "first_seen": "2026-10-28"
   },
@@ -811,7 +513,7 @@
     "sudhanshu": "no experience level stated",
     "abhinav": "no experience level stated"
    },
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-19",
    "status": "open",
    "first_seen": "2026-11-12"
   },
@@ -829,7 +531,7 @@
    "fits": {
     "abhinav": "no experience level stated"
    },
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-19",
    "status": "open",
    "first_seen": "2026-11-17"
   },
@@ -847,7 +549,7 @@
     "sudhanshu": "1 year",
     "abhinav": "1 year"
    },
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-19",
    "status": "open",
    "first_seen": "2026-11-03"
   },
@@ -865,7 +567,7 @@
    "fits": {
     "abhinav": "no experience level stated"
    },
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-19",
    "status": "open",
    "first_seen": "2026-11-17"
   },
@@ -882,7 +584,7 @@
    "fits": {
     "abhinav": "1 year"
    },
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-19",
    "status": "open",
    "first_seen": "2026-11-13"
   },
@@ -900,7 +602,7 @@
     "sudhanshu": "1 year",
     "abhinav": "1 year"
    },
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-19",
    "status": "open",
    "first_seen": "2026-10-15"
   },
@@ -918,7 +620,7 @@
     "sudhanshu": "1 year",
     "abhinav": "1 year"
    },
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-19",
    "status": "open",
    "first_seen": "2026-11-18"
   },
@@ -936,7 +638,7 @@
     "sudhanshu": "1 year",
     "abhinav": "1 year"
    },
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-19",
    "status": "open",
    "first_seen": "2026-10-16"
   },
@@ -954,7 +656,7 @@
     "sudhanshu": "1 year",
     "abhinav": "1 year"
    },
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-19",
    "status": "open",
    "first_seen": "2026-10-16"
   },
@@ -972,7 +674,7 @@
     "sudhanshu": "Freshers",
     "abhinav": "Freshers"
    },
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-19",
    "status": "open",
    "first_seen": "2026-11-18"
   },
@@ -990,7 +692,7 @@
     "sudhanshu": "Freshers",
     "abhinav": "Freshers"
    },
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-19",
    "status": "open",
    "first_seen": "2026-10-15"
   },
@@ -1008,7 +710,7 @@
     "sudhanshu": "0-1 years",
     "abhinav": "0-1 years"
    },
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-19",
    "status": "open",
    "first_seen": "2026-10-15"
   },
@@ -1025,26 +727,9 @@
    "fits": {
     "abhinav": "1–3 years"
    },
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-19",
    "status": "open",
    "first_seen": "2026-10-16"
-  },
-  {
-   "id": "gh:commvault:5455201008",
-   "title": "Engineer- Dev",
-   "location": "Bangalore, India; Hyderbad, India",
-   "url": "https://job-boards.greenhouse.io/commvault/jobs/5455201008",
-   "posted": "2026-11-18",
-   "kind": "",
-   "type": "fulltime",
-   "company_id": "dunzo",
-   "company": "Commvault",
-   "fits": {
-    "abhinav": "0–2 years"
-   },
-   "last_seen": "2026-11-18",
-   "status": "open",
-   "first_seen": "2026-11-18"
   },
   {
    "id": "gh:purestorage:8131772",
@@ -1060,7 +745,7 @@
     "sudhanshu": "no experience level stated",
     "abhinav": "no experience level stated"
    },
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-19",
    "status": "open",
    "first_seen": "2026-10-16"
   },
@@ -1078,24 +763,7 @@
     "sudhanshu": "no experience level stated",
     "abhinav": "no experience level stated"
    },
-   "last_seen": "2026-11-18",
-   "status": "open",
-   "first_seen": "2026-10-16"
-  },
-  {
-   "id": "gh:purestorage:8242551",
-   "title": "MTS - Performance Engineering",
-   "location": "Bangalore, India",
-   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8242551",
-   "posted": "2026-11-01",
-   "kind": "",
-   "type": "fulltime",
-   "company_id": "pure-storage",
-   "company": "Pure Storage",
-   "fits": {
-    "abhinav": "no experience level stated"
-   },
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-19",
    "status": "open",
    "first_seen": "2026-10-16"
   },
@@ -1112,7 +780,24 @@
    "fits": {
     "abhinav": "no experience level stated"
    },
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-19",
+   "status": "open",
+   "first_seen": "2026-10-16"
+  },
+  {
+   "id": "gh:purestorage:8242551",
+   "title": "MTS - Performance Engineering",
+   "location": "Bangalore, India",
+   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8242551",
+   "posted": "2026-11-01",
+   "kind": "",
+   "type": "fulltime",
+   "company_id": "pure-storage",
+   "company": "Pure Storage",
+   "fits": {
+    "abhinav": "no experience level stated"
+   },
+   "last_seen": "2026-11-19",
    "status": "open",
    "first_seen": "2026-10-16"
   },
@@ -1130,7 +815,7 @@
     "sudhanshu": "no experience level stated",
     "abhinav": "no experience level stated"
    },
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-19",
    "status": "open",
    "first_seen": "2026-10-16"
   },
@@ -1148,7 +833,7 @@
     "sudhanshu": "no experience level stated",
     "abhinav": "no experience level stated"
    },
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-19",
    "status": "open",
    "first_seen": "2026-10-16"
   },
@@ -1165,7 +850,7 @@
    "fits": {
     "abhinav": "no experience level stated"
    },
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-19",
    "status": "open",
    "first_seen": "2026-11-03"
   },
@@ -1183,7 +868,7 @@
     "sudhanshu": "1–5 years; internships and projects count",
     "abhinav": "1–5 years; internships and projects count"
    },
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-19",
    "status": "open",
    "first_seen": "2026-10-16"
   },
@@ -1201,7 +886,7 @@
     "sudhanshu": "no experience level stated",
     "abhinav": "no experience level stated"
    },
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-19",
    "status": "open",
    "first_seen": "2026-10-16"
   },
@@ -1218,7 +903,7 @@
    "fits": {
     "abhinav": "no experience level stated"
    },
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-19",
    "status": "open",
    "first_seen": "2026-10-16"
   },
@@ -1236,7 +921,7 @@
     "sudhanshu": "no experience level stated",
     "abhinav": "no experience level stated"
    },
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-19",
    "status": "open",
    "first_seen": "2026-10-16"
   },
@@ -1254,7 +939,7 @@
     "sudhanshu": "1 year",
     "abhinav": "1 year"
    },
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-19",
    "status": "open",
    "first_seen": "2026-10-16"
   },
@@ -1272,7 +957,7 @@
    "fits": {
     "abhinav": "No prior experience required"
    },
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-19",
    "status": "open",
    "first_seen": "2026-11-01"
   },
@@ -1291,7 +976,7 @@
     "sudhanshu": "IT application developer; no years stated",
     "abhinav": "IT application developer; no years stated"
    },
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-19",
    "status": "open",
    "first_seen": "2026-10-16"
   },
@@ -1310,7 +995,7 @@
     "sudhanshu": "1 year",
     "abhinav": "1 year"
    },
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-19",
    "status": "open",
    "first_seen": "2026-10-16"
   },
@@ -1328,7 +1013,7 @@
     "sudhanshu": "no level stated; wants shipped production work",
     "abhinav": "no level stated; wants shipped production work"
    },
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-19",
    "status": "open",
    "first_seen": "2026-10-16"
   },
@@ -1346,7 +1031,7 @@
     "sudhanshu": "no level stated; wants shipped production work",
     "abhinav": "no level stated; wants shipped production work"
    },
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-19",
    "status": "open",
    "first_seen": "2026-10-16"
   },
@@ -1364,7 +1049,7 @@
     "sudhanshu": "no level stated; wants shipped production work",
     "abhinav": "no level stated; wants shipped production work"
    },
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-19",
    "status": "open",
    "first_seen": "2026-10-16"
   },
@@ -1382,7 +1067,7 @@
     "sudhanshu": "no experience level stated",
     "abhinav": "no experience level stated"
    },
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-19",
    "status": "open",
    "first_seen": "2026-11-17"
   },
@@ -1400,7 +1085,7 @@
     "sudhanshu": "1 year",
     "abhinav": "1 year"
    },
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-19",
    "status": "open",
    "first_seen": "2026-10-16"
   },
@@ -1417,7 +1102,7 @@
    "fits": {
     "abhinav": "1 year"
    },
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-19",
    "status": "open",
    "first_seen": "2026-10-16"
   },
@@ -1436,7 +1121,7 @@
     "sudhanshu": "0 years",
     "abhinav": "0 years"
    },
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-19",
    "status": "open",
    "first_seen": "2026-11-18"
   },
@@ -1455,7 +1140,7 @@
     "sudhanshu": "0 years",
     "abhinav": "0 years"
    },
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-19",
    "status": "open",
    "first_seen": "2026-11-18"
   },
@@ -1474,7 +1159,7 @@
     "sudhanshu": "0 years",
     "abhinav": "0 years"
    },
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-19",
    "status": "open",
    "first_seen": "2026-11-18"
   },
@@ -1493,7 +1178,7 @@
     "sudhanshu": "no description",
     "abhinav": "no description"
    },
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-19",
    "status": "open",
    "first_seen": "2026-11-18"
   },
@@ -1512,7 +1197,7 @@
     "sudhanshu": "no description",
     "abhinav": "no description"
    },
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-19",
    "status": "open",
    "first_seen": "2026-11-18"
   },
@@ -1531,7 +1216,7 @@
     "sudhanshu": "no description",
     "abhinav": "no description"
    },
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-19",
    "status": "open",
    "first_seen": "2026-11-18"
   },
@@ -1550,7 +1235,7 @@
     "sudhanshu": "no description",
     "abhinav": "no description"
    },
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-19",
    "status": "open",
    "first_seen": "2026-11-18"
   },
@@ -1569,7 +1254,7 @@
     "sudhanshu": "no description",
     "abhinav": "no description"
    },
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-19",
    "status": "open",
    "first_seen": "2026-11-18"
   },
@@ -1588,7 +1273,7 @@
     "sudhanshu": "no description",
     "abhinav": "no description"
    },
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-19",
    "status": "open",
    "first_seen": "2026-11-18"
   },
@@ -1607,52 +1292,22 @@
     "sudhanshu": "early-career engineer",
     "abhinav": "early-career engineer"
    },
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-19",
    "status": "open",
    "first_seen": "2026-11-10"
   }
  ],
  "review": [
   {
-   "id": "ef:qualcomm.com:3099556",
-   "title": "Power Integrity Engineer",
-   "location": "Bangalore, India",
-   "url": "https://careers.qualcomm.com/careers/job/446722188449",
-   "posted": "2026-11-18",
-   "kind": "",
-   "_ref": 446722188449,
-   "company_id": "qualcomm",
-   "company": "Qualcomm"
-  },
-  {
-   "id": "gh:gitlab:8730125002",
-   "title": "Release Engineer, Salesforce",
-   "location": "Bangalore, India",
-   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8730125002",
-   "posted": "2026-11-18",
-   "kind": "",
-   "company_id": "gitlab",
-   "company": "GitLab"
-  },
-  {
-   "id": "sr:ServiceNow:744000162226349",
+   "id": "wd:equifax:J00179384",
    "title": "Software Engineer",
-   "location": "Hyderabad, India",
-   "url": "https://jobs.smartrecruiters.com/ServiceNow/744000162226349",
-   "posted": "2026-11-18",
-   "kind": "Full-time",
-   "company_id": "servicenow",
-   "company": "ServiceNow"
-  },
-  {
-   "id": "sr:boschgroup:744000162281758",
-   "title": "Embedded SW engineer - EPT2",
-   "location": "bangalore, India",
-   "url": "https://jobs.smartrecruiters.com/boschgroup/744000162281758",
-   "posted": "2026-11-18",
-   "kind": "Full-time",
-   "company_id": "bosch",
-   "company": "Bosch"
+   "location": "IND Pune Equifax Analytics PEC (IND-Pune-Equifax Analytics-PEC)",
+   "url": "https://equifax.wd5.myworkdayjobs.com/en-US/External/job/IND-Pune-Equifax-Analytics-PEC/Software-Engineer_J00179384",
+   "posted": "Posted Yesterday",
+   "kind": "",
+   "_ref": "/job/IND-Pune-Equifax-Analytics-PEC/Software-Engineer_J00179384",
+   "company_id": "equifax",
+   "company": "Equifax"
   }
  ],
  "errors": {
@@ -1664,10 +1319,12 @@
   "mastercard": "HTTP 429 https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs",
   "morgan-stanley": "HTTP 429 https://ms.wd5.myworkdayjobs.com/wday/cxs/ms/External/jobs",
   "sprinklr": "HTTP 429 https://sprinklr.wd1.myworkdayjobs.com/wday/cxs/sprinklr/careers/jobs",
+  "expedia": "HTTP 429 https://expedia.wd108.myworkdayjobs.com/wday/cxs/expedia/search/jobs",
   "browserstack": "HTTP 429 https://browserstack.wd3.myworkdayjobs.com/wday/cxs/browserstack/External/jobs",
   "cadence": "HTTP 429 https://cadence.wd1.myworkdayjobs.com/wday/cxs/cadence/External_Careers/jobs",
   "samsung-rnd": "HTTP 429 https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs",
   "cisco": "HTTP 429 https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/jobs",
+  "crowdstrike": "HTTP 429 https://crowdstrike.wd5.myworkdayjobs.com/wday/cxs/crowdstrike/crowdstrikecareers/jobs",
   "intel": "HTTP 429 https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs",
   "target": "HTTP 429 https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs",
   "deutsche-bank": "HTTP 429 https://db.wd3.myworkdayjobs.com/wday/cxs/db/DBWebsite/jobs",
@@ -1677,7 +1334,8 @@
   "franklin-templeton": "HTTP 429 https://franklintempleton.wd5.myworkdayjobs.com/wday/cxs/franklintempleton/Primary-External-1/jobs",
   "ge-healthcare": "HTTP 429 https://gehc.wd5.myworkdayjobs.com/wday/cxs/gehc/GEHC_ExternalSite/jobs",
   "philips": "HTTP 429 https://philips.wd3.myworkdayjobs.com/wday/cxs/philips/jobs-and-careers/jobs",
-  "semtech": "HTTP 429 https://semtech.wd1.myworkdayjobs.com/wday/cxs/semtech/SemtechCareers/jobs",
+  "monotype": "HTTP 429 https://monotype.wd1.myworkdayjobs.com/wday/cxs/monotype/Monotype/jobs",
+  "cdk-global": "HTTP 429 https://cdk.wd1.myworkdayjobs.com/wday/cxs/cdk/CDK/jobs",
   "gap-inc": "HTTP 429 https://gapinc.wd1.myworkdayjobs.com/wday/cxs/gapinc/gapinc/jobs",
   "nasdaq": "HTTP 429 https://nasdaq.wd1.myworkdayjobs.com/wday/cxs/nasdaq/Global_External_Site/jobs",
   "s-p-global": "HTTP 429 https://spgi.wd5.myworkdayjobs.com/wday/cxs/spgi/spgi_careers/jobs",
@@ -1692,8 +1350,6 @@
   "morningstar": "HTTP 429 https://morningstar.wd5.myworkdayjobs.com/wday/cxs/morningstar/morningstar/jobs",
   "thomson-reuters": "HTTP 429 https://thomsonreuters.wd5.myworkdayjobs.com/wday/cxs/thomsonreuters/External_Career_Site/jobs",
   "sabre": "HTTP 429 https://sabre.wd1.myworkdayjobs.com/wday/cxs/sabre/SabreJobs/jobs",
-  "equifax": "HTTP 429 https://equifax.wd5.myworkdayjobs.com/wday/cxs/equifax/External/jobs",
-  "synchrony": "HTTP 429 https://synchronyfinancial.wd5.myworkdayjobs.com/wday/cxs/synchronyfinancial/Careers/jobs",
   "qualys": "HTTP 429 https://qualys.wd5.myworkdayjobs.com/wday/cxs/qualys/Careers/jobs",
   "lowe-s": "HTTP 429 https://lowes.wd5.myworkdayjobs.com/wday/cxs/lowes/LWS_External_CS/jobs",
   "wells-fargo": "HTTP 429 https://wf.wd1.myworkdayjobs.com/wday/cxs/wf/WellsFargoJobs/jobs",

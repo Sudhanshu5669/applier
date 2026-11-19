@@ -105,7 +105,8 @@
    "1a1e01000d50a528": "1a1e01000d50a528",
    "1a1e00f34476d526": "1a1e00f34476d526",
    "1a1e43d4422998d4": "1a1e43d4422998d4",
-   "1a1e9ebc1226f9e7": "1a1e9ebc1226f9e7"
+   "1a1e9ebc1226f9e7": "1a1e9ebc1226f9e7",
+   "1a1ef2b0b752a7f0": "1a1ef3efb64cebd8"
   },
   "messages": {
    "1a18325c5b27d4ed": {
@@ -1331,8 +1332,20 @@
     "detail": "",
     "emailed": true,
     "prepped": false
+   },
+   "1a1ef3efb64cebd8": {
+    "thread": "1a1ef2b0b752a7f0",
+    "date": "2026-11-18",
+    "company": "Zebra Technologies",
+    "role": "2027 (6 Month) Internship - (Bengaluru) Software Engineering",
+    "job_id": null,
+    "stage": "applied",
+    "due": null,
+    "detail": "8 confirmations on 18 Nov",
+    "emailed": true,
+    "prepped": false
    }
   },
-  "checked": "2026-11-18"
+  "checked": "2026-11-19"
  }
 }

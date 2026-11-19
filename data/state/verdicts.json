@@ -5662,5 +5662,17 @@
 "wd:zebra:JR103671|2027": [
 "unclear",
 "no description"
+],
+"google:96475915810153158|2027": [
+"reject",
+"asks for 2+ years"
+],
+"amazon:10606051|2027": [
+"reject",
+"asks for 3+ years"
+],
+"wd:equifax:J00179384|2027": [
+"unclear",
+"no description"
 ]
 }
