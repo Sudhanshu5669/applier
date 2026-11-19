@@ -640,3 +640,8 @@ stopped a duplicate submission.
 - Board notes (boards.md): Cisco JS-output blocking, Oracle resume swap on a repeat application, Visa reattaching the old resume.
   LinkedIn logged out mid-run (linkedin.md).
 - `scripts/jd.py` on Windows: Workday returned 403/429 for Cisco, HPE and Visa; read those postings in the browser.
+
+## 2026-11-19 (18:00 IST watcher run)
+- Scan: 4 new (Paytm Backend Intern added to Live row 319; Amazon SDE I Hyderabad, PayPal Android, Stripe New Grad already in Sheet), 0 closed, 49 of 192 boards errored with HTTP 429 (Workday rate limit again). 7 Bosch review-list roles rejected (ETL 8+ yrs, automotive embedded).
+- Inbox: 3 application confirmations (Visa SW Engineer, Amex SWE I, Cisco; Live S278 and S289 = Applied 19 Nov; Cisco mail names no role, job_id null); Rubrik, HackerRank, Zebra mails already known. No prep notes. Digest sent (Paytm, 3 confirmations). Hackathons/news and web_checks skipped (evening run).
+- Checkout was a detached HEAD; push with `git push origin HEAD:main`.

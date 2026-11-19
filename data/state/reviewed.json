@@ -2234,5 +2234,40 @@
   "verdict": "reject",
   "why": "2+ yrs",
   "date": "2026-11-18"
+ },
+ "sr:boschgroup:744000162446433": {
+  "verdict": "reject",
+  "why": "ETL data engineer 8+ yrs",
+  "date": "2026-11-19"
+ },
+ "sr:boschgroup:744000162443389": {
+  "verdict": "reject",
+  "why": "automotive embedded CAN",
+  "date": "2026-11-19"
+ },
+ "sr:boschgroup:744000162443126": {
+  "verdict": "reject",
+  "why": "automotive embedded brakes",
+  "date": "2026-11-19"
+ },
+ "sr:boschgroup:744000162443199": {
+  "verdict": "reject",
+  "why": "automotive embedded brakes",
+  "date": "2026-11-19"
+ },
+ "sr:boschgroup:744000162443139": {
+  "verdict": "reject",
+  "why": "embedded brakes 6-10 yrs",
+  "date": "2026-11-19"
+ },
+ "sr:boschgroup:744000162442999": {
+  "verdict": "reject",
+  "why": "automotive embedded CAN",
+  "date": "2026-11-19"
+ },
+ "sr:boschgroup:744000162442879": {
+  "verdict": "reject",
+  "why": "embedded brakes",
+  "date": "2026-11-19"
  }
 }
