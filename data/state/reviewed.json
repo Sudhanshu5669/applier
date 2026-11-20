@@ -2269,5 +2269,10 @@
   "verdict": "reject",
   "why": "embedded brakes",
   "date": "2026-11-19"
+ },
+ "wd:ciena:R032141": {
+  "verdict": "reject",
+  "why": "Security Engineer title, excluded by member title rules",
+  "date": "2026-11-20"
  }
 }

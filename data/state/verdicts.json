@@ -5730,5 +5730,17 @@
 "sr:boschgroup:744000162433529|2027": [
 "reject",
 "asks for 7+ years"
+],
+"ohcm:amex:26011257|2027": [
+"reject",
+"asks for 5+ years"
+],
+"ohcm:jpmc:210809946|2027": [
+"reject",
+"asks for 3+ years"
+],
+"wd:ciena:R032141|2027": [
+"unclear",
+"no description"
 ]
 }
