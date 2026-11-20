@@ -109,7 +109,9 @@
    "1a1ef2b0b752a7f0": "1a1ef3efb64cebd8",
    "1a1f2768981afd17": "1a1f2768981afd17",
    "1a1f26a87ed6ebb9": "1a1f26a87ed6ebb9",
-   "1a1f273060c396bb": "1a1f273060c396bb"
+   "1a1f273060c396bb": "1a1f273060c396bb",
+   "1a1f7f0ee6d39899": "1a1f7f0ee6d39899",
+   "1a1f7283f28a6d78": "1a1f7283f28a6d78"
   },
   "messages": {
    "1a18325c5b27d4ed": {
@@ -1383,8 +1385,32 @@
     "detail": "",
     "emailed": true,
     "prepped": false
+   },
+   "1a1f7f0ee6d39899": {
+    "thread": "1a1f7f0ee6d39899",
+    "date": "2026-11-20",
+    "company": "American Express",
+    "role": "Software Engineer I",
+    "job_id": "ohcm:amex:26015101",
+    "stage": "rejected",
+    "due": null,
+    "detail": "",
+    "emailed": false,
+    "prepped": false
+   },
+   "1a1f7283f28a6d78": {
+    "thread": "1a1f7283f28a6d78",
+    "date": "2026-11-20",
+    "company": "Paytm",
+    "role": "Backend - Intern ( SEA & Europe)",
+    "job_id": "lever:paytm:0a6e7022-caaf-4bc3-b6e9-d5dd90c44cf8",
+    "stage": "applied",
+    "due": null,
+    "detail": "",
+    "emailed": false,
+    "prepped": false
    }
   },
-  "checked": "2026-11-19"
+  "checked": "2026-11-20"
  }
 }

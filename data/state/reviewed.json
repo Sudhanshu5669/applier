@@ -2274,5 +2274,40 @@
   "verdict": "reject",
   "why": "Security Engineer title, excluded by member title rules",
   "date": "2026-11-20"
+ },
+ "jibe:amd:99162": {
+  "verdict": "reject",
+  "why": "firmware, not SDE",
+  "date": "2026-11-20"
+ },
+ "jibe:amd:99096": {
+  "verdict": "reject",
+  "why": "firmware/BIOS, not SDE",
+  "date": "2026-11-20"
+ },
+ "sr:boschgroup:744000162713203": {
+  "verdict": "reject",
+  "why": "embedded bootloader",
+  "date": "2026-11-20"
+ },
+ "wd:motorolasolutions:R69470": {
+  "verdict": "reject",
+  "why": "2+ yrs required",
+  "date": "2026-11-20"
+ },
+ "wd:motorolasolutions:R69469-1": {
+  "verdict": "reject",
+  "why": "DevOps/observability, senior",
+  "date": "2026-11-20"
+ },
+ "wd:motorolasolutions:R70723-1": {
+  "verdict": "reject",
+  "why": "field engineer, not SDE",
+  "date": "2026-11-20"
+ },
+ "wd:motorolasolutions:R70722": {
+  "verdict": "reject",
+  "why": "field engineer, not SDE",
+  "date": "2026-11-20"
  }
 }

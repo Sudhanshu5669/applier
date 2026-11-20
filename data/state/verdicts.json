@@ -5742,5 +5742,85 @@
 "wd:ciena:R032141|2027": [
 "unclear",
 "no description"
+],
+"gh:rubrik:8166523|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:ServiceNow:744000162697254|2027": [
+"reject",
+"asks for 2+ years"
+],
+"jibe:amd:99162|2027": [
+"unclear",
+"asks for 12+ years but says it can be waived"
+],
+"jibe:amd:99096|2027": [
+"unclear",
+"asks for 8+ years but says it can be waived"
+],
+"ef:netapp.com:137260|2027": [
+"reject",
+"asks for 4+ years"
+],
+"ef:netapp.com:136883|2027": [
+"reject",
+"asks for 6+ years"
+],
+"ef:netapp.com:135893|2027": [
+"reject",
+"asks for 5+ years"
+],
+"gh:agoda:6323041|2027": [
+"unclear",
+"no experience level stated"
+],
+"gh:sigmoid:8956084002|2027": [
+"reject",
+"asks for 3+ years"
+],
+"sr:boschgroup:744000162713203|2027": [
+"unclear",
+"no experience level stated"
+],
+"ef:qualcomm.com:3098518|2027": [
+"ok",
+"1 year"
+],
+"ef:qualcomm.com:3097764|2027": [
+"ok",
+"1 year"
+],
+"wd:zebra:JR103237|2027": [
+"ok",
+"0 years"
+],
+"ef:microsoft.com:200066271|2027": [
+"ok",
+"1 year"
+],
+"wd:workday:JR-0111017|2027": [
+"ok",
+"1 year"
+],
+"wd:motorolasolutions:R69470|2027": [
+"unclear",
+"no description"
+],
+"wd:motorolasolutions:R69469-1|2027": [
+"unclear",
+"no description"
+],
+"wd:motorolasolutions:R70723-1|2027": [
+"unclear",
+"no description"
+],
+"wd:motorolasolutions:R70746|2027": [
+"unclear",
+"no description"
+],
+"wd:motorolasolutions:R70722|2027": [
+"unclear",
+"no description"
 ]
 }

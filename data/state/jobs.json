@@ -802,8 +802,9 @@
    "abhinav": "no experience level stated"
   },
   "last_seen": "2026-11-20",
-  "status": "open",
-  "first_seen": "2026-10-16"
+  "status": "closed",
+  "first_seen": "2026-10-16",
+  "closed_on": "2026-11-20"
  },
  "gh:purestorage:8131760": {
   "id": "gh:purestorage:8131760",
@@ -873,8 +874,9 @@
    "abhinav": "no experience level stated"
   },
   "last_seen": "2026-11-20",
-  "status": "open",
-  "first_seen": "2026-10-16"
+  "status": "closed",
+  "first_seen": "2026-10-16",
+  "closed_on": "2026-11-20"
  },
  "gh:enterpret:7847134003": {
   "id": "gh:enterpret:7847134003",
@@ -2511,7 +2513,7 @@
   "title": "Software Engineer Product Infra: Core Services",
   "location": "Bengaluru",
   "url": "https://www.rubrik.com/company/careers/departments/job.8282005?gh_jid=8282005",
-  "posted": "2026-11-17",
+  "posted": "2026-11-20",
   "kind": "",
   "type": "fulltime",
   "company_id": "rubrik",
@@ -2520,10 +2522,9 @@
    "sudhanshu": "1 year",
    "abhinav": "1 year"
   },
-  "last_seen": "2026-11-18",
-  "status": "closed",
-  "first_seen": "2026-10-21",
-  "closed_on": "2026-11-19"
+  "last_seen": "2026-11-20",
+  "status": "open",
+  "first_seen": "2026-10-21"
  },
  "ef:paypal.com:R0138392": {
   "id": "ef:paypal.com:R0138392",
@@ -2633,8 +2634,9 @@
    "abhinav": "1 year"
   },
   "last_seen": "2026-11-20",
-  "status": "open",
-  "first_seen": "2026-10-22"
+  "status": "closed",
+  "first_seen": "2026-10-22",
+  "closed_on": "2026-11-20"
  },
  "wd:cisco:2026386": {
   "id": "wd:cisco:2026386",
@@ -2922,8 +2924,9 @@
    "abhinav": "1 year"
   },
   "last_seen": "2026-11-20",
-  "status": "open",
-  "first_seen": "2026-10-28"
+  "status": "closed",
+  "first_seen": "2026-10-28",
+  "closed_on": "2026-11-20"
  },
  "wd:cisco:2028348": {
   "id": "wd:cisco:2028348",
@@ -3056,7 +3059,7 @@
    "sudhanshu": "SWE, learn-under-guidance, 1+ yr preferred only",
    "abhinav": "SWE, learn-under-guidance, 1+ yr preferred only"
   },
-  "last_seen": "2026-11-19",
+  "last_seen": "2026-11-20",
   "status": "open",
   "first_seen": "2026-10-29"
  },
@@ -4165,7 +4168,7 @@
   "title": "Computer Vision Developer-1",
   "location": "Bengaluru India (Bengaluru, India)",
   "url": "https://zebra.wd501.myworkdayjobs.com/en-US/zebra_careers/job/Bengaluru-India/Computer-Vision-Developer-1_JR103371",
-  "posted": "Posted 9 Days Ago",
+  "posted": "Posted 10 Days Ago",
   "kind": "",
   "_ref": "/job/Bengaluru-India/Computer-Vision-Developer-1_JR103371",
   "type": "fulltime",
@@ -4465,7 +4468,7 @@
   "title": "Software Engineer I",
   "location": "Bangalore India (Bangalore, India)",
   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Bangalore-India/Software-Engineer-I_R69349",
-  "posted": "Posted 2 Days Ago",
+  "posted": "Posted 7 Days Ago",
   "kind": "",
   "_ref": "/job/Bangalore-India/Software-Engineer-I_R69349",
   "type": "fulltime",
@@ -4475,7 +4478,7 @@
    "sudhanshu": "asks for 3+ years but says it can be waived",
    "abhinav": "asks for 3+ years but says it can be waived"
   },
-  "last_seen": "2026-11-16",
+  "last_seen": "2026-11-20",
   "status": "open",
   "first_seen": "2026-11-13"
  },
@@ -4666,7 +4669,7 @@
   "title": "2027 (6 Month) Internship - (Bengaluru) Software Engineering",
   "location": "Bengaluru India (Bengaluru, India)",
   "url": "https://zebra.wd501.myworkdayjobs.com/en-US/zebra_careers/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR103859",
-  "posted": "Posted Yesterday",
+  "posted": "Posted 2 Days Ago",
   "kind": "",
   "_ref": "/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR103859",
   "type": "intern",
@@ -4685,7 +4688,7 @@
   "title": "2027 (6 Month) Internship - (Bengaluru) Software Engineering",
   "location": "Bengaluru India (Bengaluru, India)",
   "url": "https://zebra.wd501.myworkdayjobs.com/en-US/zebra_careers/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR103778",
-  "posted": "Posted Yesterday",
+  "posted": "Posted 2 Days Ago",
   "kind": "",
   "_ref": "/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR103778",
   "type": "intern",
@@ -4704,7 +4707,7 @@
   "title": "2027 (6 Month) Internship - (Bengaluru) Software Engineering",
   "location": "Bengaluru India (Bengaluru, India)",
   "url": "https://zebra.wd501.myworkdayjobs.com/en-US/zebra_careers/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR103864",
-  "posted": "Posted Yesterday",
+  "posted": "Posted 2 Days Ago",
   "kind": "",
   "_ref": "/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR103864",
   "type": "intern",
@@ -4723,7 +4726,7 @@
   "title": "2027 (6 Month) Internship - (Bengaluru) Software Engineering",
   "location": "Bengaluru India (Bengaluru, India)",
   "url": "https://zebra.wd501.myworkdayjobs.com/en-US/zebra_careers/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR103863",
-  "posted": "Posted Yesterday",
+  "posted": "Posted 2 Days Ago",
   "kind": "",
   "_ref": "/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR103863",
   "type": "intern",
@@ -4742,7 +4745,7 @@
   "title": "2027 (6 Month) Internship - (Bengaluru) Software Engineering",
   "location": "Bengaluru India (Bengaluru, India)",
   "url": "https://zebra.wd501.myworkdayjobs.com/en-US/zebra_careers/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR103862-1",
-  "posted": "Posted Yesterday",
+  "posted": "Posted 2 Days Ago",
   "kind": "",
   "_ref": "/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR103862-1",
   "type": "intern",
@@ -4761,7 +4764,7 @@
   "title": "2027 (6 Month) Internship - (Bengaluru) Software Engineering",
   "location": "Bengaluru India (Bengaluru, India)",
   "url": "https://zebra.wd501.myworkdayjobs.com/en-US/zebra_careers/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR103480",
-  "posted": "Posted Yesterday",
+  "posted": "Posted 2 Days Ago",
   "kind": "",
   "_ref": "/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR103480",
   "type": "intern",
@@ -4780,7 +4783,7 @@
   "title": "2027 (6 Month) Internship - (Bengaluru) Software Engineering",
   "location": "Bengaluru India (Bengaluru, India)",
   "url": "https://zebra.wd501.myworkdayjobs.com/en-US/zebra_careers/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR103606",
-  "posted": "Posted Yesterday",
+  "posted": "Posted 2 Days Ago",
   "kind": "",
   "_ref": "/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR103606",
   "type": "intern",
@@ -4799,7 +4802,7 @@
   "title": "2027 (6 Month) Internship - (Bengaluru) Software Engineering",
   "location": "Bengaluru India (Bengaluru, India)",
   "url": "https://zebra.wd501.myworkdayjobs.com/en-US/zebra_careers/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR103704",
-  "posted": "Posted Yesterday",
+  "posted": "Posted 2 Days Ago",
   "kind": "",
   "_ref": "/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR103704",
   "type": "intern",
@@ -4818,7 +4821,7 @@
   "title": "2027 (6 Month) Internship - (Bengaluru) Software Engineering",
   "location": "Bengaluru India (Bengaluru, India)",
   "url": "https://zebra.wd501.myworkdayjobs.com/en-US/zebra_careers/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR103671",
-  "posted": "Posted Yesterday",
+  "posted": "Posted 2 Days Ago",
   "kind": "",
   "_ref": "/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR103671",
   "type": "intern",
@@ -4847,7 +4850,136 @@
    "abhinav": "no experience level stated"
   },
   "last_seen": "2026-11-20",
+  "status": "closed",
+  "first_seen": "2026-11-19",
+  "closed_on": "2026-11-20"
+ },
+ "gh:rubrik:8166523": {
+  "id": "gh:rubrik:8166523",
+  "title": "Software Engineer - Winter Intern",
+  "location": "Bangalore",
+  "url": "https://www.rubrik.com/company/careers/departments/job.8166523?gh_jid=8166523",
+  "posted": "2026-11-19",
+  "kind": "",
+  "type": "intern",
+  "company_id": "rubrik",
+  "company": "Rubrik",
+  "fits": {
+   "sudhanshu": "no experience level stated",
+   "abhinav": "no experience level stated"
+  },
+  "last_seen": "2026-11-20",
   "status": "open",
-  "first_seen": "2026-11-19"
+  "first_seen": "2026-11-20"
+ },
+ "ef:qualcomm.com:3098518": {
+  "id": "ef:qualcomm.com:3098518",
+  "title": "CPU Software Engineer",
+  "location": "Bangalore, India",
+  "url": "https://careers.qualcomm.com/careers/job/446722234783",
+  "posted": "2026-11-20",
+  "kind": "",
+  "_ref": 446722234783,
+  "type": "fulltime",
+  "company_id": "qualcomm",
+  "company": "Qualcomm",
+  "fits": {
+   "sudhanshu": "1 year",
+   "abhinav": "1 year"
+  },
+  "last_seen": "2026-11-20",
+  "status": "open",
+  "first_seen": "2026-11-20"
+ },
+ "ef:qualcomm.com:3097764": {
+  "id": "ef:qualcomm.com:3097764",
+  "title": "CPU - Engineer",
+  "location": "Bangalore, India",
+  "url": "https://careers.qualcomm.com/careers/job/446722024119",
+  "posted": "2026-11-20",
+  "kind": "",
+  "_ref": 446722024119,
+  "type": "fulltime",
+  "company_id": "qualcomm",
+  "company": "Qualcomm",
+  "fits": {
+   "abhinav": "1 year"
+  },
+  "last_seen": "2026-11-20",
+  "status": "open",
+  "first_seen": "2026-11-20"
+ },
+ "ef:microsoft.com:200066271": {
+  "id": "ef:microsoft.com:200066271",
+  "title": "Cloud Solution Architecture Entry Level",
+  "location": "India, Maharashtra, Pune",
+  "url": "https://apply.careers.microsoft.com/careers/job/1970393557056023",
+  "posted": "2026-11-20",
+  "kind": "",
+  "_ref": 1970393557056023,
+  "type": "fulltime",
+  "company_id": "microsoft",
+  "company": "Microsoft",
+  "fits": {
+   "abhinav": "1 year"
+  },
+  "last_seen": "2026-11-20",
+  "status": "open",
+  "first_seen": "2026-11-20"
+ },
+ "gh:agoda:6323041": {
+  "id": "gh:agoda:6323041",
+  "title": "Software Engineer Internship 2027 (6 months) - India-based, Gurgaon office",
+  "location": "Gurgaon",
+  "url": "https://job-boards.greenhouse.io/agoda/jobs/6323041",
+  "posted": "2026-11-20",
+  "kind": "",
+  "type": "intern",
+  "company_id": "agoda",
+  "company": "Agoda",
+  "fits": {
+   "sudhanshu": "no experience level stated",
+   "abhinav": "no experience level stated"
+  },
+  "last_seen": "2026-11-20",
+  "status": "open",
+  "first_seen": "2026-11-20"
+ },
+ "wd:zebra:JR103237": {
+  "id": "wd:zebra:JR103237",
+  "title": "2027 (6 Month) Internship - (Bengaluru) Software Engineering",
+  "location": "Bengaluru India (Bengaluru, India)",
+  "url": "https://zebra.wd501.myworkdayjobs.com/en-US/zebra_careers/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR103237",
+  "posted": "Posted Today",
+  "kind": "",
+  "_ref": "/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR103237",
+  "type": "intern",
+  "company_id": "zebra-technologies",
+  "company": "Zebra Technologies",
+  "fits": {
+   "sudhanshu": "0 years",
+   "abhinav": "0 years"
+  },
+  "last_seen": "2026-11-20",
+  "status": "open",
+  "first_seen": "2026-11-20"
+ },
+ "wd:workday:JR-0111017": {
+  "id": "wd:workday:JR-0111017",
+  "title": "AI Platforms Engineer",
+  "location": "INDPune (IND.Pune)",
+  "url": "https://workday.wd5.myworkdayjobs.com/en-US/Workday/job/INDPune/AI-Platforms-Engineer_JR-0111017-1",
+  "posted": "Posted Today",
+  "kind": "",
+  "_ref": "/job/INDPune/AI-Platforms-Engineer_JR-0111017-1",
+  "type": "fulltime",
+  "company_id": "workday",
+  "company": "Workday",
+  "fits": {
+   "abhinav": "1 year"
+  },
+  "last_seen": "2026-11-20",
+  "status": "open",
+  "first_seen": "2026-11-20"
  }
 }
