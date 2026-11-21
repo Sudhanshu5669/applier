@@ -1395,7 +1395,7 @@
     "stage": "rejected",
     "due": null,
     "detail": "",
-    "emailed": false,
+    "emailed": true,
     "prepped": false
    },
    "1a1f7283f28a6d78": {
@@ -1407,7 +1407,7 @@
     "stage": "applied",
     "due": null,
     "detail": "",
-    "emailed": false,
+    "emailed": true,
     "prepped": false
    }
   },

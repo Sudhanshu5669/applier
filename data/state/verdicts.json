@@ -5822,5 +5822,25 @@
 "wd:motorolasolutions:R70722|2027": [
 "unclear",
 "no description"
+],
+"ef:paypal.com:R0139149|2027": [
+"ok",
+"1 year"
+],
+"ashby:tekion:cd8838fa-eb7c-4098-b2b8-572186877f7e|2027": [
+"unclear",
+"asks for 2+ years but says it can be waived"
+],
+"amazon:10610616|2027": [
+"reject",
+"asks for 3+ years"
+],
+"ohcm:icertis:7861|2027": [
+"unclear",
+"no experience level stated"
+],
+"ef:qualcomm.com:3096314|2027": [
+"reject",
+"asks for 4+ years"
 ]
 }
