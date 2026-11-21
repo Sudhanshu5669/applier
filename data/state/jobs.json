@@ -1769,8 +1769,9 @@
    "abhinav": "1 year"
   },
   "last_seen": "2026-11-16",
-  "status": "open",
-  "first_seen": "2026-10-16"
+  "status": "closed",
+  "first_seen": "2026-10-16",
+  "closed_on": "2026-11-21"
  },
  "ohcm:amex:26015101": {
   "id": "ohcm:amex:26015101",
@@ -4168,7 +4169,7 @@
   "title": "Computer Vision Developer-1",
   "location": "Bengaluru India (Bengaluru, India)",
   "url": "https://zebra.wd501.myworkdayjobs.com/en-US/zebra_careers/job/Bengaluru-India/Computer-Vision-Developer-1_JR103371",
-  "posted": "Posted 10 Days Ago",
+  "posted": "Posted 11 Days Ago",
   "kind": "",
   "_ref": "/job/Bengaluru-India/Computer-Vision-Developer-1_JR103371",
   "type": "fulltime",
@@ -4960,7 +4961,7 @@
   "title": "2027 (6 Month) Internship - (Bengaluru) Software Engineering",
   "location": "Bengaluru India (Bengaluru, India)",
   "url": "https://zebra.wd501.myworkdayjobs.com/en-US/zebra_careers/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR103237",
-  "posted": "Posted Today",
+  "posted": "Posted Yesterday",
   "kind": "",
   "_ref": "/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR103237",
   "type": "intern",
@@ -4979,7 +4980,7 @@
   "title": "AI Platforms Engineer",
   "location": "INDPune (IND.Pune)",
   "url": "https://workday.wd5.myworkdayjobs.com/en-US/Workday/job/INDPune/AI-Platforms-Engineer_JR-0111017-1",
-  "posted": "Posted Today",
+  "posted": "Posted Yesterday",
   "kind": "",
   "_ref": "/job/INDPune/AI-Platforms-Engineer_JR-0111017-1",
   "type": "fulltime",
@@ -5025,6 +5026,25 @@
   "fits": {
    "sudhanshu": "no experience level stated",
    "abhinav": "no experience level stated"
+  },
+  "last_seen": "2026-11-21",
+  "status": "open",
+  "first_seen": "2026-11-21"
+ },
+ "wd:blackrock:R264722": {
+  "id": "wd:blackrock:R264722",
+  "title": "Software Engineer (Python,SQL,React) , Portfolio Management Group, Analyst",
+  "location": "Mumbai India (Mumbai, India)",
+  "url": "https://blackrock.wd1.myworkdayjobs.com/en-US/BlackRock_Professional/job/Mumbai-India/Full-Stack-Developer--UI-UX---Portfolio-Management-Group--Analyst_R264722",
+  "posted": "Posted Yesterday",
+  "kind": "",
+  "_ref": "/job/Mumbai-India/Full-Stack-Developer--UI-UX---Portfolio-Management-Group--Analyst_R264722",
+  "type": "fulltime",
+  "company_id": "blackrock",
+  "company": "BlackRock",
+  "fits": {
+   "sudhanshu": "1 year",
+   "abhinav": "1 year"
   },
   "last_seen": "2026-11-21",
   "status": "open",

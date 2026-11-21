@@ -662,3 +662,8 @@ stopped a duplicate submission.
 - Inbox: 7 threads, all already handled, no updates; no prep notes. Digest sent (6 roles, 4 hackathons; no news picked: only aggregator/old results). web_checks: Arcesium 429, MakeMyTrip timeout, Navi and Oracle 403, so not rotated.
 - Applied-ids/companies were built with a temporary TEXTJOIN/FILTER formula in Changelog!H1:H3 (cleared after reading); it is far more reliable than aligning blank cells by hand.
 - Checkout was a detached HEAD; push with `git push origin HEAD:main`.
+
+## 2026-11-21 (18:00 IST watcher run)
+- Scan: 1 new (BlackRock Software Engineer (Python,SQL,React) PMG R264722, Live row 329, fits Sudhanshu + Abhinav), 1 closed (BlackRock R265956, already Closed), **49 of 192 boards errored with HTTP 429 (Workday rate limit again)**. Review list: BlackRock Python Developer (Securities Lending) 3+ yrs and AI/ML Engineer 5+ yrs rejected.
+- Inbox: 7 threads, all already handled, no updates; no prep notes. Digest sent (BlackRock). Hackathons/news and web_checks skipped (evening run).
+- Checkout was a detached HEAD; push with `git push origin HEAD:main`.

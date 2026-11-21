@@ -5842,5 +5842,25 @@
 "ef:qualcomm.com:3096314|2027": [
 "reject",
 "asks for 4+ years"
+],
+"wd:philips:562949|2027": [
+"reject",
+"asks for 8+ years"
+],
+"wd:philips:590529|2027": [
+"reject",
+"asks for 6+ years"
+],
+"wd:blackrock:R264722|2027": [
+"ok",
+"1 year"
+],
+"wd:blackrock:R267053|2027": [
+"unclear",
+"no description"
+],
+"wd:blackrock:R267161|2027": [
+"unclear",
+"no description"
 ]
 }
