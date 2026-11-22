@@ -130,3 +130,7 @@ Notes on LinkedIn's pages, learned while finding referral contacts. Nothing pers
   then clicks silently did nothing. Cards show "Intern at <company>" history, handy for picking ex-interns as referrers.
 - Amazon post search `"amazon.com" referral SDE` (by date) surfaced an Amazon engineer's post naming a recruiter's
   address for SDE-1 referrals; other hits were aggregators/content creators listing HR emails (not usable).
+- Agoda (2026-11-22): `linkedin.com/company/agoda/people/` redirected to the feed; a people search
+  `keywords=Agoda software engineer Gurugram&network=["S"]` listed current Gurugram engineers instead. The
+  1st-degree search depends on the person's own network (one member's run found none, another's found an SDE-3
+  posting intern-referral offers). Emails found on profile pages are often from reposts: check whose text it is.
