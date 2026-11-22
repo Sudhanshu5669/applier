@@ -116,3 +116,12 @@ Notes on LinkedIn's pages, learned while finding referral contacts. Nothing pers
   with no profiles opened. Hand over and carry on after sign-in. `"aexp.com" referral` (by date) gave a current
   employee's own any-role referral offer; `"hevodata.com"` post search returns only SEO link-building spam, and
   hevodata.com/careers lists only a marketing inbox.
+
+- Apollo (2026-11-22): `fetch` to `/api/v1/mixed_people/search` now returns a Cloudflare Turnstile page, so script calls no
+  longer work. The People UI works with filters in the URL hash:
+  `#/people?page=1&personLocations[]=Bengaluru%2C%20India&qOrganizationDomainsList[]=<domain>&contactEmailStatusV2[]=verified&personTitles[]=software%20engineer`.
+  Clicking a row's "Access email" (find gives the ref) shows the address in the row. The header credit count did not
+  change while unlocking; unlocks stopped silently after 11 (the plan's credits), so count them yourself.
+- 1st-degree searches for Zebra, BlackRock, Workday, Agoda, Rubrik, Qualcomm, Icertis, PayPal found no current employees
+  (one ex-BlackRock). `"<domain>" referral` post search for zebra/blackrock/workday/agoda/rubrik/qualcomm gave only
+  sales/PM postings abroad, scam warnings or aggregator lists (careers@ inboxes of 40 companies): not usable.

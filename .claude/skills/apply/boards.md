@@ -372,3 +372,33 @@ General:
   upload the current one.
 - Claude in Chrome: closing one tab of the session's group could drop the whole group (the other tab left the group).
   Opening the same URL in a fresh group kept the Workday sign-in.
+
+## Notes from 2026-11-22
+- PayPal (Eightfold): "How did you hear" is two-level now (Direct Source Candidates, then a "PayPal Career site" radio).
+  Country India adds Local/Given/Family name, Address Line 1, City, Postal Code (no State), then Phone Country Code,
+  Device Type and Number. A phone typed right after picking the device type kept a stale "cannot be left blank"
+  error: triple-click, retype, Tab cleared it. The previous application's resume is preselected: upload over the hidden input.
+- Icertis Oracle (`iaaviz.fa.ocs.oraclecloud.com`, site Jobs-at-Icertis): easy-apply asks email + terms, no email code.
+  The "manually" link gives a one-page form. City and Pin are typeaheads (State auto-fills). Extra Information: Current/
+  Expected CTC max 20 characters; Total/Relevant Years must be numbers (dot separator). Gender required (has a
+  "do not want to disclose" option). Success = profile page "Thank you for your job application", status New Applicant.
+- Agoda (Greenhouse embed `for=agoda`): Location is a city typeahead; questions cover internship duration, Gurgaon office
+  2 days/week, relocation (options are self-funding levels, not Yes/No), NOC from university, Booking Holdings ties,
+  Deloitte ties, SMS opt-in, how heard ("Direct to Careers at Agoda").
+- Rubrik winter intern (Greenhouse): School "Other", Degree "Bachelor's Degree", Discipline "Computer Science"; text fields
+  for University, CGPA, Past Internship, Codeforces, Codechef; typed-name NDA. The "employed by Rubrik" option is a long
+  sentence: typing "No" in the combobox gives "No options"; clear the filter and click the sentence.
+- Amazon: when the session lapses, sign-in moves to passport.amazon.jobs, which the extension may not be allowed on: hand over.
+  Job questions are native selects (form_input works). Work Eligibility prefills except the government-employee radio.
+- Workday, all tenants: a background tab often times out on screenshots; `find` + `get_page_text` + script still work.
+  Dropdowns: real click on the button, then click the visible `[role=option]` by script; read back every value.
+  `pageFooterNextButton` clicked by script moves through steps and its text is "Submit" on Review.
+  - BlackRock (`blackrock.wd1`, BlackRock_Professional): 4 steps, no question page. How heard: Career Site, then
+    BlackRock Career Site. Disclosures: gender, ethnicity (India list, "I prefer not to answer (India)"), primary nationality
+    (long list; scroll the listbox to reach India), one terms checkbox.
+  - Workday's own tenant (`workday.wd5`, Workday): How heard: Website, then Workday.com (typing a search + Enter picks the
+    first match, e.g. "Career Returners": avoid). Questions 1: 11 dropdowns; relocation has "I am local to where the job is
+    posted"; "do you use the Workday system" has 4 long options; final acknowledgement must be Yes. Questions 2: interview
+    recording consent. Disclosures: gender + privacy/VIBE checkbox.
+  - Zebra: a second application on the same account does not prefill My Information here (typed it all again).
+- TransUnion Associate Developer 19043143: job page says it doesn't exist (closed). NXP: Workday maintenance page again.

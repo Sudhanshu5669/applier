@@ -677,3 +677,8 @@ stopped a duplicate submission.
 - Scan: 0 new, 1 closed (Icertis Intern - AI Engineering, Live row 327 set Closed), **52 of 192 boards errored with HTTP 429 (Workday rate limit again)**. Review list empty.
 - Inbox: 6 threads, 5 already handled; a second Paytm confirmation marked handled (no event). No prep notes. Digest not sent (nothing new once applied roles were excluded). Hackathons/news and web_checks skipped (evening run).
 - Applied-ids built with a temporary TEXTJOIN formula in Changelog!H1:H2 (cleared). Checkout was a detached HEAD; push with `git push origin HEAD:main`.
+
+## 2026-11-22 (/apply + /referrals, one member's machine)
+- 12 applications submitted from local data (Agoda, Rubrik, Hevo, PayPal, Qualcomm x3, Icertis, Amazon, Zebra x2, BlackRock, Workday). The Google Sheets connector wasn't loaded, so **Applied by is not yet marked** for these; that member's Claude will mark them once the connector is on. TransUnion 19043143's job page is gone (Posting should be set Closed).
+- Board findings added to `.claude/skills/apply/boards.md` (PayPal, Icertis Oracle, Agoda, Rubrik, Amazon, BlackRock / Workday / Zebra Workday tenants). NXP Workday showed the maintenance page again.
+- Referral notes: Apollo's search API is now behind Cloudflare Turnstile; use the People UI with filters in the URL (see `linkedin.md`).
