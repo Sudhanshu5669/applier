@@ -5862,5 +5862,9 @@
 "wd:blackrock:R267161|2027": [
 "unclear",
 "no description"
+],
+"wd:crowdstrike:R30257|2027": [
+"reject",
+"asks for 3+ years"
 ]
 }

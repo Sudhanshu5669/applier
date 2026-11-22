@@ -672,3 +672,8 @@ stopped a duplicate submission.
 - Scan: 0 new, 0 closed, **56 of 192 boards errored with HTTP 429 (Workday rate limit again)**. Review list empty; no Sheet rows needed.
 - Inbox: 7 threads, only a Zebra confirmation unseen (already recorded 18 Nov; thread marked handled, no event). No prep notes. Digest sent (4 hackathons; no news picked: only aggregator results). web_checks not rotated.
 - Applied-ids built with a temporary TEXTJOIN formula in Changelog!H1:H4 (cleared after reading). Checkout was a detached HEAD; push with `git push origin HEAD:main`.
+
+## 2026-11-22 (18:00 IST watcher run)
+- Scan: 0 new, 1 closed (Icertis Intern - AI Engineering, Live row 327 set Closed), **52 of 192 boards errored with HTTP 429 (Workday rate limit again)**. Review list empty.
+- Inbox: 6 threads, 5 already handled; a second Paytm confirmation marked handled (no event). No prep notes. Digest not sent (nothing new once applied roles were excluded). Hackathons/news and web_checks skipped (evening run).
+- Applied-ids built with a temporary TEXTJOIN formula in Changelog!H1:H2 (cleared). Checkout was a detached HEAD; push with `git push origin HEAD:main`.
