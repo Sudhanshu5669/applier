@@ -678,12 +678,11 @@ stopped a duplicate submission.
 - Inbox: 6 threads, 5 already handled; a second Paytm confirmation marked handled (no event). No prep notes. Digest not sent (nothing new once applied roles were excluded). Hackathons/news and web_checks skipped (evening run).
 - Applied-ids built with a temporary TEXTJOIN formula in Changelog!H1:H2 (cleared). Checkout was a detached HEAD; push with `git push origin HEAD:main`.
 
-<<<<<<< Updated upstream
 ## 2026-11-22 (/apply + /referrals, one member's machine)
 - 12 applications submitted from local data (Agoda, Rubrik, Hevo, PayPal, Qualcomm x3, Icertis, Amazon, Zebra x2, BlackRock, Workday). The Google Sheets connector wasn't loaded, so **Applied by is not yet marked** for these; that member's Claude will mark them once the connector is on. TransUnion 19043143's job page is gone (Posting should be set Closed).
 - Board findings added to `.claude/skills/apply/boards.md` (PayPal, Icertis Oracle, Agoda, Rubrik, Amazon, BlackRock / Workday / Zebra Workday tenants). NXP Workday showed the maintenance page again.
 - Referral notes: Apollo's search API is now behind Cloudflare Turnstile; use the People UI with filters in the URL (see `linkedin.md`).
-=======
+
 ## 2026-11-22 (Sudhanshu: /apply + priority companies)
 - Apply: 3 applied (Agoda SWE Internship 2027 Live 320, Rubrik Winter Intern 8166523 Live 324, Zebra intern JR103237 Live 326),
   TransUnion 19043143 (Live 267) set Closed, 12 skipped on years/degree rules. Board notes for Agoda, Rubrik intern form,
@@ -695,4 +694,3 @@ stopped a duplicate submission.
   A dry run found 0 matches and 5 review-list titles; Oracle states "Career Level - IC1" for entry level, IC2+ is experienced.
 - New company `yamaha-motor-solutions` (no API, tier -1 from old fresher listings). scan-jobs step 4 now checks unscanned
   priority companies every morning run, on top of the 8-company rotation.
->>>>>>> Stashed changes

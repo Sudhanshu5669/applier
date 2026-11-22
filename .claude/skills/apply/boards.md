@@ -374,7 +374,6 @@ General:
   Opening the same URL in a fresh group kept the Workday sign-in.
 
 ## Notes from 2026-11-22
-<<<<<<< Updated upstream
 - PayPal (Eightfold): "How did you hear" is two-level now (Direct Source Candidates, then a "PayPal Career site" radio).
   Country India adds Local/Given/Family name, Address Line 1, City, Postal Code (no State), then Phone Country Code,
   Device Type and Number. A phone typed right after picking the device type kept a stale "cannot be left blank"
@@ -403,7 +402,6 @@ General:
     recording consent. Disclosures: gender + privacy/VIBE checkbox.
   - Zebra: a second application on the same account does not prefill My Information here (typed it all again).
 - TransUnion Associate Developer 19043143: job page says it doesn't exist (closed). NXP: Workday maintenance page again.
-=======
 - Greenhouse job-boards (Agoda, Rubrik embed): the phone Country picker is a search; typing "India" picked +246 (British
   Indian Ocean Territory). Search "+91" and click "India +91". react-select questions: "type + Enter" sometimes left the
   field empty; clicking the visible option after a `find`-ref click on the combobox worked every time. Read all answers
@@ -422,4 +420,3 @@ General:
   Keyword box to find a role (the job URL is `#/job/<uuid>`). Apply needs an email-code login that creates a Moka account
   on first sign-in (the person does it).
 - TransUnion: a gone posting answers the jd.py API with 403 (not 404); the page shows "doesn't exist".
->>>>>>> Stashed changes
