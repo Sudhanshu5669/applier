@@ -667,3 +667,8 @@ stopped a duplicate submission.
 - Scan: 1 new (BlackRock Software Engineer (Python,SQL,React) PMG R264722, Live row 329, fits Sudhanshu + Abhinav), 1 closed (BlackRock R265956, already Closed), **49 of 192 boards errored with HTTP 429 (Workday rate limit again)**. Review list: BlackRock Python Developer (Securities Lending) 3+ yrs and AI/ML Engineer 5+ yrs rejected.
 - Inbox: 7 threads, all already handled, no updates; no prep notes. Digest sent (BlackRock). Hackathons/news and web_checks skipped (evening run).
 - Checkout was a detached HEAD; push with `git push origin HEAD:main`.
+
+## 2026-11-22 (08:00 IST watcher run)
+- Scan: 0 new, 0 closed, **56 of 192 boards errored with HTTP 429 (Workday rate limit again)**. Review list empty; no Sheet rows needed.
+- Inbox: 7 threads, only a Zebra confirmation unseen (already recorded 18 Nov; thread marked handled, no event). No prep notes. Digest sent (4 hackathons; no news picked: only aggregator results). web_checks not rotated.
+- Applied-ids built with a temporary TEXTJOIN formula in Changelog!H1:H4 (cleared after reading). Checkout was a detached HEAD; push with `git push origin HEAD:main`.
