@@ -23,6 +23,11 @@ and `references/sheets.md` before the first Sheet call.
    Fetch the careers page (from `data/companies.json`) with WebFetch. Add any open
    entry-level India role to `data/manual_jobs.json`; mark a manual job `"status": "closed"`
    when its page is gone. Update `web_checks.json`.
+   On the morning run, also check every unscanned company whose name matches a member's
+   `priority_companies` in `team.toml` (Yamaha Motor Solutions India today), on top of the 8: those
+   members want such roles the same day. Its careers page often lists nothing readable; then also try
+   one WebSearch for "<company> fresher software engineer India" limited to the last week, and add only
+   a posting you could open on the company's own site or a job board's live page.
 5. **Sheet sync**: `team.toml` has the sheet id.
    - `get_values` on `'Live'!A:Z` and `'Backup'!A:Z`; collect the `Job ID` column into a file.
    - `python3 scripts/sheet_rows.py --existing <file>` gives rows to append, closed ids, and

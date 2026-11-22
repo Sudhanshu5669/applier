@@ -393,10 +393,21 @@ def main():
     # How entry level the role really is comes first, then interns, then the member's focus,
     # and only then pay. Sorting by pay alone buried the 2027 intern and new-grad postings
     # under big-name "SDE I" roles that screen for a year of professional experience.
-    roles.sort(key=lambda j: (grade(j), interns_first(j), focus(j), -tier(j), j["company"], j["title"]))
-    roles = roles[:MAX_ROLES]   # the rest are not marked emailed, so the next digest has them
-    at_grade = lambda n: [j for j in roles if grade(j) == n]
+    # Companies the member asked to hear about first (team.toml `priority_companies`, regexes on
+    # the company name): listed in their own section at the top, named in the subject, and never
+    # cut by MAX_ROLES.
+    priority = m.get("priority_companies", [])
+    pri = lambda j: any(re.search(p, j["company"], re.I) for p in priority)
+    roles.sort(key=lambda j: (0 if pri(j) else 1, grade(j), interns_first(j), focus(j), -tier(j), j["company"], j["title"]))
+    first = [j for j in roles if pri(j)]
+    roles = first + [j for j in roles if not pri(j)][:max(MAX_ROLES - len(first), 0)]
+    # the rest are not marked emailed, so the next digest has them
+    at_grade = lambda n: [j for j in roles if grade(j) == n and not pri(j)]
+    level = {0: "entry level", 1: "asks for about a year", 2: "level not stated"}
     sections = [(t, sub, js) for t, sub, js in (
+        ("Priority companies", "Roles that fit you at the companies you asked to hear about first ("
+         + ", ".join(dict.fromkeys(short_company(j["company"]) + ": " + level.get(grade(j), "") for j in first)) + ")",
+         first),
         ("Entry level and interns", "Interns first, then new-grad and 0-2 year postings", at_grade(0)),
         ("Asks for about a year", "Worth a shot, but these screen for a year of paid work", at_grade(1)),
         ("Level not stated", "The description never said; check the posting before spending time", at_grade(2))) if js]
@@ -413,7 +424,8 @@ def main():
     lead = list(dict.fromkeys(by_pay))[:3]
     more = len(names) - len(lead)
     big = x["big"]
-    stats = [f"{len(x['urgent'])} due within 48 hours" if x["urgent"] else "",
+    stats = [f"{len(first)} at priority companies" if first else "",
+             f"{len(x['urgent'])} due within 48 hours" if x["urgent"] else "",
              f"{len(x['outcomes'])} decision{'' if len(x['outcomes']) == 1 else 's'}" if x["outcomes"] else "",
              f"{len(top)} best fit" if top else "",
              f"{sum(tier(j) >= 2 for j in roles)} pay ₹20 LPA+" if n else "",
@@ -422,6 +434,10 @@ def main():
     stats = " · ".join(s for s in stats if s)
 
     subject = []
+    if first:
+        j0 = first[0]
+        subject.append(f"PRIORITY: {short_company(j0['company'])} {j0['title']}"
+                       + (f" (+{len(first) - 1} more)" if len(first) > 1 else ""))
     for u in x["urgent"][:2]:
         what = "test" if u["stage"] == "oa" else "interview"
         subject.append(f"{short_company(u['company'])} {what} {inbox.short_day(u.get('due'))}")
@@ -435,11 +451,12 @@ def main():
         subject.append(f"{len(x['fresh'])} application updates")
     if not subject and (x["events"] or x["news"]):
         subject.append("Hackathons and news for you")
-    if x["urgent"]:
+    if x["urgent"] and not first:
         subject[0] = "Due soon: " + subject[0]
     subject = " · ".join(subject)
 
-    headline = (f"{n} role{'' if n == 1 else 's'} to apply to" if n and not (x["urgent"] or big)
+    headline = (f"{short_company(first[0]['company'])} has a role for you" if first
+                else f"{n} role{'' if n == 1 else 's'} to apply to" if n and not (x["urgent"] or big)
                 else "something needs you soon" if x["urgent"]
                 else "news on your applications" if big else "here's your update")
     preview = stats + (". Top: " + ", ".join(names[:4]) if names else "")

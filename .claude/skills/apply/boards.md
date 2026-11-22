@@ -374,6 +374,7 @@ General:
   Opening the same URL in a fresh group kept the Workday sign-in.
 
 ## Notes from 2026-11-22
+<<<<<<< Updated upstream
 - PayPal (Eightfold): "How did you hear" is two-level now (Direct Source Candidates, then a "PayPal Career site" radio).
   Country India adds Local/Given/Family name, Address Line 1, City, Postal Code (no State), then Phone Country Code,
   Device Type and Number. A phone typed right after picking the device type kept a stale "cannot be left blank"
@@ -402,3 +403,23 @@ General:
     recording consent. Disclosures: gender + privacy/VIBE checkbox.
   - Zebra: a second application on the same account does not prefill My Information here (typed it all again).
 - TransUnion Associate Developer 19043143: job page says it doesn't exist (closed). NXP: Workday maintenance page again.
+=======
+- Greenhouse job-boards (Agoda, Rubrik embed): the phone Country picker is a search; typing "India" picked +246 (British
+  Indian Ocean Territory). Search "+91" and click "India +91". react-select questions: "type + Enter" sometimes left the
+  field empty; clicking the visible option after a `find`-ref click on the combobox worked every time. Read all answers
+  back from `[class*=single-value]` before Submit; stale "This field is required" banners don't block the submit.
+- Agoda (`job-boards.greenhouse.io/agoda`): intern form asks internship dates (free text), Gurgaon 2 days/week, relocation
+  (three options about self-funding the move), 6-month availability, university No Objection Certificate, a data-sharing
+  consent (No is accepted), gender, "read our Engineering blog", Booking Holdings employment, SMS, newsletters, source
+  ("Direct to Careers at Agoda") and Deloitte association. Education is only an end month/year. Intern postings carry a
+  registration deadline in the description: check it first.
+- Rubrik winter-intern form (embed URL) adds required free-text boxes: University, CGPA, Past Internship, Codeforces and
+  Codechef ratings, typed-name NDA; then onsite Jan-May availability, privacy acknowledgement (only "Yes"), current
+  employer, and a "never employed by Rubrik" option. School list has no Indian colleges: "Other".
+- Zebra: `useMyLastApplication` reattaches the last resume (like Visa): delete it on My Experience and upload the current one.
+  On 2026-11-21 the scanner closed the nine 18 Nov intern reqs and JR103237 appeared (same title).
+- Tesla India (`hire-r1.mokahr.com/social-recruitment/tesla/100004142`): job list loads from the category page; use the
+  Keyword box to find a role (the job URL is `#/job/<uuid>`). Apply needs an email-code login that creates a Moka account
+  on first sign-in (the person does it).
+- TransUnion: a gone posting answers the jd.py API with 403 (not 404); the page shows "doesn't exist".
+>>>>>>> Stashed changes

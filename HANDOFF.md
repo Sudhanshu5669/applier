@@ -4,7 +4,7 @@ Where the project stands, for the next session (yours, a teammate's, or the clou
 Read this first; update it before you finish. Personal resume status lives in `me/NOTES.md`
 on each person's machine, never here.
 
-_Last updated: 2026-11-20 (18:00 watcher run, see end); earlier 2026-11-19 (Sudhanshu: apply 4 applied, 2 set Closed, 5 skipped; referrals 2 drafts; and 08:00 watcher run; see end); earlier 2026-11-11 (evening watcher run, see end; apply: Barclays Software Engineer JR-0000105230 via Workday, Barclays form notes in boards.md); earlier 2026-11-10 (Workday `extra_sites` added, Visa now scans Visa_Talent_Portal: 6 Live rows 277-282; new filter drops internships naming a past program year; apply: Visa ×2; referrals: Visa, 2 emails from posts); earlier 2026-11-07 (apply: Salesforce AMTS JR356580 via Workday, 1 applied; Salesforce Workday notes in boards.md; jobs.json had JR356580 closed since 17 Oct though it was live with an 8 Nov deadline, so the scanner may misread Salesforce postings as closed); earlier 2026-11-04 (evening watcher run, see end); earlier 2026-10-30 (apply: 6 applied, 2 closed, 1 waiting on sign-in; Cisco alert can be silenced, Google profile checks noted in boards.md; earlier 2026-10-28: apply: Stripe ×2 via Greenhouse embed, board notes added; referrals: IBM 1 role, 5 contacts with email (RocketReach, Abhinav's choice), 8 Gmail drafts; LinkedIn monthly search limit reached; earlier 2026-10-27: HTML email digest; title rules + email digest, see end; earlier, cloud watcher scan: 1 new on Live (Salesforce Software Engineering MTS, Hyderabad), 4 closed (Pure Storage MTS-Exa, Salesforce MTS Backend, HPE WLAN Engineer, TI Applications Engineer not in Sheet), 2 review-list roles rejected (Highradius SRE, Barclays Devops Engineer), 0 board errors; web_checks rotated for 8 companies: Apple and athenahealth postings gone, Cornerstone page blank, AryaXAI intern page unverified)._
+_Last updated: 2026-11-22 (Sudhanshu: apply 3 applied; priority companies Oracle/Samsung/Yamaha in the digest; Oracle board added; see end); earlier 2026-11-20 (18:00 watcher run, see end); earlier 2026-11-19 (Sudhanshu: apply 4 applied, 2 set Closed, 5 skipped; referrals 2 drafts; and 08:00 watcher run; see end); earlier 2026-11-11 (evening watcher run, see end; apply: Barclays Software Engineer JR-0000105230 via Workday, Barclays form notes in boards.md); earlier 2026-11-10 (Workday `extra_sites` added, Visa now scans Visa_Talent_Portal: 6 Live rows 277-282; new filter drops internships naming a past program year; apply: Visa ×2; referrals: Visa, 2 emails from posts); earlier 2026-11-07 (apply: Salesforce AMTS JR356580 via Workday, 1 applied; Salesforce Workday notes in boards.md; jobs.json had JR356580 closed since 17 Oct though it was live with an 8 Nov deadline, so the scanner may misread Salesforce postings as closed); earlier 2026-11-04 (evening watcher run, see end); earlier 2026-10-30 (apply: 6 applied, 2 closed, 1 waiting on sign-in; Cisco alert can be silenced, Google profile checks noted in boards.md; earlier 2026-10-28: apply: Stripe ×2 via Greenhouse embed, board notes added; referrals: IBM 1 role, 5 contacts with email (RocketReach, Abhinav's choice), 8 Gmail drafts; LinkedIn monthly search limit reached; earlier 2026-10-27: HTML email digest; title rules + email digest, see end; earlier, cloud watcher scan: 1 new on Live (Salesforce Software Engineering MTS, Hyderabad), 4 closed (Pure Storage MTS-Exa, Salesforce MTS Backend, HPE WLAN Engineer, TI Applications Engineer not in Sheet), 2 review-list roles rejected (Highradius SRE, Barclays Devops Engineer), 0 board errors; web_checks rotated for 8 companies: Apple and athenahealth postings gone, Cornerstone page blank, AryaXAI intern page unverified)._
 
 ## IDs
 
@@ -678,7 +678,21 @@ stopped a duplicate submission.
 - Inbox: 6 threads, 5 already handled; a second Paytm confirmation marked handled (no event). No prep notes. Digest not sent (nothing new once applied roles were excluded). Hackathons/news and web_checks skipped (evening run).
 - Applied-ids built with a temporary TEXTJOIN formula in Changelog!H1:H2 (cleared). Checkout was a detached HEAD; push with `git push origin HEAD:main`.
 
+<<<<<<< Updated upstream
 ## 2026-11-22 (/apply + /referrals, one member's machine)
 - 12 applications submitted from local data (Agoda, Rubrik, Hevo, PayPal, Qualcomm x3, Icertis, Amazon, Zebra x2, BlackRock, Workday). The Google Sheets connector wasn't loaded, so **Applied by is not yet marked** for these; that member's Claude will mark them once the connector is on. TransUnion 19043143's job page is gone (Posting should be set Closed).
 - Board findings added to `.claude/skills/apply/boards.md` (PayPal, Icertis Oracle, Agoda, Rubrik, Amazon, BlackRock / Workday / Zebra Workday tenants). NXP Workday showed the maintenance page again.
 - Referral notes: Apollo's search API is now behind Cloudflare Turnstile; use the People UI with filters in the URL (see `linkedin.md`).
+=======
+## 2026-11-22 (Sudhanshu: /apply + priority companies)
+- Apply: 3 applied (Agoda SWE Internship 2027 Live 320, Rubrik Winter Intern 8166523 Live 324, Zebra intern JR103237 Live 326),
+  TransUnion 19043143 (Live 267) set Closed, 12 skipped on years/degree rules. Board notes for Agoda, Rubrik intern form,
+  Zebra resume reattach, Tesla mokahr in boards.md.
+- New member option `priority_companies` in team.toml (regexes on company name). `digest.py` lists fitting roles at those
+  companies first in a "Priority companies" section, never cuts them at MAX_ROLES, and leads the subject with
+  "PRIORITY: <company> <title>". Sudhanshu: Oracle, Samsung, Yamaha.
+- Oracle now has a board: Oracle Recruiting Cloud `eeho.fa.us2.oraclecloud.com`, site `CX_45001` (the old web check got 403).
+  A dry run found 0 matches and 5 review-list titles; Oracle states "Career Level - IC1" for entry level, IC2+ is experienced.
+- New company `yamaha-motor-solutions` (no API, tier -1 from old fresher listings). scan-jobs step 4 now checks unscanned
+  priority companies every morning run, on top of the 8-company rotation.
+>>>>>>> Stashed changes

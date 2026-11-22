@@ -468,9 +468,14 @@
    "Backend"
   ],
   "where": "Bengaluru · Noida",
-  "careers": "https://www.oracle.com/careers/students-grads/",
-  "ats": null,
-  "notes": "Grad roles are posted on the students page; the OCI cloud teams pay the most",
+  "careers": "https://careers.oracle.com/jobs/#en/sites/jobsearch",
+  "ats": {
+   "type": "oracle_hcm",
+   "host": "eeho.fa.us2.oraclecloud.com",
+   "site": "CX_45001",
+   "key": "oracle"
+  },
+  "notes": "Grad roles are posted on the students page; the OCI cloud teams pay the most. Scanned via Oracle Recruiting Cloud (site CX_45001) since 2026-11-22.",
   "startup": false
  },
  {
@@ -4583,6 +4588,21 @@
    "site": "Ext"
   },
   "notes": "",
+  "startup": false
+ },
+ {
+  "id": "yamaha-motor-solutions",
+  "name": "Yamaha Motor Solutions India",
+  "segment": "main",
+  "tier": -1,
+  "pay": "Fresher trainee packages reported around ₹4 LPA (older listings).",
+  "tags": [
+   "Backend"
+  ],
+  "where": "Faridabad · Noida · Chennai",
+  "careers": "https://www.ymsli.com/careers",
+  "ats": null,
+  "notes": "Yamaha's India IT arm. No readable job-board API; fresher drives have gone through Naukri. Priority company for Sudhanshu: check every morning run.",
   "startup": false
  }
 ]
