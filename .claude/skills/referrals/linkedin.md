@@ -125,3 +125,8 @@ Notes on LinkedIn's pages, learned while finding referral contacts. Nothing pers
 - 1st-degree searches for Zebra, BlackRock, Workday, Agoda, Rubrik, Qualcomm, Icertis, PayPal found no current employees
   (one ex-BlackRock). `"<domain>" referral` post search for zebra/blackrock/workday/agoda/rubrik/qualcomm gave only
   sales/PM postings abroad, scam warnings or aggregator lists (careers@ inboxes of 40 companies): not usable.
+- ContactOut (2026-11-22): search URL `contactout.com/dashboard/search?company=<name>&location=India&title=Software%20Engineer&page=1`;
+  each card's "reveal" button (find gives the ref) shows work + personal addresses inline. The free plan revealed 5 people,
+  then clicks silently did nothing. Cards show "Intern at <company>" history, handy for picking ex-interns as referrers.
+- Amazon post search `"amazon.com" referral SDE` (by date) surfaced an Amazon engineer's post naming a recruiter's
+  address for SDE-1 referrals; other hits were aggregators/content creators listing HR emails (not usable).
