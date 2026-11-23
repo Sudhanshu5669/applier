@@ -14,3 +14,6 @@ record.json
 /AGENTS.md
 # Personal resumes/exports dropped here by hand; never commit.
 /data and context/
+
+# Workday sitemap cache (scripts/applier/ats.py), reused for 3 hours within a watcher run
+data/cache/

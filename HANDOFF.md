@@ -4,7 +4,7 @@ Where the project stands, for the next session (yours, a teammate's, or the clou
 Read this first; update it before you finish. Personal resume status lives in `me/NOTES.md`
 on each person's machine, never here.
 
-_Last updated: 2026-11-22 (Sudhanshu: apply 3 applied; priority companies Oracle/Samsung/Yamaha in the digest; Oracle board added; see end); earlier 2026-11-20 (18:00 watcher run, see end); earlier 2026-11-19 (Sudhanshu: apply 4 applied, 2 set Closed, 5 skipped; referrals 2 drafts; and 08:00 watcher run; see end); earlier 2026-11-11 (evening watcher run, see end; apply: Barclays Software Engineer JR-0000105230 via Workday, Barclays form notes in boards.md); earlier 2026-11-10 (Workday `extra_sites` added, Visa now scans Visa_Talent_Portal: 6 Live rows 277-282; new filter drops internships naming a past program year; apply: Visa ×2; referrals: Visa, 2 emails from posts); earlier 2026-11-07 (apply: Salesforce AMTS JR356580 via Workday, 1 applied; Salesforce Workday notes in boards.md; jobs.json had JR356580 closed since 17 Oct though it was live with an 8 Nov deadline, so the scanner may misread Salesforce postings as closed); earlier 2026-11-04 (evening watcher run, see end); earlier 2026-10-30 (apply: 6 applied, 2 closed, 1 waiting on sign-in; Cisco alert can be silenced, Google profile checks noted in boards.md; earlier 2026-10-28: apply: Stripe ×2 via Greenhouse embed, board notes added; referrals: IBM 1 role, 5 contacts with email (RocketReach, Abhinav's choice), 8 Gmail drafts; LinkedIn monthly search limit reached; earlier 2026-10-27: HTML email digest; title rules + email digest, see end; earlier, cloud watcher scan: 1 new on Live (Salesforce Software Engineering MTS, Hyderabad), 4 closed (Pure Storage MTS-Exa, Salesforce MTS Backend, HPE WLAN Engineer, TI Applications Engineer not in Sheet), 2 review-list roles rejected (Highradius SRE, Barclays Devops Engineer), 0 board errors; web_checks rotated for 8 companies: Apple and athenahealth postings gone, Cornerstone page blank, AryaXAI intern page unverified)._
+_Last updated: 2026-11-23 (Sudhanshu: Workday 429s fixed with sitemap scanning in morning/evening halves, see end); earlier 2026-11-22 (Sudhanshu: apply 3 applied; priority companies Oracle/Samsung/Yamaha in the digest; Oracle board added; see end); earlier 2026-11-20 (18:00 watcher run, see end); earlier 2026-11-19 (Sudhanshu: apply 4 applied, 2 set Closed, 5 skipped; referrals 2 drafts; and 08:00 watcher run; see end); earlier 2026-11-11 (evening watcher run, see end; apply: Barclays Software Engineer JR-0000105230 via Workday, Barclays form notes in boards.md); earlier 2026-11-10 (Workday `extra_sites` added, Visa now scans Visa_Talent_Portal: 6 Live rows 277-282; new filter drops internships naming a past program year; apply: Visa ×2; referrals: Visa, 2 emails from posts); earlier 2026-11-07 (apply: Salesforce AMTS JR356580 via Workday, 1 applied; Salesforce Workday notes in boards.md; jobs.json had JR356580 closed since 17 Oct though it was live with an 8 Nov deadline, so the scanner may misread Salesforce postings as closed); earlier 2026-11-04 (evening watcher run, see end); earlier 2026-10-30 (apply: 6 applied, 2 closed, 1 waiting on sign-in; Cisco alert can be silenced, Google profile checks noted in boards.md; earlier 2026-10-28: apply: Stripe ×2 via Greenhouse embed, board notes added; referrals: IBM 1 role, 5 contacts with email (RocketReach, Abhinav's choice), 8 Gmail drafts; LinkedIn monthly search limit reached; earlier 2026-10-27: HTML email digest; title rules + email digest, see end; earlier, cloud watcher scan: 1 new on Live (Salesforce Software Engineering MTS, Hyderabad), 4 closed (Pure Storage MTS-Exa, Salesforce MTS Backend, HPE WLAN Engineer, TI Applications Engineer not in Sheet), 2 review-list roles rejected (Highradius SRE, Barclays Devops Engineer), 0 board errors; web_checks rotated for 8 companies: Apple and athenahealth postings gone, Cornerstone page blank, AryaXAI intern page unverified)._
 
 ## IDs
 
@@ -704,3 +704,28 @@ stopped a duplicate submission.
 - Scan: 5 new on Live (rows 330-334: Amazon SDE Shiptech and New Relic Software Engineer 1 fit Sudhanshu + Abhinav; APT Portfolio DevOps, CRED fraud analytics engineer, Google SWE II Cloud Abhinav only; Commvault x2 already in Sheet), 6 set Closed (Pure Storage MTS-Perf 99, Meraki Labs x2 84/174, Rubrik Core Services 205, Razorpay Frontend 259, Workday AI Platforms 325), **53 of 193 boards errored with HTTP 429 (Workday rate limit again)**. Review list (LinkedIn test posting, ServiceNow Go/K8s 2+ yrs, NetApp IT infra, APT Network Engineer) all rejected.
 - Inbox: Cisco Full Stack 2029300 rejected 23 Nov (Live S298); Zebra, Rubrik, Paytm x2, Agoda x2 and Amex mails already known. No prep notes. Digest sent (Amazon, New Relic, 1 rejection). Hackathons/news and web_checks skipped (evening run).
 - Helper formulas in Changelog!H1:H10 used and cleared. Checkout was a detached HEAD; push with `git push origin HEAD:main`.
+
+## 2026-11-23 Workday 429s: cause and new Workday scanning (Sudhanshu's machine)
+- Every watcher run since 17 Nov 18:00 lost 49-60 of the 66 Workday boards to HTTP 429. Not the cloud IP: a local
+  dry run failed 53 of 66 the same way. Workday's job API is now behind Cloudflare; a non-browser client gets only a
+  few requests per several minutes per IP, counted across all of myworkdayjobs.com, and repeated 429s extend the block
+  (this machine stayed blocked >10 min after testing). Python urllib is refused where a lone curl got through; not
+  worked around on purpose.
+- New Workday path (`scripts/applier/ats.py`, `scripts/scan.py`):
+  - Each site is listed from its sitemap (`https://<host>/<site>/siteMap.xml`, one request lists every posting; Cisco
+    1390) instead of 20-posting API pages. India is read from the URL's location slug (`_slug_in_india`; misses a
+    posting whose *primary* location is abroad). Titles from slugs are replaced by the stored title for known jobs and
+    by the posting's own title/locations when a new one is described.
+  - All Workday requests go through `_wd_http`: one at a time, 20 s apart (`APPLIER_WD_GAP`), in a single-thread lane
+    beside the other boards. A 429 waits 180 s and retries once; a second 429 pauses Workday for the rest of the run.
+  - Halves: `--workday auto` (default) scans the morning half before 13:00 IST and the evening half after (35/31 boards,
+    stable crc32 split); `--only` implies all; `--workday all|am|pm|none` overrides. Skipped boards keep their roles.
+  - An open job missing from a sitemap is closed only if its own page answers 404/410/400 (`workday_alive`); NVIDIA's
+    sitemap listed only 100 of ~2000 postings. Sitemaps with a round count are printed as maybe cut short; set
+    `"list": "search"` on such a tenant's `ats` to use the old API sweep (also paced) instead.
+  - A description that hits a 429 is no longer judged blind and cached; the job is retried next run.
+  - Sitemaps are cached 3 h in git-ignored `data/cache/` so the second scan.py in a watcher run costs nothing.
+- Tested offline with Workday mocked (listing, ids, closing, new-job titles). **Not yet verified live**: this machine
+  was still blocked. The 2026-11-24 08:00 watcher run is the first real test; check its `Workday:` summary line and
+  any round-count sitemaps.
+- `scripts/jd.py` and `scan.py` now read files as UTF-8 (jd.py crashed on Windows without PYTHONUTF8=1).

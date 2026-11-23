@@ -7,11 +7,14 @@ board exposes one ("" otherwise).
 """
 
 import json
+import os
 import re
+import threading
 import time
 import urllib.error
 import urllib.parse
 import urllib.request
+from pathlib import Path
 
 UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126 Safari/537.36"
 TIMEOUT = 25
@@ -36,8 +39,9 @@ def _down_error(url, final_url="", code=None):
     return None
 
 
-def http(url, data=None, headers=None, retries=2, raw=False):
-    """GET (or POST JSON when data is given) and parse the JSON reply; raw=True returns the text."""
+def http(url, data=None, headers=None, retries=2, raw=False, wait_on_429=True):
+    """GET (or POST JSON when data is given) and parse the JSON reply; raw=True returns the text.
+    wait_on_429=False raises on the first HTTP 429 (Workday paces itself, see _wd_http)."""
     hdrs = {"User-Agent": UA, "Accept": "text/html" if raw else "application/json"}
     if data is not None:
         data = json.dumps(data).encode()
@@ -58,7 +62,7 @@ def http(url, data=None, headers=None, retries=2, raw=False):
                 raise down from e
             if e.code in (404, 400, 401, 403, 410, 422):
                 raise FetchError(f"HTTP {e.code} {url}") from e
-            if attempt == retries:
+            if attempt == retries or (e.code == 429 and not wait_on_429):
                 raise FetchError(f"HTTP {e.code} {url}") from e
             if e.code == 429:
                 time.sleep(8 * (attempt + 1))
@@ -167,13 +171,146 @@ def _workday_sites(cfg):
     return [cfg["site"], *cfg.get("extra_sites", [])]
 
 
+# Since 17 Nov 2026 myworkdayjobs.com sits behind Cloudflare, which allows a non-browser client only a
+# few requests per several minutes per IP, counted across every tenant. The old sweep (20 postings per
+# request, ten boards at once) lost ~55 of 66 boards to HTTP 429 every run. So: every Workday request
+# goes through _wd_http (one at a time, WD_GAP seconds apart); a board is read from its sitemap (one
+# request lists every posting); and a second 429 in a row pauses Workday for the rest of the run.
+WD_GAP = float(os.environ.get("APPLIER_WD_GAP", 20))
+WD_COOLDOWN = 180
+WD_PAUSED = "HTTP 429 (Workday paused for the rest of this run)"
+_wd_lock = threading.Lock()
+_wd_state = {"last": 0.0, "paused": False, "requests": 0, "round_sitemaps": []}
+CACHE = Path(__file__).resolve().parents[2] / "data" / "cache" / "workday"
+CACHE_HOURS = 3  # a second scan.py in the same watcher run reuses the sitemaps instead of refetching
+
+
+def _wd_http(url, data=None, raw=False):
+    """One request to myworkdayjobs.com, paced. On HTTP 429 wait WD_COOLDOWN and try once more;
+    a second 429 pauses Workday for the rest of the run (later calls fail at once)."""
+    with _wd_lock:
+        for attempt in range(2):
+            if _wd_state["paused"]:
+                raise FetchError(f"{WD_PAUSED} {url}")
+            wait = _wd_state["last"] + WD_GAP - time.time()
+            if wait > 0:
+                time.sleep(wait)
+            try:
+                _wd_state["requests"] += 1
+                return http(url, data=data, raw=raw, retries=1, wait_on_429=False)
+            except FetchError as e:
+                if not str(e).startswith("HTTP 429"):
+                    raise
+                if attempt == 1:
+                    _wd_state["paused"] = True
+                    raise FetchError(f"{WD_PAUSED} {url}") from e
+                time.sleep(WD_COOLDOWN)
+            finally:
+                _wd_state["last"] = time.time()
+
+
+def workday_stats():
+    return dict(_wd_state)
+
+
 def workday(cfg):
     """cfg: host (e.g. nvidia.wd5.myworkdayjobs.com), tenant, site, optional extra_sites.
-    Sweeps searchText 'India' (Workday's full-text search covers location), up to 1000 postings per site."""
+    Lists India postings from each site's sitemap (one request per site). A tenant whose sitemap
+    is cut short ("list": "search" in cfg) is swept with the jobs API instead, newest first."""
     host, tenant = cfg["host"], cfg["tenant"]
     out, seen = [], set()
     for site in _workday_sites(cfg):
-        out.extend(_workday_site(cfg, host, tenant, site, seen))
+        if cfg.get("list") == "search":
+            out.extend(_workday_site(cfg, host, tenant, site, seen))
+        else:
+            out.extend(_workday_sitemap(cfg, host, tenant, site, seen))
+    return out
+
+
+def workday_alive(cfg, rec):
+    """Is a known posting still up? True / False (gone) / None (couldn't tell: leave it as it is).
+    Used for open jobs missing from a sitemap, since some tenants' sitemaps are cut short
+    (NVIDIA's listed 100 of ~2000 postings on 23 Nov 2026)."""
+    if not rec.get("_ref"):
+        return None
+    site = rec.get("_site") or cfg["site"]
+    try:
+        d = _wd_http(f"https://{cfg['host']}/wday/cxs/{cfg['tenant']}/{site}{rec['_ref']}")
+    except FetchError as e:
+        return False if re.match(r"HTTP (400|404|410)\b", str(e)) else None
+    return bool(d.get("jobPostingInfo"))
+
+
+def _workday_ref(path):
+    """Requisition id from a posting path: /job/Pune-India/Software-Engineer_R-290463 -> R-290463.
+    Workday adds -1, -2 when a requisition is reposted (Cisco _2014526-1); the id has no suffix."""
+    suffix = path.rsplit("_", 1)[-1] if "_" in path else path.rsplit("/", 1)[-1]
+    return re.sub(r"-\d{1,2}$", "", suffix)
+
+
+def _sitemap_urls(host, site):
+    key = CACHE / f"{host}_{site}.json"
+    try:
+        cached = json.loads(key.read_text(encoding="utf-8"))
+        if time.time() - cached["at"] < CACHE_HOURS * 3600:
+            return cached["urls"]
+    except (OSError, ValueError, KeyError):
+        pass
+    xml = _wd_http(f"https://{host}/{site}/siteMap.xml", raw=True)
+    urls = [urllib.parse.unquote(u) for u in re.findall(r"<loc>\s*([^<\s]+)\s*</loc>", xml)]
+    if not urls and "<urlset" not in xml:
+        raise FetchError(f"no sitemap at https://{host}/{site}/siteMap.xml")
+    if urls and len(urls) % 100 == 0:
+        _wd_state["round_sitemaps"].append(f"{host.split('.')[0]}/{site} ({len(urls)})")  # maybe cut short
+    CACHE.mkdir(parents=True, exist_ok=True)
+    key.write_text(json.dumps({"at": time.time(), "urls": urls}), encoding="utf-8")
+    return urls
+
+
+def _slug_in_india(place):
+    """India test for a sitemap location slug ("Bangalore-India", "INDPune", "MumbaiIND", "Noida").
+    Stricter than filters.is_india: a bare "IN" there is Indiana ("Fort-Wayne-IN"), and "india"
+    must be a whole word ("Indianapolis")."""
+    from applier.filters import INDIA_PLACES
+    low = place.lower()
+    # "IND" in capitals, alone or glued to a city: "INDPune", "MumbaiIND", "IND Trivandrum".
+    if re.search(r"\bindia\b", low) or re.search(r"(?:^|\s|[a-z])IND(?:$|\s|[A-Z])", place):
+        return True
+    return any(p in low for p in INDIA_PLACES if p != "india")
+
+
+def _workday_sitemap(cfg, host, tenant, site, seen):
+    out = []
+    for u in _sitemap_urls(host, site):
+        # https://host/<site>/job/<primary location>/<Title-With-Dashes>_<requisition>
+        path = "/job/" + u.split("/job/", 1)[1] if "/job/" in u else ""
+        parts = path.split("/")
+        if len(parts) < 4:
+            continue
+        place = re.sub(r"[-\s]+", " ", parts[2]).strip()
+        if not _slug_in_india(place):
+            continue
+        ref = _workday_ref(path)
+        jid = f"wd:{tenant}:{ref}"
+        if jid in seen:
+            continue
+        seen.add(jid)
+        slug = parts[3].rsplit("_", 1)[0] if "_" in parts[3] else parts[3]
+        rec = {
+            "id": jid,
+            # The sitemap gives the title as a URL slug (punctuation gone); describe() puts the
+            # real title and every location back, and scan.py keeps a known job's stored title.
+            "title": re.sub(r"[-\s]+", " ", slug).strip(),
+            "location": place,
+            "url": f"https://{host}/en-US/{site}{path}",
+            "posted": "",
+            "kind": "",
+            "_ref": path,
+            "_approx": True,
+        }
+        if site != cfg["site"]:
+            rec["_site"] = site  # describe() must ask the site that lists it
+        out.append(rec)
     return out
 
 
@@ -183,7 +320,7 @@ def _workday_site(cfg, host, tenant, site, seen):
     for query in cfg.get("queries", ["India"]):
         offset, total = 0, None
         while offset < 1000:
-            d = http(api, data={"appliedFacets": {}, "limit": 20, "offset": offset, "searchText": query})
+            d = _wd_http(api, data={"appliedFacets": {}, "limit": 20, "offset": offset, "searchText": query})
             # Workday sends `total` on the first page only (0 on every later page), so keep that one.
             if total is None:
                 total = d.get("total", 0)
@@ -519,8 +656,15 @@ def describe(ats_cfg, job):
         return plain("\n".join((s or {}).get("text", "") for s in secs.values()))
     if kind == "workday" and job.get("_ref"):
         site = job.get("_site") or ats_cfg["site"]
-        d = http(f"https://{ats_cfg['host']}/wday/cxs/{ats_cfg['tenant']}/{site}{job['_ref']}")
-        return plain((d.get("jobPostingInfo") or {}).get("jobDescription", ""))
+        d = _wd_http(f"https://{ats_cfg['host']}/wday/cxs/{ats_cfg['tenant']}/{site}{job['_ref']}")
+        info = d.get("jobPostingInfo") or {}
+        if job.pop("_approx", False):
+            # Listed from the sitemap: take the real title and every location from the posting.
+            job["title"] = (info.get("title") or job["title"]).strip()
+            locs = [info.get("location"), *(info.get("additionalLocations") or [])]
+            job["location"] = " / ".join(x for x in locs if x) or job["location"]
+            job["posted"] = info.get("postedOn", "")
+        return plain(info.get("jobDescription", ""))
     if kind == "rippling":
         d = http(f"https://ats.rippling.com/api/v2/board/{ats_cfg['slug']}/jobs/{jid}")
         desc = d.get("description") or {}

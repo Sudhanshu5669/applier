@@ -11,6 +11,14 @@ and `references/sheets.md` before the first Sheet call.
 1. `git pull --rebase` so you have teammates' company additions.
 2. Run `python3 scripts/scan.py`. It prints new, closed and to-review roles and writes
    `data/state/last_scan.json`.
+   Workday boards (behind a tight Cloudflare rate limit since 17 Nov 2026) are read from their
+   sitemaps, one request every 20 s, in a lane of their own: the morning run scans one half of them
+   and the evening run the other (`--workday auto`, the default), so each is scanned once a day.
+   Expect the Workday lane to take ~15 min. The summary line `Workday: N boards this run (am|pm) ...`
+   says how it went; "PAUSED after repeated HTTP 429" means Workday blocked us and the boards after
+   that were skipped (their roles are left as they were). Report it, don't rerun to make up for it:
+   more requests only extend the block. The second `scan.py` in step 3 reuses the sitemaps (cached
+   3 h in the git-ignored `data/cache/`), so it costs Workday nothing but new descriptions.
 3. **Review list** (plain titles whose description gave no level): for up to 15 of them,
    run `python3 scripts/jd.py <id>` and decide. Record every decision in
    `data/state/reviewed.json` as `"<job id>": {"verdict": "ok" | "reject", "why": "<short reason>",
