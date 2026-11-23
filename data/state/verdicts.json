@@ -5906,5 +5906,77 @@
 "wd:autodesk:26WD102324|2027": [
 "unclear",
 "asks for 2+ years but says it can be waived"
+],
+"lever:linkedin:70699364-2cf3-4a2d-be57-411b6660388e|2027": [
+"unclear",
+"no experience level stated"
+],
+"lever:cred:913a6616-78c9-4ca3-8c92-67ddea8a80df|2027": [
+"ok",
+"1 year"
+],
+"google:83624643516080838|2027": [
+"ok",
+"1 year"
+],
+"amazon:10610382|2027": [
+"reject",
+"asks for 3+ years"
+],
+"amazon:10611161|2027": [
+"ok",
+"1 year"
+],
+"gh:twilio:8065032|2027": [
+"reject",
+"asks for 5+ years"
+],
+"sr:ServiceNow:744000163151029|2027": [
+"reject",
+"asks for 2+ years"
+],
+"sr:ServiceNow:744000163146999|2027": [
+"unclear",
+"no experience level stated"
+],
+"ohcm:ti:25017780|2027": [
+"reject",
+"asks for 8+ years"
+],
+"gh:newrelic:5467941008|2027": [
+"unclear",
+"no experience level stated"
+],
+"ef:netapp.com:137070|2027": [
+"reject",
+"asks for 4+ years"
+],
+"ef:netapp.com:137087|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:aristanetworks:744000163144549|2027": [
+"reject",
+"asks for 10+ years"
+],
+"sr:aristanetworks:744000163144459|2027": [
+"reject",
+"asks for 5+ years"
+],
+"gh:aptportfolio:4491387002|2027": [
+"ok",
+"1 year"
+],
+"gh:aptportfolio:4478840002|2027": [
+"unclear",
+"no experience level stated"
+],
+"ef:qualcomm.com:3099407|2027": [
+"reject",
+"asks for 3+ years"
+],
+"ef:qualcomm.com:3087539|2027": [
+"reject",
+"asks for 4+ years"
 ]
 }

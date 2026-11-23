@@ -839,8 +839,9 @@
    "abhinav": "no experience level stated"
   },
   "last_seen": "2026-11-23",
-  "status": "open",
-  "first_seen": "2026-10-16"
+  "status": "closed",
+  "first_seen": "2026-10-16",
+  "closed_on": "2026-11-23"
  },
  "gh:purestorage:8169046": {
   "id": "gh:purestorage:8169046",
@@ -911,8 +912,9 @@
    "abhinav": "no experience level stated"
   },
   "last_seen": "2026-11-23",
-  "status": "open",
-  "first_seen": "2026-10-16"
+  "status": "closed",
+  "first_seen": "2026-10-16",
+  "closed_on": "2026-11-23"
  },
  "lever:fampay:bbbbbfd2-1855-4991-82d5-84ef57607c24": {
   "id": "lever:fampay:bbbbbfd2-1855-4991-82d5-84ef57607c24",
@@ -2220,8 +2222,9 @@
    "abhinav": "1–5 years; internships and projects count"
   },
   "last_seen": "2026-11-23",
-  "status": "open",
-  "first_seen": "2026-10-16"
+  "status": "closed",
+  "first_seen": "2026-10-16",
+  "closed_on": "2026-11-23"
  },
  "ohcm:ti:25018046": {
   "id": "ohcm:ti:25018046",
@@ -2525,8 +2528,9 @@
    "abhinav": "1 year"
   },
   "last_seen": "2026-11-23",
-  "status": "open",
-  "first_seen": "2026-10-21"
+  "status": "closed",
+  "first_seen": "2026-10-21",
+  "closed_on": "2026-11-23"
  },
  "ef:paypal.com:R0138392": {
   "id": "ef:paypal.com:R0138392",
@@ -2607,7 +2611,7 @@
   "title": "Software Engineer (AI with Gen AI)",
   "location": "Bangalore, India; Hyderbad, India; Pune, India",
   "url": "https://job-boards.greenhouse.io/commvault/jobs/5425593008",
-  "posted": "2026-10-21",
+  "posted": "2026-11-23",
   "kind": "",
   "type": "fulltime",
   "company_id": "dunzo",
@@ -2616,10 +2620,9 @@
    "sudhanshu": "no years stated, bachelor's required, nothing senior",
    "abhinav": "no years stated, bachelor's required, nothing senior"
   },
-  "last_seen": "2026-10-22",
-  "status": "closed",
-  "first_seen": "2026-10-21",
-  "closed_on": "2026-10-22"
+  "last_seen": "2026-11-23",
+  "status": "open",
+  "first_seen": "2026-10-21"
  },
  "rippling:rippling:472ecc5e-9610-477b-bbb9-8b075c8f5a67": {
   "id": "rippling:rippling:472ecc5e-9610-477b-bbb9-8b075c8f5a67",
@@ -3555,8 +3558,9 @@
    "abhinav": "1 year"
   },
   "last_seen": "2026-11-23",
-  "status": "open",
-  "first_seen": "2026-11-03"
+  "status": "closed",
+  "first_seen": "2026-11-03",
+  "closed_on": "2026-11-23"
  },
  "wd:intel:JR0288631": {
   "id": "wd:intel:JR0288631",
@@ -4169,7 +4173,7 @@
   "title": "Computer Vision Developer-1",
   "location": "Bengaluru India (Bengaluru, India)",
   "url": "https://zebra.wd501.myworkdayjobs.com/en-US/zebra_careers/job/Bengaluru-India/Computer-Vision-Developer-1_JR103371",
-  "posted": "Posted 12 Days Ago",
+  "posted": "Posted 13 Days Ago",
   "kind": "",
   "_ref": "/job/Bengaluru-India/Computer-Vision-Developer-1_JR103371",
   "type": "fulltime",
@@ -4652,7 +4656,7 @@
   "title": "Engineer- Dev",
   "location": "Bangalore, India; Hyderbad, India",
   "url": "https://job-boards.greenhouse.io/commvault/jobs/5455201008",
-  "posted": "2026-11-18",
+  "posted": "2026-11-23",
   "kind": "",
   "type": "fulltime",
   "company_id": "dunzo",
@@ -4660,10 +4664,9 @@
   "fits": {
    "abhinav": "0–2 years"
   },
-  "last_seen": "2026-11-18",
-  "status": "closed",
-  "first_seen": "2026-11-18",
-  "closed_on": "2026-11-19"
+  "last_seen": "2026-11-23",
+  "status": "open",
+  "first_seen": "2026-11-18"
  },
  "wd:zebra:JR103859": {
   "id": "wd:zebra:JR103859",
@@ -4992,8 +4995,9 @@
    "abhinav": "1 year"
   },
   "last_seen": "2026-11-23",
-  "status": "open",
-  "first_seen": "2026-11-20"
+  "status": "closed",
+  "first_seen": "2026-11-20",
+  "closed_on": "2026-11-23"
  },
  "ef:paypal.com:R0139149": {
   "id": "ef:paypal.com:R0139149",
@@ -5052,5 +5056,93 @@
   "last_seen": "2026-11-21",
   "status": "open",
   "first_seen": "2026-11-21"
+ },
+ "lever:cred:913a6616-78c9-4ca3-8c92-67ddea8a80df": {
+  "id": "lever:cred:913a6616-78c9-4ca3-8c92-67ddea8a80df",
+  "title": "fraud analytics engineer",
+  "location": "bengaluru",
+  "url": "https://jobs.lever.co/cred/913a6616-78c9-4ca3-8c92-67ddea8a80df",
+  "posted": "2026-11-05",
+  "kind": "full time",
+  "type": "fulltime",
+  "company_id": "cred",
+  "company": "CRED",
+  "fits": {
+   "abhinav": "1 year"
+  },
+  "last_seen": "2026-11-23",
+  "status": "open",
+  "first_seen": "2026-11-23"
+ },
+ "google:83624643516080838": {
+  "id": "google:83624643516080838",
+  "title": "Software Engineer II, Google Cloud",
+  "location": "Hyderabad, Telangana, India",
+  "url": "https://www.google.com/about/careers/applications/jobs/results/83624643516080838-software-engineer-ii-google-cloud",
+  "posted": "2026-11-23",
+  "kind": "",
+  "early": true,
+  "type": "fulltime",
+  "company_id": "google",
+  "company": "Google",
+  "fits": {
+   "abhinav": "1 year"
+  },
+  "last_seen": "2026-11-23",
+  "status": "open",
+  "first_seen": "2026-11-23"
+ },
+ "amazon:10611161": {
+  "id": "amazon:10611161",
+  "title": "Software Development Engineer , Shiptech - Transportation Technology & Services",
+  "location": "Hyderabad, Telangana, IND",
+  "url": "https://www.amazon.jobs/en/jobs/10611161/software-development-engineer-shiptech-transportation-technology-services",
+  "posted": "November 23, 2026",
+  "kind": "full-time",
+  "type": "fulltime",
+  "company_id": "amazon",
+  "company": "Amazon",
+  "fits": {
+   "sudhanshu": "1 year",
+   "abhinav": "1 year"
+  },
+  "last_seen": "2026-11-23",
+  "status": "open",
+  "first_seen": "2026-11-23"
+ },
+ "gh:newrelic:5467941008": {
+  "id": "gh:newrelic:5467941008",
+  "title": "Software Engineer 1",
+  "location": "Hyderabad, India",
+  "url": "https://job-boards.greenhouse.io/newrelic/jobs/5467941008",
+  "posted": "2026-11-23",
+  "kind": "",
+  "type": "fulltime",
+  "company_id": "new-relic",
+  "company": "New Relic",
+  "fits": {
+   "sudhanshu": "no experience level stated",
+   "abhinav": "no experience level stated"
+  },
+  "last_seen": "2026-11-23",
+  "status": "open",
+  "first_seen": "2026-11-23"
+ },
+ "gh:aptportfolio:4491387002": {
+  "id": "gh:aptportfolio:4491387002",
+  "title": "DevOps Engineer",
+  "location": "Delhi",
+  "url": "https://job-boards.greenhouse.io/aptportfolio/jobs/4491387002",
+  "posted": "2026-11-23",
+  "kind": "",
+  "type": "fulltime",
+  "company_id": "apt-portfolio",
+  "company": "APT Portfolio",
+  "fits": {
+   "abhinav": "1 year"
+  },
+  "last_seen": "2026-11-23",
+  "status": "open",
+  "first_seen": "2026-11-23"
  }
 }

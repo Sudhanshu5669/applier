@@ -116,7 +116,8 @@
    "1a203ce7e0fe884a": "1a203ce7e0fe884a",
    "1a203cb091e94d01": "1a203cb091e94d01",
    "1a203c8532e9e3d3": "1a203c8532e9e3d3",
-   "1a1f90b47dc311a6": "1a1f90b47dc311a6"
+   "1a1f90b47dc311a6": "1a1f90b47dc311a6",
+   "1a2080f10503ed98": "1a2080f10503ed98"
   },
   "messages": {
    "1a18325c5b27d4ed": {
@@ -1458,6 +1459,18 @@
     "role": null,
     "job_id": null,
     "stage": "applied",
+    "due": null,
+    "detail": "",
+    "emailed": true,
+    "prepped": false
+   },
+   "1a2080f10503ed98": {
+    "thread": "1a2080f10503ed98",
+    "date": "2026-11-23",
+    "company": "Cisco",
+    "role": "Software Engineer – Full Stack",
+    "job_id": "wd:cisco:2029300",
+    "stage": "rejected",
     "due": null,
     "detail": "",
     "emailed": true,

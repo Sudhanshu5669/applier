@@ -2354,5 +2354,25 @@
   "verdict": "reject",
   "why": "experienced engineers, not India",
   "date": "2026-11-23"
+ },
+ "lever:linkedin:70699364-2cf3-4a2d-be57-411b6660388e": {
+  "verdict": "reject",
+  "why": "test/screening posting",
+  "date": "2026-11-23"
+ },
+ "sr:ServiceNow:744000163146999": {
+  "verdict": "reject",
+  "why": "2+ yrs",
+  "date": "2026-11-23"
+ },
+ "ef:netapp.com:137087": {
+  "verdict": "reject",
+  "why": "IT infra, not SDE",
+  "date": "2026-11-23"
+ },
+ "gh:aptportfolio:4478840002": {
+  "verdict": "reject",
+  "why": "network engineer",
+  "date": "2026-11-23"
  }
 }

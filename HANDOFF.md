@@ -699,3 +699,8 @@ stopped a duplicate submission.
 - Scan: 0 new, 2 closed (Agoda SWE Internship 2027 Live row 320 and Zebra intern JR103237 row 326 set Closed), **60 of 193 boards errored with HTTP 429 (Workday rate limit again)**. Oracle review list (5) and an Agoda multi-role post rejected (IC2+/SRE/senior).
 - Inbox: Agoda, Rubrik, Zebra intern confirmations (22 Nov) recorded; Status S320 and S326 set. Digest sent (3 confirmations, 4 hackathons; no news: search returned only old/aggregator items). web_checks: Yamaha (careers 503; search found only old fresher drives and a 2025 female-only D365 support role), Arcesium 429, Navi 403; not rotated.
 - Applied-ids/companies built with a temporary TEXTJOIN formula in Changelog!H1:H2 (cleared). Checkout was a detached HEAD; push with `git push origin HEAD:main`.
+
+## 2026-11-23 (18:00 IST watcher run)
+- Scan: 5 new on Live (rows 330-334: Amazon SDE Shiptech and New Relic Software Engineer 1 fit Sudhanshu + Abhinav; APT Portfolio DevOps, CRED fraud analytics engineer, Google SWE II Cloud Abhinav only; Commvault x2 already in Sheet), 6 set Closed (Pure Storage MTS-Perf 99, Meraki Labs x2 84/174, Rubrik Core Services 205, Razorpay Frontend 259, Workday AI Platforms 325), **53 of 193 boards errored with HTTP 429 (Workday rate limit again)**. Review list (LinkedIn test posting, ServiceNow Go/K8s 2+ yrs, NetApp IT infra, APT Network Engineer) all rejected.
+- Inbox: Cisco Full Stack 2029300 rejected 23 Nov (Live S298); Zebra, Rubrik, Paytm x2, Agoda x2 and Amex mails already known. No prep notes. Digest sent (Amazon, New Relic, 1 rejection). Hackathons/news and web_checks skipped (evening run).
+- Helper formulas in Changelog!H1:H10 used and cleared. Checkout was a detached HEAD; push with `git push origin HEAD:main`.
