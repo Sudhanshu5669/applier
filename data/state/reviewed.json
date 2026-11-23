@@ -2324,5 +2324,35 @@
   "verdict": "reject",
   "why": "5+ yrs, 2+ yrs ML",
   "date": "2026-11-21"
+ },
+ "ohcm:oracle:348044": {
+  "verdict": "reject",
+  "why": "SRE, not SDE title",
+  "date": "2026-11-23"
+ },
+ "ohcm:oracle:349497": {
+  "verdict": "reject",
+  "why": "SRE, not SDE title",
+  "date": "2026-11-23"
+ },
+ "ohcm:oracle:337472": {
+  "verdict": "reject",
+  "why": "Software Developer 4, senior",
+  "date": "2026-11-23"
+ },
+ "ohcm:oracle:348661": {
+  "verdict": "reject",
+  "why": "technical writer, 3+ yrs",
+  "date": "2026-11-23"
+ },
+ "ohcm:oracle:340730": {
+  "verdict": "reject",
+  "why": "Career Level IC2, experienced",
+  "date": "2026-11-23"
+ },
+ "gh:agoda:7737436": {
+  "verdict": "reject",
+  "why": "experienced engineers, not India",
+  "date": "2026-11-23"
  }
 }

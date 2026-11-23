@@ -694,3 +694,8 @@ stopped a duplicate submission.
   A dry run found 0 matches and 5 review-list titles; Oracle states "Career Level - IC1" for entry level, IC2+ is experienced.
 - New company `yamaha-motor-solutions` (no API, tier -1 from old fresher listings). scan-jobs step 4 now checks unscanned
   priority companies every morning run, on top of the 8-company rotation.
+
+## 2026-11-23 (08:00 IST watcher run)
+- Scan: 0 new, 2 closed (Agoda SWE Internship 2027 Live row 320 and Zebra intern JR103237 row 326 set Closed), **60 of 193 boards errored with HTTP 429 (Workday rate limit again)**. Oracle review list (5) and an Agoda multi-role post rejected (IC2+/SRE/senior).
+- Inbox: Agoda, Rubrik, Zebra intern confirmations (22 Nov) recorded; Status S320 and S326 set. Digest sent (3 confirmations, 4 hackathons; no news: search returned only old/aggregator items). web_checks: Yamaha (careers 503; search found only old fresher drives and a 2025 female-only D365 support role), Arcesium 429, Navi 403; not rotated.
+- Applied-ids/companies built with a temporary TEXTJOIN formula in Changelog!H1:H2 (cleared). Checkout was a detached HEAD; push with `git push origin HEAD:main`.

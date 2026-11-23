@@ -112,7 +112,11 @@
    "1a1f273060c396bb": "1a1f273060c396bb",
    "1a1f7f0ee6d39899": "1a1f7f0ee6d39899",
    "1a1f7283f28a6d78": "1a1f7283f28a6d78",
-   "1a2019b163704f74": "1a2019b163704f74"
+   "1a2019b163704f74": "1a2019b163704f74",
+   "1a203ce7e0fe884a": "1a203ce7e0fe884a",
+   "1a203cb091e94d01": "1a203cb091e94d01",
+   "1a203c8532e9e3d3": "1a203c8532e9e3d3",
+   "1a1f90b47dc311a6": "1a1f90b47dc311a6"
   },
   "messages": {
    "1a18325c5b27d4ed": {
@@ -1410,8 +1414,56 @@
     "detail": "",
     "emailed": true,
     "prepped": false
+   },
+   "1a203ce7e0fe884a": {
+    "thread": "1a203ce7e0fe884a",
+    "date": "2026-11-22",
+    "company": "Zebra Technologies",
+    "role": "2027 (6 Month) Internship - (Bengaluru) Software Engineering",
+    "job_id": "wd:zebra:JR103237",
+    "stage": "applied",
+    "due": null,
+    "detail": "",
+    "emailed": true,
+    "prepped": false
+   },
+   "1a203c8532e9e3d3": {
+    "thread": "1a203c8532e9e3d3",
+    "date": "2026-11-22",
+    "company": "Agoda",
+    "role": "Software Engineer Internship 2027 (6 months) - India-based, Gurgaon office",
+    "job_id": "gh:agoda:6323041",
+    "stage": "applied",
+    "due": null,
+    "detail": "",
+    "emailed": true,
+    "prepped": false
+   },
+   "1a1f90b47dc311a6": {
+    "thread": "1a1f90b47dc311a6",
+    "date": "2026-11-20",
+    "company": "Agoda",
+    "role": "Software Engineer Internship 2027 (6 months) - India-based, Gurgaon office",
+    "job_id": "gh:agoda:6323041",
+    "stage": "applied",
+    "due": null,
+    "detail": "",
+    "emailed": true,
+    "prepped": false
+   },
+   "1a203cb091e94d01": {
+    "thread": "1a203cb091e94d01",
+    "date": "2026-11-22",
+    "company": "Rubrik",
+    "role": null,
+    "job_id": null,
+    "stage": "applied",
+    "due": null,
+    "detail": "",
+    "emailed": true,
+    "prepped": false
    }
   },
-  "checked": "2026-11-22"
+  "checked": "2026-11-23"
  }
 }

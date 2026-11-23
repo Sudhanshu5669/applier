@@ -5866,5 +5866,45 @@
 "wd:crowdstrike:R30257|2027": [
 "reject",
 "asks for 3+ years"
+],
+"ohcm:oracle:348044|2027": [
+"unclear",
+"no experience level stated"
+],
+"ohcm:oracle:337472|2027": [
+"unclear",
+"asks for 8+ years but says it can be waived"
+],
+"ohcm:oracle:349497|2027": [
+"unclear",
+"no experience level stated"
+],
+"ohcm:oracle:348661|2027": [
+"unclear",
+"no experience level stated"
+],
+"ohcm:oracle:340730|2027": [
+"unclear",
+"no experience level stated"
+],
+"ohcm:oracle:346484|2027": [
+"reject",
+"asks for 8+ years"
+],
+"ohcm:oracle:347700|2027": [
+"reject",
+"asks for 10+ years"
+],
+"ohcm:oracle:340330|2027": [
+"reject",
+"asks for 5+ years"
+],
+"gh:agoda:7737436|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:autodesk:26WD102324|2027": [
+"unclear",
+"asks for 2+ years but says it can be waived"
 ]
 }
