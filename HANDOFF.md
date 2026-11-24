@@ -729,3 +729,9 @@ stopped a duplicate submission.
   was still blocked. The 2026-11-24 08:00 watcher run is the first real test; check its `Workday:` summary line and
   any round-count sitemaps.
 - `scripts/jd.py` and `scan.py` now read files as UTF-8 (jd.py crashed on Windows without PYTHONUTF8=1).
+
+## 2026-11-24 (08:00 IST watcher run) - first live test of the Workday sitemap scan
+- **Workday sitemaps still blocked**: the am half (35 boards) made 3 requests, then PAUSED after repeated HTTP 429 (Salesforce got HTTP 406 on its sitemap). 35 Workday errors, 0 from other boards; 162 boards scanned fine. The cloud IP is rate-limited on the very first sitemap requests, so the sitemap approach has not been shown to work here yet. Check the 18:00 run (pm half) before changing anything.
+- Scan: 0 new, 2 closed (Rubrik Software Engineer - Winter Intern Live 324 and New Relic Software Engineer 1 Live 334 set Closed). Review list: GitLab Applied AI Engineer (Enterprise AI) rejected.
+- Inbox: 8 threads, all already handled, no updates; no prep notes. Digest sent (2 hackathons: AgentX, CodeEncoders; no news picked, only aggregator/old results). web_checks not rotated this run. Status column unchanged.
+- Applied lists built with a temporary TEXTJOIN formula in Changelog!H1:H4 (cleared). Checkout may be a detached HEAD; push with `git push origin HEAD:main`.
