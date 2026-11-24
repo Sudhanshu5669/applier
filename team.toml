@@ -46,7 +46,7 @@ track_inbox = true           # the watcher reads hiring mail in this member's Gm
 events = true                # hackathons and hiring news in the morning digest (scripts/events.py)
 # Since 2026-11-22: a fitting role at these companies tops the digest in a "Priority companies"
 # section and leads the subject line ("PRIORITY: ..."). Regexes on the company name.
-priority_companies = ['\boracle\b', '\bsamsung\b', '\byamaha\b']
+priority_companies = ['\boracle\b', '\bsamsung\b', '\byamaha\b', '\bpaytm\b']
 
 [[members]]
 id = "abhinav"
