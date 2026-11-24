@@ -2621,8 +2621,9 @@
    "abhinav": "no years stated, bachelor's required, nothing senior"
   },
   "last_seen": "2026-11-24",
-  "status": "open",
-  "first_seen": "2026-10-21"
+  "status": "closed",
+  "first_seen": "2026-10-21",
+  "closed_on": "2026-11-24"
  },
  "rippling:rippling:472ecc5e-9610-477b-bbb9-8b075c8f5a67": {
   "id": "rippling:rippling:472ecc5e-9610-477b-bbb9-8b075c8f5a67",
@@ -4665,8 +4666,9 @@
    "abhinav": "0–2 years"
   },
   "last_seen": "2026-11-24",
-  "status": "open",
-  "first_seen": "2026-11-18"
+  "status": "closed",
+  "first_seen": "2026-11-18",
+  "closed_on": "2026-11-24"
  },
  "wd:zebra:JR103859": {
   "id": "wd:zebra:JR103859",
@@ -5146,5 +5148,41 @@
   "last_seen": "2026-11-24",
   "status": "open",
   "first_seen": "2026-11-23"
+ },
+ "google:123778327126123206": {
+  "id": "google:123778327126123206",
+  "title": "Software Engineer II, AI Security",
+  "location": "Pune, Maharashtra, India",
+  "url": "https://www.google.com/about/careers/applications/jobs/results/123778327126123206-software-engineer-ii-ai-security",
+  "posted": "2026-11-24",
+  "kind": "",
+  "early": true,
+  "type": "fulltime",
+  "company_id": "google",
+  "company": "Google",
+  "fits": {
+   "abhinav": "1 year"
+  },
+  "last_seen": "2026-11-24",
+  "status": "open",
+  "first_seen": "2026-11-24"
+ },
+ "amazon:10612367": {
+  "id": "amazon:10612367",
+  "title": "Software Dev Engineer I - IIT BHU, Amazon University Talent Acquisition",
+  "location": "Bengaluru, Karnataka, IND",
+  "url": "https://www.amazon.jobs/en/jobs/10612367/software-dev-engineer-i-iit-bhu-amazon-university-talent-acquisition",
+  "posted": "November 24, 2026",
+  "kind": "full-time",
+  "type": "fulltime",
+  "company_id": "amazon",
+  "company": "Amazon",
+  "fits": {
+   "sudhanshu": "no experience level stated",
+   "abhinav": "no experience level stated"
+  },
+  "last_seen": "2026-11-24",
+  "status": "open",
+  "first_seen": "2026-11-24"
  }
 }

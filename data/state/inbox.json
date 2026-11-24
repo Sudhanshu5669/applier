@@ -117,7 +117,9 @@
    "1a203cb091e94d01": "1a203cb091e94d01",
    "1a203c8532e9e3d3": "1a203c8532e9e3d3",
    "1a1f90b47dc311a6": "1a1f90b47dc311a6",
-   "1a2080f10503ed98": "1a2080f10503ed98"
+   "1a2080f10503ed98": "1a2080f10503ed98",
+   "1a20cc98fb1a04d3": "1a20cc98fb1a04d3",
+   "1a20ca9883b88160": "1a20ca9883b88160"
   },
   "messages": {
    "1a18325c5b27d4ed": {
@@ -1475,8 +1477,32 @@
     "detail": "",
     "emailed": true,
     "prepped": false
+   },
+   "1a20cc98fb1a04d3": {
+    "thread": "1a20cc98fb1a04d3",
+    "date": "2026-11-24",
+    "company": "PayPal",
+    "role": "Data Engineer",
+    "job_id": "ef:paypal.com:R0138392",
+    "stage": "applied",
+    "due": null,
+    "detail": "",
+    "emailed": true,
+    "prepped": false
+   },
+   "1a20ca9883b88160": {
+    "thread": "1a20ca9883b88160",
+    "date": "2026-11-24",
+    "company": "Isocode Labs",
+    "role": "Software Engineering Intern",
+    "job_id": "manual:isocode-labs:software-engineering-intern",
+    "stage": "other",
+    "due": null,
+    "detail": "Take-home reviewed; interview invitations to follow, no date",
+    "emailed": false,
+    "prepped": false
    }
   },
-  "checked": "2026-11-23"
+  "checked": "2026-11-24"
  }
 }

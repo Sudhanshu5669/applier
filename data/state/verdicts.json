@@ -5986,5 +5986,29 @@
 "sr:TheNielsenCompany:3743990017029026|2027": [
 "reject",
 "asks for 5+ years"
+],
+"google:123778327126123206|2027": [
+"ok",
+"1 year"
+],
+"amazon:10612367|2027": [
+"unclear",
+"no experience level stated"
+],
+"amazon:10607570|2027": [
+"reject",
+"asks for 3+ years"
+],
+"gh:toast:8370624|2027": [
+"reject",
+"asks for 5+ years"
+],
+"ef:qualcomm.com:3099878|2027": [
+"reject",
+"asks for 8+ years"
+],
+"ef:microsoft.com:200068087|2027": [
+"reject",
+"asks for 8+ years"
 ]
 }
