@@ -140,3 +140,5 @@ Notes on LinkedIn's pages, learned while finding referral contacts. Nothing pers
   which filters on HQ); company by domain. "Find email" asks for a list ("Prospect list"), then shows the address. Snov often
   returns pattern guesses (initials@, surname@domain) for PayPal/Amazon: use only full first.last style results.
   Its AI search box adds Staff/Engineering filters that return 0: clear them.
+- Philips (Snov.io, 2026-11-25): addresses are first.last@philips.com; Snov's Philips prospects list the Amsterdam HQ as
+  company location, so filter by prospect Location = India. About half of the lookups return "No email found".
