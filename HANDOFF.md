@@ -745,3 +745,10 @@ stopped a duplicate submission.
 - Scan: 2 new (Amazon SDE I IIT BHU, fits Sudhanshu + Abhinav, Live row 335; Google SWE II AI Security, Abhinav only, row 336), 2 Commvault closed (already Closed in Sheet). Review list empty.
 - Inbox: PayPal Data Engineer confirmed (Live S204 = Applied 24 Nov); Isocode Labs take-home reviewed, interviews to follow, no date (Status left as OA invite). Digest sent (1 role, 1 confirmation). Hackathons/news and web_checks skipped (evening run).
 - Applied-by list built with temporary TEXTJOIN formulas in Changelog!H1:H2 (cleared). Detached HEAD: push with `git push origin HEAD:main`.
+
+## 2026-11-25 (08:00 IST watcher run) - Workday am half still blocked
+- **Workday still 429**: am half made 2 requests then PAUSED; 35 Workday boards skipped (31 left for pm). Thoughtworks Greenhouse board 404 (board gone; check its settings). 162 other boards fine. Scan took ~3 min. Sitemap approach has now failed in 3 runs from the cloud IP.
+- Scan: 2 new, both Abhinav-only (Google Data Engineer, Oracle Systems Engineer 1; Live rows 337-338), 0 closed. Review list: Oracle Autonomous DB SRE rejected. Second scan.py skipped on purpose (more Workday requests would only extend the block).
+- Inbox: 7 threads, all already handled, no updates; no prep notes. Digest sent (16 roles, 3 hackathons, 2 news). Hackathon picks are weak fits (feed had mostly non-SDE events).
+- web_checks: Yamaha WebSearch found no current opening (only 2025 support-engineer listings); careers pages for Yamaha (503), Arcesium (429), MakeMyTrip (timeout), Navi/TCS/Infosys (403) failed, so web_checks.json not rotated.
+- Applied-by lists built with temporary TEXTJOIN formulas in Changelog!H1:H4 (cleared). Detached HEAD: push with `git push origin HEAD:main`.

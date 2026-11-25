@@ -6010,5 +6010,33 @@
 "ef:microsoft.com:200068087|2027": [
 "reject",
 "asks for 8+ years"
+],
+"google:111448128854336198|2027": [
+"unclear",
+"no experience level stated"
+],
+"amazon:10586505|2027": [
+"reject",
+"asks for 3+ years"
+],
+"ef:netapp.com:137185|2027": [
+"reject",
+"asks for 10+ years"
+],
+"ef:netapp.com:137197|2027": [
+"reject",
+"asks for 8+ years"
+],
+"ohcm:oracle:350359|2027": [
+"unclear",
+"no experience level stated"
+],
+"ohcm:oracle:350289|2027": [
+"unclear",
+"no experience level stated"
+],
+"ef:qualcomm.com:3099789|2027": [
+"reject",
+"asks for 2+ years"
 ]
 }

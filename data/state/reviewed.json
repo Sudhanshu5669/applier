@@ -2379,5 +2379,10 @@
   "verdict": "reject",
   "why": "internal enterprise-AI role working with senior engineers/stakeholders; not entry level",
   "date": "2026-11-24"
+ },
+ "ohcm:oracle:350289": {
+  "verdict": "reject",
+  "why": "IC3 SRE, hands-on Oracle RAC/Engineered Systems experience mandatory",
+  "date": "2026-11-25"
  }
 }
