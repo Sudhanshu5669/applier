@@ -2,1326 +2,155 @@
  "date": "2026-11-25",
  "new": [
   {
-   "id": "gh:rubrik:8282005",
-   "title": "Software Engineer Product Infra: Core Services",
-   "location": "Bengaluru",
-   "url": "https://www.rubrik.com/company/careers/departments/job.8282005?gh_jid=8282005",
-   "posted": "2026-11-25",
+   "id": "wd:cisco:2025113",
+   "title": "Software Engineer",
+   "location": "Hyderabad India (2 Locations)",
+   "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Hyderabad-India/Software-Engineer_2025113-1",
+   "posted": "Posted 8 Days Ago",
    "kind": "",
+   "_ref": "/job/Hyderabad-India/Software-Engineer_2025113-1",
    "type": "fulltime",
-   "company_id": "rubrik",
-   "company": "Rubrik",
+   "company_id": "cisco",
+   "company": "Cisco",
    "fits": {
-    "sudhanshu": "1 year",
-    "abhinav": "1 year"
-   },
-   "last_seen": "2026-11-25",
-   "status": "open",
-   "first_seen": "2026-10-21"
-  },
-  {
-   "id": "ef:qualcomm.com:3095439",
-   "title": "Engineer-PPAT",
-   "location": "Hyderabad, Telangāna, India",
-   "url": "https://careers.qualcomm.com/careers/job/446720710671",
-   "posted": "2026-11-25",
-   "kind": "",
-   "_ref": 446720710671,
-   "type": "fulltime",
-   "company_id": "qualcomm",
-   "company": "Qualcomm",
-   "fits": {
-    "abhinav": "1 year"
+    "sudhanshu": "0 years",
+    "abhinav": "0 years"
    },
    "last_seen": "2026-11-25",
    "status": "open",
    "first_seen": "2026-11-25"
   },
   {
-   "id": "ef:paypal.com:R0139210",
-   "title": "Software Engineer, Android",
-   "location": "Bangalore, Karnataka, India / Chennai, Tamil Nadu, India",
-   "url": "https://paypal.eightfold.ai/careers/job/274923657853",
-   "posted": "2026-11-25",
+   "id": "wd:intel:JR0288631",
+   "title": "GPU Logic Design Engineer",
+   "location": "India Bangalore (India, Bangalore)",
+   "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/India-Bangalore/GPU-Logic-Design-Engineer_JR0288631",
+   "posted": "Posted Today",
    "kind": "",
-   "_ref": 274923657853,
+   "_ref": "/job/India-Bangalore/GPU-Logic-Design-Engineer_JR0288631",
    "type": "fulltime",
-   "company_id": "paypal",
-   "company": "PayPal",
+   "company_id": "intel",
+   "company": "Intel",
    "fits": {
-    "sudhanshu": "1 year",
-    "abhinav": "1 year"
-   },
-   "last_seen": "2026-11-25",
-   "status": "open",
-   "first_seen": "2026-11-25"
-  },
-  {
-   "id": "ef:paypal.com:R0138963",
-   "title": "Software Engineer, Web",
-   "location": "Bangalore, Karnataka, India / Chennai, Tamil Nadu, India",
-   "url": "https://paypal.eightfold.ai/careers/job/274923420765",
-   "posted": "2026-11-25",
-   "kind": "",
-   "_ref": 274923420765,
-   "type": "fulltime",
-   "company_id": "paypal",
-   "company": "PayPal",
-   "fits": {
-    "sudhanshu": "1 year",
-    "abhinav": "1 year"
-   },
-   "last_seen": "2026-11-25",
-   "status": "open",
-   "first_seen": "2026-11-25"
-  },
-  {
-   "id": "amazon:10611128",
-   "title": "Software Dev Engineer I, Amazon University Talent Acquisition",
-   "location": "Bengaluru, Karnataka, IND",
-   "url": "https://www.amazon.jobs/en/jobs/10611128/software-dev-engineer-i-amazon-university-talent-acquisition",
-   "posted": "November 25, 2026",
-   "kind": "full-time",
-   "type": "fulltime",
-   "company_id": "amazon",
-   "company": "Amazon",
-   "fits": {
-    "sudhanshu": "no experience level stated",
-    "abhinav": "no experience level stated"
-   },
-   "last_seen": "2026-11-25",
-   "status": "open",
-   "first_seen": "2026-11-25"
-  },
-  {
-   "id": "lever:hevodata:21fbe701-e71b-4f45-b865-a497a62a6482",
-   "title": "Associate SDE- Pune",
-   "location": "Pune, Maharashtra",
-   "url": "https://jobs.lever.co/hevodata/21fbe701-e71b-4f45-b865-a497a62a6482",
-   "posted": "2026-11-25",
-   "kind": "Full time",
-   "type": "fulltime",
-   "company_id": "hevo",
-   "company": "Hevo Data",
-   "fits": {
-    "sudhanshu": "no experience level stated",
-    "abhinav": "no experience level stated"
-   },
-   "last_seen": "2026-11-25",
-   "status": "open",
-   "first_seen": "2026-11-25"
-  }
- ],
- "closed": [
-  {
-   "id": "ohcm:oracle:350359",
-   "title": "Systems Engineer 1",
-   "location": "India",
-   "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/350359",
-   "posted": "2026-11-12",
-   "kind": "",
-   "_ref": "350359",
-   "type": "fulltime",
-   "company_id": "oracle",
-   "company": "Oracle",
-   "fits": {
-    "abhinav": "no experience level stated"
-   },
-   "last_seen": "2026-11-25",
-   "status": "closed",
-   "first_seen": "2026-11-25",
-   "closed_on": "2026-11-25"
-  }
- ],
- "open": [
-  {
-   "id": "gh:rubrik:8166537",
-   "title": "Software Engineer (CPD) - Winter Intern",
-   "location": "Bangalore",
-   "url": "https://www.rubrik.com/company/careers/departments/job.8166537?gh_jid=8166537",
-   "posted": "2026-11-03",
-   "kind": "",
-   "type": "intern",
-   "company_id": "rubrik",
-   "company": "Rubrik",
-   "fits": {
-    "sudhanshu": "no experience level stated",
-    "abhinav": "no experience level stated"
-   },
-   "last_seen": "2026-11-25",
-   "status": "open",
-   "first_seen": "2026-10-15"
-  },
-  {
-   "id": "gh:rubrik:8282005",
-   "title": "Software Engineer Product Infra: Core Services",
-   "location": "Bengaluru",
-   "url": "https://www.rubrik.com/company/careers/departments/job.8282005?gh_jid=8282005",
-   "posted": "2026-11-25",
-   "kind": "",
-   "type": "fulltime",
-   "company_id": "rubrik",
-   "company": "Rubrik",
-   "fits": {
-    "sudhanshu": "1 year",
-    "abhinav": "1 year"
-   },
-   "last_seen": "2026-11-25",
-   "status": "open",
-   "first_seen": "2026-10-21"
-  },
-  {
-   "id": "lever:ion:6f66cbb4-c882-4234-b84e-68baea56e1ea",
-   "title": "Software Developer, 2027 Leadership Development Program, ION Group, India",
-   "location": "Noida / Mumbai / Pune",
-   "url": "https://jobs.lever.co/ion/6f66cbb4-c882-4234-b84e-68baea56e1ea",
-   "posted": "2026-09-30",
-   "kind": "Full-time",
-   "type": "fulltime",
-   "company_id": "ion-group",
-   "company": "ION Group",
-   "fits": {
-    "sudhanshu": "no experience level stated",
-    "abhinav": "no experience level stated"
-   },
-   "last_seen": "2026-11-25",
-   "status": "open",
-   "first_seen": "2026-10-15"
-  },
-  {
-   "id": "ef:qualcomm.com:3098178",
-   "title": "Associate Engineer",
-   "location": "Bangalore, India",
-   "url": "https://careers.qualcomm.com/careers/job/446721997186",
-   "posted": "2026-11-12",
-   "kind": "",
-   "_ref": 446721997186,
-   "type": "fulltime",
-   "company_id": "qualcomm",
-   "company": "Qualcomm",
-   "fits": {
-    "abhinav": "no experience level stated"
-   },
-   "last_seen": "2026-11-25",
-   "status": "open",
-   "first_seen": "2026-11-12"
-  },
-  {
-   "id": "ef:qualcomm.com:3098386",
-   "title": "Associate Engineer - WLAN Firmware",
-   "location": "Bangalore, India",
-   "url": "https://careers.qualcomm.com/careers/job/446721778413",
-   "posted": "2026-10-30",
-   "kind": "",
-   "_ref": 446721778413,
-   "type": "fulltime",
-   "company_id": "qualcomm",
-   "company": "Qualcomm",
-   "fits": {
-    "abhinav": "no experience level stated"
-   },
-   "last_seen": "2026-11-25",
-   "status": "open",
-   "first_seen": "2026-10-30"
-  },
-  {
-   "id": "ef:qualcomm.com:3098955",
-   "title": "Engineer",
-   "location": "Hyderabad, Telangāna, India",
-   "url": "https://careers.qualcomm.com/careers/job/446722076274",
-   "posted": "2026-11-13",
-   "kind": "",
-   "_ref": 446722076274,
-   "type": "fulltime",
-   "company_id": "qualcomm",
-   "company": "Qualcomm",
-   "fits": {
-    "abhinav": "1 year"
-   },
-   "last_seen": "2026-11-25",
-   "status": "open",
-   "first_seen": "2026-11-13"
-  },
-  {
-   "id": "ef:qualcomm.com:3094022",
-   "title": "2027 Campus Hire_Engineer_SW",
-   "location": "Hyderabad, Telangāna, India",
-   "url": "https://careers.qualcomm.com/careers/job/446719783573",
-   "posted": "2026-09-09",
-   "kind": "",
-   "_ref": 446719783573,
-   "type": "fulltime",
-   "company_id": "qualcomm",
-   "company": "Qualcomm",
-   "fits": {
-    "sudhanshu": "no experience level stated",
-    "abhinav": "no experience level stated"
-   },
-   "last_seen": "2026-11-25",
-   "status": "open",
-   "first_seen": "2026-10-16"
-  },
-  {
-   "id": "ef:qualcomm.com:3094023",
-   "title": "2027 Campus Hire_Associate Engineer_SW",
-   "location": "Hyderabad, Telangāna, India / Chennai, Tamil Nādu, India",
-   "url": "https://careers.qualcomm.com/careers/job/446719784235",
-   "posted": "2026-11-11",
-   "kind": "",
-   "_ref": 446719784235,
-   "type": "fulltime",
-   "company_id": "qualcomm",
-   "company": "Qualcomm",
-   "fits": {
-    "sudhanshu": "no experience level stated",
-    "abhinav": "no experience level stated"
-   },
-   "last_seen": "2026-11-25",
-   "status": "open",
-   "first_seen": "2026-10-15"
-  },
-  {
-   "id": "ef:qualcomm.com:3095428",
-   "title": "Engineer - Audio DSP",
-   "location": "Hyderabad, Telangāna, India",
-   "url": "https://careers.qualcomm.com/careers/job/446720545289",
-   "posted": "2026-11-05",
-   "kind": "",
-   "_ref": 446720545289,
-   "type": "fulltime",
-   "company_id": "qualcomm",
-   "company": "Qualcomm",
-   "fits": {
-    "abhinav": "1 year"
-   },
-   "last_seen": "2026-11-25",
-   "status": "open",
-   "first_seen": "2026-10-16"
-  },
-  {
-   "id": "ef:qualcomm.com:3088862",
-   "title": "Engineer - Linker Developer",
-   "location": "Hyderabad, Telangāna, India",
-   "url": "https://careers.qualcomm.com/careers/job/446717801058",
-   "posted": "2026-07-08",
-   "kind": "",
-   "_ref": 446717801058,
-   "type": "fulltime",
-   "company_id": "qualcomm",
-   "company": "Qualcomm",
-   "fits": {
-    "abhinav": "1–3 years"
-   },
-   "last_seen": "2026-11-25",
-   "status": "open",
-   "first_seen": "2026-10-16"
-  },
-  {
-   "id": "ef:qualcomm.com:3086600",
-   "title": "Engineer - AI Orchestration (Windows)",
-   "location": "Bangalore, India",
-   "url": "https://careers.qualcomm.com/careers/job/446717035100",
-   "posted": "2026-03-03",
-   "kind": "",
-   "_ref": 446717035100,
-   "type": "fulltime",
-   "company_id": "qualcomm",
-   "company": "Qualcomm",
-   "fits": {
-    "abhinav": "1 year"
-   },
-   "last_seen": "2026-11-25",
-   "status": "open",
-   "first_seen": "2026-10-15"
-  },
-  {
-   "id": "ef:qualcomm.com:3095832",
-   "title": "Engineer- Camera",
-   "location": "Hyderabad, Telangāna, India",
-   "url": "https://careers.qualcomm.com/careers/job/446720848928",
-   "posted": "2026-11-16",
-   "kind": "",
-   "_ref": 446720848928,
-   "type": "fulltime",
-   "company_id": "qualcomm",
-   "company": "Qualcomm",
-   "fits": {
-    "abhinav": "1 year"
-   },
-   "last_seen": "2026-11-25",
-   "status": "open",
-   "first_seen": "2026-11-17"
-  },
-  {
-   "id": "ef:qualcomm.com:3097117",
-   "title": "WLAN- Engineer",
-   "location": "Bangalore, India",
-   "url": "https://careers.qualcomm.com/careers/job/446721334036",
-   "posted": "2026-09-30",
-   "kind": "",
-   "_ref": 446721334036,
-   "type": "fulltime",
-   "company_id": "qualcomm",
-   "company": "Qualcomm",
-   "fits": {
-    "abhinav": "1 year"
-   },
-   "last_seen": "2026-11-25",
-   "status": "open",
-   "first_seen": "2026-10-15"
-  },
-  {
-   "id": "ef:qualcomm.com:3096456",
-   "title": "Engineer",
-   "location": "Bangalore, India",
-   "url": "https://careers.qualcomm.com/careers/job/446721093420",
-   "posted": "2026-09-25",
-   "kind": "",
-   "_ref": 446721093420,
-   "type": "fulltime",
-   "company_id": "qualcomm",
-   "company": "Qualcomm",
-   "fits": {
-    "abhinav": "no years stated; Qualcomm's entry Engineer level"
-   },
-   "last_seen": "2026-11-25",
-   "status": "open",
-   "first_seen": "2026-10-16"
-  },
-  {
-   "id": "ef:qualcomm.com:3096962",
-   "title": "Engineer- Modem Development",
-   "location": "Hyderabad, Telangāna, India",
-   "url": "https://careers.qualcomm.com/careers/job/446721275984",
-   "posted": "2026-11-16",
-   "kind": "",
-   "_ref": 446721275984,
-   "type": "fulltime",
-   "company_id": "qualcomm",
-   "company": "Qualcomm",
-   "fits": {
-    "abhinav": "1 year"
-   },
-   "last_seen": "2026-11-25",
-   "status": "open",
-   "first_seen": "2026-10-16"
-  },
-  {
-   "id": "ef:qualcomm.com:3096628",
-   "title": "Automotive Display Software Engineer",
-   "location": "Bangalore, India",
-   "url": "https://careers.qualcomm.com/careers/job/446721164775",
-   "posted": "2026-10-23",
-   "kind": "",
-   "_ref": 446721164775,
-   "type": "fulltime",
-   "company_id": "qualcomm",
-   "company": "Qualcomm",
-   "fits": {
-    "abhinav": "1 year"
-   },
-   "last_seen": "2026-11-25",
-   "status": "open",
-   "first_seen": "2026-10-23"
-  },
-  {
-   "id": "ef:qualcomm.com:3097764",
-   "title": "CPU - Engineer",
-   "location": "Bangalore, India",
-   "url": "https://careers.qualcomm.com/careers/job/446722024119",
-   "posted": "2026-11-24",
-   "kind": "",
-   "_ref": 446722024119,
-   "type": "fulltime",
-   "company_id": "qualcomm",
-   "company": "Qualcomm",
-   "fits": {
-    "abhinav": "1 year"
-   },
-   "last_seen": "2026-11-25",
-   "status": "open",
-   "first_seen": "2026-11-20"
-  },
-  {
-   "id": "ef:qualcomm.com:3095439",
-   "title": "Engineer-PPAT",
-   "location": "Hyderabad, Telangāna, India",
-   "url": "https://careers.qualcomm.com/careers/job/446720710671",
-   "posted": "2026-11-25",
-   "kind": "",
-   "_ref": 446720710671,
-   "type": "fulltime",
-   "company_id": "qualcomm",
-   "company": "Qualcomm",
-   "fits": {
-    "abhinav": "1 year"
-   },
-   "last_seen": "2026-11-25",
-   "status": "open",
-   "first_seen": "2026-11-25"
-  },
-  {
-   "id": "ef:qualcomm.com:3098518",
-   "title": "CPU Software Engineer",
-   "location": "Bangalore, India",
-   "url": "https://careers.qualcomm.com/careers/job/446722234783",
-   "posted": "2026-11-24",
-   "kind": "",
-   "_ref": 446722234783,
-   "type": "fulltime",
-   "company_id": "qualcomm",
-   "company": "Qualcomm",
-   "fits": {
-    "sudhanshu": "1 year",
-    "abhinav": "1 year"
-   },
-   "last_seen": "2026-11-25",
-   "status": "open",
-   "first_seen": "2026-11-20"
-  },
-  {
-   "id": "ef:qualcomm.com:3097329",
-   "title": "2027 Campus Hire_ System Engineer",
-   "location": "Bangalore, India",
-   "url": "https://careers.qualcomm.com/careers/job/446721334828",
-   "posted": "2026-09-30",
-   "kind": "",
-   "_ref": 446721334828,
-   "type": "fulltime",
-   "company_id": "qualcomm",
-   "company": "Qualcomm",
-   "fits": {
-    "abhinav": "1 year"
-   },
-   "last_seen": "2026-11-25",
-   "status": "open",
-   "first_seen": "2026-10-15"
-  },
-  {
-   "id": "ef:qualcomm.com:3095637",
-   "title": "Engineer",
-   "location": "Hyderabad, Telangāna, India",
-   "url": "https://careers.qualcomm.com/careers/job/446720779608",
-   "posted": "2026-11-18",
-   "kind": "",
-   "_ref": 446720779608,
-   "type": "fulltime",
-   "company_id": "qualcomm",
-   "company": "Qualcomm",
-   "fits": {
-    "abhinav": "1 year"
-   },
-   "last_seen": "2026-11-25",
-   "status": "open",
-   "first_seen": "2026-11-18"
-  },
-  {
-   "id": "ef:microsoft.com:200064597",
-   "title": "Software Engineering",
-   "location": "India, Multiple Locations, Multiple Locations",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557050388",
-   "posted": "2026-10-29",
-   "kind": "",
-   "_ref": 1970393557050388,
-   "type": "fulltime",
-   "company_id": "microsoft",
-   "company": "Microsoft",
-   "fits": {
-    "sudhanshu": "SWE, learn-under-guidance, 1+ yr preferred only",
-    "abhinav": "SWE, learn-under-guidance, 1+ yr preferred only"
-   },
-   "last_seen": "2026-11-25",
-   "status": "open",
-   "first_seen": "2026-10-29"
-  },
-  {
-   "id": "gh:hackerrank:8229735",
-   "title": "Software Development Engineer Intern",
-   "location": "Onsite in Bangalore",
-   "url": "https://job-boards.greenhouse.io/hackerrank/jobs/8229735",
-   "posted": "2026-10-15",
-   "kind": "",
-   "type": "intern",
-   "company_id": "hackerrank",
-   "company": "HackerRank",
-   "fits": {
-    "sudhanshu": "no experience level stated",
-    "abhinav": "no experience level stated"
-   },
-   "last_seen": "2026-11-25",
-   "status": "open",
-   "first_seen": "2026-10-15"
-  },
-  {
-   "id": "gh:stripe:8031833",
-   "title": "Software Engineer, Intern",
-   "location": "Bengaluru",
-   "url": "https://stripe.com/jobs/search?gh_jid=8031833",
-   "posted": "2026-11-19",
-   "kind": "",
-   "type": "intern",
-   "company_id": "stripe",
-   "company": "Stripe",
-   "fits": {
-    "sudhanshu": "1 year",
-    "abhinav": "1 year"
-   },
-   "last_seen": "2026-11-25",
-   "status": "open",
-   "first_seen": "2026-10-15"
-  },
-  {
-   "id": "gh:stripe:8130876",
-   "title": "Software Engineer, New Grad",
-   "location": "Bangalore",
-   "url": "https://stripe.com/jobs/search?gh_jid=8130876",
-   "posted": "2026-11-19",
-   "kind": "",
-   "type": "fulltime",
-   "company_id": "stripe",
-   "company": "Stripe",
-   "fits": {
-    "sudhanshu": "New grad",
-    "abhinav": "New grad"
-   },
-   "last_seen": "2026-11-25",
-   "status": "open",
-   "first_seen": "2026-10-28"
-  },
-  {
-   "id": "ef:paypal.com:R0138414",
-   "title": "Software Engineer, Android",
-   "location": "Bangalore, Karnataka, India",
-   "url": "https://paypal.eightfold.ai/careers/job/274922911270",
-   "posted": "2026-11-19",
-   "kind": "",
-   "_ref": 274922911270,
-   "type": "fulltime",
-   "company_id": "paypal",
-   "company": "PayPal",
-   "fits": {
-    "sudhanshu": "1 year",
-    "abhinav": "1 year"
-   },
-   "last_seen": "2026-11-25",
-   "status": "open",
-   "first_seen": "2026-11-03"
-  },
-  {
-   "id": "ef:paypal.com:R0139149",
-   "title": "Machine Learning Engineer, Fraud (Crypto & Debit Card)",
-   "location": "Bangalore, Karnataka, India / Chennai, Tamil Nadu, India",
-   "url": "https://paypal.eightfold.ai/careers/job/274923516746",
-   "posted": "2026-11-20",
-   "kind": "",
-   "_ref": 274923516746,
-   "type": "fulltime",
-   "company_id": "paypal",
-   "company": "PayPal",
-   "fits": {
-    "sudhanshu": "1 year",
-    "abhinav": "1 year"
-   },
-   "last_seen": "2026-11-25",
-   "status": "open",
-   "first_seen": "2026-11-21"
-  },
-  {
-   "id": "ef:paypal.com:R0139210",
-   "title": "Software Engineer, Android",
-   "location": "Bangalore, Karnataka, India / Chennai, Tamil Nadu, India",
-   "url": "https://paypal.eightfold.ai/careers/job/274923657853",
-   "posted": "2026-11-25",
-   "kind": "",
-   "_ref": 274923657853,
-   "type": "fulltime",
-   "company_id": "paypal",
-   "company": "PayPal",
-   "fits": {
-    "sudhanshu": "1 year",
-    "abhinav": "1 year"
-   },
-   "last_seen": "2026-11-25",
-   "status": "open",
-   "first_seen": "2026-11-25"
-  },
-  {
-   "id": "ef:paypal.com:R0138963",
-   "title": "Software Engineer, Web",
-   "location": "Bangalore, Karnataka, India / Chennai, Tamil Nadu, India",
-   "url": "https://paypal.eightfold.ai/careers/job/274923420765",
-   "posted": "2026-11-25",
-   "kind": "",
-   "_ref": 274923420765,
-   "type": "fulltime",
-   "company_id": "paypal",
-   "company": "PayPal",
-   "fits": {
-    "sudhanshu": "1 year",
-    "abhinav": "1 year"
-   },
-   "last_seen": "2026-11-25",
-   "status": "open",
-   "first_seen": "2026-11-25"
-  },
-  {
-   "id": "ohcm:jpmc:210809180",
-   "title": "Technology, Data and Product - India - 2027 ReEntry Program",
-   "location": "India / Bengaluru, Karnataka, India / Mumbai, Maharashtra, India / Hyderabad, Telangana, India",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809180",
-   "posted": "2026-11-16",
-   "kind": "",
-   "_ref": "210809180",
-   "type": "fulltime",
-   "company_id": "jpmorgan",
-   "company": "JPMorgan Chase",
-   "fits": {
-    "abhinav": "no experience level stated"
-   },
-   "last_seen": "2026-11-25",
-   "status": "open",
-   "first_seen": "2026-11-17"
-  },
-  {
-   "id": "lever:cred:913a6616-78c9-4ca3-8c92-67ddea8a80df",
-   "title": "fraud analytics engineer",
-   "location": "bengaluru",
-   "url": "https://jobs.lever.co/cred/913a6616-78c9-4ca3-8c92-67ddea8a80df",
-   "posted": "2026-11-05",
-   "kind": "full time",
-   "type": "fulltime",
-   "company_id": "cred",
-   "company": "CRED",
-   "fits": {
-    "abhinav": "1 year"
-   },
-   "last_seen": "2026-11-25",
-   "status": "open",
-   "first_seen": "2026-11-23"
-  },
-  {
-   "id": "google:83624643516080838",
-   "title": "Software Engineer II, Google Cloud",
-   "location": "Hyderabad, Telangana, India",
-   "url": "https://www.google.com/about/careers/applications/jobs/results/83624643516080838-software-engineer-ii-google-cloud",
-   "posted": "2026-11-23",
-   "kind": "",
-   "early": true,
-   "type": "fulltime",
-   "company_id": "google",
-   "company": "Google",
-   "fits": {
-    "abhinav": "1 year"
-   },
-   "last_seen": "2026-11-25",
-   "status": "open",
-   "first_seen": "2026-11-23"
-  },
-  {
-   "id": "google:111448128854336198",
-   "title": "Data Engineer",
-   "location": "Pune, Maharashtra, India / Gurugram, Haryana, India / Hyderabad, Telangana, India",
-   "url": "https://www.google.com/about/careers/applications/jobs/results/111448128854336198-data-engineer",
-   "posted": "2026-11-24",
-   "kind": "",
-   "early": true,
-   "type": "fulltime",
-   "company_id": "google",
-   "company": "Google",
-   "fits": {
-    "abhinav": "no experience level stated"
-   },
-   "last_seen": "2026-11-25",
-   "status": "open",
-   "first_seen": "2026-11-25"
-  },
-  {
-   "id": "google:123778327126123206",
-   "title": "Software Engineer II, AI Security",
-   "location": "Pune, Maharashtra, India",
-   "url": "https://www.google.com/about/careers/applications/jobs/results/123778327126123206-software-engineer-ii-ai-security",
-   "posted": "2026-11-24",
-   "kind": "",
-   "early": true,
-   "type": "fulltime",
-   "company_id": "google",
-   "company": "Google",
-   "fits": {
-    "abhinav": "1 year"
-   },
-   "last_seen": "2026-11-25",
-   "status": "open",
-   "first_seen": "2026-11-24"
-  },
-  {
-   "id": "google:96299220855595718",
-   "title": "Forward Deployed Engineer Intern, 2027",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://www.google.com/about/careers/applications/jobs/results/96299220855595718-forward-deployed-engineer-intern-2027",
-   "posted": "2026-11-16",
-   "kind": "",
-   "early": true,
-   "type": "intern",
-   "company_id": "google",
-   "company": "Google",
-   "fits": {
-    "abhinav": "no experience level stated"
-   },
-   "last_seen": "2026-11-25",
-   "status": "open",
-   "first_seen": "2026-11-17"
-  },
-  {
-   "id": "amazon:10612367",
-   "title": "Software Dev Engineer I - IIT BHU, Amazon University Talent Acquisition",
-   "location": "Bengaluru, Karnataka, IND",
-   "url": "https://www.amazon.jobs/en/jobs/10612367/software-dev-engineer-i-iit-bhu-amazon-university-talent-acquisition",
-   "posted": "November 24, 2026",
-   "kind": "full-time",
-   "type": "fulltime",
-   "company_id": "amazon",
-   "company": "Amazon",
-   "fits": {
-    "sudhanshu": "no experience level stated",
-    "abhinav": "no experience level stated"
-   },
-   "last_seen": "2026-11-25",
-   "status": "open",
-   "first_seen": "2026-11-24"
-  },
-  {
-   "id": "amazon:10611128",
-   "title": "Software Dev Engineer I, Amazon University Talent Acquisition",
-   "location": "Bengaluru, Karnataka, IND",
-   "url": "https://www.amazon.jobs/en/jobs/10611128/software-dev-engineer-i-amazon-university-talent-acquisition",
-   "posted": "November 25, 2026",
-   "kind": "full-time",
-   "type": "fulltime",
-   "company_id": "amazon",
-   "company": "Amazon",
-   "fits": {
-    "sudhanshu": "no experience level stated",
-    "abhinav": "no experience level stated"
-   },
-   "last_seen": "2026-11-25",
-   "status": "open",
-   "first_seen": "2026-11-25"
-  },
-  {
-   "id": "amazon:10582732",
-   "title": "Data Engineer I",
-   "location": "Bengaluru, Karnataka, IND",
-   "url": "https://www.amazon.jobs/en/jobs/10582732/data-engineer-i",
-   "posted": "October 19, 2026",
-   "kind": "full-time",
-   "type": "fulltime",
-   "company_id": "amazon",
-   "company": "Amazon",
-   "fits": {
-    "abhinav": "1 year"
-   },
-   "last_seen": "2026-11-25",
-   "status": "open",
-   "first_seen": "2026-11-13"
-  },
-  {
-   "id": "amazon:10432823",
-   "title": "Software Development Engineer I, FinOps FP&A",
-   "location": "Bengaluru, Karnataka, IND",
-   "url": "https://www.amazon.jobs/en/jobs/10432823/software-development-engineer-i-finops-fp-a",
-   "posted": "May 28, 2026",
-   "kind": "full-time",
-   "type": "fulltime",
-   "company_id": "amazon",
-   "company": "Amazon",
-   "fits": {
-    "sudhanshu": "1 year",
-    "abhinav": "1 year"
-   },
-   "last_seen": "2026-11-25",
-   "status": "open",
-   "first_seen": "2026-10-15"
-  },
-  {
-   "id": "amazon:10594150",
-   "title": "Software Development Engineer, Amazon International Seller Services",
-   "location": "Hyderabad, Telangana, IND",
-   "url": "https://www.amazon.jobs/en/jobs/10594150/software-development-engineer-amazon-international-seller-services",
-   "posted": "November  4, 2026",
-   "kind": "full-time",
-   "type": "fulltime",
-   "company_id": "amazon",
-   "company": "Amazon",
-   "fits": {
-    "sudhanshu": "1 year",
-    "abhinav": "1 year"
-   },
-   "last_seen": "2026-11-25",
-   "status": "open",
-   "first_seen": "2026-11-18"
-  },
-  {
-   "id": "amazon:10580008",
-   "title": "Software Development Engineer I",
-   "location": "Hyderabad, Telangana, IND",
-   "url": "https://www.amazon.jobs/en/jobs/10580008/software-development-engineer-i",
-   "posted": "October 15, 2026",
-   "kind": "full-time",
-   "type": "fulltime",
-   "company_id": "amazon",
-   "company": "Amazon",
-   "fits": {
-    "sudhanshu": "1 year",
-    "abhinav": "1 year"
-   },
-   "last_seen": "2026-11-25",
-   "status": "open",
-   "first_seen": "2026-10-16"
-  },
-  {
-   "id": "amazon:10580010",
-   "title": "Software Development Engineer I FTC",
-   "location": "Hyderabad, Telangana, IND",
-   "url": "https://www.amazon.jobs/en/jobs/10580010/software-development-engineer-i-ftc",
-   "posted": "October 15, 2026",
-   "kind": "full-time",
-   "type": "fulltime",
-   "company_id": "amazon",
-   "company": "Amazon",
-   "fits": {
-    "sudhanshu": "1 year",
-    "abhinav": "1 year"
-   },
-   "last_seen": "2026-11-25",
-   "status": "open",
-   "first_seen": "2026-10-16"
-  },
-  {
-   "id": "amazon:10580013",
-   "title": "Software Development Engineer I",
-   "location": "Hyderabad, Telangana, IND",
-   "url": "https://www.amazon.jobs/en/jobs/10580013/software-development-engineer-i",
-   "posted": "October 15, 2026",
-   "kind": "full-time",
-   "type": "fulltime",
-   "company_id": "amazon",
-   "company": "Amazon",
-   "fits": {
-    "sudhanshu": "1 year",
-    "abhinav": "1 year"
-   },
-   "last_seen": "2026-11-25",
-   "status": "open",
-   "first_seen": "2026-10-16"
-  },
-  {
-   "id": "amazon:10611161",
-   "title": "Software Development Engineer , Shiptech - Transportation Technology & Services",
-   "location": "Hyderabad, Telangana, IND",
-   "url": "https://www.amazon.jobs/en/jobs/10611161/software-development-engineer-shiptech-transportation-technology-services",
-   "posted": "November 23, 2026",
-   "kind": "full-time",
-   "type": "fulltime",
-   "company_id": "amazon",
-   "company": "Amazon",
-   "fits": {
-    "sudhanshu": "1 year",
-    "abhinav": "1 year"
-   },
-   "last_seen": "2026-11-25",
-   "status": "open",
-   "first_seen": "2026-11-23"
-  },
-  {
-   "id": "lever:hevodata:4eccaf98-ba19-42ea-b040-e0976d4dadfe",
-   "title": "Associate SDE",
-   "location": "Bangalore, India",
-   "url": "https://jobs.lever.co/hevodata/4eccaf98-ba19-42ea-b040-e0976d4dadfe",
-   "posted": "2026-11-18",
-   "kind": "Full time",
-   "type": "fulltime",
-   "company_id": "hevo",
-   "company": "Hevo Data",
-   "fits": {
-    "sudhanshu": "Freshers",
-    "abhinav": "Freshers"
-   },
-   "last_seen": "2026-11-25",
-   "status": "open",
-   "first_seen": "2026-11-18"
-  },
-  {
-   "id": "lever:hevodata:21fbe701-e71b-4f45-b865-a497a62a6482",
-   "title": "Associate SDE- Pune",
-   "location": "Pune, Maharashtra",
-   "url": "https://jobs.lever.co/hevodata/21fbe701-e71b-4f45-b865-a497a62a6482",
-   "posted": "2026-11-25",
-   "kind": "Full time",
-   "type": "fulltime",
-   "company_id": "hevo",
-   "company": "Hevo Data",
-   "fits": {
-    "sudhanshu": "no experience level stated",
-    "abhinav": "no experience level stated"
-   },
-   "last_seen": "2026-11-25",
-   "status": "open",
-   "first_seen": "2026-11-25"
-  },
-  {
-   "id": "lever:hevodata:993a3ed3-3014-432f-b0f4-28d300d58d9a",
-   "title": "Associate Software Development Engineer (SDE) Intern",
-   "location": "Bangalore, India",
-   "url": "https://jobs.lever.co/hevodata/993a3ed3-3014-432f-b0f4-28d300d58d9a",
-   "posted": "2026-09-21",
-   "kind": "Full time",
-   "type": "intern",
-   "company_id": "hevo",
-   "company": "Hevo Data",
-   "fits": {
-    "sudhanshu": "Freshers",
-    "abhinav": "Freshers"
-   },
-   "last_seen": "2026-11-25",
-   "status": "open",
-   "first_seen": "2026-10-15"
-  },
-  {
-   "id": "lever:hevodata:6cbbe304-e065-4711-bf3e-756795d2bc2a",
-   "title": "SDE I",
-   "location": "Bangalore, India",
-   "url": "https://jobs.lever.co/hevodata/6cbbe304-e065-4711-bf3e-756795d2bc2a",
-   "posted": "2026-07-27",
-   "kind": "Full time",
-   "type": "fulltime",
-   "company_id": "hevo",
-   "company": "Hevo Data",
-   "fits": {
-    "sudhanshu": "0-1 years",
     "abhinav": "0-1 years"
    },
    "last_seen": "2026-11-25",
    "status": "open",
-   "first_seen": "2026-10-15"
-  },
-  {
-   "id": "lever:mindtickle:d62b36db-b088-48c7-a606-4ed458e30208",
-   "title": "Security and Automation Engineer",
-   "location": "Pune, Maharashtra",
-   "url": "https://jobs.lever.co/mindtickle/d62b36db-b088-48c7-a606-4ed458e30208",
-   "posted": "2026-08-21",
-   "kind": "Full-Time",
-   "type": "fulltime",
-   "company_id": "mindtickle",
-   "company": "Mindtickle",
-   "fits": {
-    "abhinav": "1–3 years"
-   },
-   "last_seen": "2026-11-25",
-   "status": "open",
-   "first_seen": "2026-10-16"
-  },
-  {
-   "id": "gh:purestorage:8131772",
-   "title": "MTS-Exa",
-   "location": "Bangalore, India",
-   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8131772",
-   "posted": "2026-11-01",
-   "kind": "",
-   "type": "fulltime",
-   "company_id": "pure-storage",
-   "company": "Pure Storage",
-   "fits": {
-    "sudhanshu": "no experience level stated",
-    "abhinav": "no experience level stated"
-   },
-   "last_seen": "2026-11-25",
-   "status": "open",
-   "first_seen": "2026-10-16"
-  },
-  {
-   "id": "gh:purestorage:8169046",
-   "title": "MTS - Performance Engineering",
-   "location": "Bangalore, India",
-   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8169046",
-   "posted": "2026-11-01",
-   "kind": "",
-   "type": "fulltime",
-   "company_id": "pure-storage",
-   "company": "Pure Storage",
-   "fits": {
-    "abhinav": "no experience level stated"
-   },
-   "last_seen": "2026-11-25",
-   "status": "open",
-   "first_seen": "2026-10-16"
-  },
-  {
-   "id": "gh:enterpret:7847134003",
-   "title": "[Backend, Onsite] Software Engineering Intern",
-   "location": "Bengaluru, Onsite",
-   "url": "https://job-boards.greenhouse.io/enterpret/jobs/7847134003",
-   "posted": "2026-10-07",
-   "kind": "",
-   "type": "intern",
-   "company_id": "enterpret",
-   "company": "Enterpret",
-   "fits": {
-    "sudhanshu": "no experience level stated",
-    "abhinav": "no experience level stated"
-   },
-   "last_seen": "2026-11-25",
-   "status": "open",
-   "first_seen": "2026-10-16"
-  },
-  {
-   "id": "gh:enterpret:7723230003",
-   "title": "Machine Learning Intern",
-   "location": "Bengaluru",
-   "url": "https://job-boards.greenhouse.io/enterpret/jobs/7723230003",
-   "posted": "2026-11-02",
-   "kind": "",
-   "type": "intern",
-   "company_id": "enterpret",
-   "company": "Enterpret",
-   "fits": {
-    "abhinav": "no experience level stated"
-   },
-   "last_seen": "2026-11-25",
-   "status": "open",
    "first_seen": "2026-11-03"
   },
   {
-   "id": "lever:fampay:bbbbbfd2-1855-4991-82d5-84ef57607c24",
-   "title": "Security Engineer Intern",
-   "location": "Bengaluru",
-   "url": "https://jobs.lever.co/fampay/bbbbbfd2-1855-4991-82d5-84ef57607c24",
-   "posted": "2026-09-23",
-   "kind": "Full Time",
-   "type": "intern",
-   "company_id": "fampay",
-   "company": "FamPay",
+   "id": "wd:db:R0456130",
+   "title": "Scrum Master - Corporate Bank Technology - DAC, AVP",
+   "location": "Pune   Business Bay (Pune - Business Bay)",
+   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Pune---Business-Bay/Scrum-Master---Corporate-Bank-Technology---DAC--AVP_R0456130",
+   "posted": "Posted 8 Days Ago",
+   "kind": "",
+   "_ref": "/job/Pune---Business-Bay/Scrum-Master---Corporate-Bank-Technology---DAC--AVP_R0456130",
+   "type": "fulltime",
+   "company_id": "deutsche-bank",
+   "company": "Deutsche Bank",
    "fits": {
-    "abhinav": "no experience level stated"
+    "abhinav": "1 year"
    },
    "last_seen": "2026-11-25",
    "status": "open",
-   "first_seen": "2026-10-16"
+   "first_seen": "2026-11-25"
   },
   {
-   "id": "lever:merklescience:20675d00-156c-4f3f-a9bf-4cacee176bc2",
-   "title": "Software Engineer - Intern (Frontend)",
+   "id": "wd:lnw:R323123",
+   "title": "Associate Software Engineer (Java)",
+   "location": "Pune India (Pune, India)",
+   "url": "https://lnw.wd5.myworkdayjobs.com/en-US/LightWonderExternalCareers/job/Pune-India/Associate-Software-Engineer--Java-_R323123",
+   "posted": "Posted Yesterday",
+   "kind": "",
+   "_ref": "/job/Pune-India/Associate-Software-Engineer--Java-_R323123",
+   "type": "fulltime",
+   "company_id": "light-wonder",
+   "company": "Light & Wonder",
+   "fits": {
+    "sudhanshu": "1 year",
+    "abhinav": "1 year"
+   },
+   "last_seen": "2026-11-25",
+   "status": "open",
+   "first_seen": "2026-11-25"
+  },
+  {
+   "id": "wd:philips:594338",
+   "title": "Engineering Intern – Software Engineering",
    "location": "Bangalore",
-   "url": "https://jobs.lever.co/merklescience/20675d00-156c-4f3f-a9bf-4cacee176bc2",
-   "posted": "2026-09-28",
-   "kind": "Full-Time",
+   "url": "https://philips.wd3.myworkdayjobs.com/en-US/jobs-and-careers/job/Bangalore/Engineering-Intern---Software-Engineering_594338",
+   "posted": "Posted Today",
+   "kind": "",
+   "_ref": "/job/Bangalore/Engineering-Intern---Software-Engineering_594338",
    "type": "intern",
-   "company_id": "merkle-science",
-   "company": "Merkle Science",
+   "company_id": "philips",
+   "company": "Philips",
    "fits": {
-    "sudhanshu": "no experience level stated",
-    "abhinav": "no experience level stated"
+    "sudhanshu": "No prior experience required",
+    "abhinav": "No prior experience required"
    },
    "last_seen": "2026-11-25",
    "status": "open",
-   "first_seen": "2026-10-16"
+   "first_seen": "2026-11-25"
   },
   {
-   "id": "lever:merklescience:e663b69b-264a-4bd7-b04d-fb3c0a824a28",
-   "title": "Software Engineer(Intern)- Backend",
-   "location": "Bangalore",
-   "url": "https://jobs.lever.co/merklescience/e663b69b-264a-4bd7-b04d-fb3c0a824a28",
-   "posted": "2026-08-07",
-   "kind": "Intern",
-   "type": "intern",
-   "company_id": "merkle-science",
-   "company": "Merkle Science",
-   "fits": {
-    "sudhanshu": "1 year",
-    "abhinav": "1 year"
-   },
-   "last_seen": "2026-11-25",
-   "status": "open",
-   "first_seen": "2026-10-16"
-  },
-  {
-   "id": "ohcm:ti:25018046",
-   "title": "Application Developer",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25018046",
-   "posted": "2026-09-18",
-   "kind": "",
-   "_ref": "25018046",
-   "type": "fulltime",
-   "company_id": "texas-instruments",
-   "company": "Texas Instruments",
-   "fits": {
-    "sudhanshu": "IT application developer; no years stated",
-    "abhinav": "IT application developer; no years stated"
-   },
-   "last_seen": "2026-11-25",
-   "status": "open",
-   "first_seen": "2026-10-16"
-  },
-  {
-   "id": "ohcm:ti:25008954",
-   "title": "Software Engineer",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25008954",
-   "posted": "2026-02-03",
-   "kind": "",
-   "_ref": "25008954",
-   "type": "fulltime",
-   "company_id": "texas-instruments",
-   "company": "Texas Instruments",
-   "fits": {
-    "sudhanshu": "1 year",
-    "abhinav": "1 year"
-   },
-   "last_seen": "2026-11-25",
-   "status": "open",
-   "first_seen": "2026-10-16"
-  },
-  {
-   "id": "ashby:plane:188f905e-3f6f-4569-9a32-d8ec48dfe656",
-   "title": "Software Engineer, Backend (Node.js)",
-   "location": "India",
-   "url": "https://jobs.ashbyhq.com/plane/188f905e-3f6f-4569-9a32-d8ec48dfe656",
-   "posted": "2025-12-26",
-   "kind": "FullTime",
-   "type": "fulltime",
-   "company_id": "plane",
-   "company": "Plane",
-   "fits": {
-    "sudhanshu": "no level stated; wants shipped production work",
-    "abhinav": "no level stated; wants shipped production work"
-   },
-   "last_seen": "2026-11-25",
-   "status": "open",
-   "first_seen": "2026-10-16"
-  },
-  {
-   "id": "ashby:plane:15cf6387-af74-4616-924f-3659fb76de01",
-   "title": "Software Engineer, Frontend (React)",
-   "location": "India",
-   "url": "https://jobs.ashbyhq.com/plane/15cf6387-af74-4616-924f-3659fb76de01",
-   "posted": "2026-04-22",
-   "kind": "FullTime",
-   "type": "fulltime",
-   "company_id": "plane",
-   "company": "Plane",
-   "fits": {
-    "sudhanshu": "no level stated; wants shipped production work",
-    "abhinav": "no level stated; wants shipped production work"
-   },
-   "last_seen": "2026-11-25",
-   "status": "open",
-   "first_seen": "2026-10-16"
-  },
-  {
-   "id": "ashby:plane:00beeb42-56c0-48ce-9082-9fba93836b54",
-   "title": "Software Engineer, Backend (Python)",
-   "location": "India",
-   "url": "https://jobs.ashbyhq.com/plane/00beeb42-56c0-48ce-9082-9fba93836b54",
-   "posted": "2026-07-14",
-   "kind": "FullTime",
-   "type": "fulltime",
-   "company_id": "plane",
-   "company": "Plane",
-   "fits": {
-    "sudhanshu": "no level stated; wants shipped production work",
-    "abhinav": "no level stated; wants shipped production work"
-   },
-   "last_seen": "2026-11-25",
-   "status": "open",
-   "first_seen": "2026-10-16"
-  },
-  {
-   "id": "gh:aptportfolio:4491387002",
-   "title": "DevOps Engineer",
-   "location": "Delhi",
-   "url": "https://job-boards.greenhouse.io/aptportfolio/jobs/4491387002",
-   "posted": "2026-11-23",
-   "kind": "",
-   "type": "fulltime",
-   "company_id": "apt-portfolio",
-   "company": "APT Portfolio",
-   "fits": {
-    "abhinav": "1 year"
-   },
-   "last_seen": "2026-11-25",
-   "status": "open",
-   "first_seen": "2026-11-23"
-  },
-  {
-   "id": "sr:boschgroup:744000161763598",
-   "title": "STIBO STEP Jr Developer",
-   "location": "bengaluru, India",
-   "url": "https://jobs.smartrecruiters.com/boschgroup/744000161763598",
-   "posted": "2026-11-16",
-   "kind": "Full-time",
-   "type": "fulltime",
-   "company_id": "bosch",
-   "company": "Bosch",
-   "fits": {
-    "sudhanshu": "no experience level stated",
-    "abhinav": "no experience level stated"
-   },
-   "last_seen": "2026-11-25",
-   "status": "open",
-   "first_seen": "2026-11-17"
-  },
-  {
-   "id": "ashby:commure:b7f99d0b-e511-41ba-a585-ce636f454e99",
-   "title": "Software Engineer (India)",
-   "location": "Bengaluru, India",
-   "url": "https://jobs.ashbyhq.com/Commure/b7f99d0b-e511-41ba-a585-ce636f454e99",
-   "posted": "2026-09-23",
-   "kind": "FullTime",
-   "type": "fulltime",
-   "company_id": "commure",
-   "company": "Commure",
-   "fits": {
-    "sudhanshu": "1 year",
-    "abhinav": "1 year"
-   },
-   "last_seen": "2026-11-25",
-   "status": "open",
-   "first_seen": "2026-10-16"
-  },
-  {
-   "id": "gh:netradyne:4729961005",
-   "title": "Database Engineer",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://www.netradyne.com/company/careers?gh_jid=4729961005",
-   "posted": "2026-11-25",
-   "kind": "",
-   "type": "fulltime",
-   "company_id": "netradyne",
-   "company": "Netradyne",
-   "fits": {
-    "abhinav": "1 year"
-   },
-   "last_seen": "2026-11-25",
-   "status": "open",
-   "first_seen": "2026-10-16"
-  },
-  {
-   "id": "wd:kla:2634037",
-   "title": "Applications Engineer",
+   "id": "wd:kla:2643217",
+   "title": "Engr, Software",
    "location": "Chennai India (Chennai, India)",
-   "url": "https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Chennai-India/Applications-Engineer_2634037",
-   "posted": "Posted 30+ Days Ago",
+   "url": "https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Chennai-India/Engr--Software_2643217",
+   "posted": "Posted 9 Days Ago",
    "kind": "",
-   "_ref": "/job/Chennai-India/Applications-Engineer_2634037",
+   "_ref": "/job/Chennai-India/Engr--Software_2643217",
    "type": "fulltime",
    "company_id": "kla",
    "company": "KLA",
-   "fits": {},
-   "last_seen": "2026-10-16",
+   "fits": {
+    "sudhanshu": "0 years",
+    "abhinav": "0 years"
+   },
+   "last_seen": "2026-11-25",
    "status": "open",
-   "first_seen": "2026-10-16"
+   "first_seen": "2026-11-25"
   },
+  {
+   "id": "wd:ptc:JR113045",
+   "title": "Associate Software Analyst",
+   "location": "Pune India (Pune, India)",
+   "url": "https://ptc.wd1.myworkdayjobs.com/en-US/ptc/job/Pune-India/Associate-Software-Analyst_JR113045",
+   "posted": "Posted Today",
+   "kind": "",
+   "_ref": "/job/Pune-India/Associate-Software-Analyst_JR113045",
+   "type": "fulltime",
+   "company_id": "ptc",
+   "company": "PTC",
+   "fits": {
+    "abhinav": "1 year"
+   },
+   "last_seen": "2026-11-25",
+   "status": "open",
+   "first_seen": "2026-11-25"
+  },
+  {
+   "id": "wd:fmr:2134762",
+   "title": "Associate Systems Engineer",
+   "location": "Bangalore Karnataka (Bangalore, Karnataka)",
+   "url": "https://fmr.wd1.myworkdayjobs.com/en-US/FidelityCareers/job/Bangalore-Karnataka/Associate-Systems-Engineer_2134762-1",
+   "posted": "Posted Today",
+   "kind": "",
+   "_ref": "/job/Bangalore-Karnataka/Associate-Systems-Engineer_2134762-1",
+   "type": "fulltime",
+   "company_id": "fidelity-investments",
+   "company": "Fidelity Investments",
+   "fits": {
+    "abhinav": "1 year"
+   },
+   "last_seen": "2026-11-25",
+   "status": "open",
+   "first_seen": "2026-11-04"
+  }
+ ],
+ "closed": [
   {
    "id": "wd:kla:2639772",
    "title": "Engineer, Product Applications",
@@ -1335,82 +164,145 @@
    "company": "KLA",
    "fits": {},
    "last_seen": "2026-10-16",
-   "status": "open",
-   "first_seen": "2026-10-16"
+   "status": "closed",
+   "first_seen": "2026-10-16",
+   "closed_on": "2026-11-25"
   },
   {
-   "id": "wd:equifax:J00179300",
-   "title": "Software Engineer I",
-   "location": "IND Trivandrum Equifax Analytics PEC (2 Locations)",
-   "url": "https://equifax.wd5.myworkdayjobs.com/en-US/External/job/IND-Trivandrum-Equifax-Analytics-PEC/Software-Engineer-I_J00179300-1",
-   "posted": "Posted Yesterday",
+   "id": "wd:micron:JR109005",
+   "title": "Memory Circuit Design Engineer",
+   "location": "Hyderabad   Phoenix Aquila India (Hyderabad - Phoenix Aquila, India)",
+   "url": "https://micron.wd1.myworkdayjobs.com/en-US/External/job/Hyderabad---Phoenix-Aquila-India/Memory-Circuit-Design-Engineer_JR109005",
+   "posted": "Posted 22 Days Ago",
    "kind": "",
-   "_ref": "/job/IND-Trivandrum-Equifax-Analytics-PEC/Software-Engineer-I_J00179300-1",
+   "_ref": "/job/Hyderabad---Phoenix-Aquila-India/Memory-Circuit-Design-Engineer_JR109005",
    "type": "fulltime",
-   "company_id": "equifax",
-   "company": "Equifax",
+   "company_id": "micron",
+   "company": "Micron",
+   "fits": {},
+   "last_seen": "2026-10-16",
+   "status": "closed",
+   "first_seen": "2026-10-16",
+   "closed_on": "2026-11-25"
+  },
+  {
+   "id": "wd:cisco:2026386",
+   "title": "Software Engineer",
+   "location": "Bangalore India (Bangalore, India)",
+   "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2026386-1",
+   "posted": "Posted 24 Days Ago",
+   "kind": "",
+   "_ref": "/job/Bangalore-India/Software-Engineer_2026386-1",
+   "type": "fulltime",
+   "company_id": "cisco",
+   "company": "Cisco",
    "fits": {
     "sudhanshu": "1 year",
     "abhinav": "1 year"
    },
-   "last_seen": "2026-11-21",
-   "status": "open",
-   "first_seen": "2026-10-26"
+   "last_seen": "2026-11-16",
+   "status": "closed",
+   "first_seen": "2026-10-22",
+   "closed_on": "2026-11-25"
   },
   {
-   "id": "wd:kla:2636690",
-   "title": "Software Engineer (Full Stack)",
-   "location": "Chennai India (Chennai, India)",
-   "url": "https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Chennai-India/Software-Engineer--Full-Stack-_2636690",
-   "posted": "Posted 19 Days Ago",
+   "id": "wd:cisco:2015025",
+   "title": "Software Engineer",
+   "location": "Bangalore India (Bangalore, India)",
+   "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2015025",
+   "posted": "Posted 6 Days Ago",
    "kind": "",
-   "_ref": "/job/Chennai-India/Software-Engineer--Full-Stack-_2636690",
+   "_ref": "/job/Bangalore-India/Software-Engineer_2015025",
    "type": "fulltime",
-   "company_id": "kla",
-   "company": "KLA",
+   "company_id": "cisco",
+   "company": "Cisco",
    "fits": {
-    "sudhanshu": "0 years",
-    "abhinav": "0 years"
+    "sudhanshu": "0-1 year",
+    "abhinav": "0-1 year"
    },
    "last_seen": "2026-11-16",
-   "status": "open",
-   "first_seen": "2026-10-27"
+   "status": "closed",
+   "first_seen": "2026-10-29",
+   "closed_on": "2026-11-25"
   },
   {
-   "id": "wd:amat:R2610414",
-   "title": "Python Cloud Developer",
-   "location": "MumbaiIND (Mumbai,IND)",
-   "url": "https://amat.wd1.myworkdayjobs.com/en-US/External/job/MumbaiIND/Python-Cloud-Developer_R2610414",
+   "id": "wd:hpe:1211072",
+   "title": "Cloud Developer",
+   "location": "Bengaluru Karntaka India (Bengaluru, Karnātaka, India)",
+   "url": "https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/Bengaluru-Karntaka-India/Cloud-Developer--Virtualization_1211072-2",
    "posted": "Posted 30+ Days Ago",
    "kind": "",
-   "_ref": "/job/MumbaiIND/Python-Cloud-Developer_R2610414",
+   "_ref": "/job/Bengaluru-Karntaka-India/Cloud-Developer--Virtualization_1211072-2",
    "type": "fulltime",
-   "company_id": "applied-materials",
-   "company": "Applied Materials",
+   "company_id": "hpe",
+   "company": "HPE",
    "fits": {
-    "abhinav": "Entry level"
+    "abhinav": "1 year"
    },
    "last_seen": "2026-11-16",
-   "status": "open",
-   "first_seen": "2026-11-01"
+   "status": "closed",
+   "first_seen": "2026-11-01",
+   "closed_on": "2026-11-25"
   },
   {
-   "id": "wd:citi:25845547",
-   "title": "Mainframe Developer - C10",
-   "location": "Pune Maharashtra India (2 Locations)",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Mainframe-Developer---C10_25845547",
-   "posted": "Posted 30+ Days Ago",
+   "id": "wd:hpe:1216116",
+   "title": "Systems/Software Engineer I",
+   "location": "Bengaluru Karntaka India (Bengaluru, Karnātaka, India)",
+   "url": "https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/Bengaluru-Karntaka-India/Lab-Engineer-I_1216116-2",
+   "posted": "Posted 17 Days Ago",
    "kind": "",
-   "_ref": "/job/Pune-Maharashtra-India/Mainframe-Developer---C10_25845547",
+   "_ref": "/job/Bengaluru-Karntaka-India/Lab-Engineer-I_1216116-2",
    "type": "fulltime",
-   "company_id": "citi",
-   "company": "Citi",
+   "company_id": "hpe",
+   "company": "HPE",
    "fits": {
-    "abhinav": "0-2 years"
+    "sudhanshu": "no experience level stated",
+    "abhinav": "no experience level stated"
    },
    "last_seen": "2026-11-16",
-   "status": "open",
-   "first_seen": "2026-11-01"
+   "status": "closed",
+   "first_seen": "2026-11-01",
+   "closed_on": "2026-11-25"
+  },
+  {
+   "id": "wd:ebay:R0076442",
+   "title": "MTS 1, Software Engineer - Backend",
+   "location": "Bengaluru India (Bengaluru, India)",
+   "url": "https://ebay.wd5.myworkdayjobs.com/en-US/apply/job/Bengaluru-India/MTS-1--Software-Engineer---Full-Stack_R0076442",
+   "posted": "Posted 24 Days Ago",
+   "kind": "",
+   "_ref": "/job/Bengaluru-India/MTS-1--Software-Engineer---Full-Stack_R0076442",
+   "type": "fulltime",
+   "company_id": "ebay",
+   "company": "eBay",
+   "fits": {
+    "sudhanshu": "asks for 7+ years but says it can be waived",
+    "abhinav": "asks for 7+ years but says it can be waived"
+   },
+   "last_seen": "2026-11-16",
+   "status": "closed",
+   "first_seen": "2026-11-01",
+   "closed_on": "2026-11-25"
+  },
+  {
+   "id": "wd:hpe:1210369",
+   "title": "Fullstack Developer",
+   "location": "Bengaluru Karntaka India (Bengaluru, Karnātaka, India)",
+   "url": "https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/Bengaluru-Karntaka-India/Fullstack-Developer_1210369-2",
+   "posted": "Posted 30+ Days Ago",
+   "kind": "",
+   "_ref": "/job/Bengaluru-Karntaka-India/Fullstack-Developer_1210369-2",
+   "type": "fulltime",
+   "company_id": "hpe",
+   "company": "HPE",
+   "fits": {
+    "sudhanshu": "no years stated, UI/full stack, nothing senior",
+    "abhinav": "no years stated, UI/full stack, nothing senior"
+   },
+   "last_seen": "2026-11-16",
+   "status": "closed",
+   "first_seen": "2026-11-02",
+   "closed_on": "2026-11-25"
   },
   {
    "id": "wd:transunion:19043143",
@@ -1428,47 +320,9 @@
     "abhinav": "1 year"
    },
    "last_seen": "2026-11-17",
-   "status": "open",
-   "first_seen": "2026-11-05"
-  },
-  {
-   "id": "wd:citi:261008772",
-   "title": "Frontend and Backend Disputes Analyst",
-   "location": "Pune Maharashtra India",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Frontend-and-Backend-Disputes-Analyst_261008772",
-   "posted": "Posted 7 Days Ago",
-   "kind": "",
-   "_ref": "/job/Pune-Maharashtra-India/Frontend-and-Backend-Disputes-Analyst_261008772",
-   "type": "fulltime",
-   "company_id": "citi",
-   "company": "Citi",
-   "fits": {
-    "sudhanshu": "entry-level",
-    "abhinav": "entry-level"
-   },
-   "last_seen": "2026-11-16",
-   "status": "open",
-   "first_seen": "2026-11-08"
-  },
-  {
-   "id": "wd:visa:REF084471W",
-   "title": "SW Engineer",
-   "location": "IN   Bengaluru India (IN - Bengaluru, India)",
-   "url": "https://visa.wd5.myworkdayjobs.com/en-US/Visa_Talent_Portal/job/IN---Bengaluru-India/SW-Engineer_REF084471W",
-   "posted": "Posted 30+ Days Ago",
-   "kind": "",
-   "_ref": "/job/IN---Bengaluru-India/SW-Engineer_REF084471W",
-   "_site": "Visa_Talent_Portal",
-   "type": "fulltime",
-   "company_id": "visa",
-   "company": "Visa",
-   "fits": {
-    "sudhanshu": "New Grad",
-    "abhinav": "New Grad"
-   },
-   "last_seen": "2026-11-16",
-   "status": "open",
-   "first_seen": "2026-11-10"
+   "status": "closed",
+   "first_seen": "2026-11-05",
+   "closed_on": "2026-11-25"
   },
   {
    "id": "wd:visa:REF083987W",
@@ -1487,8 +341,9 @@
     "abhinav": "New Grad"
    },
    "last_seen": "2026-11-16",
-   "status": "open",
-   "first_seen": "2026-11-10"
+   "status": "closed",
+   "first_seen": "2026-11-10",
+   "closed_on": "2026-11-25"
   },
   {
    "id": "wd:visa:REF081660W",
@@ -1507,6 +362,108 @@
     "abhinav": "1 year"
    },
    "last_seen": "2026-11-16",
+   "status": "closed",
+   "first_seen": "2026-11-10",
+   "closed_on": "2026-11-25"
+  },
+  {
+   "id": "wd:target:R0000480538",
+   "title": "Analyst – Facility Engineering & Asset Management",
+   "location": "BangaloreIndia (Bangalore,India)",
+   "url": "https://target.wd5.myworkdayjobs.com/en-US/targetcareers/job/BangaloreIndia/Analyst---Facility-Engineering---Asset-Management_R0000480538",
+   "posted": "Posted 3 Days Ago",
+   "kind": "",
+   "_ref": "/job/BangaloreIndia/Analyst---Facility-Engineering---Asset-Management_R0000480538",
+   "type": "fulltime",
+   "company_id": "target",
+   "company": "Target in India",
+   "fits": {
+    "abhinav": "1 year"
+   },
+   "last_seen": "2026-11-16",
+   "status": "closed",
+   "first_seen": "2026-11-13",
+   "closed_on": "2026-11-25"
+  },
+  {
+   "id": "wd:cisco:2029300",
+   "title": "Software Engineer – Full Stack",
+   "location": "Bangalore India (Bangalore, India)",
+   "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer---Full-Stack_2029300",
+   "posted": "Posted 2 Days Ago",
+   "kind": "",
+   "_ref": "/job/Bangalore-India/Software-Engineer---Full-Stack_2029300",
+   "type": "fulltime",
+   "company_id": "cisco",
+   "company": "Cisco",
+   "fits": {
+    "sudhanshu": "no years stated, no senior signals",
+    "abhinav": "no years stated, no senior signals"
+   },
+   "last_seen": "2026-11-16",
+   "status": "closed",
+   "first_seen": "2026-11-13",
+   "closed_on": "2026-11-25"
+  }
+ ],
+ "open": [
+  {
+   "id": "wd:visa:REF083787W",
+   "title": "Intern",
+   "location": "IN   Bengaluru India (IN - Bengaluru, India)",
+   "url": "https://visa.wd5.myworkdayjobs.com/en-US/Visa_Talent_Portal/job/IN---Bengaluru-India/Intern_REF083787W",
+   "posted": "Posted 18 Days Ago",
+   "kind": "",
+   "_ref": "/job/IN---Bengaluru-India/Intern_REF083787W",
+   "_site": "Visa_Talent_Portal",
+   "type": "intern",
+   "company_id": "visa",
+   "company": "Visa",
+   "fits": {
+    "sudhanshu": "Software Engineering Intern (per description), posted Nov 2026; '2026 Summer' text is last year's copy",
+    "abhinav": "Software Engineering Intern (per description), posted Nov 2026; '2026 Summer' text is last year's copy"
+   },
+   "last_seen": "2026-11-25",
+   "status": "open",
+   "first_seen": "2026-11-10"
+  },
+  {
+   "id": "wd:visa:REF087844W",
+   "title": "SW Engineer",
+   "location": "IN   Bengaluru India (IN - Bengaluru, India)",
+   "url": "https://visa.wd5.myworkdayjobs.com/en-US/Visa_Talent_Portal/job/IN---Bengaluru-India/SW-Engineer_REF087844W-2",
+   "posted": "Posted 30+ Days Ago",
+   "kind": "",
+   "_ref": "/job/IN---Bengaluru-India/SW-Engineer_REF087844W-2",
+   "_site": "Visa_Talent_Portal",
+   "type": "fulltime",
+   "company_id": "visa",
+   "company": "Visa",
+   "fits": {
+    "sudhanshu": "Bachelor's OR 6 months-2 years; plays a minor role in features",
+    "abhinav": "Bachelor's OR 6 months-2 years; plays a minor role in features"
+   },
+   "last_seen": "2026-11-25",
+   "status": "open",
+   "first_seen": "2026-11-10"
+  },
+  {
+   "id": "wd:visa:REF084471W",
+   "title": "SW Engineer",
+   "location": "IN   Bengaluru India (IN - Bengaluru, India)",
+   "url": "https://visa.wd5.myworkdayjobs.com/en-US/Visa_Talent_Portal/job/IN---Bengaluru-India/SW-Engineer_REF084471W",
+   "posted": "Posted 30+ Days Ago",
+   "kind": "",
+   "_ref": "/job/IN---Bengaluru-India/SW-Engineer_REF084471W",
+   "_site": "Visa_Talent_Portal",
+   "type": "fulltime",
+   "company_id": "visa",
+   "company": "Visa",
+   "fits": {
+    "sudhanshu": "New Grad",
+    "abhinav": "New Grad"
+   },
+   "last_seen": "2026-11-25",
    "status": "open",
    "first_seen": "2026-11-10"
   },
@@ -1526,56 +483,389 @@
     "sudhanshu": "no experience level stated",
     "abhinav": "no experience level stated"
    },
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-25",
    "status": "open",
    "first_seen": "2026-11-10"
   },
   {
-   "id": "wd:visa:REF087844W",
-   "title": "SW Engineer",
-   "location": "IN   Bengaluru India (IN - Bengaluru, India)",
-   "url": "https://visa.wd5.myworkdayjobs.com/en-US/Visa_Talent_Portal/job/IN---Bengaluru-India/SW-Engineer_REF087844W-2",
-   "posted": "Posted 24 Days Ago",
-   "kind": "",
-   "_ref": "/job/IN---Bengaluru-India/SW-Engineer_REF087844W-2",
-   "_site": "Visa_Talent_Portal",
-   "type": "fulltime",
-   "company_id": "visa",
-   "company": "Visa",
-   "fits": {
-    "sudhanshu": "Bachelor's OR 6 months-2 years; plays a minor role in features",
-    "abhinav": "Bachelor's OR 6 months-2 years; plays a minor role in features"
-   },
-   "last_seen": "2026-11-16",
-   "status": "open",
-   "first_seen": "2026-11-10"
-  },
-  {
-   "id": "wd:visa:REF083787W",
-   "title": "Intern",
-   "location": "IN   Bengaluru India (IN - Bengaluru, India)",
-   "url": "https://visa.wd5.myworkdayjobs.com/en-US/Visa_Talent_Portal/job/IN---Bengaluru-India/Intern_REF083787W",
+   "id": "wd:cisco:2025113",
+   "title": "Software Engineer",
+   "location": "Hyderabad India (2 Locations)",
+   "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Hyderabad-India/Software-Engineer_2025113-1",
    "posted": "Posted 8 Days Ago",
    "kind": "",
-   "_ref": "/job/IN---Bengaluru-India/Intern_REF083787W",
-   "_site": "Visa_Talent_Portal",
-   "type": "intern",
-   "company_id": "visa",
-   "company": "Visa",
+   "_ref": "/job/Hyderabad-India/Software-Engineer_2025113-1",
+   "type": "fulltime",
+   "company_id": "cisco",
+   "company": "Cisco",
    "fits": {
-    "sudhanshu": "Software Engineering Intern (per description), posted Nov 2026; '2026 Summer' text is last year's copy",
-    "abhinav": "Software Engineering Intern (per description), posted Nov 2026; '2026 Summer' text is last year's copy"
+    "sudhanshu": "0 years",
+    "abhinav": "0 years"
    },
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-25",
    "status": "open",
-   "first_seen": "2026-11-10"
+   "first_seen": "2026-11-25"
+  },
+  {
+   "id": "wd:cisco:2025380",
+   "title": "Cloud Engineer",
+   "location": "Bangalore India (Bangalore, India)",
+   "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Cloud-Engineer_2025380-1",
+   "posted": "Posted 13 Days Ago",
+   "kind": "",
+   "_ref": "/job/Bangalore-India/Cloud-Engineer_2025380-1",
+   "type": "fulltime",
+   "company_id": "cisco",
+   "company": "Cisco",
+   "fits": {
+    "abhinav": "1 year"
+   },
+   "last_seen": "2026-11-25",
+   "status": "open",
+   "first_seen": "2026-11-12"
+  },
+  {
+   "id": "wd:cisco:2026174",
+   "title": "IT Software Engineer",
+   "location": "Bangalore India (Bangalore, India)",
+   "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/IT-Software-Engineer_2026174",
+   "posted": "Posted 14 Days Ago",
+   "kind": "",
+   "_ref": "/job/Bangalore-India/IT-Software-Engineer_2026174",
+   "type": "fulltime",
+   "company_id": "cisco",
+   "company": "Cisco",
+   "fits": {
+    "sudhanshu": "1 year",
+    "abhinav": "1 year"
+   },
+   "last_seen": "2026-11-25",
+   "status": "open",
+   "first_seen": "2026-10-16"
+  },
+  {
+   "id": "wd:cisco:2023746",
+   "title": "Software Engineer",
+   "location": "Bangalore India (Bangalore, India)",
+   "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2023746",
+   "posted": "Posted 20 Days Ago",
+   "kind": "",
+   "_ref": "/job/Bangalore-India/Software-Engineer_2023746",
+   "type": "fulltime",
+   "company_id": "cisco",
+   "company": "Cisco",
+   "fits": {
+    "sudhanshu": "1 year",
+    "abhinav": "1 year"
+   },
+   "last_seen": "2026-11-25",
+   "status": "open",
+   "first_seen": "2026-11-02"
+  },
+  {
+   "id": "wd:cisco:2026312",
+   "title": "Software Engineer",
+   "location": "Bangalore India (Bangalore, India)",
+   "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2026312",
+   "posted": "Posted 20 Days Ago",
+   "kind": "",
+   "_ref": "/job/Bangalore-India/Software-Engineer_2026312",
+   "type": "fulltime",
+   "company_id": "cisco",
+   "company": "Cisco",
+   "fits": {
+    "sudhanshu": "1 year",
+    "abhinav": "1 year"
+   },
+   "last_seen": "2026-11-25",
+   "status": "open",
+   "first_seen": "2026-10-16"
+  },
+  {
+   "id": "wd:cisco:2026640",
+   "title": "Software Engineer",
+   "location": "Bangalore India (Bangalore, India)",
+   "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2026640-2",
+   "posted": "Posted 26 Days Ago",
+   "kind": "",
+   "_ref": "/job/Bangalore-India/Software-Engineer_2026640-2",
+   "type": "fulltime",
+   "company_id": "cisco",
+   "company": "Cisco",
+   "fits": {
+    "sudhanshu": "entry-level IOS XE C/Linux, academic experience ok",
+    "abhinav": "entry-level IOS XE C/Linux, academic experience ok"
+   },
+   "last_seen": "2026-11-25",
+   "status": "open",
+   "first_seen": "2026-10-30"
+  },
+  {
+   "id": "wd:cisco:2030171",
+   "title": "Software Engineer",
+   "location": "Bangalore India (Bangalore, India)",
+   "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2030171-1",
+   "posted": "Posted 26 Days Ago",
+   "kind": "",
+   "_ref": "/job/Bangalore-India/Software-Engineer_2030171-1",
+   "type": "fulltime",
+   "company_id": "cisco",
+   "company": "Cisco",
+   "fits": {
+    "sudhanshu": "1 year",
+    "abhinav": "1 year"
+   },
+   "last_seen": "2026-11-25",
+   "status": "open",
+   "first_seen": "2026-10-30"
+  },
+  {
+   "id": "wd:cisco:2026331",
+   "title": "Software Engineer",
+   "location": "Bangalore India (Bangalore, India)",
+   "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2026331-1",
+   "posted": "Posted 30+ Days Ago",
+   "kind": "",
+   "_ref": "/job/Bangalore-India/Software-Engineer_2026331-1",
+   "type": "fulltime",
+   "company_id": "cisco",
+   "company": "Cisco",
+   "fits": {
+    "sudhanshu": "0-2 years",
+    "abhinav": "0-2 years"
+   },
+   "last_seen": "2026-11-25",
+   "status": "open",
+   "first_seen": "2026-10-22"
+  },
+  {
+   "id": "wd:cisco:2027309",
+   "title": "Software Engineer",
+   "location": "Bangalore India (Bangalore, India)",
+   "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2027309-1",
+   "posted": "Posted 30+ Days Ago",
+   "kind": "",
+   "_ref": "/job/Bangalore-India/Software-Engineer_2027309-1",
+   "type": "fulltime",
+   "company_id": "cisco",
+   "company": "Cisco",
+   "fits": {
+    "sudhanshu": "1 year",
+    "abhinav": "1 year"
+   },
+   "last_seen": "2026-11-25",
+   "status": "open",
+   "first_seen": "2026-10-15"
+  },
+  {
+   "id": "wd:cisco:2025032",
+   "title": "Software Engineer",
+   "location": "Bangalore India (Bangalore, India)",
+   "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2025032-1",
+   "posted": "Posted 30+ Days Ago",
+   "kind": "",
+   "_ref": "/job/Bangalore-India/Software-Engineer_2025032-1",
+   "type": "fulltime",
+   "company_id": "cisco",
+   "company": "Cisco",
+   "fits": {
+    "sudhanshu": "1 year",
+    "abhinav": "1 year"
+   },
+   "last_seen": "2026-11-25",
+   "status": "open",
+   "first_seen": "2026-10-15"
+  },
+  {
+   "id": "wd:intel:JR0288631",
+   "title": "GPU Logic Design Engineer",
+   "location": "India Bangalore (India, Bangalore)",
+   "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/India-Bangalore/GPU-Logic-Design-Engineer_JR0288631",
+   "posted": "Posted Today",
+   "kind": "",
+   "_ref": "/job/India-Bangalore/GPU-Logic-Design-Engineer_JR0288631",
+   "type": "fulltime",
+   "company_id": "intel",
+   "company": "Intel",
+   "fits": {
+    "abhinav": "0-1 years"
+   },
+   "last_seen": "2026-11-25",
+   "status": "open",
+   "first_seen": "2026-11-03"
+  },
+  {
+   "id": "wd:db:R0456130",
+   "title": "Scrum Master - Corporate Bank Technology - DAC, AVP",
+   "location": "Pune   Business Bay (Pune - Business Bay)",
+   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Pune---Business-Bay/Scrum-Master---Corporate-Bank-Technology---DAC--AVP_R0456130",
+   "posted": "Posted 8 Days Ago",
+   "kind": "",
+   "_ref": "/job/Pune---Business-Bay/Scrum-Master---Corporate-Bank-Technology---DAC--AVP_R0456130",
+   "type": "fulltime",
+   "company_id": "deutsche-bank",
+   "company": "Deutsche Bank",
+   "fits": {
+    "abhinav": "1 year"
+   },
+   "last_seen": "2026-11-25",
+   "status": "open",
+   "first_seen": "2026-11-25"
+  },
+  {
+   "id": "wd:hpe:1191423",
+   "title": "Ph D/Research Intern - AI Research Lab",
+   "location": "Bengaluru Karntaka India (Bengaluru, Karnātaka, India)",
+   "url": "https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/Bengaluru-Karntaka-India/Research-PhD_1191423",
+   "posted": "Posted 13 Days Ago",
+   "kind": "",
+   "_ref": "/job/Bengaluru-Karntaka-India/Research-PhD_1191423",
+   "type": "intern",
+   "company_id": "hpe",
+   "company": "HPE",
+   "fits": {
+    "abhinav": "no experience level stated"
+   },
+   "last_seen": "2026-11-25",
+   "status": "open",
+   "first_seen": "2026-11-12"
+  },
+  {
+   "id": "wd:jiostar:JR12520",
+   "title": "Intern- On Platform Storefront Merchandising",
+   "location": "Bengaluru",
+   "url": "https://jiostar.wd102.myworkdayjobs.com/en-US/JioStar/job/Bengaluru/Intern_JR12520",
+   "posted": "Posted 30+ Days Ago",
+   "kind": "",
+   "_ref": "/job/Bengaluru/Intern_JR12520",
+   "type": "intern",
+   "company_id": "jiostar",
+   "company": "JioStar",
+   "fits": {
+    "abhinav": "No prior experience required"
+   },
+   "last_seen": "2026-11-25",
+   "status": "open",
+   "first_seen": "2026-11-01"
+  },
+  {
+   "id": "wd:lnw:R323123",
+   "title": "Associate Software Engineer (Java)",
+   "location": "Pune India (Pune, India)",
+   "url": "https://lnw.wd5.myworkdayjobs.com/en-US/LightWonderExternalCareers/job/Pune-India/Associate-Software-Engineer--Java-_R323123",
+   "posted": "Posted Yesterday",
+   "kind": "",
+   "_ref": "/job/Pune-India/Associate-Software-Engineer--Java-_R323123",
+   "type": "fulltime",
+   "company_id": "light-wonder",
+   "company": "Light & Wonder",
+   "fits": {
+    "sudhanshu": "1 year",
+    "abhinav": "1 year"
+   },
+   "last_seen": "2026-11-25",
+   "status": "open",
+   "first_seen": "2026-11-25"
+  },
+  {
+   "id": "wd:philips:594338",
+   "title": "Engineering Intern – Software Engineering",
+   "location": "Bangalore",
+   "url": "https://philips.wd3.myworkdayjobs.com/en-US/jobs-and-careers/job/Bangalore/Engineering-Intern---Software-Engineering_594338",
+   "posted": "Posted Today",
+   "kind": "",
+   "_ref": "/job/Bangalore/Engineering-Intern---Software-Engineering_594338",
+   "type": "intern",
+   "company_id": "philips",
+   "company": "Philips",
+   "fits": {
+    "sudhanshu": "No prior experience required",
+    "abhinav": "No prior experience required"
+   },
+   "last_seen": "2026-11-25",
+   "status": "open",
+   "first_seen": "2026-11-25"
+  },
+  {
+   "id": "wd:amat:R2610414",
+   "title": "Python Cloud Developer",
+   "location": "MumbaiIND (Mumbai,IND)",
+   "url": "https://amat.wd1.myworkdayjobs.com/en-US/External/job/MumbaiIND/Python-Cloud-Developer_R2610414",
+   "posted": "Posted 30+ Days Ago",
+   "kind": "",
+   "_ref": "/job/MumbaiIND/Python-Cloud-Developer_R2610414",
+   "type": "fulltime",
+   "company_id": "applied-materials",
+   "company": "Applied Materials",
+   "fits": {
+    "abhinav": "Entry level"
+   },
+   "last_seen": "2026-11-25",
+   "status": "open",
+   "first_seen": "2026-11-01"
+  },
+  {
+   "id": "wd:kla:2636690",
+   "title": "Software Engineer (Full Stack)",
+   "location": "Chennai India (Chennai, India)",
+   "url": "https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Chennai-India/Software-Engineer--Full-Stack-_2636690",
+   "posted": "Posted 29 Days Ago",
+   "kind": "",
+   "_ref": "/job/Chennai-India/Software-Engineer--Full-Stack-_2636690",
+   "type": "fulltime",
+   "company_id": "kla",
+   "company": "KLA",
+   "fits": {
+    "sudhanshu": "0 years",
+    "abhinav": "0 years"
+   },
+   "last_seen": "2026-11-25",
+   "status": "open",
+   "first_seen": "2026-10-27"
+  },
+  {
+   "id": "wd:kla:2643217",
+   "title": "Engr, Software",
+   "location": "Chennai India (Chennai, India)",
+   "url": "https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Chennai-India/Engr--Software_2643217",
+   "posted": "Posted 9 Days Ago",
+   "kind": "",
+   "_ref": "/job/Chennai-India/Engr--Software_2643217",
+   "type": "fulltime",
+   "company_id": "kla",
+   "company": "KLA",
+   "fits": {
+    "sudhanshu": "0 years",
+    "abhinav": "0 years"
+   },
+   "last_seen": "2026-11-25",
+   "status": "open",
+   "first_seen": "2026-11-25"
+  },
+  {
+   "id": "wd:ptc:JR113045",
+   "title": "Associate Software Analyst",
+   "location": "Pune India (Pune, India)",
+   "url": "https://ptc.wd1.myworkdayjobs.com/en-US/ptc/job/Pune-India/Associate-Software-Analyst_JR113045",
+   "posted": "Posted Today",
+   "kind": "",
+   "_ref": "/job/Pune-India/Associate-Software-Analyst_JR113045",
+   "type": "fulltime",
+   "company_id": "ptc",
+   "company": "PTC",
+   "fits": {
+    "abhinav": "1 year"
+   },
+   "last_seen": "2026-11-25",
+   "status": "open",
+   "first_seen": "2026-11-25"
   },
   {
    "id": "wd:zebra:JR103371",
    "title": "Computer Vision Developer-1",
    "location": "Bengaluru India (Bengaluru, India)",
    "url": "https://zebra.wd501.myworkdayjobs.com/en-US/zebra_careers/job/Bengaluru-India/Computer-Vision-Developer-1_JR103371",
-   "posted": "Posted 13 Days Ago",
+   "posted": "Posted 15 Days Ago",
    "kind": "",
    "_ref": "/job/Bengaluru-India/Computer-Vision-Developer-1_JR103371",
    "type": "fulltime",
@@ -1585,192 +875,496 @@
     "sudhanshu": "early-career engineer",
     "abhinav": "early-career engineer"
    },
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-25",
    "status": "open",
    "first_seen": "2026-11-10"
   },
   {
-   "id": "wd:target:R0000480538",
-   "title": "Analyst – Facility Engineering & Asset Management",
-   "location": "BangaloreIndia (Bangalore,India)",
-   "url": "https://target.wd5.myworkdayjobs.com/en-US/targetcareers/job/BangaloreIndia/Analyst---Facility-Engineering---Asset-Management_R0000480538",
-   "posted": "Posted 3 Days Ago",
+   "id": "wd:equifax:J00179300",
+   "title": "Software Engineer I",
+   "location": "IND Trivandrum Equifax Analytics PEC (2 Locations)",
+   "url": "https://equifax.wd5.myworkdayjobs.com/en-US/External/job/IND-Trivandrum-Equifax-Analytics-PEC/Software-Engineer-I_J00179300-1",
+   "posted": "Posted 6 Days Ago",
    "kind": "",
-   "_ref": "/job/BangaloreIndia/Analyst---Facility-Engineering---Asset-Management_R0000480538",
+   "_ref": "/job/IND-Trivandrum-Equifax-Analytics-PEC/Software-Engineer-I_J00179300-1",
    "type": "fulltime",
-   "company_id": "target",
-   "company": "Target in India",
+   "company_id": "equifax",
+   "company": "Equifax",
+   "fits": {
+    "sudhanshu": "1 year",
+    "abhinav": "1 year"
+   },
+   "last_seen": "2026-11-25",
+   "status": "open",
+   "first_seen": "2026-10-26"
+  },
+  {
+   "id": "wd:motorolasolutions:R69349",
+   "title": "Software Engineer I",
+   "location": "Bangalore India (Bangalore, India)",
+   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Bangalore-India/Software-Engineer-I_R69349",
+   "posted": "Posted 12 Days Ago",
+   "kind": "",
+   "_ref": "/job/Bangalore-India/Software-Engineer-I_R69349",
+   "type": "fulltime",
+   "company_id": "motorola-solutions",
+   "company": "Motorola Solutions",
+   "fits": {
+    "sudhanshu": "asks for 3+ years but says it can be waived",
+    "abhinav": "asks for 3+ years but says it can be waived"
+   },
+   "last_seen": "2026-11-25",
+   "status": "open",
+   "first_seen": "2026-11-13"
+  },
+  {
+   "id": "wd:blackrock:R264722",
+   "title": "Software Engineer (Python,SQL,React) , Portfolio Management Group, Analyst",
+   "location": "Mumbai India (Mumbai, India)",
+   "url": "https://blackrock.wd1.myworkdayjobs.com/en-US/BlackRock_Professional/job/Mumbai-India/Full-Stack-Developer--UI-UX---Portfolio-Management-Group--Analyst_R264722",
+   "posted": "Posted 5 Days Ago",
+   "kind": "",
+   "_ref": "/job/Mumbai-India/Full-Stack-Developer--UI-UX---Portfolio-Management-Group--Analyst_R264722",
+   "type": "fulltime",
+   "company_id": "blackrock",
+   "company": "BlackRock",
+   "fits": {
+    "sudhanshu": "1 year",
+    "abhinav": "1 year"
+   },
+   "last_seen": "2026-11-25",
+   "status": "open",
+   "first_seen": "2026-11-21"
+  },
+  {
+   "id": "wd:statestreet:R-800791",
+   "title": "Technology Early Career Entry Program",
+   "location": "Bangalore India (2 Locations)",
+   "url": "https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Bangalore-India/Technology-Early-Career-Entry-Program_R-800791",
+   "posted": "Posted 20 Days Ago",
+   "kind": "",
+   "_ref": "/job/Bangalore-India/Technology-Early-Career-Entry-Program_R-800791",
+   "type": "fulltime",
+   "company_id": "state-street",
+   "company": "State Street",
+   "fits": {
+    "abhinav": "no experience level stated"
+   },
+   "last_seen": "2026-11-25",
+   "status": "open",
+   "first_seen": "2026-11-05"
+  },
+  {
+   "id": "wd:fmr:2134762",
+   "title": "Associate Systems Engineer",
+   "location": "Bangalore Karnataka (Bangalore, Karnataka)",
+   "url": "https://fmr.wd1.myworkdayjobs.com/en-US/FidelityCareers/job/Bangalore-Karnataka/Associate-Systems-Engineer_2134762-1",
+   "posted": "Posted Today",
+   "kind": "",
+   "_ref": "/job/Bangalore-Karnataka/Associate-Systems-Engineer_2134762-1",
+   "type": "fulltime",
+   "company_id": "fidelity-investments",
+   "company": "Fidelity Investments",
    "fits": {
     "abhinav": "1 year"
    },
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-25",
    "status": "open",
-   "first_seen": "2026-11-13"
+   "first_seen": "2026-11-04"
+  },
+  {
+   "id": "wd:citi:261008772",
+   "title": "Frontend and Backend Disputes Analyst",
+   "location": "Pune Maharashtra India",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Frontend-and-Backend-Disputes-Analyst_261008772",
+   "posted": "Posted 17 Days Ago",
+   "kind": "",
+   "_ref": "/job/Pune-Maharashtra-India/Frontend-and-Backend-Disputes-Analyst_261008772",
+   "type": "fulltime",
+   "company_id": "citi",
+   "company": "Citi",
+   "fits": {
+    "sudhanshu": "entry-level",
+    "abhinav": "entry-level"
+   },
+   "last_seen": "2026-11-25",
+   "status": "open",
+   "first_seen": "2026-11-08"
+  },
+  {
+   "id": "wd:citi:25845547",
+   "title": "Mainframe Developer - C10",
+   "location": "Pune Maharashtra India (2 Locations)",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Mainframe-Developer---C10_25845547",
+   "posted": "Posted 30+ Days Ago",
+   "kind": "",
+   "_ref": "/job/Pune-Maharashtra-India/Mainframe-Developer---C10_25845547",
+   "type": "fulltime",
+   "company_id": "citi",
+   "company": "Citi",
+   "fits": {
+    "abhinav": "0-2 years"
+   },
+   "last_seen": "2026-11-25",
+   "status": "open",
+   "first_seen": "2026-11-01"
   }
  ],
  "review": [
   {
-   "id": "ohcm:amex:26016932",
-   "title": "Associate-Tech Ops Engineering",
-   "location": "Bengaluru, KA, India",
-   "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016932",
-   "posted": "2026-11-25",
+   "id": "wd:nvidia:JR2030549",
+   "title": "System Software Engineer",
+   "location": "India Bengaluru (2 Locations)",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/System-Software-Engineer_JR2030549",
+   "posted": "Posted Today",
    "kind": "",
-   "_ref": "26016932",
-   "company_id": "amex",
-   "company": "American Express"
+   "_ref": "/job/India-Bengaluru/System-Software-Engineer_JR2030549",
+   "company_id": "nvidia",
+   "company": "NVIDIA"
   },
   {
-   "id": "lever:paytm:7e33e30e-af1e-4f21-ae0c-b91881731bb7",
-   "title": "Forward Deployed Engineer",
-   "location": "Bangalore, Karnataka / Noida, Uttar Pradesh",
-   "url": "https://jobs.lever.co/paytm/7e33e30e-af1e-4f21-ae0c-b91881731bb7",
-   "posted": "2026-10-23",
-   "kind": "Full-time Employment",
-   "company_id": "paytm",
-   "company": "Paytm"
+   "id": "wd:adobe:R173786",
+   "title": "Data Engineer",
+   "location": "Bangalore (2 Locations)",
+   "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Bangalore/Data-Engineer_R173786-1",
+   "posted": "Posted Today",
+   "kind": "",
+   "_ref": "/job/Bangalore/Data-Engineer_R173786-1",
+   "company_id": "adobe",
+   "company": "Adobe"
+  },
+  {
+   "id": "wd:visa:REF090607W",
+   "title": "SW Engineer (Python, Kafka, GenAI; Exp: 6 months-24 months only)",
+   "location": "IN   Bengaluru India (IN - Bengaluru, India)",
+   "url": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/SW-Engineer--Python--Kafka--GenAI--Exp--6-months-24-months-only-_REF090607W",
+   "posted": "Posted Yesterday",
+   "kind": "",
+   "_ref": "/job/IN---Bengaluru-India/SW-Engineer--Python--Kafka--GenAI--Exp--6-months-24-months-only-_REF090607W",
+   "company_id": "visa",
+   "company": "Visa"
+  },
+  {
+   "id": "wd:cisco:2028059",
+   "title": "Security Engineer",
+   "location": "Bangalore India (2 Locations)",
+   "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Security-Engineer_2028059-1",
+   "posted": "Posted 2 Days Ago",
+   "kind": "",
+   "_ref": "/job/Bangalore-India/Security-Engineer_2028059-1",
+   "company_id": "cisco",
+   "company": "Cisco"
+  },
+  {
+   "id": "wd:cisco:2029784",
+   "title": "Software Engineer",
+   "location": "Bangalore India (Bangalore, India)",
+   "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2029784",
+   "posted": "Posted 5 Days Ago",
+   "kind": "",
+   "_ref": "/job/Bangalore-India/Software-Engineer_2029784",
+   "company_id": "cisco",
+   "company": "Cisco"
+  },
+  {
+   "id": "wd:cisco:2030282",
+   "title": "UI Engineer",
+   "location": "Bangalore India (Bangalore, India)",
+   "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/UI-Engineer_2030282-1",
+   "posted": "Posted 7 Days Ago",
+   "kind": "",
+   "_ref": "/job/Bangalore-India/UI-Engineer_2030282-1",
+   "company_id": "cisco",
+   "company": "Cisco"
+  },
+  {
+   "id": "wd:cisco:2029202",
+   "title": "AI DevSecOps Engineer",
+   "location": "Bangalore India (Bangalore, India)",
+   "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/AI-DevSecOps-Engineer_2029202",
+   "posted": "Posted 9 Days Ago",
+   "kind": "",
+   "_ref": "/job/Bangalore-India/AI-DevSecOps-Engineer_2029202",
+   "company_id": "cisco",
+   "company": "Cisco"
+  },
+  {
+   "id": "wd:intel:JR0288180",
+   "title": "Lab Engineer",
+   "location": "India Bangalore (India, Bangalore)",
+   "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/India-Bangalore/Lab-Engineer_JR0288180-1",
+   "posted": "Posted 6 Days Ago",
+   "kind": "",
+   "_ref": "/job/India-Bangalore/Lab-Engineer_JR0288180-1",
+   "company_id": "intel",
+   "company": "Intel"
+  },
+  {
+   "id": "wd:intel:JR0288181",
+   "title": "Lab Engineer",
+   "location": "India Bangalore (India, Bangalore)",
+   "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/India-Bangalore/Lab-Engineer_JR0288181",
+   "posted": "Posted 6 Days Ago",
+   "kind": "",
+   "_ref": "/job/India-Bangalore/Lab-Engineer_JR0288181",
+   "company_id": "intel",
+   "company": "Intel"
+  },
+  {
+   "id": "wd:intel:JR0288182",
+   "title": "Lab Engineer",
+   "location": "India Bangalore (India, Bangalore)",
+   "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/India-Bangalore/Lab-Engineer_JR0288182-1",
+   "posted": "Posted 6 Days Ago",
+   "kind": "",
+   "_ref": "/job/India-Bangalore/Lab-Engineer_JR0288182-1",
+   "company_id": "intel",
+   "company": "Intel"
+  },
+  {
+   "id": "wd:intel:JR0288183",
+   "title": "Lab Engineer",
+   "location": "India Bangalore (India, Bangalore)",
+   "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/India-Bangalore/Lab-Engineer_JR0288183-1",
+   "posted": "Posted 5 Days Ago",
+   "kind": "",
+   "_ref": "/job/India-Bangalore/Lab-Engineer_JR0288183-1",
+   "company_id": "intel",
+   "company": "Intel"
+  },
+  {
+   "id": "wd:intel:JR0289483",
+   "title": "Product Quality and Reliability Engineer",
+   "location": "India Bangalore (India, Bangalore)",
+   "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/India-Bangalore/Product-Quality-and-Reliability-Engineer_JR0289483",
+   "posted": "Posted Yesterday",
+   "kind": "",
+   "_ref": "/job/India-Bangalore/Product-Quality-and-Reliability-Engineer_JR0289483",
+   "company_id": "intel",
+   "company": "Intel"
+  },
+  {
+   "id": "wd:db:R0433449",
+   "title": "SRE - Reliability Engineer- AS",
+   "location": "Bangalore Velankani ISC",
+   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Bangalore-Velankani-ISC/SRE---Reliability-Engineer-1_R0433449-1",
+   "posted": "Posted 7 Days Ago",
+   "kind": "",
+   "_ref": "/job/Bangalore-Velankani-ISC/SRE---Reliability-Engineer-1_R0433449-1",
+   "company_id": "deutsche-bank",
+   "company": "Deutsche Bank"
+  },
+  {
+   "id": "wd:db:R0442717",
+   "title": "Cloud Engineer, AVP",
+   "location": "Bangalore Velankani ISC",
+   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Bangalore-Velankani-ISC/Cloud-Engineer--AVP_R0442717-1",
+   "posted": "Posted 7 Days Ago",
+   "kind": "",
+   "_ref": "/job/Bangalore-Velankani-ISC/Cloud-Engineer--AVP_R0442717-1",
+   "company_id": "deutsche-bank",
+   "company": "Deutsche Bank"
+  },
+  {
+   "id": "wd:hpe:1192173",
+   "title": "Commvault Engineer",
+   "location": "Bengaluru Karntaka India (Bengaluru, Karnātaka, India)",
+   "url": "https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/Bengaluru-Karntaka-India/Commvault-Engineer_1192173-2",
+   "posted": "Posted 5 Days Ago",
+   "kind": "",
+   "_ref": "/job/Bengaluru-Karntaka-India/Commvault-Engineer_1192173-2",
+   "company_id": "hpe",
+   "company": "HPE"
+  },
+  {
+   "id": "wd:hpe:1218552",
+   "title": "AI Data Foundation Research Engineer",
+   "location": "Bengaluru Karntaka India (Bengaluru, Karnātaka, India)",
+   "url": "https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/Bengaluru-Karntaka-India/AI-Data-Foundation-Research-Engineer_1218552-2",
+   "posted": "Posted 9 Days Ago",
+   "kind": "",
+   "_ref": "/job/Bengaluru-Karntaka-India/AI-Data-Foundation-Research-Engineer_1218552-2",
+   "company_id": "hpe",
+   "company": "HPE"
+  },
+  {
+   "id": "wd:hpe:1218292",
+   "title": "Technology Evangelist",
+   "location": "Bengaluru Karntaka India (Bengaluru, Karnātaka, India)",
+   "url": "https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/Bengaluru-Karntaka-India/Technology-Evangelist_1218292-2",
+   "posted": "Posted 9 Days Ago",
+   "kind": "",
+   "_ref": "/job/Bengaluru-Karntaka-India/Technology-Evangelist_1218292-2",
+   "company_id": "hpe",
+   "company": "HPE"
+  },
+  {
+   "id": "wd:hpe:1217587",
+   "title": "Network Security Engineer - Security Service Edge",
+   "location": "Bengaluru Karntaka India (Bengaluru, Karnātaka, India)",
+   "url": "https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/Bengaluru-Karntaka-India/Network-Security-Engineer---Security-Service-Edge_1217587-2",
+   "posted": "Posted 8 Days Ago",
+   "kind": "",
+   "_ref": "/job/Bengaluru-Karntaka-India/Network-Security-Engineer---Security-Service-Edge_1217587-2",
+   "company_id": "hpe",
+   "company": "HPE"
+  },
+  {
+   "id": "wd:hpe:1218651",
+   "title": "Cloud Developer",
+   "location": "Bengaluru Karntaka India (Bengaluru, Karnātaka, India)",
+   "url": "https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/Bengaluru-Karntaka-India/Cloud-Developer_1218651-2",
+   "posted": "Posted 3 Days Ago",
+   "kind": "",
+   "_ref": "/job/Bengaluru-Karntaka-India/Cloud-Developer_1218651-2",
+   "company_id": "hpe",
+   "company": "HPE"
+  },
+  {
+   "id": "wd:hpe:1218688",
+   "title": "Cloud Developer",
+   "location": "Bengaluru Karntaka India (Bengaluru, Karnātaka, India)",
+   "url": "https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/Bengaluru-Karntaka-India/Cloud-Developer_1218688-2",
+   "posted": "Posted 3 Days Ago",
+   "kind": "",
+   "_ref": "/job/Bengaluru-Karntaka-India/Cloud-Developer_1218688-2",
+   "company_id": "hpe",
+   "company": "HPE"
+  },
+  {
+   "id": "wd:hpe:1218650",
+   "title": "Cloud Developer",
+   "location": "Bengaluru Karntaka India (Bengaluru, Karnātaka, India)",
+   "url": "https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/Bengaluru-Karntaka-India/Cloud-Developer_1218650-3",
+   "posted": "Posted 3 Days Ago",
+   "kind": "",
+   "_ref": "/job/Bengaluru-Karntaka-India/Cloud-Developer_1218650-3",
+   "company_id": "hpe",
+   "company": "HPE"
+  },
+  {
+   "id": "wd:hpe:1218649",
+   "title": "Cloud Developer",
+   "location": "Bengaluru Karntaka India (Bengaluru, Karnātaka, India)",
+   "url": "https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/Bengaluru-Karntaka-India/Cloud-Developer_1218649-2",
+   "posted": "Posted 3 Days Ago",
+   "kind": "",
+   "_ref": "/job/Bengaluru-Karntaka-India/Cloud-Developer_1218649-2",
+   "company_id": "hpe",
+   "company": "HPE"
+  },
+  {
+   "id": "wd:hpe:1218689",
+   "title": "Cloud Developer",
+   "location": "Bengaluru Karntaka India (Bengaluru, Karnātaka, India)",
+   "url": "https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/Bengaluru-Karntaka-India/Cloud-Developer_1218689-2",
+   "posted": "Posted 3 Days Ago",
+   "kind": "",
+   "_ref": "/job/Bengaluru-Karntaka-India/Cloud-Developer_1218689-2",
+   "company_id": "hpe",
+   "company": "HPE"
+  },
+  {
+   "id": "wd:hpe:1218446",
+   "title": "Backend Cloud Application Engineer",
+   "location": "Bengaluru Karntaka India (Bengaluru, Karnātaka, India)",
+   "url": "https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/Bengaluru-Karntaka-India/Backend-Cloud-Application-Engineer_1218446-2",
+   "posted": "Posted 2 Days Ago",
+   "kind": "",
+   "_ref": "/job/Bengaluru-Karntaka-India/Backend-Cloud-Application-Engineer_1218446-2",
+   "company_id": "hpe",
+   "company": "HPE"
+  },
+  {
+   "id": "wd:hpe:1218444",
+   "title": "Backend Cloud Application Engineer",
+   "location": "Bengaluru Karntaka India (Bengaluru, Karnātaka, India)",
+   "url": "https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/Bengaluru-Karntaka-India/Backend-Cloud-Application-Engineer_1218444-2",
+   "posted": "Posted 2 Days Ago",
+   "kind": "",
+   "_ref": "/job/Bengaluru-Karntaka-India/Backend-Cloud-Application-Engineer_1218444-2",
+   "company_id": "hpe",
+   "company": "HPE"
+  },
+  {
+   "id": "wd:kla:2643505",
+   "title": "Software Engineer, Precision Instrumentation",
+   "location": "Chennai India (Chennai, India)",
+   "url": "https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Chennai-India/Software-Engineer--Precision-Instrumentation_2643505",
+   "posted": "Posted Today",
+   "kind": "",
+   "_ref": "/job/Chennai-India/Software-Engineer--Precision-Instrumentation_2643505",
+   "company_id": "kla",
+   "company": "KLA"
+  },
+  {
+   "id": "wd:equifax:J00179384",
+   "title": "Software Engineer",
+   "location": "IND Pune Equifax Analytics PEC (IND-Pune-Equifax Analytics-PEC)",
+   "url": "https://equifax.wd5.myworkdayjobs.com/en-US/External/job/IND-Pune-Equifax-Analytics-PEC/Software-Engineer_J00179384",
+   "posted": "Posted 8 Days Ago",
+   "kind": "",
+   "_ref": "/job/IND-Pune-Equifax-Analytics-PEC/Software-Engineer_J00179384",
+   "company_id": "equifax",
+   "company": "Equifax"
+  },
+  {
+   "id": "wd:ebay:R0073026",
+   "title": "MTS 2, Software Engineer",
+   "location": "Bengaluru India (Bengaluru, India)",
+   "url": "https://ebay.wd5.myworkdayjobs.com/en-US/apply/job/Bengaluru-India/MTS-2--Software-Engineer_R0073026",
+   "posted": "Posted 8 Days Ago",
+   "kind": "",
+   "_ref": "/job/Bengaluru-India/MTS-2--Software-Engineer_R0073026",
+   "company_id": "ebay",
+   "company": "eBay"
+  },
+  {
+   "id": "wd:motorolasolutions:R70746",
+   "title": "Full Stack Developer",
+   "location": "Bangalore India ZIN114 (Bangalore, India (ZIN114))",
+   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Bangalore-India-ZIN114/Full-Stack-Developer_R70746",
+   "posted": "Posted 5 Days Ago",
+   "kind": "",
+   "_ref": "/job/Bangalore-India-ZIN114/Full-Stack-Developer_R70746",
+   "company_id": "motorola-solutions",
+   "company": "Motorola Solutions"
+  },
+  {
+   "id": "wd:statestreet:R-801428",
+   "title": "Software Engineering & Development, Officer",
+   "location": "Hyderabad India (Hyderabad, India)",
+   "url": "https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Hyderabad-India/Software-Engineering---Development--Officer_R-801428",
+   "posted": "Posted Yesterday",
+   "kind": "",
+   "_ref": "/job/Hyderabad-India/Software-Engineering---Development--Officer_R-801428",
+   "company_id": "state-street",
+   "company": "State Street"
+  },
+  {
+   "id": "wd:citi:261006016",
+   "title": "Core Java Backend - Prime Brokerage Technology",
+   "location": "Pune Maharashtra India",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Core-Java-Backend---Prime-Brokerage-Technology_261006016",
+   "posted": "Posted 8 Days Ago",
+   "kind": "",
+   "_ref": "/job/Pune-Maharashtra-India/Core-Java-Backend---Prime-Brokerage-Technology_261006016",
+   "company_id": "citi",
+   "company": "Citi"
+  },
+  {
+   "id": "wd:citi:261007370",
+   "title": "Java Developer",
+   "location": "Pune Maharashtra India",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Java-Developer_261007370",
+   "posted": "Posted 7 Days Ago",
+   "kind": "",
+   "_ref": "/job/Pune-Maharashtra-India/Java-Developer_261007370",
+   "company_id": "citi",
+   "company": "Citi"
   }
  ],
- "errors": {
-  "nvidia": "HTTP 429 (Workday paused for the rest of this run) https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/siteMap.xml",
-  "adobe": "HTTP 429 (Workday paused for the rest of this run) https://adobe.wd5.myworkdayjobs.com/external_experienced/siteMap.xml",
-  "mastercard": "HTTP 429 (Workday paused for the rest of this run) https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/siteMap.xml",
-  "morgan-stanley": "HTTP 429 (Workday paused for the rest of this run) https://ms.wd5.myworkdayjobs.com/External/siteMap.xml",
-  "sprinklr": "HTTP 429 (Workday paused for the rest of this run) https://sprinklr.wd1.myworkdayjobs.com/careers/siteMap.xml",
-  "browserstack": "HTTP 429 (Workday paused for the rest of this run) https://browserstack.wd3.myworkdayjobs.com/External/siteMap.xml",
-  "cisco": "HTTP 429 (Workday paused for the rest of this run) https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/siteMap.xml",
-  "crowdstrike": "HTTP 429 (Workday paused for the rest of this run) https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/siteMap.xml",
-  "deutsche-bank": "HTTP 429 (Workday paused for the rest of this run) https://db.wd3.myworkdayjobs.com/DBWebsite/siteMap.xml",
-  "hpe": "HTTP 429 (Workday paused for the rest of this run) https://hpe.wd5.myworkdayjobs.com/Jobsathpe/siteMap.xml",
-  "jiostar": "HTTP 429 (Workday paused for the rest of this run) https://jiostar.wd102.myworkdayjobs.com/JioStar/siteMap.xml",
-  "light-wonder": "HTTP 429 (Workday paused for the rest of this run) https://lnw.wd5.myworkdayjobs.com/LightWonderExternalCareers/siteMap.xml",
-  "ge-healthcare": "HTTP 429 (Workday paused for the rest of this run) https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/siteMap.xml",
-  "semtech": "HTTP 429 (Workday paused for the rest of this run) https://semtech.wd1.myworkdayjobs.com/SemtechCareers/siteMap.xml",
-  "thoughtworks": "HTTP 404 https://boards-api.greenhouse.io/v1/boards/thoughtworks/jobs",
-  "s-p-global": "HTTP 429 (Workday paused for the rest of this run) https://spgi.wd5.myworkdayjobs.com/spgi_careers/siteMap.xml",
-  "lseg": "HTTP 429 (Workday paused for the rest of this run) https://lseg.wd3.myworkdayjobs.com/Careers/siteMap.xml",
-  "ciena": "HTTP 429 (Workday paused for the rest of this run) https://ciena.wd5.myworkdayjobs.com/Careers/siteMap.xml",
-  "morningstar": "HTTP 429 (Workday paused for the rest of this run) https://morningstar.wd5.myworkdayjobs.com/morningstar/siteMap.xml",
-  "sabre": "HTTP 429 (Workday paused for the rest of this run) https://sabre.wd1.myworkdayjobs.com/SabreJobs/siteMap.xml",
-  "qualys": "HTTP 429 (Workday paused for the rest of this run) https://qualys.wd5.myworkdayjobs.com/Careers/siteMap.xml",
-  "lowe-s": "HTTP 429 (Workday paused for the rest of this run) https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/siteMap.xml",
-  "ebay": "HTTP 429 (Workday paused for the rest of this run) https://ebay.wd5.myworkdayjobs.com/apply/siteMap.xml",
-  "workday": "HTTP 429 (Workday paused for the rest of this run) https://workday.wd5.myworkdayjobs.com/Workday/siteMap.xml",
-  "broadcom": "HTTP 429 (Workday paused for the rest of this run) https://broadcom.wd1.myworkdayjobs.com/External_Career/siteMap.xml",
-  "micron": "HTTP 429 (Workday paused for the rest of this run) https://micron.wd1.myworkdayjobs.com/External/siteMap.xml",
-  "analog-devices": "HTTP 429 (Workday paused for the rest of this run) https://analogdevices.wd1.myworkdayjobs.com/External/siteMap.xml",
-  "motorola-solutions": "HTTP 429 (Workday paused for the rest of this run) https://motorolasolutions.wd5.myworkdayjobs.com/Careers/siteMap.xml",
-  "blackrock": "HTTP 429 (Workday paused for the rest of this run) https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/siteMap.xml",
-  "state-street": "HTTP 429 (Workday paused for the rest of this run) https://statestreet.wd1.myworkdayjobs.com/Global/siteMap.xml",
-  "fidelity-investments": "HTTP 429 (Workday paused for the rest of this run) https://fmr.wd1.myworkdayjobs.com/FidelityCareers/siteMap.xml",
-  "autodesk": "HTTP 429 (Workday paused for the rest of this run) https://autodesk.wd1.myworkdayjobs.com/Ext/siteMap.xml"
- },
- "unscanned": [
-  "ubs",
-  "goldman-sachs",
-  "walmart",
-  "uber",
-  "de-shaw",
-  "intuit",
-  "nutanix",
-  "arcesium",
-  "media-net",
-  "makemytrip",
-  "eternal",
-  "myntra",
-  "phonepe",
-  "navi",
-  "zepto",
-  "juspay",
-  "postman",
-  "urban-company",
-  "synopsys",
-  "ukg",
-  "zs",
-  "accenture",
-  "cardekho",
-  "flipkart",
-  "tcs",
-  "infosys",
-  "wipro",
-  "cognizant",
-  "capgemini",
-  "deloitte",
-  "ltimindtree",
-  "irage-capital",
-  "imc-trading",
-  "quantbox-research",
-  "isocode-labs",
-  "matrice-ai",
-  "jar",
-  "pramana",
-  "onsurity",
-  "ressl-ai",
-  "magi",
-  "discoverdollar",
-  "electronic-arts",
-  "smytten-pulseai",
-  "tesla",
-  "truefoundry",
-  "aryaxai",
-  "updatrr",
-  "athenahealth",
-  "thermo-fisher",
-  "siemens-eda",
-  "cornerstone",
-  "toprankers",
-  "kapture-cx",
-  "harman",
-  "epsilon",
-  "frnd",
-  "zycus",
-  "sony-research-india",
-  "symphonyai",
-  "apple",
-  "intentwise",
-  "cure-fit",
-  "powerschool",
-  "global-payments",
-  "iqvia",
-  "sapientpriors",
-  "nxp",
-  "yamaha-motor-solutions"
- ],
- "workday_skipped": [
-  "salesforce",
-  "cohesity",
-  "visa",
-  "expedia",
-  "cadence",
-  "samsung-rnd",
-  "intel",
-  "target",
-  "bank-of-america",
-  "red-hat",
-  "franklin-templeton",
-  "philips",
-  "monotype",
-  "cdk-global",
-  "gap-inc",
-  "nasdaq",
-  "transunion",
-  "applied-materials",
-  "kla",
-  "microchip",
-  "sony",
-  "ptc",
-  "zebra-technologies",
-  "thomson-reuters",
-  "equifax",
-  "synchrony",
-  "wells-fargo",
-  "fis",
-  "barclays",
-  "rakuten",
-  "trellix",
-  "hp",
-  "marvell",
-  "boeing",
-  "citi"
- ]
+ "errors": {},
+ "unscanned": [],
+ "workday_skipped": []
 }
