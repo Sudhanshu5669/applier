@@ -210,6 +210,9 @@ General:
   (type, pick); expected CTC takes a number only (no "per month"). Success page: `/submit/success`.
 - Google Forms: uploads go through the Drive picker: hand over.
 - mokahr (Tesla): needs an account.
+- thejobcompany.co.in (aggregator): "Apply Now" on `job_details.php?job_id=N` goes to `apply_page.php?job_id=N`,
+  whose Apply Now is the real link (often a LinkedIn job). LinkedIn's job page shows "Application submitted"
+  and "No longer accepting applications", so check it there before applying.
 
 ## Citi (`citi.wd5.myworkdayjobs.com/2`)
 - jobs.citi.com pages link to Workday; `<workday job url>/apply/applyManually` after the account step.
