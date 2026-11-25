@@ -423,3 +423,15 @@ General:
   Keyword box to find a role (the job URL is `#/job/<uuid>`). Apply needs an email-code login that creates a Moka account
   on first sign-in (the person does it).
 - TransUnion: a gone posting answers the jd.py API with 403 (not 404); the page shows "doesn't exist".
+
+## Notes from 2026-11-25
+- Oracle's own ORC (`eeho.fa.us2.oraclecloud.com`, CX_45001): email code, then 3 steps. A returning profile prefills an old
+  address and an old resume: clear State first (it filters City and Pin), then City, then Pin. "Experience" needs at least one
+  item or Submit bounces back to step 2 (also "Link 1" must be a full https URL). Step 3: three Yes/No buttons, optional
+  diversity, typed-name e-signature. Success lands on My Applications with status "New".
+- TI ORC (`edbz`) after the email code can say "You already applied for this job": count as applied.
+- Lever "already-received" page = an earlier application on the same email. Lever card questions have a hidden
+  `[baseTemplate]` field with the same name prefix: set answers by `[name$="[fieldN]"]`, never by index over all cards inputs.
+- Greenhouse phone country: typing "India" then Enter picks British Indian Ocean Territory; click the option matching `^India`.
+- amazon.jobs: `/en-GB/applicant/jobs/<id>/apply` goes straight to apply (or to `summary?result=duplicate` if applied); the
+  first page asks for a language ("Apply in English").

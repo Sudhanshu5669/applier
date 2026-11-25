@@ -134,3 +134,9 @@ Notes on LinkedIn's pages, learned while finding referral contacts. Nothing pers
   `keywords=Agoda software engineer Gurugram&network=["S"]` listed current Gurugram engineers instead. The
   1st-degree search depends on the person's own network (one member's run found none, another's found an SDE-3
   posting intern-referral offers). Emails found on profile pages are often from reposts: check whose text it is.
+
+- 2026-11-25: ContactOut's 5 free reveals came back by 11-25 (used up again after 5). SignalHire free = 5 credits total.
+  Snov.io free (50 credits/month): Database Search > Prospects; put the country in "Location" (not "Company location",
+  which filters on HQ); company by domain. "Find email" asks for a list ("Prospect list"), then shows the address. Snov often
+  returns pattern guesses (initials@, surname@domain) for PayPal/Amazon: use only full first.last style results.
+  Its AI search box adds Staff/Engineering filters that return 0: clear them.

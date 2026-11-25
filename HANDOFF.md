@@ -763,3 +763,10 @@ stopped a duplicate submission.
 - Scan: 6 new (Live rows 339-343: Amazon SDE I University Talent Acquisition, Hevo Data Associate SDE Pune, PayPal Android and Web fit Sudhanshu + Abhinav; Qualcomm Engineer-PPAT Abhinav only; Rubrik Product Infra already in Sheet), Oracle Systems Engineer 1 (row 338) set Closed. Review list: Amex Associate-Tech Ops and Paytm Forward Deployed Engineer rejected.
 - Inbox: 7 threads, all already handled, no updates; no prep notes. Digest sent (4 roles). Hackathons/news and web_checks skipped (evening run).
 - Applied lists taken from the saved Live read (no Changelog helper formulas needed). Detached HEAD: push with `git push origin HEAD:main`.
+
+## 2026-11-25 (/apply + /referrals, one member's machine)
+- 3 applications (Enterpret ML Intern, Rubrik CPD Winter Intern 8166537, Oracle Systems Engineer 1 350359); several queued
+  roles turned out to be earlier applications (Hevo, TI, Amazon SDE I x4). Sheets connector still not loaded, so **Applied by
+  is not marked** for these; that member's Claude will mark them once it is on.
+- Board notes in `boards.md` (Oracle ORC returning-profile fixes and required Experience item, TI duplicate page, Lever
+  hidden baseTemplate field, Greenhouse India phone picker, amazon.jobs apply URL). Referral-site notes in `linkedin.md` (Snov.io).
