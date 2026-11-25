@@ -6038,5 +6038,41 @@
 "ef:qualcomm.com:3099789|2027": [
 "reject",
 "asks for 2+ years"
+],
+"gh:zscaler:5271559007|2027": [
+"reject",
+"asks for 2+ years"
+],
+"lever:hevodata:21fbe701-e71b-4f45-b865-a497a62a6482|2027": [
+"unclear",
+"no experience level stated"
+],
+"amazon:10611128|2027": [
+"unclear",
+"no experience level stated"
+],
+"amazon:10613775|2027": [
+"reject",
+"asks for 4+ years"
+],
+"lever:paytm:7e33e30e-af1e-4f21-ae0c-b91881731bb7|2027": [
+"unclear",
+"no experience level stated"
+],
+"ohcm:amex:26016932|2027": [
+"unclear",
+"no experience level stated"
+],
+"ef:paypal.com:R0139210|2027": [
+"ok",
+"1 year"
+],
+"ef:paypal.com:R0138963|2027": [
+"ok",
+"1 year"
+],
+"ef:qualcomm.com:3095439|2027": [
+"ok",
+"1 year"
 ]
 }

@@ -1518,7 +1518,7 @@
   "title": "Database Engineer",
   "location": "Bengaluru, Karnataka, India",
   "url": "https://www.netradyne.com/company/careers?gh_jid=4729961005",
-  "posted": "2026-10-30",
+  "posted": "2026-11-25",
   "kind": "",
   "type": "fulltime",
   "company_id": "netradyne",
@@ -2518,7 +2518,7 @@
   "title": "Software Engineer Product Infra: Core Services",
   "location": "Bengaluru",
   "url": "https://www.rubrik.com/company/careers/departments/job.8282005?gh_jid=8282005",
-  "posted": "2026-11-20",
+  "posted": "2026-11-25",
   "kind": "",
   "type": "fulltime",
   "company_id": "rubrik",
@@ -2527,10 +2527,9 @@
    "sudhanshu": "1 year",
    "abhinav": "1 year"
   },
-  "last_seen": "2026-11-23",
-  "status": "closed",
-  "first_seen": "2026-10-21",
-  "closed_on": "2026-11-23"
+  "last_seen": "2026-11-25",
+  "status": "open",
+  "first_seen": "2026-10-21"
  },
  "ef:paypal.com:R0138392": {
   "id": "ef:paypal.com:R0138392",
@@ -5200,8 +5199,9 @@
    "abhinav": "no experience level stated"
   },
   "last_seen": "2026-11-25",
-  "status": "open",
-  "first_seen": "2026-11-25"
+  "status": "closed",
+  "first_seen": "2026-11-25",
+  "closed_on": "2026-11-25"
  },
  "google:111448128854336198": {
   "id": "google:111448128854336198",
@@ -5215,6 +5215,98 @@
   "company_id": "google",
   "company": "Google",
   "fits": {
+   "abhinav": "no experience level stated"
+  },
+  "last_seen": "2026-11-25",
+  "status": "open",
+  "first_seen": "2026-11-25"
+ },
+ "ef:qualcomm.com:3095439": {
+  "id": "ef:qualcomm.com:3095439",
+  "title": "Engineer-PPAT",
+  "location": "Hyderabad, Telangāna, India",
+  "url": "https://careers.qualcomm.com/careers/job/446720710671",
+  "posted": "2026-11-25",
+  "kind": "",
+  "_ref": 446720710671,
+  "type": "fulltime",
+  "company_id": "qualcomm",
+  "company": "Qualcomm",
+  "fits": {
+   "abhinav": "1 year"
+  },
+  "last_seen": "2026-11-25",
+  "status": "open",
+  "first_seen": "2026-11-25"
+ },
+ "ef:paypal.com:R0139210": {
+  "id": "ef:paypal.com:R0139210",
+  "title": "Software Engineer, Android",
+  "location": "Bangalore, Karnataka, India / Chennai, Tamil Nadu, India",
+  "url": "https://paypal.eightfold.ai/careers/job/274923657853",
+  "posted": "2026-11-25",
+  "kind": "",
+  "_ref": 274923657853,
+  "type": "fulltime",
+  "company_id": "paypal",
+  "company": "PayPal",
+  "fits": {
+   "sudhanshu": "1 year",
+   "abhinav": "1 year"
+  },
+  "last_seen": "2026-11-25",
+  "status": "open",
+  "first_seen": "2026-11-25"
+ },
+ "ef:paypal.com:R0138963": {
+  "id": "ef:paypal.com:R0138963",
+  "title": "Software Engineer, Web",
+  "location": "Bangalore, Karnataka, India / Chennai, Tamil Nadu, India",
+  "url": "https://paypal.eightfold.ai/careers/job/274923420765",
+  "posted": "2026-11-25",
+  "kind": "",
+  "_ref": 274923420765,
+  "type": "fulltime",
+  "company_id": "paypal",
+  "company": "PayPal",
+  "fits": {
+   "sudhanshu": "1 year",
+   "abhinav": "1 year"
+  },
+  "last_seen": "2026-11-25",
+  "status": "open",
+  "first_seen": "2026-11-25"
+ },
+ "amazon:10611128": {
+  "id": "amazon:10611128",
+  "title": "Software Dev Engineer I, Amazon University Talent Acquisition",
+  "location": "Bengaluru, Karnataka, IND",
+  "url": "https://www.amazon.jobs/en/jobs/10611128/software-dev-engineer-i-amazon-university-talent-acquisition",
+  "posted": "November 25, 2026",
+  "kind": "full-time",
+  "type": "fulltime",
+  "company_id": "amazon",
+  "company": "Amazon",
+  "fits": {
+   "sudhanshu": "no experience level stated",
+   "abhinav": "no experience level stated"
+  },
+  "last_seen": "2026-11-25",
+  "status": "open",
+  "first_seen": "2026-11-25"
+ },
+ "lever:hevodata:21fbe701-e71b-4f45-b865-a497a62a6482": {
+  "id": "lever:hevodata:21fbe701-e71b-4f45-b865-a497a62a6482",
+  "title": "Associate SDE- Pune",
+  "location": "Pune, Maharashtra",
+  "url": "https://jobs.lever.co/hevodata/21fbe701-e71b-4f45-b865-a497a62a6482",
+  "posted": "2026-11-25",
+  "kind": "Full time",
+  "type": "fulltime",
+  "company_id": "hevo",
+  "company": "Hevo Data",
+  "fits": {
+   "sudhanshu": "no experience level stated",
    "abhinav": "no experience level stated"
   },
   "last_seen": "2026-11-25",

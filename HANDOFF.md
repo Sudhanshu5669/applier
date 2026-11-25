@@ -757,3 +757,9 @@ stopped a duplicate submission.
 - 0 applied, 1 closed: all 5 links already had an application. Onsurity SDE (Live 94, manual) is closed on
   LinkedIn: Posting and manual_jobs.json set to Closed.
 - boards.md: thejobcompany.co.in apply_page links go to LinkedIn; check its "Application submitted" / closed state there.
+
+## 2026-11-25 (18:00 IST watcher run) - Workday pm half still blocked
+- **Workday still 429**: pm half made 2 requests then PAUSED; 31 Workday boards skipped (35 left for am). Thoughtworks Greenhouse 404 again (board gone; fix or remove its settings). 158 boards scanned, 32 errors. Second scan.py skipped on purpose.
+- Scan: 6 new (Live rows 339-343: Amazon SDE I University Talent Acquisition, Hevo Data Associate SDE Pune, PayPal Android and Web fit Sudhanshu + Abhinav; Qualcomm Engineer-PPAT Abhinav only; Rubrik Product Infra already in Sheet), Oracle Systems Engineer 1 (row 338) set Closed. Review list: Amex Associate-Tech Ops and Paytm Forward Deployed Engineer rejected.
+- Inbox: 7 threads, all already handled, no updates; no prep notes. Digest sent (4 roles). Hackathons/news and web_checks skipped (evening run).
+- Applied lists taken from the saved Live read (no Changelog helper formulas needed). Detached HEAD: push with `git push origin HEAD:main`.

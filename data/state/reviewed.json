@@ -2384,5 +2384,15 @@
   "verdict": "reject",
   "why": "IC3 SRE, hands-on Oracle RAC/Engineered Systems experience mandatory",
   "date": "2026-11-25"
+ },
+ "ohcm:amex:26016932": {
+  "verdict": "reject",
+  "why": "tech ops/network support role, not SDE",
+  "date": "2026-11-25"
+ },
+ "lever:paytm:7e33e30e-af1e-4f21-ae0c-b91881731bb7": {
+  "verdict": "reject",
+  "why": "3-6 yrs forward deployed engineer",
+  "date": "2026-11-25"
  }
 }
