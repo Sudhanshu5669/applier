@@ -4,7 +4,7 @@
     python3 scripts/scan.py                    # scan for all members, save state
     python3 scripts/scan.py --dry-run          # scan, save nothing
     python3 scripts/scan.py --only rubrik,stripe
-    python3 scripts/scan.py --workday all      # every Workday board (default: half of them, see below)
+    python3 scripts/scan.py --workday auto     # only half the Workday boards (morning/evening, see below)
 
 A title that names a level (intern, new grad, SDE-1, 2027...) is kept. A plain engineering
 title ("Software Engineer - Cloud") is kept only if its description asks for at most one
@@ -22,11 +22,12 @@ kept like any other match (and closed when the posting comes down). Add "title_o
 the description shows the role fits.
 "unscanned" lists companies with no supported board; check those with WebFetch.
 
-Workday (since 17 Nov 2026 behind Cloudflare, a few requests per several minutes per IP) is read
-one request at a time from each board's sitemap, in its own lane beside the other boards. Each
-Workday board is scanned once a day: --workday auto (the default) takes the morning half before
-13:00 IST and the evening half after; --only implies all. Boards left for the other run keep their
-roles as they are and are listed in last_scan.json "workday_skipped".
+Workday (behind Cloudflare since 17 Nov 2026, which challenges Python's urllib but lets curl through;
+see applier/ats.py) is read through curl from each board's jobs API, one request at a time, in its own
+lane beside the other boards. Every Workday board is scanned each run (--workday all, the default).
+--workday auto|am|pm|none scans half or none (auto: the morning half before 13:00 IST, the evening
+half after); boards left out keep their roles as they are and are listed in last_scan.json
+"workday_skipped".
 """
 
 import argparse
@@ -116,10 +117,15 @@ def judge(job, c, members, verdicts, reviewed=None):
 
 
 def main():
+    for stream in (sys.stdout, sys.stderr):
+        try:
+            stream.reconfigure(errors="replace")  # a Windows console can't print every title
+        except AttributeError:
+            pass
     ap = argparse.ArgumentParser()
     ap.add_argument("--only", help="comma-separated company ids")
     ap.add_argument("--dry-run", action="store_true")
-    ap.add_argument("--workday", choices=["auto", "am", "pm", "all", "none"], default="auto",
+    ap.add_argument("--workday", choices=["auto", "am", "pm", "all", "none"], default="all",
                     help="which Workday boards to scan (auto: morning half before 13:00 IST, else evening half)")
     a = ap.parse_args()
 
@@ -176,9 +182,10 @@ def main():
             elif needs_review:
                 review.append({**j, "company_id": c["id"], "company": c["name"]})
         ids = {j["id"] for j in jobs}
-        if is_wd(c):
-            # A sitemap can be cut short, so an open job missing from it is closed only when its
-            # own page says it is gone; if Workday won't answer, the job stays as it was.
+        if is_wd(c) and ats.workday_partial(c["ats"]):
+            # The listing may have left postings out (a sitemap, or a sweep at its cap), so an open
+            # job missing from it is closed only when its own page says it is gone; if Workday
+            # won't answer, the job stays as it was.
             for jid, rec in state.items():
                 if rec.get("company_id") == c["id"] and rec.get("status") == "open" and jid not in ids:
                     if ats.workday_alive(c["ats"], rec) is not False:
@@ -241,9 +248,9 @@ def main():
     wd = ats.workday_stats()
     wd_count = sum(1 for c in scannable if is_wd(c))
     print(f"Workday: {wd_count} boards this run ({half}), {len(wd_skipped)} left for the other run, "
-          f"{wd['requests']} requests" + (", PAUSED after repeated HTTP 429" if wd["paused"] else ""))
-    if wd["round_sitemaps"]:
-        print(f"  Workday sitemaps with a round count, maybe cut short (set \"list\": \"search\" if so): "
+          f"{wd['requests']} requests via {wd['client']}" + (f", PAUSED: {wd['paused']}" if wd["paused"] else ""))
+    if wd["round_sitemaps"]:  # only boards set to "list": "sitemap"
+        print(f"  Workday sitemaps with a round count, maybe cut short (drop \"list\": \"sitemap\" if so): "
               f"{', '.join(wd['round_sitemaps'])}")
     print(f"{len(open_now)} matching open roles: {len(new)} new, {len(closed)} closed; {len(review)} to review by hand")
     for j in sorted(new, key=lambda j: (j["company"], j["title"])):

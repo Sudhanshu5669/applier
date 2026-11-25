@@ -1,4 +1,5 @@
-"""Fetchers for public job-board APIs. Standard library only, so it runs anywhere.
+"""Fetchers for public job-board APIs. Standard library only, so it runs anywhere (Workday also
+uses the curl command when it is installed, see WD_CLIENT).
 
 Every fetcher returns a list of dicts:
     {"id", "title", "location", "url", "posted", "kind"}
@@ -9,6 +10,9 @@ board exposes one ("" otherwise).
 import json
 import os
 import re
+import shutil
+import subprocess
+import tempfile
 import threading
 import time
 import urllib.error
@@ -171,39 +175,91 @@ def _workday_sites(cfg):
     return [cfg["site"], *cfg.get("extra_sites", [])]
 
 
-# Since 17 Nov 2026 myworkdayjobs.com sits behind Cloudflare, which allows a non-browser client only a
-# few requests per several minutes per IP, counted across every tenant. The old sweep (20 postings per
-# request, ten boards at once) lost ~55 of 66 boards to HTTP 429 every run. So: every Workday request
-# goes through _wd_http (one at a time, WD_GAP seconds apart); a board is read from its sitemap (one
-# request lists every posting); and a second 429 in a row pauses Workday for the rest of the run.
-WD_GAP = float(os.environ.get("APPLIER_WD_GAP", 20))
+# Since 17 Nov 2026 myworkdayjobs.com sits behind Cloudflare. Its HTTP 429s were never a rate limit:
+# they carry "cf-mitigated: challenge", a bot check Cloudflare gives Python's urllib on the very first
+# request whatever the User-Agent (tested 24 Nov 2026). The curl command line, sending its own honest
+# User-Agent, is let through: 67 sitemaps, 30 job descriptions back to back and 30 search pages back
+# to back (~130 requests in 8 minutes) got no refusal at all. Workday's robots.txt names each site's
+# sitemap and allows every crawler on the site's paths. So Workday requests go through curl when it
+# is installed (APPLIER_WD_CLIENT=urllib to force the old way), one at a time, WD_GAP seconds apart.
+# A Cloudflare challenge pauses Workday for the rest of the run at once (retrying never helps); a real
+# 429 waits WD_COOLDOWN and tries once more, and a second one pauses it too.
+WD_CLIENT = os.environ.get("APPLIER_WD_CLIENT") or ("curl" if shutil.which("curl") else "urllib")
+WD_GAP = float(os.environ.get("APPLIER_WD_GAP", 2))
 WD_COOLDOWN = 180
-WD_PAUSED = "HTTP 429 (Workday paused for the rest of this run)"
+WD_PAUSED = "Workday paused for the rest of this run"
+CHALLENGE = "Cloudflare challenge"
 _wd_lock = threading.Lock()
-_wd_state = {"last": 0.0, "paused": False, "requests": 0, "round_sitemaps": []}
+_wd_state = {"last": 0.0, "paused": "", "requests": 0, "round_sitemaps": [], "client": WD_CLIENT,
+             "partial": set()}
+
+
+def _curl(url, data=None, raw=False):
+    """http() through the curl command line (see the note above). Same errors as http()."""
+    with tempfile.TemporaryDirectory() as tmp:
+        head, body_f = os.path.join(tmp, "h"), os.path.join(tmp, "b")
+        cmd = ["curl", "-sS", "-L", "--compressed", "--max-time", str(TIMEOUT), "-D", head, "-o", body_f,
+               "-w", "%{http_code} %{url_effective}",
+               "-H", "Accept: " + ("text/html,application/xml" if raw else "application/json")]
+        if data is not None:
+            cmd += ["-X", "POST", "-H", "Content-Type: application/json", "--data-binary", json.dumps(data)]
+        try:
+            p = subprocess.run(cmd + [url], capture_output=True, text=True, timeout=TIMEOUT + 10)
+        except subprocess.TimeoutExpired as e:
+            raise FetchError(f"TimeoutError {url}") from e
+        if p.returncode != 0:
+            raise FetchError(f"curl exit {p.returncode} ({p.stderr.strip()[:80]}) {url}")
+        code_s, _, final = p.stdout.strip().partition(" ")
+        code = int(code_s or 0)
+        try:
+            headers = Path(head).read_text(encoding="latin-1").lower()
+            body = Path(body_f).read_bytes().decode("utf-8", "replace")
+        except OSError:
+            headers, body = "", ""
+    down = _down_error(url, final, code if code >= 400 else None)
+    if down:
+        raise down
+    if "cf-mitigated: challenge" in headers:
+        raise FetchError(f"{CHALLENGE} (HTTP {code}) {url}")
+    if code >= 400:
+        raise FetchError(f"HTTP {code} {url}")
+    if raw:
+        return body
+    try:
+        return json.loads(body)
+    except json.JSONDecodeError as e:
+        raise FetchError(f"JSONDecodeError {url}") from e
 CACHE = Path(__file__).resolve().parents[2] / "data" / "cache" / "workday"
 CACHE_HOURS = 3  # a second scan.py in the same watcher run reuses the sitemaps instead of refetching
 
 
 def _wd_http(url, data=None, raw=False):
-    """One request to myworkdayjobs.com, paced. On HTTP 429 wait WD_COOLDOWN and try once more;
-    a second 429 pauses Workday for the rest of the run (later calls fail at once)."""
+    """One request to myworkdayjobs.com, paced. A Cloudflare challenge pauses Workday for the rest
+    of the run at once; on a plain HTTP 429 wait WD_COOLDOWN and try once more, and a second 429
+    pauses it too (later calls fail at once)."""
     with _wd_lock:
         for attempt in range(2):
             if _wd_state["paused"]:
-                raise FetchError(f"{WD_PAUSED} {url}")
+                raise FetchError(f"{_wd_state['paused']} {url}")
             wait = _wd_state["last"] + WD_GAP - time.time()
             if wait > 0:
                 time.sleep(wait)
             try:
                 _wd_state["requests"] += 1
+                if WD_CLIENT == "curl":
+                    return _curl(url, data=data, raw=raw)
                 return http(url, data=data, raw=raw, retries=1, wait_on_429=False)
             except FetchError as e:
-                if not str(e).startswith("HTTP 429"):
+                msg = str(e)
+                if msg.startswith(CHALLENGE) or (WD_CLIENT == "urllib" and msg.startswith("HTTP 429")):
+                    # urllib only ever sees the challenge, as a bare 429 (no headers kept).
+                    _wd_state["paused"] = f"{CHALLENGE} ({WD_CLIENT}): {WD_PAUSED}"
+                    raise FetchError(f"{_wd_state['paused']} {url}") from e
+                if not msg.startswith("HTTP 429"):
                     raise
                 if attempt == 1:
-                    _wd_state["paused"] = True
-                    raise FetchError(f"{WD_PAUSED} {url}") from e
+                    _wd_state["paused"] = f"HTTP 429 twice: {WD_PAUSED}"
+                    raise FetchError(f"{_wd_state['paused']} {url}") from e
                 time.sleep(WD_COOLDOWN)
             finally:
                 _wd_state["last"] = time.time()
@@ -215,16 +271,49 @@ def workday_stats():
 
 def workday(cfg):
     """cfg: host (e.g. nvidia.wd5.myworkdayjobs.com), tenant, site, optional extra_sites.
-    Lists India postings from each site's sitemap (one request per site). A tenant whose sitemap
-    is cut short ("list": "search" in cfg) is swept with the jobs API instead, newest first."""
+    Sweeps each site's jobs API for India postings (20 per request). Sitemaps are not the default:
+    most stop at 100 postings (47 of 67 sites on 24 Nov 2026), so they miss most roles at big
+    tenants; "list": "sitemap" in cfg uses one anyway. A listing that may be incomplete (a sitemap,
+    or a sweep that hit its 1000 cap) is recorded in workday_partial(); scan.py then closes a
+    missing job only when its own page says it is gone."""
     host, tenant = cfg["host"], cfg["tenant"]
     out, seen = [], set()
     for site in _workday_sites(cfg):
-        if cfg.get("list") == "search":
-            out.extend(_workday_site(cfg, host, tenant, site, seen))
-        else:
+        if cfg.get("list") == "sitemap":
+            _wd_state["partial"].add(tenant)
             out.extend(_workday_sitemap(cfg, host, tenant, site, seen))
+        else:
+            out.extend(_workday_site_cached(cfg, host, tenant, site, seen))
     return out
+
+
+def _workday_site_cached(cfg, host, tenant, site, seen):
+    """_workday_site, kept CACHE_HOURS so a second scan.py in the same watcher run costs nothing."""
+    key = CACHE / f"{host}_{site}.search.json"
+    try:
+        cached = json.loads(key.read_text(encoding="utf-8"))
+        if time.time() - cached["at"] < CACHE_HOURS * 3600:
+            if cached.get("partial"):
+                _wd_state["partial"].add(tenant)
+            fresh = [r for r in cached["jobs"] if r["id"] not in seen]
+            seen.update(r["id"] for r in fresh)
+            return fresh
+    except (OSError, ValueError, KeyError):
+        pass
+    was_partial = tenant in _wd_state["partial"]
+    _wd_state["partial"].discard(tenant)
+    jobs = _workday_site(cfg, host, tenant, site, seen)
+    partial = tenant in _wd_state["partial"]
+    if was_partial:
+        _wd_state["partial"].add(tenant)
+    CACHE.mkdir(parents=True, exist_ok=True)
+    key.write_text(json.dumps({"at": time.time(), "jobs": jobs, "partial": partial}), encoding="utf-8")
+    return jobs
+
+
+def workday_partial(cfg):
+    """True when this run's listing of the tenant may have left postings out."""
+    return cfg["tenant"] in _wd_state["partial"]
 
 
 def workday_alive(cfg, rec):
@@ -237,7 +326,8 @@ def workday_alive(cfg, rec):
     try:
         d = _wd_http(f"https://{cfg['host']}/wday/cxs/{cfg['tenant']}/{site}{rec['_ref']}")
     except FetchError as e:
-        return False if re.match(r"HTTP (400|404|410)\b", str(e)) else None
+        # Workday answers a removed posting with 403 "permission denied" (errorCode S22) as well.
+        return False if re.match(r"HTTP (400|403|404|410)\b", str(e)) else None
     return bool(d.get("jobPostingInfo"))
 
 
@@ -357,6 +447,8 @@ def _workday_site(cfg, host, tenant, site, seen):
             offset += 20
             if not posts or offset >= total:
                 break
+        else:
+            _wd_state["partial"].add(tenant)  # stopped at the cap with postings left
     return out
 
 
