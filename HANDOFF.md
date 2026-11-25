@@ -765,7 +765,8 @@ stopped a duplicate submission.
 - Applied lists taken from the saved Live read (no Changelog helper formulas needed). Detached HEAD: push with `git push origin HEAD:main`.
 
 ## 2026-11-25 (/apply + /referrals, one member's machine)
-- 3 applications (Enterpret ML Intern, Rubrik CPD Winter Intern 8166537, Oracle Systems Engineer 1 350359); several queued
+- 7 applications (Enterpret ML Intern, Rubrik CPD Winter Intern 8166537, Oracle Systems Engineer 1 350359, and from the
+  evening Workday scan: Hevo Associate SDE Pune, Cisco SE 2025113, Philips Engineering Intern 594338, Qualcomm Engineer-PPAT); several queued
   roles turned out to be earlier applications (Hevo, TI, Amazon SDE I x4). Sheets connector still not loaded, so **Applied by
   is not marked** for these; that member's Claude will mark them once it is on.
 - Board notes in `boards.md` (Oracle ORC returning-profile fixes and required Experience item, TI duplicate page, Lever

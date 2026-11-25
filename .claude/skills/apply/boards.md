@@ -435,3 +435,8 @@ General:
 - Greenhouse phone country: typing "India" then Enter picks British Indian Ocean Territory; click the option matching `^India`.
 - amazon.jobs: `/en-GB/applicant/jobs/<id>/apply` goes straight to apply (or to `summary?result=duplicate` if applied); the
   first page asks for a language ("Apply in English").
+- Philips Workday (`philips.wd3`): "Apply Manually" works with no account (6 steps). How-did-you-hear has no careers-site
+  option; its items open sub-lists (job board > LinkedIn). Field of Study is a search prompt: a script click on the option
+  does not stick, use a real click. Step 4 asks consent to keep data for future roles (optional, answer No); step 5 needs
+  Gender and a terms checkbox. Success redirects to the job search with title "Congratulations".
+- Cisco (2026-11-25): the step-3 selects read back "Please Select" after setting by script, but Review showed the answers.
