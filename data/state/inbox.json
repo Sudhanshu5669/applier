@@ -120,7 +120,8 @@
    "1a2080f10503ed98": "1a2080f10503ed98",
    "1a20cc98fb1a04d3": "1a20cc98fb1a04d3",
    "1a20ca9883b88160": "1a20ca9883b88160",
-   "1a21348e217f526b": "1a21348e217f526b"
+   "1a21348e217f526b": "1a21348e217f526b",
+   "1a21701fde669515": "1a21701fde669515"
   },
   "messages": {
    "1a18325c5b27d4ed": {
@@ -1513,6 +1514,18 @@
     "due": null,
     "detail": "",
     "emailed": true,
+    "prepped": false
+   },
+   "1a21701fde669515": {
+    "thread": "1a21701fde669515",
+    "date": "2026-11-26",
+    "company": "Hevo Data",
+    "role": "Associate SDE",
+    "job_id": null,
+    "stage": "other",
+    "due": null,
+    "detail": "asks for more details via a form after applying",
+    "emailed": false,
     "prepped": false
    }
   },

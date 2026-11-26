@@ -6458,5 +6458,137 @@
 "wd:citi:261008059|2027": [
 "reject",
 "asks for 6+ years"
+],
+"gh:rubrik:8413157|2027": [
+"unclear",
+"no experience level stated"
+],
+"ashby:atlan:dbb8cec5-f9b8-46af-bbbe-9638c5646638|2027": [
+"unclear",
+"no experience level stated"
+],
+"lever:fampay:cf014ef0-218a-4041-a238-ff91c7b9a5bc|2027": [
+"unclear",
+"no experience level stated"
+],
+"jibe:amd:99660|2027": [
+"unclear",
+"no experience level stated"
+],
+"gh:newrelic:5392424008|2027": [
+"ok",
+"1 year"
+],
+"sr:boschgroup:744000163805069|2027": [
+"reject",
+"asks for 3+ years"
+],
+"sr:boschgroup:744000163804138|2027": [
+"reject",
+"asks for 5+ years"
+],
+"ef:netapp.com:137021|2027": [
+"reject",
+"asks for 5+ years"
+],
+"ohcm:jpmc:210811097|2027": [
+"reject",
+"asks for 3+ years"
+],
+"wd:nvidia:JR2028991|2027": [
+"ok",
+"1 year"
+],
+"wd:nvidia:JR2005131|2027": [
+"ok",
+"1 year"
+],
+"wd:nvidia:JR2010141|2027": [
+"ok",
+"1 year"
+],
+"ef:qualcomm.com:3099399|2027": [
+"ok",
+"New grads"
+],
+"wd:cisco:2030036|2027": [
+"ok",
+"0-2 years"
+],
+"wd:cisco:2026136|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:intel:JR0289578|2027": [
+"reject",
+"asks for 4+ years"
+],
+"wd:intel:JR0289617|2027": [
+"reject",
+"asks for 6+ years"
+],
+"wd:db:R0433958|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:db:R0403981|2027": [
+"reject",
+"asks for 3+ years"
+],
+"wd:transunion:19041502|2027": [
+"reject",
+"asks for 3+ years"
+],
+"wd:kla:2643323|2027": [
+"ok",
+"1 year"
+],
+"wd:synchronyfinancial:2602153|2027": [
+"reject",
+"asks for 8+ years"
+],
+"wd:ebay:R0077467|2027": [
+"reject",
+"asks for 4+ years"
+],
+"wd:boeing:JR2026530756|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:blackrock:R267297|2027": [
+"reject",
+"asks for 3+ years"
+],
+"wd:statestreet:R-799074|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:fmr:2133527|2027": [
+"reject",
+"asks for 3+ years"
+],
+"wd:fmr:2138399|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:fmr:2138398|2027": [
+"reject",
+"asks for 8+ years"
+],
+"wd:citi:261010262|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:citi:261012262|2027": [
+"unclear",
+"asks for 4+ years but says it can be waived"
+],
+"wd:citi:261012008|2027": [
+"reject",
+"asks for 4+ years"
+],
+"wd:citi:261008221|2027": [
+"ok",
+"0 years"
 ]
 }

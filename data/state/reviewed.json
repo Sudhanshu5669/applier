@@ -41,7 +41,7 @@
  },
  "ef:qualcomm.com:3088862": {
   "verdict": "ok",
-  "why": "1\u20133 years",
+  "why": "1–3 years",
   "date": "2026-10-16"
  },
  "ef:microsoft.com:200062074": {
@@ -201,7 +201,7 @@
  },
  "gh:observeai:5432596008": {
   "verdict": "ok",
-  "why": "1\u20135 years",
+  "why": "1–5 years",
   "date": "2026-10-16"
  },
  "sr:interviewbit:108121718": {
@@ -231,7 +231,7 @@
  },
  "lever:mindtickle:d62b36db-b088-48c7-a606-4ed458e30208": {
   "verdict": "ok",
-  "why": "1\u20133 years",
+  "why": "1–3 years",
   "date": "2026-10-16"
  },
  "sr:unacademy:743999672726735": {
@@ -301,7 +301,7 @@
  },
  "ashby:Meraki-Labs:958edd0a-edca-4da9-b65e-2aac4c6564fe": {
   "verdict": "ok",
-  "why": "1\u20135 years; internships and projects count",
+  "why": "1–5 years; internships and projects count",
   "date": "2026-10-16"
  },
  "ashby:Meraki-Labs:a4cf68d9-40c1-43f8-84cd-7ec262fc1bd6": {
@@ -2468,6 +2468,81 @@
  "wd:nvidia:JR2030549": {
   "verdict": "reject",
   "why": "3+ yrs",
+  "date": "2026-11-26"
+ },
+ "wd:citi:261012262": {
+  "verdict": "reject",
+  "why": "4+ years",
+  "date": "2026-11-26"
+ },
+ "ashby:atlan:dbb8cec5-f9b8-46af-bbbe-9638c5646638": {
+  "verdict": "reject",
+  "why": "no level, founding-engineer style",
+  "date": "2026-11-26"
+ },
+ "wd:hpe:1218688": {
+  "verdict": "reject",
+  "why": "2-4 years",
+  "date": "2026-11-26"
+ },
+ "wd:hpe:1218444": {
+  "verdict": "reject",
+  "why": "5-7 years",
+  "date": "2026-11-26"
+ },
+ "wd:cisco:2029202": {
+  "verdict": "reject",
+  "why": "7+ years DevSecOps",
+  "date": "2026-11-26"
+ },
+ "wd:statestreet:R-799074": {
+  "verdict": "reject",
+  "why": "8-14 years ServiceNow",
+  "date": "2026-11-26"
+ },
+ "wd:nvidia:JR2030702": {
+  "verdict": "reject",
+  "why": "firmware, not SDE",
+  "date": "2026-11-26"
+ },
+ "wd:db:R0433449": {
+  "verdict": "reject",
+  "why": "SRE AS, senior",
+  "date": "2026-11-26"
+ },
+ "wd:db:R0442717": {
+  "verdict": "reject",
+  "why": "Cloud AVP, senior",
+  "date": "2026-11-26"
+ },
+ "wd:hpe:1192173": {
+  "verdict": "reject",
+  "why": "Commvault engineer, not entry level",
+  "date": "2026-11-26"
+ },
+ "wd:intel:JR0288180": {
+  "verdict": "reject",
+  "why": "hardware lab engineer",
+  "date": "2026-11-26"
+ },
+ "wd:intel:JR0288181": {
+  "verdict": "reject",
+  "why": "hardware lab engineer",
+  "date": "2026-11-26"
+ },
+ "wd:intel:JR0288182": {
+  "verdict": "reject",
+  "why": "hardware lab engineer",
+  "date": "2026-11-26"
+ },
+ "wd:intel:JR0288183": {
+  "verdict": "reject",
+  "why": "hardware lab engineer",
+  "date": "2026-11-26"
+ },
+ "wd:intel:JR0289483": {
+  "verdict": "reject",
+  "why": "hardware quality/reliability",
   "date": "2026-11-26"
  }
 }
