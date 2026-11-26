@@ -796,6 +796,10 @@ stopped a duplicate submission.
 - IBM: the scanner's filter (IBM's own "Entry Level"/"Internship" tag) finds only 2 India roles; IBM tags ~3,200 of
   ~3,700 India postings "Professional". Swept ~25 software-titled ones by hand: all 3-12 yrs except **Software Developer -
   Confluent 138999 (0.6-1 yr, React/TS frontend)**, now in `manual_jobs.json` (fits both). ~310 IBM Consulting "Application
-  Developer-*" / "Applied AI Specialist" postings state no years at all (generic templates); not queued.
+  Developer-*" / "Applied AI Specialist" postings looked year-free, but **every IBM job page has a "Years of Experience:
+  N - M" field** (below the description; the earlier text check missed it). 2026-11-27: all 263 AI-titled India postings
+  (Applied AI Specialist, Technical Consultant-AI Integration, Data Scientist, Data Engineer-ML, ML Engineer, Security
+  Consultant-AI) read: lowest 2-4, 11 at 3-4, the rest 5-25. None entry level. Confluent 138999's field says 1-2
+  (description says 0.6-1). Scanner idea: read this field from the job page in Chrome, or treat IBM "Professional" as 2+.
 - Applied (1 member): IBM 138999, Philips 596114. IBM apply flow and Philips popup notes in `boards.md`.
 

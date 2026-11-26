@@ -270,7 +270,8 @@ General:
   work authorisation, work arrangement, gender, disability, "AI Opt In" = terms + AI resume scoring, resume again) >
   summary > Submit Application; the job page then shows "Applied". The residency select ignores clicks: set the
   `<select>` by script and fire `change`. Job pages render client-side (a fetch returns an empty shell); load them in
-  hidden same-origin iframes to read many at once.
+  hidden same-origin iframes to read many at once. Check the "Years of Experience: N - M" line on the page; it often
+  disagrees with or is missing from the description.
 - Citi (`jobs.citi.com`): a closed posting shows "Job Not Found".
 - Equifax (`equifax.wd5`, account needed): State list uses "Mahārāshtra" (match /Mah.r.shtra/); source option
   "Corporate Site". My Experience needs a job and an education entry typed in (no resume parse); Degree has
