@@ -6422,5 +6422,41 @@
 "wd:citi:26975041|2027": [
 "reject",
 "asks for 4+ years"
+],
+"sr:boschgroup:744000163675569|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:nvidia:JR2030702|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:cisco:2026638|2027": [
+"ok",
+"0 years"
+],
+"wd:cisco:2031250|2027": [
+"reject",
+"asks for 3+ years"
+],
+"wd:hpe:1209083|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:kla:2636502|2027": [
+"ok",
+"0 years"
+],
+"wd:micron:JR111257|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:citi:26994639|2027": [
+"reject",
+"asks for 4+ years"
+],
+"wd:citi:261008059|2027": [
+"reject",
+"asks for 6+ years"
 ]
 }

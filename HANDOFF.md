@@ -771,3 +771,10 @@ stopped a duplicate submission.
   is not marked** for these; that member's Claude will mark them once it is on.
 - Board notes in `boards.md` (Oracle ORC returning-profile fixes and required Experience item, TI duplicate page, Lever
   hidden baseTemplate field, Greenhouse India phone picker, amazon.jobs apply URL). Referral-site notes in `linkedin.md` (Snov.io).
+
+## 2026-11-26 (08:00 IST watcher run) - Workday scanning works again
+- **Workday scan worked**: all 66 boards read in one run (377 requests via curl, Workday API, 0 PAUSED). 193 boards scanned, 2 errors (Thoughtworks Greenhouse 404 = board gone, remove or fix its settings; Nasdaq curl 56 connection reset). Scan took ~25 min in the cloud. Second scan.py was cheap (3 requests, cached).
+- Scan: 3 new then 2 more after review (Live rows 344-353: Cisco SE x2 and UI Engineer, KLA x2, Light & Wonder Associate SE (Java), Visa SW Engineer 6-24 months, plus Abhinav-only Deutsche Bank Scrum Master, Micron ESSD Firmware, PTC Associate Software Analyst). 9 rows set Closed (Stripe intern, Cisco x2, HPE x2, Target, Google FDE intern, Amazon SDE I IIT BHU, PayPal Android). Stripe New Grad is gone from the board but has no Sheet row.
+- Review list: 15 judged (Visa and Cisco UI ok; 13 rejected); 18 still unjudged (Intel Lab Engineer x4, HPE, NVIDIA, DB, Cisco security...).
+- Inbox: Amex Software Engineer I 26014930 rejected 25 Nov (Live S193). Other 7 threads already known. No prep notes. Digest sent (5 roles, 1 rejection, 4 hackathons; news: nothing reliable found). Yamaha WebSearch: only old listings.
+- Checkout is a detached HEAD; push with `git push origin HEAD:main`.

@@ -41,7 +41,7 @@
  },
  "ef:qualcomm.com:3088862": {
   "verdict": "ok",
-  "why": "1–3 years",
+  "why": "1\u20133 years",
   "date": "2026-10-16"
  },
  "ef:microsoft.com:200062074": {
@@ -201,7 +201,7 @@
  },
  "gh:observeai:5432596008": {
   "verdict": "ok",
-  "why": "1–5 years",
+  "why": "1\u20135 years",
   "date": "2026-10-16"
  },
  "sr:interviewbit:108121718": {
@@ -231,7 +231,7 @@
  },
  "lever:mindtickle:d62b36db-b088-48c7-a606-4ed458e30208": {
   "verdict": "ok",
-  "why": "1–3 years",
+  "why": "1\u20133 years",
   "date": "2026-10-16"
  },
  "sr:unacademy:743999672726735": {
@@ -301,7 +301,7 @@
  },
  "ashby:Meraki-Labs:958edd0a-edca-4da9-b65e-2aac4c6564fe": {
   "verdict": "ok",
-  "why": "1–5 years; internships and projects count",
+  "why": "1\u20135 years; internships and projects count",
   "date": "2026-10-16"
  },
  "ashby:Meraki-Labs:a4cf68d9-40c1-43f8-84cd-7ec262fc1bd6": {
@@ -2394,5 +2394,80 @@
   "verdict": "reject",
   "why": "3-6 yrs forward deployed engineer",
   "date": "2026-11-25"
+ },
+ "wd:visa:REF090607W": {
+  "verdict": "ok",
+  "why": "6 months-2 years, SW engineer",
+  "date": "2026-11-26"
+ },
+ "wd:cisco:2030282": {
+  "verdict": "ok",
+  "why": "up to 4 yrs ceiling, no minimum, UI engineer",
+  "date": "2026-11-26"
+ },
+ "wd:cisco:2029784": {
+  "verdict": "reject",
+  "why": "3 yrs",
+  "date": "2026-11-26"
+ },
+ "wd:kla:2643505": {
+  "verdict": "reject",
+  "why": "2-4 yrs, instrument software",
+  "date": "2026-11-26"
+ },
+ "wd:equifax:J00179384": {
+  "verdict": "reject",
+  "why": "4-6 yrs",
+  "date": "2026-11-26"
+ },
+ "wd:ebay:R0073026": {
+  "verdict": "reject",
+  "why": "lead/mentor, senior",
+  "date": "2026-11-26"
+ },
+ "wd:motorolasolutions:R70746": {
+  "verdict": "reject",
+  "why": "DB admin skills",
+  "date": "2026-11-26"
+ },
+ "wd:statestreet:R-801428": {
+  "verdict": "reject",
+  "why": "strong experience, officer",
+  "date": "2026-11-26"
+ },
+ "wd:citi:261006016": {
+  "verdict": "reject",
+  "why": "technical leadership",
+  "date": "2026-11-26"
+ },
+ "wd:citi:261007370": {
+  "verdict": "reject",
+  "why": "5-7 yrs",
+  "date": "2026-11-26"
+ },
+ "wd:hpe:1218651": {
+  "verdict": "reject",
+  "why": "mentoring, senior",
+  "date": "2026-11-26"
+ },
+ "wd:hpe:1218446": {
+  "verdict": "reject",
+  "why": "5-7 yrs",
+  "date": "2026-11-26"
+ },
+ "wd:adobe:R173786": {
+  "verdict": "reject",
+  "why": "2-7 yrs data",
+  "date": "2026-11-26"
+ },
+ "sr:boschgroup:744000163675569": {
+  "verdict": "reject",
+  "why": "agentic AI experience wanted",
+  "date": "2026-11-26"
+ },
+ "wd:nvidia:JR2030549": {
+  "verdict": "reject",
+  "why": "3+ yrs",
+  "date": "2026-11-26"
  }
 }
