@@ -4800,8 +4800,9 @@
    "abhinav": "no description"
   },
   "last_seen": "2026-11-26",
-  "status": "open",
-  "first_seen": "2026-11-18"
+  "status": "closed",
+  "first_seen": "2026-11-18",
+  "closed_on": "2026-11-26"
  },
  "wd:zebra:JR103606": {
   "id": "wd:zebra:JR103606",
@@ -5713,6 +5714,25 @@
   "fits": {
    "sudhanshu": "0 years",
    "abhinav": "0 years"
+  },
+  "last_seen": "2026-11-26",
+  "status": "open",
+  "first_seen": "2026-11-26"
+ },
+ "wd:philips:596114": {
+  "id": "wd:philips:596114",
+  "title": "Software Intern",
+  "location": "Chennai ex Madras (Chennai (ex Madras))",
+  "url": "https://philips.wd3.myworkdayjobs.com/en-US/jobs-and-careers/job/Chennai-ex-Madras/Software-Intern_596114",
+  "posted": "Posted Today",
+  "kind": "",
+  "_ref": "/job/Chennai-ex-Madras/Software-Intern_596114",
+  "type": "intern",
+  "company_id": "philips",
+  "company": "Philips",
+  "fits": {
+   "sudhanshu": "No prior experience required",
+   "abhinav": "No prior experience required"
   },
   "last_seen": "2026-11-26",
   "status": "open",

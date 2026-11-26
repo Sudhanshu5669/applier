@@ -264,6 +264,13 @@ General:
 - Qualcomm: after sign-in the form is prefilled from earlier applications; swap in a fresh resume with the
   file input. The job page takes ~20 s to render.
 - IBM (`careers.ibm.com`): closed postings redirect to `/closedjob`. Wellfound: Apply needs a Wellfound account.
+  Apply needs an IBMid sign-in (the person signs in). Flow (2026-11-26): resume From Device > "No thanks" to talent
+  network > page 1 (privacy "I agree", China/South Korea residency, address, education, work history with "Is current
+  position?") > page 2 (how heard = "IBM Careers website", Aadhaar name, DOB month/day/year, highest education,
+  work authorisation, work arrangement, gender, disability, "AI Opt In" = terms + AI resume scoring, resume again) >
+  summary > Submit Application; the job page then shows "Applied". The residency select ignores clicks: set the
+  `<select>` by script and fire `change`. Job pages render client-side (a fetch returns an empty shell); load them in
+  hidden same-origin iframes to read many at once.
 - Citi (`jobs.citi.com`): a closed posting shows "Job Not Found".
 - Equifax (`equifax.wd5`, account needed): State list uses "Mahārāshtra" (match /Mah.r.shtra/); source option
   "Corporate Site". My Experience needs a job and an education entry typed in (no resume parse); Degree has
@@ -439,4 +446,6 @@ General:
   option; its items open sub-lists (job board > LinkedIn). Field of Study is a search prompt: a script click on the option
   does not stick, use a real click. Step 4 asks consent to keep data for future roles (optional, answer No); step 5 needs
   Gender and a terms checkbox. Success redirects to the job search with title "Congratulations".
+  The success popup offers to make an account (optional; close it). Phone code list: an open dropdown covers the
+  Phone Number box, so close it by clicking blank space, not Escape + click (that picked "Albania" once).
 - Cisco (2026-11-25): the step-3 selects read back "Please Select" after setting by script, but Review showed the answers.

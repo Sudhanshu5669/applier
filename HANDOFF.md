@@ -785,3 +785,17 @@ stopped a duplicate submission.
 - Review list: 15 rejected (Citi Java 4+ yrs, HPE x4, Intel x5, DB x2, Cisco DevSecOps, State Street, Atlan, NVIDIA firmware); 5 still unjudged (HPE x4, AMD security).
 - Inbox: 5 threads, 4 already handled; Hevo Associate SDE asks for details via a form (recorded as other). Status cells S7/S320 date drift fixed. No prep notes. Digest sent (5 roles). Hackathons/news skipped (evening run). web_checks: Yamaha 503, Arcesium 429, MakeMyTrip timeout, so not rotated.
 - Detached HEAD: push with `git push origin HEAD:main`.
+
+## 2026-11-26 (one member's machine: scan, IBM sweep, /apply)
+- Scan (local, Workday via curl worked: 66 boards, 341 requests, no Cloudflare pause): 1 new (Philips Software Intern
+  Chennai 596114, fits Sudhanshu + Abhinav, closes 28 Nov), 1 closed (Zebra 2027 6-month SWE intern Bengaluru). Errors:
+  microsoft, atlassian, meesho, cred (connection dropped, one-offs), salesforce (curl reset), thoughtworks Greenhouse 404
+  (third run in a row: board gone, fix or remove its `ats`). Review list: 5 HPE + 1 AMD all rejected (2+ yrs, PhD+5,
+  mentoring, evangelist, senior security). **Sheets connector not attached here: new row / Closed not written; the
+  watcher's next run will sync them.**
+- IBM: the scanner's filter (IBM's own "Entry Level"/"Internship" tag) finds only 2 India roles; IBM tags ~3,200 of
+  ~3,700 India postings "Professional". Swept ~25 software-titled ones by hand: all 3-12 yrs except **Software Developer -
+  Confluent 138999 (0.6-1 yr, React/TS frontend)**, now in `manual_jobs.json` (fits both). ~310 IBM Consulting "Application
+  Developer-*" / "Applied AI Specialist" postings state no years at all (generic templates); not queued.
+- Applied (1 member): IBM 138999, Philips 596114. IBM apply flow and Philips popup notes in `boards.md`.
+

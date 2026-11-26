@@ -1462,5 +1462,21 @@
    "abhinav": "Abhinav found it",
    "sudhanshu": "Abhinav found it"
   }
+ },
+ {
+  "id": "manual:ibm:software-developer-confluent",
+  "company_id": "ibm",
+  "company": "IBM",
+  "title": "Software Developer - Confluent (Frontend)",
+  "location": "Bangalore (Remote)",
+  "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=138999",
+  "type": "full-time",
+  "status": "open",
+  "first_seen": "2026-11-26",
+  "note": "Job ID 138999. Asks 0.6-1 year; React/TypeScript, Jest, Playwright (Confluent Cloud Connect UI). IBM tags it Professional, so the scanner's Entry Level/Internship filter misses it. Pay not published.",
+  "fits": {
+   "abhinav": "0.6-1 yr frontend, found by hand 2026-11-26",
+   "sudhanshu": "0.6-1 yr frontend, found by hand 2026-11-26"
+  }
  }
 ]
