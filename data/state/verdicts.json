@@ -6610,5 +6610,97 @@
 "wd:nvidia:JR2030662|2027": [
 "ok",
 "1 year"
+],
+"lever:meesho:73db1822-f3de-4f9f-a2b3-944ea0b03702|2027": [
+"ok",
+"1 year"
+],
+"google:101733892083327686|2027": [
+"ok",
+"1 year"
+],
+"google:121182603511243462|2027": [
+"ok",
+"1 year"
+],
+"gh:cloudsek:6200261004|2027": [
+"unclear",
+"no experience level stated"
+],
+"ohcm:akamai:4658|2027": [
+"ok",
+"0 to 2 years"
+],
+"sr:boschgroup:744000163963208|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:boschgroup:744000163963178|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:boschgroup:744000163963058|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:boschgroup:744000163962938|2027": [
+"unclear",
+"no experience level stated"
+],
+"ef:netapp.com:137052|2027": [
+"reject",
+"asks for 5+ years"
+],
+"ef:microsoft.com:200068282|2027": [
+"reject",
+"asks for 7+ years"
+],
+"wd:mastercard:R-289525|2027": [
+"unclear",
+"no experience level stated"
+],
+"ef:qualcomm.com:3099313|2027": [
+"reject",
+"asks for 6+ years"
+],
+"wd:intel:JR0289547|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:db:R0435301|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:db:R0426320|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:ebay:R0069578|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:ebay:R0072746|2027": [
+"reject",
+"asks for 8+ years"
+],
+"wd:ebay:R0076607|2027": [
+"unclear",
+"asks for 12+ years but says it can be waived"
+],
+"wd:ebay:R0076606|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:fmr:2136468|2027": [
+"unclear",
+"asks for 2+ years but says it can be waived"
+],
+"wd:citi:26999189|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:citi:261008533|2027": [
+"reject",
+"asks for 5+ years"
 ]
 }

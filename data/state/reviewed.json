@@ -1,2578 +1,2628 @@
 {
-  "gh:towerresearchcapital:7102180": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "gh:rubrik:7956918": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "ef:qualcomm.com:3094027": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "ef:qualcomm.com:3094028": {
-    "verdict": "ok",
-    "why": "2027 campus intern (software)",
-    "date": "2026-10-16"
-  },
-  "ef:qualcomm.com:3096438": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "ef:qualcomm.com:3095428": {
-    "verdict": "ok",
-    "why": "1 year",
-    "date": "2026-10-16"
-  },
-  "ef:qualcomm.com:3096456": {
-    "verdict": "ok",
-    "why": "no years stated; Qualcomm's entry Engineer level",
-    "date": "2026-10-16"
-  },
-  "ef:qualcomm.com:3097391": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "ef:qualcomm.com:3088862": {
-    "verdict": "ok",
-    "why": "1–3 years",
-    "date": "2026-10-16"
-  },
-  "ef:microsoft.com:200062074": {
-    "verdict": "ok",
-    "why": "internships and projects count as the 1 year",
-    "date": "2026-10-16"
-  },
-  "ef:microsoft.com:200058692": {
-    "verdict": "ok",
-    "why": "internships and projects count as the 1 year",
-    "date": "2026-10-16"
-  },
-  "gh:hackerrank:7461142": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "gh:alphagrepsecurities:8785616002": {
-    "verdict": "ok",
-    "why": "no experience level stated",
-    "date": "2026-10-16"
-  },
-  "atlassian:27475": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "gh:gravitonresearchcapital:8147013002": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "wd:salesforce:JR357893": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "wd:mastercard:R-290463": {
-    "verdict": "ok",
-    "why": "no years stated; asks for proven Java/Spring Boot work",
-    "date": "2026-10-16"
-  },
-  "wd:mastercard:R-289609": {
-    "verdict": "ok",
-    "why": "no years stated; asks for proven CI/CD work",
-    "date": "2026-10-16"
-  },
-  "wd:mastercard:R-293356": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "ashby:sarvam:b2201b5e-1e96-497a-962c-bca1768f75fd": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "ashby:sarvam:87d5a5af-ea7d-4b94-a0fa-81dc64e54907": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "ashby:sarvam:e7f783e8-6378-4158-97d5-48a397a91698": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "ashby:sarvam:10a352d0-a65b-4599-8998-e09deef34349": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "ashby:sarvam:e1dd678f-6e25-48b4-82d8-a1a7d10a78d6": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "ashby:sarvam:fcb15601-6440-41f7-aa79-b9992057a4b2": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "ashby:sarvam:72783205-b637-4431-9a0e-676a8223b063": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "ashby:sarvam:7d2faba2-21a1-4a8a-aff5-f708a6959195": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "ashby:sarvam:d2d593e6-be5a-4431-b1fa-86f18d1c7edf": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "ashby:sarvam:0371342b-5cb8-487b-9310-4d0eb5b37f47": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "amazon:10564584": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "amazon:10578602": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "amazon:10558338": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "amazon:10558339": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "wd:cisco:2025487": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "wd:cisco:2019628": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "wd:cisco:2025251": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "wd:cisco:2020675": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "wd:cisco:2010969": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "wd:cisco:2018479": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "wd:intel:JR0287256": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "gh:observeai:5432596008": {
-    "verdict": "ok",
-    "why": "1–5 years",
-    "date": "2026-10-16"
-  },
-  "sr:interviewbit:108121718": {
-    "verdict": "reject",
-    "why": "placeholder posting (lorem ipsum)",
-    "date": "2026-10-16"
-  },
-  "gh:devrev:6180279004": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "gh:devrev:5668939004": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "gh:devrev:6196802004": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "gh:devrev:6196801004": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "lever:mindtickle:d62b36db-b088-48c7-a606-4ed458e30208": {
-    "verdict": "ok",
-    "why": "1–3 years",
-    "date": "2026-10-16"
-  },
-  "sr:unacademy:743999672726735": {
-    "verdict": "reject",
-    "why": "placeholder posting",
-    "date": "2026-10-16"
-  },
-  "gh:okta:8243101": {
-    "verdict": "ok",
-    "why": "junior SRE, works under senior SREs",
-    "date": "2026-10-16"
-  },
-  "gh:gitlab:8867756002": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "gh:gitlab:8867649002": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "gh:purestorage:8108379": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "gh:purestorage:8186404": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "gh:purestorage:8108426": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "gh:purestorage:8068891": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "gh:purestorage:8129753": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "gh:appian:8047813": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "gh:emergentlabsinc:4088471009": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "gh:emergentlabsinc:4407934009": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "gh:enterpret:7580532003": {
-    "verdict": "reject",
-    "why": "research role that expects shipped LLM systems",
-    "date": "2026-10-16"
-  },
-  "ashby:Meraki-Labs:958edd0a-edca-4da9-b65e-2aac4c6564fe": {
-    "verdict": "ok",
-    "why": "1–5 years; internships and projects count",
-    "date": "2026-10-16"
-  },
-  "ashby:Meraki-Labs:a4cf68d9-40c1-43f8-84cd-7ec262fc1bd6": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "ashby:Meraki-Labs:57817c37-f0d4-4332-84d0-14b1d2cf2792": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "ashby:Meraki-Labs:02a8eecd-af9d-4231-8988-6f91f53dca35": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "sr:TheNielsenCompany:3743990015948826": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "wd:hpe:1198468": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "wd:hpe:1203110": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "wd:lnw:R322626": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "wd:lnw:R322599": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "wd:philips:580333": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "ashby:plane:188f905e-3f6f-4569-9a32-d8ec48dfe656": {
-    "verdict": "ok",
-    "why": "no level stated; wants shipped production work",
-    "date": "2026-10-16"
-  },
-  "ashby:plane:15cf6387-af74-4616-924f-3659fb76de01": {
-    "verdict": "ok",
-    "why": "no level stated; wants shipped production work",
-    "date": "2026-10-16"
-  },
-  "ashby:plane:00beeb42-56c0-48ce-9082-9fba93836b54": {
-    "verdict": "ok",
-    "why": "no level stated; wants shipped production work",
-    "date": "2026-10-16"
-  },
-  "ashby:plane:b62a4d81-db95-40e8-9570-1a8efd9ec0b5": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "sr:ixigo:744000144034719": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "sr:ubisoft2:744000155789969": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "sr:ubisoft2:744000155725659": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "gh:cloudsek:6210527004": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "gh:cloudsek:6139513004": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "sr:aristanetworks:744000103242181": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "sr:aristanetworks:744000103241897": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "gh:squarepointcapital:1433622": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "gh:squarepointcapital:6212106": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "sr:experian:744000152401794": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "gh:sigmoid:8829803002": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "sr:boschgroup:744000155412979": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "sr:boschgroup:744000154990583": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "sr:boschgroup:744000154989438": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "sr:boschgroup:744000154926418": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "sr:boschgroup:744000154667338": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "sr:boschgroup:744000154664373": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "sr:boschgroup:744000154666968": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "sr:boschgroup:744000154656049": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "sr:boschgroup:744000154653834": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "sr:boschgroup:744000154649239": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "sr:boschgroup:744000154606418": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "sr:boschgroup:744000154605478": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "sr:boschgroup:744000154604338": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "sr:boschgroup:744000154603648": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "sr:boschgroup:744000154580640": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "sr:boschgroup:744000154399049": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "sr:boschgroup:744000153732448": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "sr:boschgroup:744000153674539": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "sr:boschgroup:744000153495804": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "sr:boschgroup:744000153404468": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "sr:boschgroup:744000153372859": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "sr:boschgroup:744000153372798": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "sr:boschgroup:744000152838649": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "sr:boschgroup:744000152510308": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "sr:boschgroup:744000152442368": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "sr:boschgroup:744000152438015": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "sr:boschgroup:744000152431390": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "sr:boschgroup:744000152329808": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "sr:boschgroup:744000152327948": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "sr:boschgroup:744000152079861": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "sr:boschgroup:744000151293529": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "sr:boschgroup:744000151005470": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "sr:boschgroup:744000150619260": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "sr:boschgroup:744000150051588": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "sr:boschgroup:744000149609680": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "sr:boschgroup:744000148921619": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "sr:boschgroup:744000148411659": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "sr:boschgroup:744000148239600": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "sr:boschgroup:744000148199029": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "sr:boschgroup:744000148197169": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "sr:boschgroup:744000148197019": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "sr:boschgroup:744000146393239": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "sr:boschgroup:744000146144792": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "sr:boschgroup:744000146001769": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "sr:boschgroup:744000145907468": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "sr:boschgroup:744000145453179": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "sr:boschgroup:744000145443839": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "sr:boschgroup:744000145185264": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "sr:boschgroup:744000144692725": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "sr:boschgroup:744000144458758": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "sr:boschgroup:744000140652569": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "sr:boschgroup:744000139911419": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "sr:boschgroup:744000139563941": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "sr:boschgroup:744000138994648": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "sr:boschgroup:744000138992892": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "sr:boschgroup:744000138989578": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "sr:boschgroup:744000133860691": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "sr:boschgroup:744000127855103": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "sr:continental:744000152599925": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "sr:canva:6000000001261958": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "ashby:openai:87989505-81e5-4513-bba0-5f00bb064216": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "wd:nasdaq:R0026639": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "wd:transunion:19041667": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "wd:kla:2640184": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "wd:thomsonreuters:Hyderabad; Bangalore": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "wd:sabre:JR108797": {
-    "verdict": "reject",
-    "why": "delivery manager role",
-    "date": "2026-10-16"
-  },
-  "wd:sabre:JR108799": {
-    "verdict": "reject",
-    "why": "delivery manager role",
-    "date": "2026-10-16"
-  },
-  "wd:sabre:JR108777": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "wd:ebay:R0069582": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "wd:micron:JR109114": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "wd:micron:JR114481": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "wd:micron:JR110699": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "wd:micron:JR105201": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "wd:micron:JR105686": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "wd:micron:JR107814": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "wd:micron:JR109039": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "wd:micron:JR100581": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "wd:micron:JR106312": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "wd:micron:JR92704": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "wd:micron:JR101206": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "wd:micron:JR103300": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "wd:micron:JR99305": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "wd:marvell:2603039": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "wd:marvell:2604311": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "wd:analogdevices:R262134": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "wd:analogdevices:R266293": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "wd:nxp:R-10067300": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "wd:motorolasolutions:Bangalore, India (ZIN114)": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "wd:blackrock:R260054": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "rippling:rippling:16068c5d-b468-4628-a8ca-093f53ac1420": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "jibe:amd:89229": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "jibe:amd:89230": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "jibe:amd:93404": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "jibe:amd:92698": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "jibe:amd:93405": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "jibe:amd:92545": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "jibe:amd:91850": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "ohcm:ti:25018046": {
-    "verdict": "ok",
-    "why": "IT application developer; no years stated",
-    "date": "2026-10-16"
-  },
-  "ohcm:ti:25017396": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "ohcm:ti:25018503": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "ohcm:ti:25018505": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "ohcm:ti:25018233": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "ohcm:ti:25018235": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "ohcm:ti:25018237": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "ohcm:ti:25017823": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "ohcm:ti:25011383": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "ohcm:ti:25010591": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "ef:lamresearch.com:202664": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "ohcm:akamai:3820": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "wd:thomsonreuters:JREQ201915-1": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "wd:motorolasolutions:R67057": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "wd:motorolasolutions:R68186": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "wd:motorolasolutions:R68249": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "wd:motorolasolutions:R68231": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "wd:motorolasolutions:R69466": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "wd:motorolasolutions:R68252": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "wd:motorolasolutions:R69449": {
-    "verdict": "reject",
-    "why": "asks for 2+ years, or not a software role",
-    "date": "2026-10-16"
-  },
-  "wd:cisco:2026139": {
-    "verdict": "ok",
-    "why": "no years stated",
-    "date": "2026-10-16"
-  },
-  "sr:boschgroup:744000155720828": {
-    "verdict": "reject",
-    "why": "asks for 4+ years",
-    "date": "2026-10-16"
-  },
-  "sr:boschgroup:744000154955389": {
-    "verdict": "reject",
-    "why": "asks for 4+ years",
-    "date": "2026-10-16"
-  },
-  "sr:boschgroup:744000153495314": {
-    "verdict": "reject",
-    "why": "asks for 4+ years",
-    "date": "2026-10-16"
-  },
-  "sr:boschgroup:744000153372868": {
-    "verdict": "reject",
-    "why": "asks for 4+ years",
-    "date": "2026-10-16"
-  },
-  "sr:boschgroup:744000153224614": {
-    "verdict": "reject",
-    "why": "asks for 4+ years",
-    "date": "2026-10-16"
-  },
-  "sr:boschgroup:744000143513618": {
-    "verdict": "reject",
-    "why": "asks for 4+ years",
-    "date": "2026-10-16"
-  },
-  "wd:sec:R55619": {
-    "verdict": "reject",
-    "why": "asks for 9+ years",
-    "date": "2026-10-16"
-  },
-  "ef:netapp.com:136163": {
-    "verdict": "reject",
-    "why": "IT data-pipeline support; expects platform experience",
-    "date": "2026-10-16"
-  },
-  "ef:netapp.com:135843": {
-    "verdict": "reject",
-    "why": "asks for 7+ years",
-    "date": "2026-10-16"
-  },
-  "ef:microsoft.com:200042523": {
-    "verdict": "ok",
-    "why": "no years required, CS degree, backend platform SWE",
-    "date": "2026-10-16"
-  },
-  "wd:transunion:19042130": {
-    "verdict": "reject",
-    "why": "senior infra/ops role",
-    "date": "2026-10-16"
-  },
-  "ef:qualcomm.com:3095070": {
-    "verdict": "reject",
-    "why": "embedded/UEFI DDR tools, hardware-adjacent",
-    "date": "2026-10-19"
-  },
-  "ef:microsoft.com:200060730": {
-    "verdict": "reject",
-    "why": "Senior Software Engineer",
-    "date": "2026-10-19"
-  },
-  "wd:cisco:2025094": {
-    "verdict": "reject",
-    "why": "mentors juniors, owner-level role",
-    "date": "2026-10-19"
-  },
-  "wd:autodesk:26WD100819": {
-    "verdict": "reject",
-    "why": "application security, deep expertise",
-    "date": "2026-10-19"
-  },
-  "wd:cohesity:R04350": {
-    "verdict": "reject",
-    "why": "2+ years required",
-    "date": "2026-10-19"
-  },
-  "sr:ubisoft2:744000156377199": {
-    "verdict": "reject",
-    "why": "QE automation R&D, owns systems end-to-end, reviews juniors; senior",
-    "date": "2026-10-20"
-  },
-  "wd:spgi:332151": {
-    "verdict": "ok",
-    "why": "support/assist duties, no years stated, nothing senior",
-    "date": "2026-10-21"
-  },
-  "ohcm:jpmc:210796619": {
-    "verdict": "reject",
-    "why": "product owner, leads roadmap, senior management influence",
-    "date": "2026-10-21"
-  },
-  "gh:commvault:5425593008": {
-    "verdict": "ok",
-    "why": "no years stated, bachelor's required, nothing senior",
-    "date": "2026-10-21"
-  },
-  "gh:okta:8305392": {
-    "verdict": "reject",
-    "why": "support desk role, not engineering",
-    "date": "2026-10-22"
-  },
-  "wd:target:R0000477074": {
-    "verdict": "reject",
-    "why": "3+ years required",
-    "date": "2026-10-23"
-  },
-  "wd:lnw:R323065": {
-    "verdict": "reject",
-    "why": "JD gives no level or text; game dev stack (C#/Unity), skipped",
-    "date": "2026-10-23"
-  },
-  "wd:blackrock:R265897": {
-    "verdict": "reject",
-    "why": "Associate-level research engineer, demonstrated experience required, no new-grad signal",
-    "date": "2026-10-23"
-  },
-  "wd:cisco:2003235": {
-    "verdict": "reject",
-    "why": "test posting, no description",
-    "date": "2026-10-24"
-  },
-  "wd:salesforce:JR355204": {
-    "verdict": "reject",
-    "why": "Product security, leading investigations; senior",
-    "date": "2026-10-26"
-  },
-  "ef:qualcomm.com:3097334": {
-    "verdict": "reject",
-    "why": "audio hardware systems role",
-    "date": "2026-10-26"
-  },
-  "ashby:sarvam:f09b6a35-e2d1-4833-8bc5-2b495991d882": {
-    "verdict": "reject",
-    "why": "2-5 years infra/SRE",
-    "date": "2026-10-26"
-  },
-  "gh:harnessinc:5264297007": {
-    "verdict": "reject",
-    "why": "forward deployed, prior consulting experience",
-    "date": "2026-10-26"
-  },
-  "wd:lnw:R323058": {
-    "verdict": "reject",
-    "why": "senior AI governance / CFO org",
-    "date": "2026-10-26"
-  },
-  "gh:highradius:7511614003": {
-    "verdict": "reject",
-    "why": "6+ years SRE",
-    "date": "2026-10-27"
-  },
-  "wd:barclays:JR-0000118118": {
-    "verdict": "reject",
-    "why": "Analyst-level, leads/supervises, no entry-level signal",
-    "date": "2026-10-27"
-  },
-  "gh:razorpaysoftwareprivatelimited:4744950005": {
-    "verdict": "reject",
-    "why": "Product/business AI builder, not SDE; wants founder experience",
-    "date": "2026-10-27"
-  },
-  "gh:elastic:8314336": {
-    "verdict": "reject",
-    "why": "marketing AI tool admin, non-engineering",
-    "date": "2026-10-28"
-  },
-  "sr:ServiceNow:744000157856929": {
-    "verdict": "reject",
-    "why": "requires 2-5 years",
-    "date": "2026-10-28"
-  },
-  "sr:ubisoft2:744000158064694": {
-    "verdict": "reject",
-    "why": "QA automation R&D, mentoring juniors",
-    "date": "2026-10-28"
-  },
-  "sr:aristanetworks:744000157964409": {
-    "verdict": "reject",
-    "why": "5+ years",
-    "date": "2026-10-28"
-  },
-  "gh:commvault:5441176008": {
-    "verdict": "reject",
-    "why": "test automation/cloud admin, not SDE",
-    "date": "2026-10-28"
-  },
-  "gh:gitlab:8916232002": {
-    "verdict": "reject",
-    "why": "release/delivery infra (DevOps), experienced",
-    "date": "2026-10-28"
-  },
-  "jibe:amd:84934": {
-    "verdict": "reject",
-    "why": "experienced GPU architecture modeling",
-    "date": "2026-10-28"
-  },
-  "sr:ubisoft2:744000158233839": {
-    "verdict": "reject",
-    "why": "game-testing automation, CI/CD experience",
-    "date": "2026-10-28"
-  },
-  "ef:microsoft.com:200064597": {
-    "verdict": "ok",
-    "why": "SWE, learn-under-guidance, 1+ yr preferred only",
-    "date": "2026-10-29"
-  },
-  "gh:commvault:5440365008": {
-    "verdict": "reject",
-    "why": "test automation/QA, mentors peers, infra experience",
-    "date": "2026-10-29"
-  },
-  "atlassian:27589": {
-    "verdict": "reject",
-    "why": "3+ years required",
-    "date": "2026-10-30"
-  },
-  "wd:cisco:2027017": {
-    "verdict": "reject",
-    "why": "5+ yrs, mentoring, test engineering",
-    "date": "2026-10-30"
-  },
-  "wd:cisco:2026640": {
-    "verdict": "ok",
-    "why": "entry-level IOS XE C/Linux, academic experience ok",
-    "date": "2026-10-30"
-  },
-  "ashby:plane:0076054c-1df5-4f73-88b0-2af635e20f51": {
-    "verdict": "reject",
-    "why": "DevOps",
-    "date": "2026-10-30"
-  },
-  "wd:nxp:R-10067579": {
-    "verdict": "reject",
-    "why": "data engineer, chip maker",
-    "date": "2026-10-30"
-  },
-  "amazon:10478388": {
-    "verdict": "reject",
-    "why": "3+ yrs non-internship",
-    "date": "2026-10-31"
-  },
-  "gh:jumptrading:5555988": {
-    "verdict": "reject",
-    "why": "5+ yrs HPC sysadmin",
-    "date": "2026-10-31"
-  },
-  "wd:statestreet:R-794846": {
-    "verdict": "reject",
-    "why": "10+ yrs cloud API",
-    "date": "2026-10-31"
-  },
-  "wd:hpe:1210369": {
-    "verdict": "ok",
-    "why": "no years stated, UI/full stack, nothing senior",
-    "date": "2026-11-01"
-  },
-  "wd:hpe:1213673": {
-    "verdict": "reject",
-    "why": "6-9 yrs",
-    "date": "2026-11-01"
-  },
-  "wd:hpe:1212231": {
-    "verdict": "reject",
-    "why": "3-6 yrs",
-    "date": "2026-11-01"
-  },
-  "wd:hpe:1210111": {
-    "verdict": "reject",
-    "why": "4-6 yrs",
-    "date": "2026-11-01"
-  },
-  "wd:hpe:1216890": {
-    "verdict": "reject",
-    "why": "4-7 yrs",
-    "date": "2026-11-01"
-  },
-  "wd:hpe:1216503": {
-    "verdict": "reject",
-    "why": "6+ yrs",
-    "date": "2026-11-01"
-  },
-  "wd:hpe:1216505": {
-    "verdict": "reject",
-    "why": "6+ yrs",
-    "date": "2026-11-01"
-  },
-  "wd:hpe:1214721": {
-    "verdict": "reject",
-    "why": "5-8 yrs",
-    "date": "2026-11-01"
-  },
-  "wd:lseg:R0122852": {
-    "verdict": "reject",
-    "why": "proven experience, design docs",
-    "date": "2026-11-01"
-  },
-  "wd:transunion:19042881": {
-    "verdict": "reject",
-    "why": "3 yrs minimum",
-    "date": "2026-11-01"
-  },
-  "wd:analogdevices:R266038": {
-    "verdict": "reject",
-    "why": "2-5 yrs",
-    "date": "2026-11-01"
-  },
-  "wd:citi:26996227": {
-    "verdict": "reject",
-    "why": "4+ yrs",
-    "date": "2026-11-01"
-  },
-  "wd:citi:26995604": {
-    "verdict": "reject",
-    "why": "2-5 yrs",
-    "date": "2026-11-01"
-  },
-  "wd:citi:26998982": {
-    "verdict": "reject",
-    "why": "experienced Java/Kafka/microservices stack",
-    "date": "2026-11-01"
-  },
-  "wd:hpe:1216822": {
-    "verdict": "reject",
-    "why": "5-7 yrs",
-    "date": "2026-11-01"
-  },
-  "wd:hpe:1216317": {
-    "verdict": "reject",
-    "why": "3+ yrs",
-    "date": "2026-11-01"
-  },
-  "wd:hpe:1209935": {
-    "verdict": "reject",
-    "why": "2-4 yrs",
-    "date": "2026-11-02"
-  },
-  "wd:hpe:1215220": {
-    "verdict": "reject",
-    "why": "2-5 yrs",
-    "date": "2026-11-02"
-  },
-  "wd:hpe:1209758": {
-    "verdict": "reject",
-    "why": "4-9 yrs",
-    "date": "2026-11-02"
-  },
-  "wd:hpe:1209757": {
-    "verdict": "reject",
-    "why": "4-9 yrs",
-    "date": "2026-11-02"
-  },
-  "wd:hpe:1215532": {
-    "verdict": "reject",
-    "why": "QA, 2-4 yrs",
-    "date": "2026-11-02"
-  },
-  "wd:citi:261001542": {
-    "verdict": "reject",
-    "why": "intermediate programmer analyst, mentors juniors",
-    "date": "2026-11-02"
-  },
-  "wd:citi:261002618": {
-    "verdict": "reject",
-    "why": "4-8 yrs",
-    "date": "2026-11-02"
-  },
-  "wd:citi:25897406": {
-    "verdict": "reject",
-    "why": "4-8 yrs",
-    "date": "2026-11-02"
-  },
-  "wd:citi:26987499": {
-    "verdict": "reject",
-    "why": "experienced, leads testing",
-    "date": "2026-11-02"
-  },
-  "wd:ebay:R0076364": {
-    "verdict": "reject",
-    "why": "3+ yrs Java",
-    "date": "2026-11-02"
-  },
-  "wd:intel:JR0287957": {
-    "verdict": "reject",
-    "why": "BE +10 yrs",
-    "date": "2026-11-02"
-  },
-  "wd:nvidia:JR2008156": {
-    "verdict": "reject",
-    "why": "2+ yrs, MS/PhD",
-    "date": "2026-11-02"
-  },
-  "wd:amat:R2631067": {
-    "verdict": "reject",
-    "why": "MS + 2 yrs",
-    "date": "2026-11-02"
-  },
-  "wd:db:R0449344": {
-    "verdict": "reject",
-    "why": "seasoned technical leader, AVP",
-    "date": "2026-11-02"
-  },
-  "wd:hpe:1216894": {
-    "verdict": "reject",
-    "why": "4-7 yrs",
-    "date": "2026-11-02"
-  },
-  "wd:nvidia:JR2027703": {
-    "verdict": "reject",
-    "why": "5+ yrs",
-    "date": "2026-11-02"
-  },
-  "wd:nvidia:JR2022682": {
-    "verdict": "reject",
-    "why": "3+ yrs",
-    "date": "2026-11-02"
-  },
-  "wd:nvidia:JR2024017": {
-    "verdict": "reject",
-    "why": "3+ yrs",
-    "date": "2026-11-02"
-  },
-  "wd:cadence:R56428": {
-    "verdict": "reject",
-    "why": "6+ yrs",
-    "date": "2026-11-02"
-  },
-  "wd:db:R0447438": {
-    "verdict": "reject",
-    "why": "ops/DevOps, experienced",
-    "date": "2026-11-02"
-  },
-  "wd:hpe:1208898": {
-    "verdict": "reject",
-    "why": "5+ yrs",
-    "date": "2026-11-02"
-  },
-  "wd:hpe:1211171": {
-    "verdict": "reject",
-    "why": "4 yrs / 2+ yrs C++",
-    "date": "2026-11-02"
-  },
-  "wd:hpe:1210836": {
-    "verdict": "reject",
-    "why": "4 yrs / 2+ yrs C++",
-    "date": "2026-11-02"
-  },
-  "wd:hpe:1211172": {
-    "verdict": "reject",
-    "why": "4 yrs / 2+ yrs C++",
-    "date": "2026-11-02"
-  },
-  "wd:hpe:1211994": {
-    "verdict": "reject",
-    "why": "8-12 yrs",
-    "date": "2026-11-02"
-  },
-  "wd:hpe:1211388": {
-    "verdict": "reject",
-    "why": "6-9 yrs",
-    "date": "2026-11-02"
-  },
-  "wd:hpe:1210657": {
-    "verdict": "reject",
-    "why": "6-10 yrs",
-    "date": "2026-11-02"
-  },
-  "wd:hpe:1214830": {
-    "verdict": "reject",
-    "why": "10+ yrs",
-    "date": "2026-11-02"
-  },
-  "wd:hpe:1214828": {
-    "verdict": "reject",
-    "why": "storage systems role, senior (no entry signal)",
-    "date": "2026-11-02"
-  },
-  "wd:hpe:1215455": {
-    "verdict": "reject",
-    "why": "5+ yrs",
-    "date": "2026-11-02"
-  },
-  "jibe:amd:92144": {
-    "verdict": "reject",
-    "why": "MTS storage/DPU systems role, architect-level",
-    "date": "2026-11-03"
-  },
-  "wd:hpe:1214833": {
-    "verdict": "reject",
-    "why": "6+ yrs",
-    "date": "2026-11-03"
-  },
-  "wd:hpe:1215497": {
-    "verdict": "reject",
-    "why": "7+ yrs UI",
-    "date": "2026-11-03"
-  },
-  "wd:hpe:1215453": {
-    "verdict": "reject",
-    "why": "automation/test, guides junior engineers, experienced",
-    "date": "2026-11-03"
-  },
-  "wd:citi:26965522": {
-    "verdict": "reject",
-    "why": "experienced Vermilion developer",
-    "date": "2026-11-03"
-  },
-  "wd:statestreet:R-800344": {
-    "verdict": "reject",
-    "why": "strong Snowflake/dbt, data role",
-    "date": "2026-11-03"
-  },
-  "wd:philips:591151": {
-    "verdict": "reject",
-    "why": "4-9 yrs embedded",
-    "date": "2026-11-03"
-  },
-  "wd:db:R0424309": {
-    "verdict": "reject",
-    "why": "AVP, extensive experience",
-    "date": "2026-11-03"
-  },
-  "wd:hpe:1211967": {
-    "verdict": "reject",
-    "why": "Level 3 network engineer",
-    "date": "2026-11-03"
-  },
-  "wd:hpe:1201127": {
-    "verdict": "reject",
-    "why": "L3 technical support",
-    "date": "2026-11-03"
-  },
-  "wd:hpe:1211952": {
-    "verdict": "reject",
-    "why": "hardware design",
-    "date": "2026-11-03"
-  },
-  "wd:db:R0393294": {
-    "verdict": "reject",
-    "why": "service analyst, ops",
-    "date": "2026-11-03"
-  },
-  "wd:db:R0454139": {
-    "verdict": "reject",
-    "why": "AIOps/ops role",
-    "date": "2026-11-03"
-  },
-  "wd:db:R0448537": {
-    "verdict": "reject",
-    "why": "SRE, excluded by title rules",
-    "date": "2026-11-03"
-  },
-  "wd:intel:JR0288325": {
-    "verdict": "reject",
-    "why": "hardware logic design",
-    "date": "2026-11-03"
-  },
-  "wd:lseg:R0124055": {
-    "verdict": "reject",
-    "why": "Salesforce dev 3-5 yrs",
-    "date": "2026-11-03"
-  },
-  "wd:ebay:R0076062": {
-    "verdict": "reject",
-    "why": "analytics/AI products, experienced",
-    "date": "2026-11-03"
-  },
-  "wd:hp:3170446": {
-    "verdict": "reject",
-    "why": "3-5 yrs",
-    "date": "2026-11-03"
-  },
-  "wd:autodesk:26WD96776": {
-    "verdict": "reject",
-    "why": "Senior, 2-5 yrs",
-    "date": "2026-11-03"
-  },
-  "wd:db:R0455256": {
-    "verdict": "reject",
-    "why": "Adobe AEP specialist, not entry",
-    "date": "2026-11-03"
-  },
-  "wd:hpe:1215505": {
-    "verdict": "reject",
-    "why": "7+ yrs",
-    "date": "2026-11-03"
-  },
-  "wd:hpe:1214836": {
-    "verdict": "reject",
-    "why": "6+ yrs",
-    "date": "2026-11-03"
-  },
-  "wd:micron:JR108803": {
-    "verdict": "reject",
-    "why": "Senior, 5+ yrs",
-    "date": "2026-11-03"
-  },
-  "wd:hpe:1208460": {
-    "verdict": "reject",
-    "why": "Senior embedded",
-    "date": "2026-11-03"
-  },
-  "wd:nvidia:JR2018297": {
-    "verdict": "reject",
-    "why": "hardware",
-    "date": "2026-11-03"
-  },
-  "wd:intel:JR0288179": {
-    "verdict": "reject",
-    "why": "lab/hardware",
-    "date": "2026-11-03"
-  },
-  "wd:intel:JR0288827": {
-    "verdict": "reject",
-    "why": "hardware quality",
-    "date": "2026-11-03"
-  },
-  "wd:hpe:1210975": {
-    "verdict": "reject",
-    "why": "firmware",
-    "date": "2026-11-03"
-  },
-  "wd:hpe:1211374": {
-    "verdict": "reject",
-    "why": "firmware",
-    "date": "2026-11-03"
-  },
-  "sr:ServiceNow:744000159295769": {
-    "verdict": "reject",
-    "why": "4+ yrs",
-    "date": "2026-11-03"
-  },
-  "wd:db:R0430265": {
-    "verdict": "reject",
-    "why": "title is devops/security/embedded/data/AVP, not SDE entry level",
-    "date": "2026-11-04"
-  },
-  "wd:hpe:1213661": {
-    "verdict": "reject",
-    "why": "title is devops/security/embedded/data/AVP, not SDE entry level",
-    "date": "2026-11-04"
-  },
-  "wd:hpe:1214651": {
-    "verdict": "reject",
-    "why": "title is devops/security/embedded/data/AVP, not SDE entry level",
-    "date": "2026-11-04"
-  },
-  "wd:hpe:1216124": {
-    "verdict": "reject",
-    "why": "title is devops/security/embedded/data/AVP, not SDE entry level",
-    "date": "2026-11-04"
-  },
-  "wd:hpe:1207483": {
-    "verdict": "reject",
-    "why": "title is devops/security/embedded/data/AVP, not SDE entry level",
-    "date": "2026-11-04"
-  },
-  "wd:jiostar:JR10173": {
-    "verdict": "reject",
-    "why": "title is devops/security/embedded/data/AVP, not SDE entry level",
-    "date": "2026-11-04"
-  },
-  "wd:jiostar:JR10373": {
-    "verdict": "reject",
-    "why": "title is devops/security/embedded/data/AVP, not SDE entry level",
-    "date": "2026-11-04"
-  },
-  "wd:spgi:332492": {
-    "verdict": "reject",
-    "why": "title is devops/security/embedded/data/AVP, not SDE entry level",
-    "date": "2026-11-04"
-  },
-  "wd:spgi:332493": {
-    "verdict": "reject",
-    "why": "title is devops/security/embedded/data/AVP, not SDE entry level",
-    "date": "2026-11-04"
-  },
-  "wd:lseg:R0112072": {
-    "verdict": "reject",
-    "why": "title is devops/security/embedded/data/AVP, not SDE entry level",
-    "date": "2026-11-04"
-  },
-  "wd:transunion:19042810": {
-    "verdict": "reject",
-    "why": "title is devops/security/embedded/data/AVP, not SDE entry level",
-    "date": "2026-11-04"
-  },
-  "wd:analogdevices:R267361": {
-    "verdict": "reject",
-    "why": "title is devops/security/embedded/data/AVP, not SDE entry level",
-    "date": "2026-11-04"
-  },
-  "wd:nxp:R-10066215": {
-    "verdict": "reject",
-    "why": "title is devops/security/embedded/data/AVP, not SDE entry level",
-    "date": "2026-11-04"
-  },
-  "wd:nxp:R-10064796": {
-    "verdict": "reject",
-    "why": "title is devops/security/embedded/data/AVP, not SDE entry level",
-    "date": "2026-11-04"
-  },
-  "wd:blackrock:R264031": {
-    "verdict": "reject",
-    "why": "title is devops/security/embedded/data/AVP, not SDE entry level",
-    "date": "2026-11-04"
-  },
-  "ef:microsoft.com:200063426": {
-    "verdict": "ok",
-    "why": "no years stated; works alongside experienced engineers, scoped features",
-    "date": "2026-11-04"
-  },
-  "wd:intel:JR0287292": {
-    "verdict": "reject",
-    "why": "significant experience, AI platform architect",
-    "date": "2026-11-04"
-  },
-  "wd:target:R0000451028": {
-    "verdict": "reject",
-    "why": "virtualization/infra, 6+ months infra experience",
-    "date": "2026-11-04"
-  },
-  "wd:db:R0447059": {
-    "verdict": "reject",
-    "why": "AVP full stack, senior",
-    "date": "2026-11-04"
-  },
-  "wd:db:R0447433": {
-    "verdict": "reject",
-    "why": "requirements engineer, not SDE",
-    "date": "2026-11-04"
-  },
-  "gh:purestorage:8330275": {
-    "verdict": "reject",
-    "why": "ServiceNow platform support",
-    "date": "2026-11-04"
-  },
-  "gh:purestorage:8330285": {
-    "verdict": "reject",
-    "why": "ServiceNow platform support",
-    "date": "2026-11-04"
-  },
-  "ohcm:ti:25019732": {
-    "verdict": "reject",
-    "why": "embedded/assembly software",
-    "date": "2026-11-04"
-  },
-  "sr:boschgroup:744000159550959": {
-    "verdict": "reject",
-    "why": "Linux kernel/driver, embedded",
-    "date": "2026-11-04"
-  },
-  "sr:boschgroup:744000159550250": {
-    "verdict": "reject",
-    "why": "Linux kernel/driver, embedded",
-    "date": "2026-11-04"
-  },
-  "sr:boschgroup:744000159545819": {
-    "verdict": "reject",
-    "why": "embedded DevOps, strong experience",
-    "date": "2026-11-04"
-  },
-  "wd:transunion:19042662": {
-    "verdict": "reject",
-    "why": "ITSM platform admin",
-    "date": "2026-11-04"
-  },
-  "wd:amat:R2628901": {
-    "verdict": "reject",
-    "why": "2-4 years",
-    "date": "2026-11-04"
-  },
-  "wd:statestreet:R-800191": {
-    "verdict": "reject",
-    "why": "5+ years cloud",
-    "date": "2026-11-04"
-  },
-  "wd:citi:26998717": {
-    "verdict": "reject",
-    "why": "microservices/NoSQL/K8s hands-on stack, analyst level unclear",
-    "date": "2026-11-04"
-  },
-  "wd:citi:261000674": {
-    "verdict": "reject",
-    "why": "AVP grade, senior",
-    "date": "2026-11-05"
-  },
-  "wd:salesforce:JR359537": {
-    "verdict": "reject",
-    "why": "no level stated; builds multi-tier apps from scratch, senior-leaning",
-    "date": "2026-11-05"
-  },
-  "wd:cisco:2030159": {
-    "verdict": "reject",
-    "why": "networking/demo engineering, CCNP",
-    "date": "2026-11-05"
-  },
-  "wd:target:R0000452883": {
-    "verdict": "reject",
-    "why": "1+ years",
-    "date": "2026-11-05"
-  },
-  "wd:db:R0442366": {
-    "verdict": "reject",
-    "why": "10+ years",
-    "date": "2026-11-05"
-  },
-  "jibe:amd:92826": {
-    "verdict": "reject",
-    "why": "6+ years DevOps",
-    "date": "2026-11-05"
-  },
-  "sr:ubisoft2:744000159824028": {
-    "verdict": "reject",
-    "why": "5-8 years",
-    "date": "2026-11-05"
-  },
-  "wd:blackrock:R266920": {
-    "verdict": "reject",
-    "why": "4+ years",
-    "date": "2026-11-05"
-  },
-  "wd:citi:26998282": {
-    "verdict": "reject",
-    "why": "5+ years",
-    "date": "2026-11-05"
-  },
-  "lever:sophos:97f645e5-3400-40a9-b161-9980b2915289": {
-    "verdict": "reject",
-    "why": "SRE/cloud, not SDE",
-    "date": "2026-11-06"
-  },
-  "wd:spgi:330730": {
-    "verdict": "reject",
-    "why": "Talent system admin, not engineering",
-    "date": "2026-11-06"
-  },
-  "ef:qualcomm.com:3099122": {
-    "verdict": "reject",
-    "why": "audio/DSP systems, embedded",
-    "date": "2026-11-06"
-  },
-  "wd:ms:JR046341": {
-    "verdict": "reject",
-    "why": "Executive Director",
-    "date": "2026-11-06"
-  },
-  "wd:db:R0424787": {
-    "verdict": "reject",
-    "why": "AS grade, senior",
-    "date": "2026-11-06"
-  },
-  "ashby:redis:ff937e95-aa8e-4f41-a8a1-11da9de029c8": {
-    "verdict": "reject",
-    "why": "SRE",
-    "date": "2026-11-06"
-  },
-  "sr:boschgroup:744000160127819": {
-    "verdict": "reject",
-    "why": "embedded C++",
-    "date": "2026-11-06"
-  },
-  "sr:boschgroup:744000160126673": {
-    "verdict": "reject",
-    "why": "embedded C++",
-    "date": "2026-11-06"
-  },
-  "wd:zebra:JR103784": {
-    "verdict": "reject",
-    "why": "Android BSP sustaining, 6+ months exp",
-    "date": "2026-11-06"
-  },
-  "wd:wf:R-584424": {
-    "verdict": "reject",
-    "why": "2+ years",
-    "date": "2026-11-06"
-  },
-  "wd:citi:261000714": {
-    "verdict": "reject",
-    "why": "NetSuite ERP",
-    "date": "2026-11-06"
-  },
-  "wd:thomsonreuters:JREQ199695": {
-    "verdict": "reject",
-    "why": "3-5 years",
-    "date": "2026-11-06"
-  },
-  "wd:salesforce:JR367595": {
-    "verdict": "reject",
-    "why": "accessibility/UX role, not SDE-type",
-    "date": "2026-11-07"
-  },
-  "wd:salesforce:JR367594": {
-    "verdict": "reject",
-    "why": "IT systems analyst, 0-3 yrs admin",
-    "date": "2026-11-07"
-  },
-  "ohcm:amex:26015945": {
-    "verdict": "reject",
-    "why": "tech ops/SRE",
-    "date": "2026-11-07"
-  },
-  "ohcm:amex:26015921": {
-    "verdict": "reject",
-    "why": "tech ops/SRE",
-    "date": "2026-11-07"
-  },
-  "ohcm:amex:26015922": {
-    "verdict": "reject",
-    "why": "tech ops/SRE",
-    "date": "2026-11-07"
-  },
-  "wd:statestreet:R-794702": {
-    "verdict": "reject",
-    "why": "experienced Azure infra/DevOps",
-    "date": "2026-11-07"
-  },
-  "wd:analogdevices:R267367": {
-    "verdict": "reject",
-    "why": "embedded, 2+ yrs",
-    "date": "2026-11-07"
-  },
-  "sr:boschgroup:744000160600719": {
-    "verdict": "reject",
-    "why": "3-6 yrs",
-    "date": "2026-11-09"
-  },
-  "wd:wf:R-579867": {
-    "verdict": "reject",
-    "why": "2+ yrs",
-    "date": "2026-11-09"
-  },
-  "wd:wf:R-580200": {
-    "verdict": "reject",
-    "why": "2+ yrs",
-    "date": "2026-11-09"
-  },
-  "wd:hp:3170250": {
-    "verdict": "reject",
-    "why": "3-8 yrs",
-    "date": "2026-11-09"
-  },
-  "wd:target:R0000451665": {
-    "verdict": "reject",
-    "why": "1+ yrs",
-    "date": "2026-11-09"
-  },
-  "wd:visa:REF087844W": {
-    "verdict": "ok",
-    "why": "Bachelor's OR 6 months-2 years; plays a minor role in features",
-    "date": "2026-11-10"
-  },
-  "wd:visa:REF082722W": {
-    "verdict": "reject",
-    "why": "Bachelor's OR 3+ years; prefers 2+ years of work, ML and microservices",
-    "date": "2026-11-10"
-  },
-  "wd:visa:REF083787W": {
-    "verdict": "ok",
-    "why": "Software Engineering Intern (per description), posted Nov 2026; '2026 Summer' text is last year's copy",
-    "date": "2026-11-10",
-    "title_ok": true
-  },
-  "ef:qualcomm.com:3095487": {
-    "verdict": "reject",
-    "why": "graphics/embedded driver role, Linux/debug heavy, not SDE-type",
-    "date": "2026-11-10"
-  },
-  "sr:boschgroup:744000160790108": {
-    "verdict": "reject",
-    "why": "Azure/Databricks/DevOps-heavy, strong experience asked",
-    "date": "2026-11-10"
-  },
-  "wd:statestreet:R-798582": {
-    "verdict": "reject",
-    "why": "10-12 years",
-    "date": "2026-11-11"
-  },
-  "gh:elastic:8247206": {
-    "verdict": "reject",
-    "why": "senior, deep LLM expertise",
-    "date": "2026-11-11"
-  },
-  "wd:hpe:1217520": {
-    "verdict": "reject",
-    "why": "firmware, not SDE",
-    "date": "2026-11-11"
-  },
-  "ef:netapp.com:137091": {
-    "verdict": "reject",
-    "why": "4+ yrs",
-    "date": "2026-11-11"
-  },
-  "ef:netapp.com:136506": {
-    "verdict": "reject",
-    "why": "4+ yrs Oracle CPQ",
-    "date": "2026-11-11"
-  },
-  "sr:experian:744000161059610": {
-    "verdict": "reject",
-    "why": "BI, not SDE",
-    "date": "2026-11-11"
-  },
-  "wd:wf:R-584425": {
-    "verdict": "reject",
-    "why": "2+ yrs",
-    "date": "2026-11-11"
-  },
-  "wd:fmr:2138085": {
-    "verdict": "reject",
-    "why": "2-4 yrs",
-    "date": "2026-11-11"
-  },
-  "wd:citi:261002622": {
-    "verdict": "reject",
-    "why": "4+ yrs",
-    "date": "2026-11-11"
-  },
-  "wd:hpe:1217550": {
-    "verdict": "reject",
-    "why": "2+ yrs",
-    "date": "2026-11-12"
-  },
-  "gh:rubrik:8327940": {
-    "verdict": "reject",
-    "why": "2+ years",
-    "date": "2026-11-12"
-  },
-  "ashby:sarvam:b3c328f9-39b2-4b60-b7f2-76253d1ec481": {
-    "verdict": "reject",
-    "why": "frontend design engineer, not SDE title",
-    "date": "2026-11-12"
-  },
-  "wd:target:R0000476585": {
-    "verdict": "reject",
-    "why": "1-3 years",
-    "date": "2026-11-12"
-  },
-  "wd:db:R0422694": {
-    "verdict": "reject",
-    "why": "AVP, extensive infra experience",
-    "date": "2026-11-12"
-  },
-  "sr:boschgroup:744000161220364": {
-    "verdict": "reject",
-    "why": "lead/mentor, embedded HMI",
-    "date": "2026-11-12"
-  },
-  "wd:blackrock:R267160": {
-    "verdict": "reject",
-    "why": "data engineer, associate grade",
-    "date": "2026-11-12"
-  },
-  "wd:citi:261007175": {
-    "verdict": "reject",
-    "why": "4+ years",
-    "date": "2026-11-12"
-  },
-  "wd:citi:261007378": {
-    "verdict": "reject",
-    "why": "5+ years",
-    "date": "2026-11-12"
-  },
-  "wd:cisco:2029300": {
-    "verdict": "ok",
-    "why": "no years stated, no senior signals",
-    "date": "2026-11-13"
-  },
-  "sr:ServiceNow:744000161432929": {
-    "verdict": "reject",
-    "why": "3-5 years, mentoring",
-    "date": "2026-11-13"
-  },
-  "wd:thomsonreuters:JREQ204994-1": {
-    "verdict": "reject",
-    "why": "2-4 years",
-    "date": "2026-11-13"
-  },
-  "wd:trellix:JR0038063": {
-    "verdict": "reject",
-    "why": "5+ yrs security",
-    "date": "2026-11-13"
-  },
-  "ef:qualcomm.com:3098072": {
-    "verdict": "reject",
-    "why": "hardware/network test role, 1-5 yrs",
-    "date": "2026-11-15"
-  },
-  "wd:hp:3164052": {
-    "verdict": "reject",
-    "why": "senior data scientist, mentoring",
-    "date": "2026-11-15"
-  },
-  "wd:hp:3170449": {
-    "verdict": "reject",
-    "why": "3-5 yrs",
-    "date": "2026-11-15"
-  },
-  "wd:hpe:1217852": {
-    "verdict": "reject",
-    "why": "Linux system support/admin, not SDE",
-    "date": "2026-11-16"
-  },
-  "gh:rubrik:8349847": {
-    "verdict": "reject",
-    "why": "deep Golang/identity expertise, not entry level",
-    "date": "2026-11-17"
-  },
-  "wd:expedia:R-109831": {
-    "verdict": "reject",
-    "why": "application security, excluded domain",
-    "date": "2026-11-17"
-  },
-  "gh:commvault:5459809008": {
-    "verdict": "reject",
-    "why": "mentoring/senior signals, test automation",
-    "date": "2026-11-17"
-  },
-  "sr:boschgroup:744000161785289": {
-    "verdict": "reject",
-    "why": "embedded firmware, not SDE",
-    "date": "2026-11-17"
-  },
-  "ohcm:jpmc:210784897": {
-    "verdict": "reject",
-    "why": "3+ yrs",
-    "date": "2026-11-17"
-  },
-  "wd:intel:JR0289181": {
-    "verdict": "reject",
-    "why": "no level stated, JD empty, platform/firmware role",
-    "date": "2026-11-17"
-  },
-  "wd:intel:JR0289172": {
-    "verdict": "reject",
-    "why": "no level stated, JD empty, platform/firmware role",
-    "date": "2026-11-17"
-  },
-  "wd:intel:JR0289173": {
-    "verdict": "reject",
-    "why": "no level stated, JD empty, platform/firmware role",
-    "date": "2026-11-17"
-  },
-  "ashby:snowflake:a276eb40-644b-4384-9d9a-bae1c263baa6": {
-    "verdict": "reject",
-    "why": "3+ yrs",
-    "date": "2026-11-17"
-  },
-  "jibe:amd:96407": {
-    "verdict": "reject",
-    "why": "senior/test architect or kernel",
-    "date": "2026-11-17"
-  },
-  "jibe:amd:91875": {
-    "verdict": "reject",
-    "why": "senior/test architect or kernel",
-    "date": "2026-11-17"
-  },
-  "jibe:amd:96406": {
-    "verdict": "reject",
-    "why": "senior/test architect or kernel",
-    "date": "2026-11-17"
-  },
-  "jibe:amd:96405": {
-    "verdict": "reject",
-    "why": "senior/test architect or kernel",
-    "date": "2026-11-17"
-  },
-  "sr:boschgroup:744000162061415": {
-    "verdict": "reject",
-    "why": "7-12 yrs",
-    "date": "2026-11-17"
-  },
-  "sr:boschgroup:744000162034820": {
-    "verdict": "reject",
-    "why": "7-12 yrs",
-    "date": "2026-11-17"
-  },
-  "wd:zebra:JR103372": {
-    "verdict": "reject",
-    "why": "2-5 yrs",
-    "date": "2026-11-17"
-  },
-  "ef:microsoft.com:200066836": {
-    "verdict": "reject",
-    "why": "platform engineer, no entry-level signal",
-    "date": "2026-11-17"
-  },
-  "ef:microsoft.com:200066417": {
-    "verdict": "reject",
-    "why": "platform engineer, no entry-level signal",
-    "date": "2026-11-17"
-  },
-  "amazon:10602100": {
-    "verdict": "reject",
-    "why": "3+ years big data experience",
-    "date": "2026-11-18"
-  },
-  "ef:qualcomm.com:3099556": {
-    "verdict": "reject",
-    "why": "senior power integrity, 4-6+ yrs",
-    "date": "2026-11-18"
-  },
-  "gh:gitlab:8730125002": {
-    "verdict": "reject",
-    "why": "senior release engineer, DevOps",
-    "date": "2026-11-18"
-  },
-  "sr:boschgroup:744000162281758": {
-    "verdict": "reject",
-    "why": "embedded, 4-6 yrs",
-    "date": "2026-11-18"
-  },
-  "sr:ServiceNow:744000162226349": {
-    "verdict": "reject",
-    "why": "2+ yrs",
-    "date": "2026-11-18"
-  },
-  "sr:boschgroup:744000162446433": {
-    "verdict": "reject",
-    "why": "ETL data engineer 8+ yrs",
-    "date": "2026-11-19"
-  },
-  "sr:boschgroup:744000162443389": {
-    "verdict": "reject",
-    "why": "automotive embedded CAN",
-    "date": "2026-11-19"
-  },
-  "sr:boschgroup:744000162443126": {
-    "verdict": "reject",
-    "why": "automotive embedded brakes",
-    "date": "2026-11-19"
-  },
-  "sr:boschgroup:744000162443199": {
-    "verdict": "reject",
-    "why": "automotive embedded brakes",
-    "date": "2026-11-19"
-  },
-  "sr:boschgroup:744000162443139": {
-    "verdict": "reject",
-    "why": "embedded brakes 6-10 yrs",
-    "date": "2026-11-19"
-  },
-  "sr:boschgroup:744000162442999": {
-    "verdict": "reject",
-    "why": "automotive embedded CAN",
-    "date": "2026-11-19"
-  },
-  "sr:boschgroup:744000162442879": {
-    "verdict": "reject",
-    "why": "embedded brakes",
-    "date": "2026-11-19"
-  },
-  "wd:ciena:R032141": {
-    "verdict": "reject",
-    "why": "Security Engineer title, excluded by member title rules",
-    "date": "2026-11-20"
-  },
-  "jibe:amd:99162": {
-    "verdict": "reject",
-    "why": "firmware, not SDE",
-    "date": "2026-11-20"
-  },
-  "jibe:amd:99096": {
-    "verdict": "reject",
-    "why": "firmware/BIOS, not SDE",
-    "date": "2026-11-20"
-  },
-  "sr:boschgroup:744000162713203": {
-    "verdict": "reject",
-    "why": "embedded bootloader",
-    "date": "2026-11-20"
-  },
-  "wd:motorolasolutions:R69470": {
-    "verdict": "reject",
-    "why": "2+ yrs required",
-    "date": "2026-11-20"
-  },
-  "wd:motorolasolutions:R69469-1": {
-    "verdict": "reject",
-    "why": "DevOps/observability, senior",
-    "date": "2026-11-20"
-  },
-  "wd:motorolasolutions:R70723-1": {
-    "verdict": "reject",
-    "why": "field engineer, not SDE",
-    "date": "2026-11-20"
-  },
-  "wd:motorolasolutions:R70722": {
-    "verdict": "reject",
-    "why": "field engineer, not SDE",
-    "date": "2026-11-20"
-  },
-  "ashby:tekion:cd8838fa-eb7c-4098-b2b8-572186877f7e": {
-    "verdict": "reject",
-    "why": "network operations, not SDE",
-    "date": "2026-11-21"
-  },
-  "wd:blackrock:R267053": {
-    "verdict": "reject",
-    "why": "3+ yrs software developer",
-    "date": "2026-11-21"
-  },
-  "wd:blackrock:R267161": {
-    "verdict": "reject",
-    "why": "5+ yrs, 2+ yrs ML",
-    "date": "2026-11-21"
-  },
-  "ohcm:oracle:348044": {
-    "verdict": "reject",
-    "why": "SRE, not SDE title",
-    "date": "2026-11-23"
-  },
-  "ohcm:oracle:349497": {
-    "verdict": "reject",
-    "why": "SRE, not SDE title",
-    "date": "2026-11-23"
-  },
-  "ohcm:oracle:337472": {
-    "verdict": "reject",
-    "why": "Software Developer 4, senior",
-    "date": "2026-11-23"
-  },
-  "ohcm:oracle:348661": {
-    "verdict": "reject",
-    "why": "technical writer, 3+ yrs",
-    "date": "2026-11-23"
-  },
-  "ohcm:oracle:340730": {
-    "verdict": "reject",
-    "why": "Career Level IC2, experienced",
-    "date": "2026-11-23"
-  },
-  "gh:agoda:7737436": {
-    "verdict": "reject",
-    "why": "experienced engineers, not India",
-    "date": "2026-11-23"
-  },
-  "lever:linkedin:70699364-2cf3-4a2d-be57-411b6660388e": {
-    "verdict": "reject",
-    "why": "test/screening posting",
-    "date": "2026-11-23"
-  },
-  "sr:ServiceNow:744000163146999": {
-    "verdict": "reject",
-    "why": "2+ yrs",
-    "date": "2026-11-23"
-  },
-  "ef:netapp.com:137087": {
-    "verdict": "reject",
-    "why": "IT infra, not SDE",
-    "date": "2026-11-23"
-  },
-  "gh:aptportfolio:4478840002": {
-    "verdict": "reject",
-    "why": "network engineer",
-    "date": "2026-11-23"
-  },
-  "gh:gitlab:8940982002": {
-    "verdict": "reject",
-    "why": "internal enterprise-AI role working with senior engineers/stakeholders; not entry level",
-    "date": "2026-11-24"
-  },
-  "ohcm:oracle:350289": {
-    "verdict": "reject",
-    "why": "IC3 SRE, hands-on Oracle RAC/Engineered Systems experience mandatory",
-    "date": "2026-11-25"
-  },
-  "ohcm:amex:26016932": {
-    "verdict": "reject",
-    "why": "tech ops/network support role, not SDE",
-    "date": "2026-11-25"
-  },
-  "lever:paytm:7e33e30e-af1e-4f21-ae0c-b91881731bb7": {
-    "verdict": "reject",
-    "why": "3-6 yrs forward deployed engineer",
-    "date": "2026-11-25"
-  },
-  "wd:visa:REF090607W": {
-    "verdict": "ok",
-    "why": "6 months-2 years, SW engineer",
-    "date": "2026-11-26"
-  },
-  "wd:cisco:2030282": {
-    "verdict": "ok",
-    "why": "up to 4 yrs ceiling, no minimum, UI engineer",
-    "date": "2026-11-26"
-  },
-  "wd:cisco:2029784": {
-    "verdict": "reject",
-    "why": "3 yrs",
-    "date": "2026-11-26"
-  },
-  "wd:kla:2643505": {
-    "verdict": "reject",
-    "why": "2-4 yrs, instrument software",
-    "date": "2026-11-26"
-  },
-  "wd:equifax:J00179384": {
-    "verdict": "reject",
-    "why": "4-6 yrs",
-    "date": "2026-11-26"
-  },
-  "wd:ebay:R0073026": {
-    "verdict": "reject",
-    "why": "lead/mentor, senior",
-    "date": "2026-11-26"
-  },
-  "wd:motorolasolutions:R70746": {
-    "verdict": "reject",
-    "why": "DB admin skills",
-    "date": "2026-11-26"
-  },
-  "wd:statestreet:R-801428": {
-    "verdict": "reject",
-    "why": "strong experience, officer",
-    "date": "2026-11-26"
-  },
-  "wd:citi:261006016": {
-    "verdict": "reject",
-    "why": "technical leadership",
-    "date": "2026-11-26"
-  },
-  "wd:citi:261007370": {
-    "verdict": "reject",
-    "why": "5-7 yrs",
-    "date": "2026-11-26"
-  },
-  "wd:hpe:1218651": {
-    "verdict": "reject",
-    "why": "mentoring, senior",
-    "date": "2026-11-26"
-  },
-  "wd:hpe:1218446": {
-    "verdict": "reject",
-    "why": "5-7 yrs",
-    "date": "2026-11-26"
-  },
-  "wd:adobe:R173786": {
-    "verdict": "reject",
-    "why": "2-7 yrs data",
-    "date": "2026-11-26"
-  },
-  "sr:boschgroup:744000163675569": {
-    "verdict": "reject",
-    "why": "agentic AI experience wanted",
-    "date": "2026-11-26"
-  },
-  "wd:nvidia:JR2030549": {
-    "verdict": "reject",
-    "why": "3+ yrs",
-    "date": "2026-11-26"
-  },
-  "wd:citi:261012262": {
-    "verdict": "reject",
-    "why": "4+ years",
-    "date": "2026-11-26"
-  },
-  "ashby:atlan:dbb8cec5-f9b8-46af-bbbe-9638c5646638": {
-    "verdict": "reject",
-    "why": "no level, founding-engineer style",
-    "date": "2026-11-26"
-  },
-  "wd:hpe:1218688": {
-    "verdict": "reject",
-    "why": "2-4 years",
-    "date": "2026-11-26"
-  },
-  "wd:hpe:1218444": {
-    "verdict": "reject",
-    "why": "5-7 years",
-    "date": "2026-11-26"
-  },
-  "wd:cisco:2029202": {
-    "verdict": "reject",
-    "why": "7+ years DevSecOps",
-    "date": "2026-11-26"
-  },
-  "wd:statestreet:R-799074": {
-    "verdict": "reject",
-    "why": "8-14 years ServiceNow",
-    "date": "2026-11-26"
-  },
-  "wd:nvidia:JR2030702": {
-    "verdict": "reject",
-    "why": "firmware, not SDE",
-    "date": "2026-11-26"
-  },
-  "wd:db:R0433449": {
-    "verdict": "reject",
-    "why": "SRE AS, senior",
-    "date": "2026-11-26"
-  },
-  "wd:db:R0442717": {
-    "verdict": "reject",
-    "why": "Cloud AVP, senior",
-    "date": "2026-11-26"
-  },
-  "wd:hpe:1192173": {
-    "verdict": "reject",
-    "why": "Commvault engineer, not entry level",
-    "date": "2026-11-26"
-  },
-  "wd:intel:JR0288180": {
-    "verdict": "reject",
-    "why": "hardware lab engineer",
-    "date": "2026-11-26"
-  },
-  "wd:intel:JR0288181": {
-    "verdict": "reject",
-    "why": "hardware lab engineer",
-    "date": "2026-11-26"
-  },
-  "wd:intel:JR0288182": {
-    "verdict": "reject",
-    "why": "hardware lab engineer",
-    "date": "2026-11-26"
-  },
-  "wd:intel:JR0288183": {
-    "verdict": "reject",
-    "why": "hardware lab engineer",
-    "date": "2026-11-26"
-  },
-  "wd:intel:JR0289483": {
-    "verdict": "reject",
-    "why": "hardware quality/reliability",
-    "date": "2026-11-26"
-  },
-  "wd:hpe:1211943": {
-    "verdict": "reject",
-    "why": "2+ years required",
-    "date": "2026-11-26"
-  },
-  "wd:hpe:1218552": {
-    "verdict": "reject",
-    "why": "PhD + 5 years",
-    "date": "2026-11-26"
-  },
-  "wd:hpe:1218292": {
-    "verdict": "reject",
-    "why": "technology evangelist, not SDE; leads customer engagements",
-    "date": "2026-11-26"
-  },
-  "wd:hpe:1218650": {
-    "verdict": "reject",
-    "why": "mentors TCP1/TCP2 engineers, leads debugging (senior)",
-    "date": "2026-11-26"
-  },
-  "wd:hpe:1218649": {
-    "verdict": "reject",
-    "why": "2-5 years",
-    "date": "2026-11-26"
-  },
-  "jibe:amd:99660": {
-    "verdict": "reject",
-    "why": "product security ownership end-to-end, presents to BU leadership (senior security)",
-    "date": "2026-11-26"
-  }
+ "gh:towerresearchcapital:7102180": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "gh:rubrik:7956918": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "ef:qualcomm.com:3094027": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "ef:qualcomm.com:3094028": {
+  "verdict": "ok",
+  "why": "2027 campus intern (software)",
+  "date": "2026-10-16"
+ },
+ "ef:qualcomm.com:3096438": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "ef:qualcomm.com:3095428": {
+  "verdict": "ok",
+  "why": "1 year",
+  "date": "2026-10-16"
+ },
+ "ef:qualcomm.com:3096456": {
+  "verdict": "ok",
+  "why": "no years stated; Qualcomm's entry Engineer level",
+  "date": "2026-10-16"
+ },
+ "ef:qualcomm.com:3097391": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "ef:qualcomm.com:3088862": {
+  "verdict": "ok",
+  "why": "1\u20133 years",
+  "date": "2026-10-16"
+ },
+ "ef:microsoft.com:200062074": {
+  "verdict": "ok",
+  "why": "internships and projects count as the 1 year",
+  "date": "2026-10-16"
+ },
+ "ef:microsoft.com:200058692": {
+  "verdict": "ok",
+  "why": "internships and projects count as the 1 year",
+  "date": "2026-10-16"
+ },
+ "gh:hackerrank:7461142": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "gh:alphagrepsecurities:8785616002": {
+  "verdict": "ok",
+  "why": "no experience level stated",
+  "date": "2026-10-16"
+ },
+ "atlassian:27475": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "gh:gravitonresearchcapital:8147013002": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:salesforce:JR357893": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:mastercard:R-290463": {
+  "verdict": "ok",
+  "why": "no years stated; asks for proven Java/Spring Boot work",
+  "date": "2026-10-16"
+ },
+ "wd:mastercard:R-289609": {
+  "verdict": "ok",
+  "why": "no years stated; asks for proven CI/CD work",
+  "date": "2026-10-16"
+ },
+ "wd:mastercard:R-293356": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "ashby:sarvam:b2201b5e-1e96-497a-962c-bca1768f75fd": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "ashby:sarvam:87d5a5af-ea7d-4b94-a0fa-81dc64e54907": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "ashby:sarvam:e7f783e8-6378-4158-97d5-48a397a91698": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "ashby:sarvam:10a352d0-a65b-4599-8998-e09deef34349": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "ashby:sarvam:e1dd678f-6e25-48b4-82d8-a1a7d10a78d6": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "ashby:sarvam:fcb15601-6440-41f7-aa79-b9992057a4b2": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "ashby:sarvam:72783205-b637-4431-9a0e-676a8223b063": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "ashby:sarvam:7d2faba2-21a1-4a8a-aff5-f708a6959195": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "ashby:sarvam:d2d593e6-be5a-4431-b1fa-86f18d1c7edf": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "ashby:sarvam:0371342b-5cb8-487b-9310-4d0eb5b37f47": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "amazon:10564584": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "amazon:10578602": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "amazon:10558338": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "amazon:10558339": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:cisco:2025487": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:cisco:2019628": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:cisco:2025251": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:cisco:2020675": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:cisco:2010969": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:cisco:2018479": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:intel:JR0287256": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "gh:observeai:5432596008": {
+  "verdict": "ok",
+  "why": "1\u20135 years",
+  "date": "2026-10-16"
+ },
+ "sr:interviewbit:108121718": {
+  "verdict": "reject",
+  "why": "placeholder posting (lorem ipsum)",
+  "date": "2026-10-16"
+ },
+ "gh:devrev:6180279004": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "gh:devrev:5668939004": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "gh:devrev:6196802004": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "gh:devrev:6196801004": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "lever:mindtickle:d62b36db-b088-48c7-a606-4ed458e30208": {
+  "verdict": "ok",
+  "why": "1\u20133 years",
+  "date": "2026-10-16"
+ },
+ "sr:unacademy:743999672726735": {
+  "verdict": "reject",
+  "why": "placeholder posting",
+  "date": "2026-10-16"
+ },
+ "gh:okta:8243101": {
+  "verdict": "ok",
+  "why": "junior SRE, works under senior SREs",
+  "date": "2026-10-16"
+ },
+ "gh:gitlab:8867756002": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "gh:gitlab:8867649002": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "gh:purestorage:8108379": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "gh:purestorage:8186404": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "gh:purestorage:8108426": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "gh:purestorage:8068891": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "gh:purestorage:8129753": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "gh:appian:8047813": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "gh:emergentlabsinc:4088471009": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "gh:emergentlabsinc:4407934009": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "gh:enterpret:7580532003": {
+  "verdict": "reject",
+  "why": "research role that expects shipped LLM systems",
+  "date": "2026-10-16"
+ },
+ "ashby:Meraki-Labs:958edd0a-edca-4da9-b65e-2aac4c6564fe": {
+  "verdict": "ok",
+  "why": "1\u20135 years; internships and projects count",
+  "date": "2026-10-16"
+ },
+ "ashby:Meraki-Labs:a4cf68d9-40c1-43f8-84cd-7ec262fc1bd6": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "ashby:Meraki-Labs:57817c37-f0d4-4332-84d0-14b1d2cf2792": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "ashby:Meraki-Labs:02a8eecd-af9d-4231-8988-6f91f53dca35": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:TheNielsenCompany:3743990015948826": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:hpe:1198468": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:hpe:1203110": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:lnw:R322626": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:lnw:R322599": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:philips:580333": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "ashby:plane:188f905e-3f6f-4569-9a32-d8ec48dfe656": {
+  "verdict": "ok",
+  "why": "no level stated; wants shipped production work",
+  "date": "2026-10-16"
+ },
+ "ashby:plane:15cf6387-af74-4616-924f-3659fb76de01": {
+  "verdict": "ok",
+  "why": "no level stated; wants shipped production work",
+  "date": "2026-10-16"
+ },
+ "ashby:plane:00beeb42-56c0-48ce-9082-9fba93836b54": {
+  "verdict": "ok",
+  "why": "no level stated; wants shipped production work",
+  "date": "2026-10-16"
+ },
+ "ashby:plane:b62a4d81-db95-40e8-9570-1a8efd9ec0b5": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:ixigo:744000144034719": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:ubisoft2:744000155789969": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:ubisoft2:744000155725659": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "gh:cloudsek:6210527004": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "gh:cloudsek:6139513004": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:aristanetworks:744000103242181": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:aristanetworks:744000103241897": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "gh:squarepointcapital:1433622": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "gh:squarepointcapital:6212106": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:experian:744000152401794": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "gh:sigmoid:8829803002": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000155412979": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000154990583": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000154989438": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000154926418": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000154667338": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000154664373": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000154666968": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000154656049": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000154653834": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000154649239": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000154606418": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000154605478": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000154604338": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000154603648": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000154580640": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000154399049": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000153732448": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000153674539": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000153495804": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000153404468": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000153372859": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000153372798": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000152838649": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000152510308": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000152442368": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000152438015": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000152431390": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000152329808": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000152327948": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000152079861": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000151293529": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000151005470": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000150619260": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000150051588": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000149609680": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000148921619": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000148411659": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000148239600": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000148199029": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000148197169": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000148197019": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000146393239": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000146144792": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000146001769": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000145907468": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000145453179": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000145443839": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000145185264": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000144692725": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000144458758": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000140652569": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000139911419": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000139563941": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000138994648": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000138992892": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000138989578": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000133860691": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000127855103": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:continental:744000152599925": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "sr:canva:6000000001261958": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "ashby:openai:87989505-81e5-4513-bba0-5f00bb064216": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:nasdaq:R0026639": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:transunion:19041667": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:kla:2640184": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:thomsonreuters:Hyderabad; Bangalore": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:sabre:JR108797": {
+  "verdict": "reject",
+  "why": "delivery manager role",
+  "date": "2026-10-16"
+ },
+ "wd:sabre:JR108799": {
+  "verdict": "reject",
+  "why": "delivery manager role",
+  "date": "2026-10-16"
+ },
+ "wd:sabre:JR108777": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:ebay:R0069582": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:micron:JR109114": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:micron:JR114481": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:micron:JR110699": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:micron:JR105201": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:micron:JR105686": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:micron:JR107814": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:micron:JR109039": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:micron:JR100581": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:micron:JR106312": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:micron:JR92704": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:micron:JR101206": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:micron:JR103300": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:micron:JR99305": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:marvell:2603039": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:marvell:2604311": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:analogdevices:R262134": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:analogdevices:R266293": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:nxp:R-10067300": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:motorolasolutions:Bangalore, India (ZIN114)": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:blackrock:R260054": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "rippling:rippling:16068c5d-b468-4628-a8ca-093f53ac1420": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "jibe:amd:89229": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "jibe:amd:89230": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "jibe:amd:93404": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "jibe:amd:92698": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "jibe:amd:93405": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "jibe:amd:92545": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "jibe:amd:91850": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "ohcm:ti:25018046": {
+  "verdict": "ok",
+  "why": "IT application developer; no years stated",
+  "date": "2026-10-16"
+ },
+ "ohcm:ti:25017396": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "ohcm:ti:25018503": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "ohcm:ti:25018505": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "ohcm:ti:25018233": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "ohcm:ti:25018235": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "ohcm:ti:25018237": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "ohcm:ti:25017823": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "ohcm:ti:25011383": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "ohcm:ti:25010591": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "ef:lamresearch.com:202664": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "ohcm:akamai:3820": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:thomsonreuters:JREQ201915-1": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:motorolasolutions:R67057": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:motorolasolutions:R68186": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:motorolasolutions:R68249": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:motorolasolutions:R68231": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:motorolasolutions:R69466": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:motorolasolutions:R68252": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:motorolasolutions:R69449": {
+  "verdict": "reject",
+  "why": "asks for 2+ years, or not a software role",
+  "date": "2026-10-16"
+ },
+ "wd:cisco:2026139": {
+  "verdict": "ok",
+  "why": "no years stated",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000155720828": {
+  "verdict": "reject",
+  "why": "asks for 4+ years",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000154955389": {
+  "verdict": "reject",
+  "why": "asks for 4+ years",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000153495314": {
+  "verdict": "reject",
+  "why": "asks for 4+ years",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000153372868": {
+  "verdict": "reject",
+  "why": "asks for 4+ years",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000153224614": {
+  "verdict": "reject",
+  "why": "asks for 4+ years",
+  "date": "2026-10-16"
+ },
+ "sr:boschgroup:744000143513618": {
+  "verdict": "reject",
+  "why": "asks for 4+ years",
+  "date": "2026-10-16"
+ },
+ "wd:sec:R55619": {
+  "verdict": "reject",
+  "why": "asks for 9+ years",
+  "date": "2026-10-16"
+ },
+ "ef:netapp.com:136163": {
+  "verdict": "reject",
+  "why": "IT data-pipeline support; expects platform experience",
+  "date": "2026-10-16"
+ },
+ "ef:netapp.com:135843": {
+  "verdict": "reject",
+  "why": "asks for 7+ years",
+  "date": "2026-10-16"
+ },
+ "ef:microsoft.com:200042523": {
+  "verdict": "ok",
+  "why": "no years required, CS degree, backend platform SWE",
+  "date": "2026-10-16"
+ },
+ "wd:transunion:19042130": {
+  "verdict": "reject",
+  "why": "senior infra/ops role",
+  "date": "2026-10-16"
+ },
+ "ef:qualcomm.com:3095070": {
+  "verdict": "reject",
+  "why": "embedded/UEFI DDR tools, hardware-adjacent",
+  "date": "2026-10-19"
+ },
+ "ef:microsoft.com:200060730": {
+  "verdict": "reject",
+  "why": "Senior Software Engineer",
+  "date": "2026-10-19"
+ },
+ "wd:cisco:2025094": {
+  "verdict": "reject",
+  "why": "mentors juniors, owner-level role",
+  "date": "2026-10-19"
+ },
+ "wd:autodesk:26WD100819": {
+  "verdict": "reject",
+  "why": "application security, deep expertise",
+  "date": "2026-10-19"
+ },
+ "wd:cohesity:R04350": {
+  "verdict": "reject",
+  "why": "2+ years required",
+  "date": "2026-10-19"
+ },
+ "sr:ubisoft2:744000156377199": {
+  "verdict": "reject",
+  "why": "QE automation R&D, owns systems end-to-end, reviews juniors; senior",
+  "date": "2026-10-20"
+ },
+ "wd:spgi:332151": {
+  "verdict": "ok",
+  "why": "support/assist duties, no years stated, nothing senior",
+  "date": "2026-10-21"
+ },
+ "ohcm:jpmc:210796619": {
+  "verdict": "reject",
+  "why": "product owner, leads roadmap, senior management influence",
+  "date": "2026-10-21"
+ },
+ "gh:commvault:5425593008": {
+  "verdict": "ok",
+  "why": "no years stated, bachelor's required, nothing senior",
+  "date": "2026-10-21"
+ },
+ "gh:okta:8305392": {
+  "verdict": "reject",
+  "why": "support desk role, not engineering",
+  "date": "2026-10-22"
+ },
+ "wd:target:R0000477074": {
+  "verdict": "reject",
+  "why": "3+ years required",
+  "date": "2026-10-23"
+ },
+ "wd:lnw:R323065": {
+  "verdict": "reject",
+  "why": "JD gives no level or text; game dev stack (C#/Unity), skipped",
+  "date": "2026-10-23"
+ },
+ "wd:blackrock:R265897": {
+  "verdict": "reject",
+  "why": "Associate-level research engineer, demonstrated experience required, no new-grad signal",
+  "date": "2026-10-23"
+ },
+ "wd:cisco:2003235": {
+  "verdict": "reject",
+  "why": "test posting, no description",
+  "date": "2026-10-24"
+ },
+ "wd:salesforce:JR355204": {
+  "verdict": "reject",
+  "why": "Product security, leading investigations; senior",
+  "date": "2026-10-26"
+ },
+ "ef:qualcomm.com:3097334": {
+  "verdict": "reject",
+  "why": "audio hardware systems role",
+  "date": "2026-10-26"
+ },
+ "ashby:sarvam:f09b6a35-e2d1-4833-8bc5-2b495991d882": {
+  "verdict": "reject",
+  "why": "2-5 years infra/SRE",
+  "date": "2026-10-26"
+ },
+ "gh:harnessinc:5264297007": {
+  "verdict": "reject",
+  "why": "forward deployed, prior consulting experience",
+  "date": "2026-10-26"
+ },
+ "wd:lnw:R323058": {
+  "verdict": "reject",
+  "why": "senior AI governance / CFO org",
+  "date": "2026-10-26"
+ },
+ "gh:highradius:7511614003": {
+  "verdict": "reject",
+  "why": "6+ years SRE",
+  "date": "2026-10-27"
+ },
+ "wd:barclays:JR-0000118118": {
+  "verdict": "reject",
+  "why": "Analyst-level, leads/supervises, no entry-level signal",
+  "date": "2026-10-27"
+ },
+ "gh:razorpaysoftwareprivatelimited:4744950005": {
+  "verdict": "reject",
+  "why": "Product/business AI builder, not SDE; wants founder experience",
+  "date": "2026-10-27"
+ },
+ "gh:elastic:8314336": {
+  "verdict": "reject",
+  "why": "marketing AI tool admin, non-engineering",
+  "date": "2026-10-28"
+ },
+ "sr:ServiceNow:744000157856929": {
+  "verdict": "reject",
+  "why": "requires 2-5 years",
+  "date": "2026-10-28"
+ },
+ "sr:ubisoft2:744000158064694": {
+  "verdict": "reject",
+  "why": "QA automation R&D, mentoring juniors",
+  "date": "2026-10-28"
+ },
+ "sr:aristanetworks:744000157964409": {
+  "verdict": "reject",
+  "why": "5+ years",
+  "date": "2026-10-28"
+ },
+ "gh:commvault:5441176008": {
+  "verdict": "reject",
+  "why": "test automation/cloud admin, not SDE",
+  "date": "2026-10-28"
+ },
+ "gh:gitlab:8916232002": {
+  "verdict": "reject",
+  "why": "release/delivery infra (DevOps), experienced",
+  "date": "2026-10-28"
+ },
+ "jibe:amd:84934": {
+  "verdict": "reject",
+  "why": "experienced GPU architecture modeling",
+  "date": "2026-10-28"
+ },
+ "sr:ubisoft2:744000158233839": {
+  "verdict": "reject",
+  "why": "game-testing automation, CI/CD experience",
+  "date": "2026-10-28"
+ },
+ "ef:microsoft.com:200064597": {
+  "verdict": "ok",
+  "why": "SWE, learn-under-guidance, 1+ yr preferred only",
+  "date": "2026-10-29"
+ },
+ "gh:commvault:5440365008": {
+  "verdict": "reject",
+  "why": "test automation/QA, mentors peers, infra experience",
+  "date": "2026-10-29"
+ },
+ "atlassian:27589": {
+  "verdict": "reject",
+  "why": "3+ years required",
+  "date": "2026-10-30"
+ },
+ "wd:cisco:2027017": {
+  "verdict": "reject",
+  "why": "5+ yrs, mentoring, test engineering",
+  "date": "2026-10-30"
+ },
+ "wd:cisco:2026640": {
+  "verdict": "ok",
+  "why": "entry-level IOS XE C/Linux, academic experience ok",
+  "date": "2026-10-30"
+ },
+ "ashby:plane:0076054c-1df5-4f73-88b0-2af635e20f51": {
+  "verdict": "reject",
+  "why": "DevOps",
+  "date": "2026-10-30"
+ },
+ "wd:nxp:R-10067579": {
+  "verdict": "reject",
+  "why": "data engineer, chip maker",
+  "date": "2026-10-30"
+ },
+ "amazon:10478388": {
+  "verdict": "reject",
+  "why": "3+ yrs non-internship",
+  "date": "2026-10-31"
+ },
+ "gh:jumptrading:5555988": {
+  "verdict": "reject",
+  "why": "5+ yrs HPC sysadmin",
+  "date": "2026-10-31"
+ },
+ "wd:statestreet:R-794846": {
+  "verdict": "reject",
+  "why": "10+ yrs cloud API",
+  "date": "2026-10-31"
+ },
+ "wd:hpe:1210369": {
+  "verdict": "ok",
+  "why": "no years stated, UI/full stack, nothing senior",
+  "date": "2026-11-01"
+ },
+ "wd:hpe:1213673": {
+  "verdict": "reject",
+  "why": "6-9 yrs",
+  "date": "2026-11-01"
+ },
+ "wd:hpe:1212231": {
+  "verdict": "reject",
+  "why": "3-6 yrs",
+  "date": "2026-11-01"
+ },
+ "wd:hpe:1210111": {
+  "verdict": "reject",
+  "why": "4-6 yrs",
+  "date": "2026-11-01"
+ },
+ "wd:hpe:1216890": {
+  "verdict": "reject",
+  "why": "4-7 yrs",
+  "date": "2026-11-01"
+ },
+ "wd:hpe:1216503": {
+  "verdict": "reject",
+  "why": "6+ yrs",
+  "date": "2026-11-01"
+ },
+ "wd:hpe:1216505": {
+  "verdict": "reject",
+  "why": "6+ yrs",
+  "date": "2026-11-01"
+ },
+ "wd:hpe:1214721": {
+  "verdict": "reject",
+  "why": "5-8 yrs",
+  "date": "2026-11-01"
+ },
+ "wd:lseg:R0122852": {
+  "verdict": "reject",
+  "why": "proven experience, design docs",
+  "date": "2026-11-01"
+ },
+ "wd:transunion:19042881": {
+  "verdict": "reject",
+  "why": "3 yrs minimum",
+  "date": "2026-11-01"
+ },
+ "wd:analogdevices:R266038": {
+  "verdict": "reject",
+  "why": "2-5 yrs",
+  "date": "2026-11-01"
+ },
+ "wd:citi:26996227": {
+  "verdict": "reject",
+  "why": "4+ yrs",
+  "date": "2026-11-01"
+ },
+ "wd:citi:26995604": {
+  "verdict": "reject",
+  "why": "2-5 yrs",
+  "date": "2026-11-01"
+ },
+ "wd:citi:26998982": {
+  "verdict": "reject",
+  "why": "experienced Java/Kafka/microservices stack",
+  "date": "2026-11-01"
+ },
+ "wd:hpe:1216822": {
+  "verdict": "reject",
+  "why": "5-7 yrs",
+  "date": "2026-11-01"
+ },
+ "wd:hpe:1216317": {
+  "verdict": "reject",
+  "why": "3+ yrs",
+  "date": "2026-11-01"
+ },
+ "wd:hpe:1209935": {
+  "verdict": "reject",
+  "why": "2-4 yrs",
+  "date": "2026-11-02"
+ },
+ "wd:hpe:1215220": {
+  "verdict": "reject",
+  "why": "2-5 yrs",
+  "date": "2026-11-02"
+ },
+ "wd:hpe:1209758": {
+  "verdict": "reject",
+  "why": "4-9 yrs",
+  "date": "2026-11-02"
+ },
+ "wd:hpe:1209757": {
+  "verdict": "reject",
+  "why": "4-9 yrs",
+  "date": "2026-11-02"
+ },
+ "wd:hpe:1215532": {
+  "verdict": "reject",
+  "why": "QA, 2-4 yrs",
+  "date": "2026-11-02"
+ },
+ "wd:citi:261001542": {
+  "verdict": "reject",
+  "why": "intermediate programmer analyst, mentors juniors",
+  "date": "2026-11-02"
+ },
+ "wd:citi:261002618": {
+  "verdict": "reject",
+  "why": "4-8 yrs",
+  "date": "2026-11-02"
+ },
+ "wd:citi:25897406": {
+  "verdict": "reject",
+  "why": "4-8 yrs",
+  "date": "2026-11-02"
+ },
+ "wd:citi:26987499": {
+  "verdict": "reject",
+  "why": "experienced, leads testing",
+  "date": "2026-11-02"
+ },
+ "wd:ebay:R0076364": {
+  "verdict": "reject",
+  "why": "3+ yrs Java",
+  "date": "2026-11-02"
+ },
+ "wd:intel:JR0287957": {
+  "verdict": "reject",
+  "why": "BE +10 yrs",
+  "date": "2026-11-02"
+ },
+ "wd:nvidia:JR2008156": {
+  "verdict": "reject",
+  "why": "2+ yrs, MS/PhD",
+  "date": "2026-11-02"
+ },
+ "wd:amat:R2631067": {
+  "verdict": "reject",
+  "why": "MS + 2 yrs",
+  "date": "2026-11-02"
+ },
+ "wd:db:R0449344": {
+  "verdict": "reject",
+  "why": "seasoned technical leader, AVP",
+  "date": "2026-11-02"
+ },
+ "wd:hpe:1216894": {
+  "verdict": "reject",
+  "why": "4-7 yrs",
+  "date": "2026-11-02"
+ },
+ "wd:nvidia:JR2027703": {
+  "verdict": "reject",
+  "why": "5+ yrs",
+  "date": "2026-11-02"
+ },
+ "wd:nvidia:JR2022682": {
+  "verdict": "reject",
+  "why": "3+ yrs",
+  "date": "2026-11-02"
+ },
+ "wd:nvidia:JR2024017": {
+  "verdict": "reject",
+  "why": "3+ yrs",
+  "date": "2026-11-02"
+ },
+ "wd:cadence:R56428": {
+  "verdict": "reject",
+  "why": "6+ yrs",
+  "date": "2026-11-02"
+ },
+ "wd:db:R0447438": {
+  "verdict": "reject",
+  "why": "ops/DevOps, experienced",
+  "date": "2026-11-02"
+ },
+ "wd:hpe:1208898": {
+  "verdict": "reject",
+  "why": "5+ yrs",
+  "date": "2026-11-02"
+ },
+ "wd:hpe:1211171": {
+  "verdict": "reject",
+  "why": "4 yrs / 2+ yrs C++",
+  "date": "2026-11-02"
+ },
+ "wd:hpe:1210836": {
+  "verdict": "reject",
+  "why": "4 yrs / 2+ yrs C++",
+  "date": "2026-11-02"
+ },
+ "wd:hpe:1211172": {
+  "verdict": "reject",
+  "why": "4 yrs / 2+ yrs C++",
+  "date": "2026-11-02"
+ },
+ "wd:hpe:1211994": {
+  "verdict": "reject",
+  "why": "8-12 yrs",
+  "date": "2026-11-02"
+ },
+ "wd:hpe:1211388": {
+  "verdict": "reject",
+  "why": "6-9 yrs",
+  "date": "2026-11-02"
+ },
+ "wd:hpe:1210657": {
+  "verdict": "reject",
+  "why": "6-10 yrs",
+  "date": "2026-11-02"
+ },
+ "wd:hpe:1214830": {
+  "verdict": "reject",
+  "why": "10+ yrs",
+  "date": "2026-11-02"
+ },
+ "wd:hpe:1214828": {
+  "verdict": "reject",
+  "why": "storage systems role, senior (no entry signal)",
+  "date": "2026-11-02"
+ },
+ "wd:hpe:1215455": {
+  "verdict": "reject",
+  "why": "5+ yrs",
+  "date": "2026-11-02"
+ },
+ "jibe:amd:92144": {
+  "verdict": "reject",
+  "why": "MTS storage/DPU systems role, architect-level",
+  "date": "2026-11-03"
+ },
+ "wd:hpe:1214833": {
+  "verdict": "reject",
+  "why": "6+ yrs",
+  "date": "2026-11-03"
+ },
+ "wd:hpe:1215497": {
+  "verdict": "reject",
+  "why": "7+ yrs UI",
+  "date": "2026-11-03"
+ },
+ "wd:hpe:1215453": {
+  "verdict": "reject",
+  "why": "automation/test, guides junior engineers, experienced",
+  "date": "2026-11-03"
+ },
+ "wd:citi:26965522": {
+  "verdict": "reject",
+  "why": "experienced Vermilion developer",
+  "date": "2026-11-03"
+ },
+ "wd:statestreet:R-800344": {
+  "verdict": "reject",
+  "why": "strong Snowflake/dbt, data role",
+  "date": "2026-11-03"
+ },
+ "wd:philips:591151": {
+  "verdict": "reject",
+  "why": "4-9 yrs embedded",
+  "date": "2026-11-03"
+ },
+ "wd:db:R0424309": {
+  "verdict": "reject",
+  "why": "AVP, extensive experience",
+  "date": "2026-11-03"
+ },
+ "wd:hpe:1211967": {
+  "verdict": "reject",
+  "why": "Level 3 network engineer",
+  "date": "2026-11-03"
+ },
+ "wd:hpe:1201127": {
+  "verdict": "reject",
+  "why": "L3 technical support",
+  "date": "2026-11-03"
+ },
+ "wd:hpe:1211952": {
+  "verdict": "reject",
+  "why": "hardware design",
+  "date": "2026-11-03"
+ },
+ "wd:db:R0393294": {
+  "verdict": "reject",
+  "why": "service analyst, ops",
+  "date": "2026-11-03"
+ },
+ "wd:db:R0454139": {
+  "verdict": "reject",
+  "why": "AIOps/ops role",
+  "date": "2026-11-03"
+ },
+ "wd:db:R0448537": {
+  "verdict": "reject",
+  "why": "SRE, excluded by title rules",
+  "date": "2026-11-03"
+ },
+ "wd:intel:JR0288325": {
+  "verdict": "reject",
+  "why": "hardware logic design",
+  "date": "2026-11-03"
+ },
+ "wd:lseg:R0124055": {
+  "verdict": "reject",
+  "why": "Salesforce dev 3-5 yrs",
+  "date": "2026-11-03"
+ },
+ "wd:ebay:R0076062": {
+  "verdict": "reject",
+  "why": "analytics/AI products, experienced",
+  "date": "2026-11-03"
+ },
+ "wd:hp:3170446": {
+  "verdict": "reject",
+  "why": "3-5 yrs",
+  "date": "2026-11-03"
+ },
+ "wd:autodesk:26WD96776": {
+  "verdict": "reject",
+  "why": "Senior, 2-5 yrs",
+  "date": "2026-11-03"
+ },
+ "wd:db:R0455256": {
+  "verdict": "reject",
+  "why": "Adobe AEP specialist, not entry",
+  "date": "2026-11-03"
+ },
+ "wd:hpe:1215505": {
+  "verdict": "reject",
+  "why": "7+ yrs",
+  "date": "2026-11-03"
+ },
+ "wd:hpe:1214836": {
+  "verdict": "reject",
+  "why": "6+ yrs",
+  "date": "2026-11-03"
+ },
+ "wd:micron:JR108803": {
+  "verdict": "reject",
+  "why": "Senior, 5+ yrs",
+  "date": "2026-11-03"
+ },
+ "wd:hpe:1208460": {
+  "verdict": "reject",
+  "why": "Senior embedded",
+  "date": "2026-11-03"
+ },
+ "wd:nvidia:JR2018297": {
+  "verdict": "reject",
+  "why": "hardware",
+  "date": "2026-11-03"
+ },
+ "wd:intel:JR0288179": {
+  "verdict": "reject",
+  "why": "lab/hardware",
+  "date": "2026-11-03"
+ },
+ "wd:intel:JR0288827": {
+  "verdict": "reject",
+  "why": "hardware quality",
+  "date": "2026-11-03"
+ },
+ "wd:hpe:1210975": {
+  "verdict": "reject",
+  "why": "firmware",
+  "date": "2026-11-03"
+ },
+ "wd:hpe:1211374": {
+  "verdict": "reject",
+  "why": "firmware",
+  "date": "2026-11-03"
+ },
+ "sr:ServiceNow:744000159295769": {
+  "verdict": "reject",
+  "why": "4+ yrs",
+  "date": "2026-11-03"
+ },
+ "wd:db:R0430265": {
+  "verdict": "reject",
+  "why": "title is devops/security/embedded/data/AVP, not SDE entry level",
+  "date": "2026-11-04"
+ },
+ "wd:hpe:1213661": {
+  "verdict": "reject",
+  "why": "title is devops/security/embedded/data/AVP, not SDE entry level",
+  "date": "2026-11-04"
+ },
+ "wd:hpe:1214651": {
+  "verdict": "reject",
+  "why": "title is devops/security/embedded/data/AVP, not SDE entry level",
+  "date": "2026-11-04"
+ },
+ "wd:hpe:1216124": {
+  "verdict": "reject",
+  "why": "title is devops/security/embedded/data/AVP, not SDE entry level",
+  "date": "2026-11-04"
+ },
+ "wd:hpe:1207483": {
+  "verdict": "reject",
+  "why": "title is devops/security/embedded/data/AVP, not SDE entry level",
+  "date": "2026-11-04"
+ },
+ "wd:jiostar:JR10173": {
+  "verdict": "reject",
+  "why": "title is devops/security/embedded/data/AVP, not SDE entry level",
+  "date": "2026-11-04"
+ },
+ "wd:jiostar:JR10373": {
+  "verdict": "reject",
+  "why": "title is devops/security/embedded/data/AVP, not SDE entry level",
+  "date": "2026-11-04"
+ },
+ "wd:spgi:332492": {
+  "verdict": "reject",
+  "why": "title is devops/security/embedded/data/AVP, not SDE entry level",
+  "date": "2026-11-04"
+ },
+ "wd:spgi:332493": {
+  "verdict": "reject",
+  "why": "title is devops/security/embedded/data/AVP, not SDE entry level",
+  "date": "2026-11-04"
+ },
+ "wd:lseg:R0112072": {
+  "verdict": "reject",
+  "why": "title is devops/security/embedded/data/AVP, not SDE entry level",
+  "date": "2026-11-04"
+ },
+ "wd:transunion:19042810": {
+  "verdict": "reject",
+  "why": "title is devops/security/embedded/data/AVP, not SDE entry level",
+  "date": "2026-11-04"
+ },
+ "wd:analogdevices:R267361": {
+  "verdict": "reject",
+  "why": "title is devops/security/embedded/data/AVP, not SDE entry level",
+  "date": "2026-11-04"
+ },
+ "wd:nxp:R-10066215": {
+  "verdict": "reject",
+  "why": "title is devops/security/embedded/data/AVP, not SDE entry level",
+  "date": "2026-11-04"
+ },
+ "wd:nxp:R-10064796": {
+  "verdict": "reject",
+  "why": "title is devops/security/embedded/data/AVP, not SDE entry level",
+  "date": "2026-11-04"
+ },
+ "wd:blackrock:R264031": {
+  "verdict": "reject",
+  "why": "title is devops/security/embedded/data/AVP, not SDE entry level",
+  "date": "2026-11-04"
+ },
+ "ef:microsoft.com:200063426": {
+  "verdict": "ok",
+  "why": "no years stated; works alongside experienced engineers, scoped features",
+  "date": "2026-11-04"
+ },
+ "wd:intel:JR0287292": {
+  "verdict": "reject",
+  "why": "significant experience, AI platform architect",
+  "date": "2026-11-04"
+ },
+ "wd:target:R0000451028": {
+  "verdict": "reject",
+  "why": "virtualization/infra, 6+ months infra experience",
+  "date": "2026-11-04"
+ },
+ "wd:db:R0447059": {
+  "verdict": "reject",
+  "why": "AVP full stack, senior",
+  "date": "2026-11-04"
+ },
+ "wd:db:R0447433": {
+  "verdict": "reject",
+  "why": "requirements engineer, not SDE",
+  "date": "2026-11-04"
+ },
+ "gh:purestorage:8330275": {
+  "verdict": "reject",
+  "why": "ServiceNow platform support",
+  "date": "2026-11-04"
+ },
+ "gh:purestorage:8330285": {
+  "verdict": "reject",
+  "why": "ServiceNow platform support",
+  "date": "2026-11-04"
+ },
+ "ohcm:ti:25019732": {
+  "verdict": "reject",
+  "why": "embedded/assembly software",
+  "date": "2026-11-04"
+ },
+ "sr:boschgroup:744000159550959": {
+  "verdict": "reject",
+  "why": "Linux kernel/driver, embedded",
+  "date": "2026-11-04"
+ },
+ "sr:boschgroup:744000159550250": {
+  "verdict": "reject",
+  "why": "Linux kernel/driver, embedded",
+  "date": "2026-11-04"
+ },
+ "sr:boschgroup:744000159545819": {
+  "verdict": "reject",
+  "why": "embedded DevOps, strong experience",
+  "date": "2026-11-04"
+ },
+ "wd:transunion:19042662": {
+  "verdict": "reject",
+  "why": "ITSM platform admin",
+  "date": "2026-11-04"
+ },
+ "wd:amat:R2628901": {
+  "verdict": "reject",
+  "why": "2-4 years",
+  "date": "2026-11-04"
+ },
+ "wd:statestreet:R-800191": {
+  "verdict": "reject",
+  "why": "5+ years cloud",
+  "date": "2026-11-04"
+ },
+ "wd:citi:26998717": {
+  "verdict": "reject",
+  "why": "microservices/NoSQL/K8s hands-on stack, analyst level unclear",
+  "date": "2026-11-04"
+ },
+ "wd:citi:261000674": {
+  "verdict": "reject",
+  "why": "AVP grade, senior",
+  "date": "2026-11-05"
+ },
+ "wd:salesforce:JR359537": {
+  "verdict": "reject",
+  "why": "no level stated; builds multi-tier apps from scratch, senior-leaning",
+  "date": "2026-11-05"
+ },
+ "wd:cisco:2030159": {
+  "verdict": "reject",
+  "why": "networking/demo engineering, CCNP",
+  "date": "2026-11-05"
+ },
+ "wd:target:R0000452883": {
+  "verdict": "reject",
+  "why": "1+ years",
+  "date": "2026-11-05"
+ },
+ "wd:db:R0442366": {
+  "verdict": "reject",
+  "why": "10+ years",
+  "date": "2026-11-05"
+ },
+ "jibe:amd:92826": {
+  "verdict": "reject",
+  "why": "6+ years DevOps",
+  "date": "2026-11-05"
+ },
+ "sr:ubisoft2:744000159824028": {
+  "verdict": "reject",
+  "why": "5-8 years",
+  "date": "2026-11-05"
+ },
+ "wd:blackrock:R266920": {
+  "verdict": "reject",
+  "why": "4+ years",
+  "date": "2026-11-05"
+ },
+ "wd:citi:26998282": {
+  "verdict": "reject",
+  "why": "5+ years",
+  "date": "2026-11-05"
+ },
+ "lever:sophos:97f645e5-3400-40a9-b161-9980b2915289": {
+  "verdict": "reject",
+  "why": "SRE/cloud, not SDE",
+  "date": "2026-11-06"
+ },
+ "wd:spgi:330730": {
+  "verdict": "reject",
+  "why": "Talent system admin, not engineering",
+  "date": "2026-11-06"
+ },
+ "ef:qualcomm.com:3099122": {
+  "verdict": "reject",
+  "why": "audio/DSP systems, embedded",
+  "date": "2026-11-06"
+ },
+ "wd:ms:JR046341": {
+  "verdict": "reject",
+  "why": "Executive Director",
+  "date": "2026-11-06"
+ },
+ "wd:db:R0424787": {
+  "verdict": "reject",
+  "why": "AS grade, senior",
+  "date": "2026-11-06"
+ },
+ "ashby:redis:ff937e95-aa8e-4f41-a8a1-11da9de029c8": {
+  "verdict": "reject",
+  "why": "SRE",
+  "date": "2026-11-06"
+ },
+ "sr:boschgroup:744000160127819": {
+  "verdict": "reject",
+  "why": "embedded C++",
+  "date": "2026-11-06"
+ },
+ "sr:boschgroup:744000160126673": {
+  "verdict": "reject",
+  "why": "embedded C++",
+  "date": "2026-11-06"
+ },
+ "wd:zebra:JR103784": {
+  "verdict": "reject",
+  "why": "Android BSP sustaining, 6+ months exp",
+  "date": "2026-11-06"
+ },
+ "wd:wf:R-584424": {
+  "verdict": "reject",
+  "why": "2+ years",
+  "date": "2026-11-06"
+ },
+ "wd:citi:261000714": {
+  "verdict": "reject",
+  "why": "NetSuite ERP",
+  "date": "2026-11-06"
+ },
+ "wd:thomsonreuters:JREQ199695": {
+  "verdict": "reject",
+  "why": "3-5 years",
+  "date": "2026-11-06"
+ },
+ "wd:salesforce:JR367595": {
+  "verdict": "reject",
+  "why": "accessibility/UX role, not SDE-type",
+  "date": "2026-11-07"
+ },
+ "wd:salesforce:JR367594": {
+  "verdict": "reject",
+  "why": "IT systems analyst, 0-3 yrs admin",
+  "date": "2026-11-07"
+ },
+ "ohcm:amex:26015945": {
+  "verdict": "reject",
+  "why": "tech ops/SRE",
+  "date": "2026-11-07"
+ },
+ "ohcm:amex:26015921": {
+  "verdict": "reject",
+  "why": "tech ops/SRE",
+  "date": "2026-11-07"
+ },
+ "ohcm:amex:26015922": {
+  "verdict": "reject",
+  "why": "tech ops/SRE",
+  "date": "2026-11-07"
+ },
+ "wd:statestreet:R-794702": {
+  "verdict": "reject",
+  "why": "experienced Azure infra/DevOps",
+  "date": "2026-11-07"
+ },
+ "wd:analogdevices:R267367": {
+  "verdict": "reject",
+  "why": "embedded, 2+ yrs",
+  "date": "2026-11-07"
+ },
+ "sr:boschgroup:744000160600719": {
+  "verdict": "reject",
+  "why": "3-6 yrs",
+  "date": "2026-11-09"
+ },
+ "wd:wf:R-579867": {
+  "verdict": "reject",
+  "why": "2+ yrs",
+  "date": "2026-11-09"
+ },
+ "wd:wf:R-580200": {
+  "verdict": "reject",
+  "why": "2+ yrs",
+  "date": "2026-11-09"
+ },
+ "wd:hp:3170250": {
+  "verdict": "reject",
+  "why": "3-8 yrs",
+  "date": "2026-11-09"
+ },
+ "wd:target:R0000451665": {
+  "verdict": "reject",
+  "why": "1+ yrs",
+  "date": "2026-11-09"
+ },
+ "wd:visa:REF087844W": {
+  "verdict": "ok",
+  "why": "Bachelor's OR 6 months-2 years; plays a minor role in features",
+  "date": "2026-11-10"
+ },
+ "wd:visa:REF082722W": {
+  "verdict": "reject",
+  "why": "Bachelor's OR 3+ years; prefers 2+ years of work, ML and microservices",
+  "date": "2026-11-10"
+ },
+ "wd:visa:REF083787W": {
+  "verdict": "ok",
+  "why": "Software Engineering Intern (per description), posted Nov 2026; '2026 Summer' text is last year's copy",
+  "date": "2026-11-10",
+  "title_ok": true
+ },
+ "ef:qualcomm.com:3095487": {
+  "verdict": "reject",
+  "why": "graphics/embedded driver role, Linux/debug heavy, not SDE-type",
+  "date": "2026-11-10"
+ },
+ "sr:boschgroup:744000160790108": {
+  "verdict": "reject",
+  "why": "Azure/Databricks/DevOps-heavy, strong experience asked",
+  "date": "2026-11-10"
+ },
+ "wd:statestreet:R-798582": {
+  "verdict": "reject",
+  "why": "10-12 years",
+  "date": "2026-11-11"
+ },
+ "gh:elastic:8247206": {
+  "verdict": "reject",
+  "why": "senior, deep LLM expertise",
+  "date": "2026-11-11"
+ },
+ "wd:hpe:1217520": {
+  "verdict": "reject",
+  "why": "firmware, not SDE",
+  "date": "2026-11-11"
+ },
+ "ef:netapp.com:137091": {
+  "verdict": "reject",
+  "why": "4+ yrs",
+  "date": "2026-11-11"
+ },
+ "ef:netapp.com:136506": {
+  "verdict": "reject",
+  "why": "4+ yrs Oracle CPQ",
+  "date": "2026-11-11"
+ },
+ "sr:experian:744000161059610": {
+  "verdict": "reject",
+  "why": "BI, not SDE",
+  "date": "2026-11-11"
+ },
+ "wd:wf:R-584425": {
+  "verdict": "reject",
+  "why": "2+ yrs",
+  "date": "2026-11-11"
+ },
+ "wd:fmr:2138085": {
+  "verdict": "reject",
+  "why": "2-4 yrs",
+  "date": "2026-11-11"
+ },
+ "wd:citi:261002622": {
+  "verdict": "reject",
+  "why": "4+ yrs",
+  "date": "2026-11-11"
+ },
+ "wd:hpe:1217550": {
+  "verdict": "reject",
+  "why": "2+ yrs",
+  "date": "2026-11-12"
+ },
+ "gh:rubrik:8327940": {
+  "verdict": "reject",
+  "why": "2+ years",
+  "date": "2026-11-12"
+ },
+ "ashby:sarvam:b3c328f9-39b2-4b60-b7f2-76253d1ec481": {
+  "verdict": "reject",
+  "why": "frontend design engineer, not SDE title",
+  "date": "2026-11-12"
+ },
+ "wd:target:R0000476585": {
+  "verdict": "reject",
+  "why": "1-3 years",
+  "date": "2026-11-12"
+ },
+ "wd:db:R0422694": {
+  "verdict": "reject",
+  "why": "AVP, extensive infra experience",
+  "date": "2026-11-12"
+ },
+ "sr:boschgroup:744000161220364": {
+  "verdict": "reject",
+  "why": "lead/mentor, embedded HMI",
+  "date": "2026-11-12"
+ },
+ "wd:blackrock:R267160": {
+  "verdict": "reject",
+  "why": "data engineer, associate grade",
+  "date": "2026-11-12"
+ },
+ "wd:citi:261007175": {
+  "verdict": "reject",
+  "why": "4+ years",
+  "date": "2026-11-12"
+ },
+ "wd:citi:261007378": {
+  "verdict": "reject",
+  "why": "5+ years",
+  "date": "2026-11-12"
+ },
+ "wd:cisco:2029300": {
+  "verdict": "ok",
+  "why": "no years stated, no senior signals",
+  "date": "2026-11-13"
+ },
+ "sr:ServiceNow:744000161432929": {
+  "verdict": "reject",
+  "why": "3-5 years, mentoring",
+  "date": "2026-11-13"
+ },
+ "wd:thomsonreuters:JREQ204994-1": {
+  "verdict": "reject",
+  "why": "2-4 years",
+  "date": "2026-11-13"
+ },
+ "wd:trellix:JR0038063": {
+  "verdict": "reject",
+  "why": "5+ yrs security",
+  "date": "2026-11-13"
+ },
+ "ef:qualcomm.com:3098072": {
+  "verdict": "reject",
+  "why": "hardware/network test role, 1-5 yrs",
+  "date": "2026-11-15"
+ },
+ "wd:hp:3164052": {
+  "verdict": "reject",
+  "why": "senior data scientist, mentoring",
+  "date": "2026-11-15"
+ },
+ "wd:hp:3170449": {
+  "verdict": "reject",
+  "why": "3-5 yrs",
+  "date": "2026-11-15"
+ },
+ "wd:hpe:1217852": {
+  "verdict": "reject",
+  "why": "Linux system support/admin, not SDE",
+  "date": "2026-11-16"
+ },
+ "gh:rubrik:8349847": {
+  "verdict": "reject",
+  "why": "deep Golang/identity expertise, not entry level",
+  "date": "2026-11-17"
+ },
+ "wd:expedia:R-109831": {
+  "verdict": "reject",
+  "why": "application security, excluded domain",
+  "date": "2026-11-17"
+ },
+ "gh:commvault:5459809008": {
+  "verdict": "reject",
+  "why": "mentoring/senior signals, test automation",
+  "date": "2026-11-17"
+ },
+ "sr:boschgroup:744000161785289": {
+  "verdict": "reject",
+  "why": "embedded firmware, not SDE",
+  "date": "2026-11-17"
+ },
+ "ohcm:jpmc:210784897": {
+  "verdict": "reject",
+  "why": "3+ yrs",
+  "date": "2026-11-17"
+ },
+ "wd:intel:JR0289181": {
+  "verdict": "reject",
+  "why": "no level stated, JD empty, platform/firmware role",
+  "date": "2026-11-17"
+ },
+ "wd:intel:JR0289172": {
+  "verdict": "reject",
+  "why": "no level stated, JD empty, platform/firmware role",
+  "date": "2026-11-17"
+ },
+ "wd:intel:JR0289173": {
+  "verdict": "reject",
+  "why": "no level stated, JD empty, platform/firmware role",
+  "date": "2026-11-17"
+ },
+ "ashby:snowflake:a276eb40-644b-4384-9d9a-bae1c263baa6": {
+  "verdict": "reject",
+  "why": "3+ yrs",
+  "date": "2026-11-17"
+ },
+ "jibe:amd:96407": {
+  "verdict": "reject",
+  "why": "senior/test architect or kernel",
+  "date": "2026-11-17"
+ },
+ "jibe:amd:91875": {
+  "verdict": "reject",
+  "why": "senior/test architect or kernel",
+  "date": "2026-11-17"
+ },
+ "jibe:amd:96406": {
+  "verdict": "reject",
+  "why": "senior/test architect or kernel",
+  "date": "2026-11-17"
+ },
+ "jibe:amd:96405": {
+  "verdict": "reject",
+  "why": "senior/test architect or kernel",
+  "date": "2026-11-17"
+ },
+ "sr:boschgroup:744000162061415": {
+  "verdict": "reject",
+  "why": "7-12 yrs",
+  "date": "2026-11-17"
+ },
+ "sr:boschgroup:744000162034820": {
+  "verdict": "reject",
+  "why": "7-12 yrs",
+  "date": "2026-11-17"
+ },
+ "wd:zebra:JR103372": {
+  "verdict": "reject",
+  "why": "2-5 yrs",
+  "date": "2026-11-17"
+ },
+ "ef:microsoft.com:200066836": {
+  "verdict": "reject",
+  "why": "platform engineer, no entry-level signal",
+  "date": "2026-11-17"
+ },
+ "ef:microsoft.com:200066417": {
+  "verdict": "reject",
+  "why": "platform engineer, no entry-level signal",
+  "date": "2026-11-17"
+ },
+ "amazon:10602100": {
+  "verdict": "reject",
+  "why": "3+ years big data experience",
+  "date": "2026-11-18"
+ },
+ "ef:qualcomm.com:3099556": {
+  "verdict": "reject",
+  "why": "senior power integrity, 4-6+ yrs",
+  "date": "2026-11-18"
+ },
+ "gh:gitlab:8730125002": {
+  "verdict": "reject",
+  "why": "senior release engineer, DevOps",
+  "date": "2026-11-18"
+ },
+ "sr:boschgroup:744000162281758": {
+  "verdict": "reject",
+  "why": "embedded, 4-6 yrs",
+  "date": "2026-11-18"
+ },
+ "sr:ServiceNow:744000162226349": {
+  "verdict": "reject",
+  "why": "2+ yrs",
+  "date": "2026-11-18"
+ },
+ "sr:boschgroup:744000162446433": {
+  "verdict": "reject",
+  "why": "ETL data engineer 8+ yrs",
+  "date": "2026-11-19"
+ },
+ "sr:boschgroup:744000162443389": {
+  "verdict": "reject",
+  "why": "automotive embedded CAN",
+  "date": "2026-11-19"
+ },
+ "sr:boschgroup:744000162443126": {
+  "verdict": "reject",
+  "why": "automotive embedded brakes",
+  "date": "2026-11-19"
+ },
+ "sr:boschgroup:744000162443199": {
+  "verdict": "reject",
+  "why": "automotive embedded brakes",
+  "date": "2026-11-19"
+ },
+ "sr:boschgroup:744000162443139": {
+  "verdict": "reject",
+  "why": "embedded brakes 6-10 yrs",
+  "date": "2026-11-19"
+ },
+ "sr:boschgroup:744000162442999": {
+  "verdict": "reject",
+  "why": "automotive embedded CAN",
+  "date": "2026-11-19"
+ },
+ "sr:boschgroup:744000162442879": {
+  "verdict": "reject",
+  "why": "embedded brakes",
+  "date": "2026-11-19"
+ },
+ "wd:ciena:R032141": {
+  "verdict": "reject",
+  "why": "Security Engineer title, excluded by member title rules",
+  "date": "2026-11-20"
+ },
+ "jibe:amd:99162": {
+  "verdict": "reject",
+  "why": "firmware, not SDE",
+  "date": "2026-11-20"
+ },
+ "jibe:amd:99096": {
+  "verdict": "reject",
+  "why": "firmware/BIOS, not SDE",
+  "date": "2026-11-20"
+ },
+ "sr:boschgroup:744000162713203": {
+  "verdict": "reject",
+  "why": "embedded bootloader",
+  "date": "2026-11-20"
+ },
+ "wd:motorolasolutions:R69470": {
+  "verdict": "reject",
+  "why": "2+ yrs required",
+  "date": "2026-11-20"
+ },
+ "wd:motorolasolutions:R69469-1": {
+  "verdict": "reject",
+  "why": "DevOps/observability, senior",
+  "date": "2026-11-20"
+ },
+ "wd:motorolasolutions:R70723-1": {
+  "verdict": "reject",
+  "why": "field engineer, not SDE",
+  "date": "2026-11-20"
+ },
+ "wd:motorolasolutions:R70722": {
+  "verdict": "reject",
+  "why": "field engineer, not SDE",
+  "date": "2026-11-20"
+ },
+ "ashby:tekion:cd8838fa-eb7c-4098-b2b8-572186877f7e": {
+  "verdict": "reject",
+  "why": "network operations, not SDE",
+  "date": "2026-11-21"
+ },
+ "wd:blackrock:R267053": {
+  "verdict": "reject",
+  "why": "3+ yrs software developer",
+  "date": "2026-11-21"
+ },
+ "wd:blackrock:R267161": {
+  "verdict": "reject",
+  "why": "5+ yrs, 2+ yrs ML",
+  "date": "2026-11-21"
+ },
+ "ohcm:oracle:348044": {
+  "verdict": "reject",
+  "why": "SRE, not SDE title",
+  "date": "2026-11-23"
+ },
+ "ohcm:oracle:349497": {
+  "verdict": "reject",
+  "why": "SRE, not SDE title",
+  "date": "2026-11-23"
+ },
+ "ohcm:oracle:337472": {
+  "verdict": "reject",
+  "why": "Software Developer 4, senior",
+  "date": "2026-11-23"
+ },
+ "ohcm:oracle:348661": {
+  "verdict": "reject",
+  "why": "technical writer, 3+ yrs",
+  "date": "2026-11-23"
+ },
+ "ohcm:oracle:340730": {
+  "verdict": "reject",
+  "why": "Career Level IC2, experienced",
+  "date": "2026-11-23"
+ },
+ "gh:agoda:7737436": {
+  "verdict": "reject",
+  "why": "experienced engineers, not India",
+  "date": "2026-11-23"
+ },
+ "lever:linkedin:70699364-2cf3-4a2d-be57-411b6660388e": {
+  "verdict": "reject",
+  "why": "test/screening posting",
+  "date": "2026-11-23"
+ },
+ "sr:ServiceNow:744000163146999": {
+  "verdict": "reject",
+  "why": "2+ yrs",
+  "date": "2026-11-23"
+ },
+ "ef:netapp.com:137087": {
+  "verdict": "reject",
+  "why": "IT infra, not SDE",
+  "date": "2026-11-23"
+ },
+ "gh:aptportfolio:4478840002": {
+  "verdict": "reject",
+  "why": "network engineer",
+  "date": "2026-11-23"
+ },
+ "gh:gitlab:8940982002": {
+  "verdict": "reject",
+  "why": "internal enterprise-AI role working with senior engineers/stakeholders; not entry level",
+  "date": "2026-11-24"
+ },
+ "ohcm:oracle:350289": {
+  "verdict": "reject",
+  "why": "IC3 SRE, hands-on Oracle RAC/Engineered Systems experience mandatory",
+  "date": "2026-11-25"
+ },
+ "ohcm:amex:26016932": {
+  "verdict": "reject",
+  "why": "tech ops/network support role, not SDE",
+  "date": "2026-11-25"
+ },
+ "lever:paytm:7e33e30e-af1e-4f21-ae0c-b91881731bb7": {
+  "verdict": "reject",
+  "why": "3-6 yrs forward deployed engineer",
+  "date": "2026-11-25"
+ },
+ "wd:visa:REF090607W": {
+  "verdict": "ok",
+  "why": "6 months-2 years, SW engineer",
+  "date": "2026-11-26"
+ },
+ "wd:cisco:2030282": {
+  "verdict": "ok",
+  "why": "up to 4 yrs ceiling, no minimum, UI engineer",
+  "date": "2026-11-26"
+ },
+ "wd:cisco:2029784": {
+  "verdict": "reject",
+  "why": "3 yrs",
+  "date": "2026-11-26"
+ },
+ "wd:kla:2643505": {
+  "verdict": "reject",
+  "why": "2-4 yrs, instrument software",
+  "date": "2026-11-26"
+ },
+ "wd:equifax:J00179384": {
+  "verdict": "reject",
+  "why": "4-6 yrs",
+  "date": "2026-11-26"
+ },
+ "wd:ebay:R0073026": {
+  "verdict": "reject",
+  "why": "lead/mentor, senior",
+  "date": "2026-11-26"
+ },
+ "wd:motorolasolutions:R70746": {
+  "verdict": "reject",
+  "why": "DB admin skills",
+  "date": "2026-11-26"
+ },
+ "wd:statestreet:R-801428": {
+  "verdict": "reject",
+  "why": "strong experience, officer",
+  "date": "2026-11-26"
+ },
+ "wd:citi:261006016": {
+  "verdict": "reject",
+  "why": "technical leadership",
+  "date": "2026-11-26"
+ },
+ "wd:citi:261007370": {
+  "verdict": "reject",
+  "why": "5-7 yrs",
+  "date": "2026-11-26"
+ },
+ "wd:hpe:1218651": {
+  "verdict": "reject",
+  "why": "mentoring, senior",
+  "date": "2026-11-26"
+ },
+ "wd:hpe:1218446": {
+  "verdict": "reject",
+  "why": "5-7 yrs",
+  "date": "2026-11-26"
+ },
+ "wd:adobe:R173786": {
+  "verdict": "reject",
+  "why": "2-7 yrs data",
+  "date": "2026-11-26"
+ },
+ "sr:boschgroup:744000163675569": {
+  "verdict": "reject",
+  "why": "agentic AI experience wanted",
+  "date": "2026-11-26"
+ },
+ "wd:nvidia:JR2030549": {
+  "verdict": "reject",
+  "why": "3+ yrs",
+  "date": "2026-11-26"
+ },
+ "wd:citi:261012262": {
+  "verdict": "reject",
+  "why": "4+ years",
+  "date": "2026-11-26"
+ },
+ "ashby:atlan:dbb8cec5-f9b8-46af-bbbe-9638c5646638": {
+  "verdict": "reject",
+  "why": "no level, founding-engineer style",
+  "date": "2026-11-26"
+ },
+ "wd:hpe:1218688": {
+  "verdict": "reject",
+  "why": "2-4 years",
+  "date": "2026-11-26"
+ },
+ "wd:hpe:1218444": {
+  "verdict": "reject",
+  "why": "5-7 years",
+  "date": "2026-11-26"
+ },
+ "wd:cisco:2029202": {
+  "verdict": "reject",
+  "why": "7+ years DevSecOps",
+  "date": "2026-11-26"
+ },
+ "wd:statestreet:R-799074": {
+  "verdict": "reject",
+  "why": "8-14 years ServiceNow",
+  "date": "2026-11-26"
+ },
+ "wd:nvidia:JR2030702": {
+  "verdict": "reject",
+  "why": "firmware, not SDE",
+  "date": "2026-11-26"
+ },
+ "wd:db:R0433449": {
+  "verdict": "reject",
+  "why": "SRE AS, senior",
+  "date": "2026-11-26"
+ },
+ "wd:db:R0442717": {
+  "verdict": "reject",
+  "why": "Cloud AVP, senior",
+  "date": "2026-11-26"
+ },
+ "wd:hpe:1192173": {
+  "verdict": "reject",
+  "why": "Commvault engineer, not entry level",
+  "date": "2026-11-26"
+ },
+ "wd:intel:JR0288180": {
+  "verdict": "reject",
+  "why": "hardware lab engineer",
+  "date": "2026-11-26"
+ },
+ "wd:intel:JR0288181": {
+  "verdict": "reject",
+  "why": "hardware lab engineer",
+  "date": "2026-11-26"
+ },
+ "wd:intel:JR0288182": {
+  "verdict": "reject",
+  "why": "hardware lab engineer",
+  "date": "2026-11-26"
+ },
+ "wd:intel:JR0288183": {
+  "verdict": "reject",
+  "why": "hardware lab engineer",
+  "date": "2026-11-26"
+ },
+ "wd:intel:JR0289483": {
+  "verdict": "reject",
+  "why": "hardware quality/reliability",
+  "date": "2026-11-26"
+ },
+ "wd:hpe:1211943": {
+  "verdict": "reject",
+  "why": "2+ years required",
+  "date": "2026-11-26"
+ },
+ "wd:hpe:1218552": {
+  "verdict": "reject",
+  "why": "PhD + 5 years",
+  "date": "2026-11-26"
+ },
+ "wd:hpe:1218292": {
+  "verdict": "reject",
+  "why": "technology evangelist, not SDE; leads customer engagements",
+  "date": "2026-11-26"
+ },
+ "wd:hpe:1218650": {
+  "verdict": "reject",
+  "why": "mentors TCP1/TCP2 engineers, leads debugging (senior)",
+  "date": "2026-11-26"
+ },
+ "wd:hpe:1218649": {
+  "verdict": "reject",
+  "why": "2-5 years",
+  "date": "2026-11-26"
+ },
+ "jibe:amd:99660": {
+  "verdict": "reject",
+  "why": "product security ownership end-to-end, presents to BU leadership (senior security)",
+  "date": "2026-11-26"
+ },
+ "wd:mastercard:R-289525": {
+  "verdict": "reject",
+  "why": "QA automation role, not SDE",
+  "date": "2026-11-27"
+ },
+ "wd:db:R0435301": {
+  "verdict": "reject",
+  "why": "7+ yrs",
+  "date": "2026-11-27"
+ },
+ "wd:db:R0426320": {
+  "verdict": "reject",
+  "why": "AVP analytics lead",
+  "date": "2026-11-27"
+ },
+ "sr:boschgroup:744000163963208": {
+  "verdict": "reject",
+  "why": "embedded",
+  "date": "2026-11-27"
+ },
+ "sr:boschgroup:744000163963178": {
+  "verdict": "reject",
+  "why": "embedded",
+  "date": "2026-11-27"
+ },
+ "sr:boschgroup:744000163963058": {
+  "verdict": "reject",
+  "why": "5+ yrs",
+  "date": "2026-11-27"
+ },
+ "sr:boschgroup:744000163962938": {
+  "verdict": "reject",
+  "why": "5+ yrs / agentic AI senior",
+  "date": "2026-11-27"
+ },
+ "wd:ebay:R0076607": {
+  "verdict": "reject",
+  "why": "MTS 2 senior",
+  "date": "2026-11-27"
+ },
+ "wd:ebay:R0076606": {
+  "verdict": "reject",
+  "why": "MTS 2 senior",
+  "date": "2026-11-27"
+ },
+ "wd:fmr:2136468": {
+  "verdict": "reject",
+  "why": "experienced Java/Scala, asset mgmt domain",
+  "date": "2026-11-27"
+ }
 }

@@ -809,3 +809,10 @@ stopped a duplicate submission.
 - Scan: 1 new (NVIDIA Power Architecture Engineer, Abhinav only). Sheet: added Live rows 363-364 (NVIDIA; Philips Software Intern 596114 fits both) and Backup row 10 (IBM Software Developer - Confluent 138999, from manual_jobs), 3 Changelog rows. No rows needed Closed. Review list empty.
 - Inbox: 5 threads, all already handled, no updates; no prep notes. web_checks: Yamaha 503, Arcesium 429, MakeMyTrip timeout, Navi/TCS 403; none rotated. Yamaha WebSearch: only old listings.
 - Digest sent (3 roles, 4 hackathons; news: nothing reliable found).
+
+## 2026-11-27 (18:00 IST watcher run)
+- Workday via curl worked (66 boards, 379 requests, 0 PAUSED); 193 boards scanned, 1 error (Thoughtworks Greenhouse 404, board gone; fix or remove its `ats`).
+- Scan: 7 new (CloudSEK SDE Intern Frontend, Google SWE II Full Stack, Meesho SWE I Backend fit Sudhanshu + Abhinav; Google SWE II Cloud and eBay MTS 1 Abhinav only; Akamai SE and Salesforce MTS Backend already in Sheet), 2 closed (Qualcomm Engineer- Camera row 304, Philips Software Intern row 364 set Closed). Sheet: Live rows 365-369 added, 2 closed, 7 Changelog rows. Review list: 10 rejected (Mastercard QA automation, DB x2, Bosch x4, eBay MTS 2 x2, Fidelity Java).
+- Inbox: FamPay Backend Engineering Intern application confirmed (Live S356 = Applied 27 Nov); Hevo sender not on the list (blocked); others handled. No prep notes. Digest sent (4 roles). Hackathons/news skipped (evening run).
+- web_checks: Arcesium 429, MakeMyTrip timeout, Navi/Infosys 403, Yamaha 503; none rotated.
+- Detached HEAD: push with `git push origin HEAD:main`.
