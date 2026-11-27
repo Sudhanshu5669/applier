@@ -803,3 +803,9 @@ stopped a duplicate submission.
   (description says 0.6-1). Scanner idea: read this field from the job page in Chrome, or treat IBM "Professional" as 2+.
 - Applied (1 member): IBM 138999, Philips 596114. IBM apply flow and Philips popup notes in `boards.md`.
 
+
+## 2026-11-27 (08:00 IST watcher run)
+- Workday scan worked (66 boards, 162 requests via curl, 0 PAUSED); 193 boards scanned, 1 error (Thoughtworks Greenhouse 404, board gone; fix or remove its `ats`). First scan.py was killed by my own 10-min timeout; rerun with `python3 -u` in the background took ~25 min.
+- Scan: 1 new (NVIDIA Power Architecture Engineer, Abhinav only). Sheet: added Live rows 363-364 (NVIDIA; Philips Software Intern 596114 fits both) and Backup row 10 (IBM Software Developer - Confluent 138999, from manual_jobs), 3 Changelog rows. No rows needed Closed. Review list empty.
+- Inbox: 5 threads, all already handled, no updates; no prep notes. web_checks: Yamaha 503, Arcesium 429, MakeMyTrip timeout, Navi/TCS 403; none rotated. Yamaha WebSearch: only old listings.
+- Digest sent (3 roles, 4 hackathons; news: nothing reliable found).

@@ -6606,5 +6606,9 @@
 "wd:citi:261000880|2027": [
 "reject",
 "asks for 5+ years"
+],
+"wd:nvidia:JR2030662|2027": [
+"ok",
+"1 year"
 ]
 }
