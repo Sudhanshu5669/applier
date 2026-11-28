@@ -823,3 +823,9 @@ stopped a duplicate submission.
 - Inbox: 5 threads, all already handled, no updates; no prep notes. Digest sent (1 role, 5 hackathons; news: nothing reliable found, searches returned only aggregators/old items).
 - web_checks: iRage intern page still lists (already applied); Yamaha 503, WebSearch only old listings.
 - Detached HEAD: push with `git push origin HEAD:main`.
+
+## 2026-11-28 (18:00 IST watcher run)
+- Workday via curl worked (66 boards, 365 requests, 0 PAUSED); 193 boards scanned, 1 error (Thoughtworks Greenhouse 404, board gone; fix or remove its `ats`). Scan: 0 new, 0 closed, review list empty. No Sheet changes needed.
+- Inbox: 4 threads, all already handled, no updates; no prep notes. Digest not sent (nothing new once applied rows were excluded). Hackathons/news skipped (evening run). web_checks: Arcesium 429, MakeMyTrip timeout; none rotated.
+- Tip: in Live, `Job ID` is column N (M is Notes); a digest built without `--applied` wrongly lists applied roles.
+- Detached HEAD: push with `git push origin HEAD:main`.
