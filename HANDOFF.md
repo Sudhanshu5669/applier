@@ -816,3 +816,10 @@ stopped a duplicate submission.
 - Inbox: FamPay Backend Engineering Intern application confirmed (Live S356 = Applied 27 Nov); Hevo sender not on the list (blocked); others handled. No prep notes. Digest sent (4 roles). Hackathons/news skipped (evening run).
 - web_checks: Arcesium 429, MakeMyTrip timeout, Navi/Infosys 403, Yamaha 503; none rotated.
 - Detached HEAD: push with `git push origin HEAD:main`.
+
+## 2026-11-28 (08:00 IST watcher run)
+- Workday via curl worked (66 boards, 370 requests, 0 PAUSED); 193 boards scanned, 1 error (Thoughtworks Greenhouse 404, board gone; fix or remove its `ats`).
+- Scan: 3 new (Cisco Software Engineer 2029326 added to Live row 370; Cisco SE Full Stack 2029300 reopened, Live row 298 set Open; IBM Data Engineer-Data Platforms-AWS is Abhinav only). Citi Application Developer Programmer Analyst (row 355) set Closed. Review list empty. 3 Changelog rows.
+- Inbox: 5 threads, all already handled, no updates; no prep notes. Digest sent (1 role, 5 hackathons; news: nothing reliable found, searches returned only aggregators/old items).
+- web_checks: iRage intern page still lists (already applied); Yamaha 503, WebSearch only old listings.
+- Detached HEAD: push with `git push origin HEAD:main`.

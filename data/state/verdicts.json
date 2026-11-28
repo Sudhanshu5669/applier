@@ -6702,5 +6702,29 @@
 "wd:citi:261008533|2027": [
 "reject",
 "asks for 5+ years"
+],
+"ibm:147226|2027": [
+"unclear",
+"no experience level stated"
+],
+"ohcm:oracle:336144|2027": [
+"reject",
+"asks for 3+ years"
+],
+"wd:cisco:2029326|2027": [
+"ok",
+"0 years"
+],
+"wd:spgi:332459|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:hp:3171594|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:hp:3170693|2027": [
+"reject",
+"asks for 4+ years"
 ]
 }
