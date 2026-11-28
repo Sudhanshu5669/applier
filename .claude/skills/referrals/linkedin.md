@@ -142,3 +142,7 @@ Notes on LinkedIn's pages, learned while finding referral contacts. Nothing pers
   Its AI search box adds Staff/Engineering filters that return 0: clear them.
 - Philips (Snov.io, 2026-11-25): addresses are first.last@philips.com; Snov's Philips prospects list the Amsterdam HQ as
   company location, so filter by prospect Location = India. About half of the lookups return "No email found".
+- Apple (2026-11-28): LinkedIn company id 162479 (`currentCompany=["162479"]`). Useful keywords with it: "Enterprise Technology
+  Services Hyderabad", "IS&T software engineer Hyderabad". No `"apple.com" referral` posts for Hyderabad. 2 of 6 profiles had a
+  personal email in their own About text. On a Premium account the "Message" button on 3rd-degree profiles opens an InMail
+  (subject + body, "Use 1 of N InMail credits"); the Send arrow sits at the bottom right of the message box.
