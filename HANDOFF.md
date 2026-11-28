@@ -829,3 +829,9 @@ stopped a duplicate submission.
 - Inbox: 4 threads, all already handled, no updates; no prep notes. Digest not sent (nothing new once applied rows were excluded). Hackathons/news skipped (evening run). web_checks: Arcesium 429, MakeMyTrip timeout; none rotated.
 - Tip: in Live, `Job ID` is column N (M is Notes); a digest built without `--applied` wrongly lists applied roles.
 - Detached HEAD: push with `git push origin HEAD:main`.
+/^>>>>>>> f8781d5/d
+## 2026-11-28 (one member's machine: /apply + /referrals, Apple)
+- Applied (1 member): Apple Junior Fullstack Engineer - ETS, Hyderabad (200694892-1052, 0-2 yrs). Not in the Sheet: Apple's
+  board isn't scanned for it (companies.json `apple` points at one early-careers page). Apple apply flow notes in `boards.md`.
+- Referrals for that role: 2 Gmail drafts, 2 LinkedIn DMs (counts only).
+>>>>>>> f8781d5 (Apple: apply flow notes in boards.md; handoff for 2026-11-28 Apple application)

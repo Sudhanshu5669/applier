@@ -450,3 +450,15 @@ General:
   The success popup offers to make an account (optional; close it). Phone code list: an open dropdown covers the
   Phone Number box, so close it by clicking blank space, not Escape + click (that picked "Albania" once).
 - Cisco (2026-11-25): the step-3 selects read back "Please Select" after setting by script, but Review showed the answers.
+
+## Apple (`jobs.apple.com`, 2026-11-28)
+- "Submit CV" sends you to an Apple Account sign-in (idmsa.apple.com); the person signs in. Then 5 steps: Add CV, Profile
+  Information, Self-Disclosure, Questions, Review & Submit.
+- Add CV: hidden file input next to "Choose File"; `file_upload` works. Then pick "Use my CV to fill out my profile".
+- The parser filled name, phone, city, school, employer and job description well, but set Graduated/Completed = Yes
+  (switch to "Still Attending" for students), left County/Province and Postcode empty (required), and added
+  "Salesforce" to Skills (remove chips with the "Remove Skill <name>" buttons). Typing works in the address fields.
+- Radios are hidden inputs: clicking their `<label>` via JS (`input.labels[0].click()`) sets them; the Gender dropdown
+  is a custom listbox (click it, then the option).
+- Questions step: 18+, ever employed by Apple, ever agency/contractor for Apple, authorized to work, sponsorship.
+- Submit redirects to the profile page with no thank-you screen; check My Profile > Your Roles for "Submitted - <date>".
