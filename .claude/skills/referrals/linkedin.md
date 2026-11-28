@@ -148,3 +148,7 @@ Notes on LinkedIn's pages, learned while finding referral contacts. Nothing pers
   (subject + body, "Use 1 of N InMail credits"); the Send arrow sits at the bottom right of the message box.
 - InMail threads (2026-11-28): after sending an InMail there is NO reply box until the recipient answers ("You haven't
   received a response yet"), so a follow-up with an attachment is impossible. Attach the resume (paperclip) in the FIRST InMail.
+- ContactOut search takes a `school=` URL parameter (2026-11-29): `dashboard/search?company=Apple&location=India&school=Chitkara%20University`
+  lists alumni at a company, a good shared-college angle. The `name=` parameter did not filter (returned generic results).
+  4 reveals worked, the 5th returned nothing (free limit). New Gmail composes can open minimised: click `[aria-label="Maximise"]`
+  before focusing To, or typed text goes to the page (Gmail keyboard shortcuts).
