@@ -838,3 +838,11 @@ stopped a duplicate submission.
 - Workday via curl worked (66 boards, 365 requests, 0 PAUSED); 193 boards scanned, 1 error (Thoughtworks Greenhouse 404, board gone; fix or remove its `ats`). Scan: 0 new, 0 closed, review list empty. No Sheet changes needed.
 - Inbox: 6 threads, 1 new (Agoda SE Internship 2027 application confirmed; not in the Sheet); no Status changes, no prep notes. Digest sent (1 confirmation, 5 hackathons; news: searches returned only aggregators/old items). web_checks: Yamaha 503, Arcesium 429; none rotated.
 - Detached HEAD: push with `git push origin HEAD:main`.
+
+## 2026-11-29 (/apply + /referrals, Sudhanshu's machine)
+- 6 applications submitted: 3 from the Sheet (Live 340, 362, 365; Applied by and Resume set) and 3 outside it. Matrice AI
+  (Live 83) is left for the person (its form asks for no AI help).
+- Referrals: 9 LinkedIn connection requests with notes and 1 company-inbox email, approved by the member before sending.
+  Referral cells filled on Live 83, 340, 362, 365.
+- Board and LinkedIn notes added (`boards.md`, `linkedin.md`).
+

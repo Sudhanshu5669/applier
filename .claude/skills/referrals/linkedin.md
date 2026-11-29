@@ -152,3 +152,10 @@ Notes on LinkedIn's pages, learned while finding referral contacts. Nothing pers
   lists alumni at a company, a good shared-college angle. The `name=` parameter did not filter (returned generic results).
   4 reveals worked, the 5th returned nothing (free limit). New Gmail composes can open minimised: click `[aria-label="Maximise"]`
   before focusing To, or typed text goes to the page (Gmail keyboard shortcuts).
+
+- Connection request with a note (2026-11-29): `linkedin.com/preload/custom-invite/?vanityName=<slug>` opens the invite
+  dialog directly: "Add a note" (300 characters), type, "Send". The first dialog's height varies with the name's length,
+  so screenshot before clicking. Verify on `linkedin.com/mynetwork/invitation-manager/sent/`.
+- A LinkedIn tab left in the background can stop answering screenshots and scripts for minutes; ask the person to keep it
+  in front.
+- Flex (flex.one) is `linkedin.com/company/flex-super-app/`; a plain search for "Flex" returns unrelated companies.

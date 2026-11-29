@@ -462,3 +462,10 @@ General:
   is a custom listbox (click it, then the option).
 - Questions step: 18+, ever employed by Apple, ever agency/contractor for Apple, authorized to work, sponsorship.
 - Submit redirects to the profile page with no thank-you screen; check My Profile > Your Roles for "Submitted - <date>".
+
+## Notes from 2026-11-29
+- Lever: the resume parse can drop junk (a bare handle as a URL) into a company's custom "Other link" field; clear it.
+  "Current location" is a typeahead: click it, type the city, then click the suggestion so `selectedLocation` is set.
+  Flex's form (jobs.lever.co/Flex) has no location or work-authorization questions, only contact, location and links.
+- CloudSEK (Greenhouse job-boards): two required Yes/No dropdowns, Bangalore office 4 days a week and joining immediately.
+- Matrice AI intern Google Form (5 pages, file upload) asks applicants to answer without AI help: leave it to the person.
