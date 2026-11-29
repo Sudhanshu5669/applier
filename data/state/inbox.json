@@ -123,7 +123,11 @@
    "1a21348e217f526b": "1a21348e217f526b",
    "1a21701fde669515": "1a21701fde669515",
    "1a21b3cc25c6ccfc": "1a21b3cc25c6ccfc",
-   "1a2216f3e40f5e95": "1a2216f3e40f5e95"
+   "1a2216f3e40f5e95": "1a2216f3e40f5e95",
+   "1a2268819c919170": "1a2268819c919170",
+   "1a2266688916aac1": "1a2266688916aac1",
+   "1a226627786f51a4": "1a2266410d0f2a4f",
+   "1a2266cf97bb4d4f": "1a2266cf97bb4d4f"
   },
   "messages": {
    "1a18325c5b27d4ed": {
@@ -1551,6 +1555,54 @@
     "stage": "applied",
     "due": null,
     "detail": "Application received",
+    "emailed": true,
+    "prepped": false
+   },
+   "1a2268819c919170": {
+    "thread": "1a2268819c919170",
+    "date": "2026-11-29",
+    "company": "Franklin Templeton",
+    "role": "Associate Software Engineer",
+    "job_id": null,
+    "stage": "rejected",
+    "due": null,
+    "detail": "",
+    "emailed": true,
+    "prepped": false
+   },
+   "1a2266688916aac1": {
+    "thread": "1a2266688916aac1",
+    "date": "2026-11-29",
+    "company": "Rubrik",
+    "role": null,
+    "job_id": null,
+    "stage": "applied",
+    "due": null,
+    "detail": "",
+    "emailed": true,
+    "prepped": false
+   },
+   "1a2266410d0f2a4f": {
+    "thread": "1a226627786f51a4",
+    "date": "2026-11-29",
+    "company": "Flex",
+    "role": null,
+    "job_id": null,
+    "stage": "applied",
+    "due": null,
+    "detail": "",
+    "emailed": true,
+    "prepped": false
+   },
+   "1a2266cf97bb4d4f": {
+    "thread": "1a2266cf97bb4d4f",
+    "date": "2026-11-29",
+    "company": "CloudSEK",
+    "role": "SDE Intern - Frontend",
+    "job_id": "gh:cloudsek:6200261004",
+    "stage": "applied",
+    "due": null,
+    "detail": "",
     "emailed": true,
     "prepped": false
    }
