@@ -833,3 +833,8 @@ stopped a duplicate submission.
 - Applied (1 member): Apple Junior Fullstack Engineer - ETS, Hyderabad (200694892-1052, 0-2 yrs). Not in the Sheet: Apple's
   board isn't scanned for it (companies.json `apple` points at one early-careers page). Apple apply flow notes in `boards.md`.
 - Referrals for that role: 2 Gmail drafts, 2 LinkedIn DMs (counts only).
+
+## 2026-11-29 (08:00 IST watcher run)
+- Workday via curl worked (66 boards, 365 requests, 0 PAUSED); 193 boards scanned, 1 error (Thoughtworks Greenhouse 404, board gone; fix or remove its `ats`). Scan: 0 new, 0 closed, review list empty. No Sheet changes needed.
+- Inbox: 6 threads, 1 new (Agoda SE Internship 2027 application confirmed; not in the Sheet); no Status changes, no prep notes. Digest sent (1 confirmation, 5 hackathons; news: searches returned only aggregators/old items). web_checks: Yamaha 503, Arcesium 429; none rotated.
+- Detached HEAD: push with `git push origin HEAD:main`.

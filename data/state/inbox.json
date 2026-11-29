@@ -122,7 +122,8 @@
    "1a20ca9883b88160": "1a20ca9883b88160",
    "1a21348e217f526b": "1a21348e217f526b",
    "1a21701fde669515": "1a21701fde669515",
-   "1a21b3cc25c6ccfc": "1a21b3cc25c6ccfc"
+   "1a21b3cc25c6ccfc": "1a21b3cc25c6ccfc",
+   "1a2216f3e40f5e95": "1a2216f3e40f5e95"
   },
   "messages": {
    "1a18325c5b27d4ed": {
@@ -1540,8 +1541,20 @@
     "detail": "Application received",
     "emailed": true,
     "prepped": false
+   },
+   "1a2216f3e40f5e95": {
+    "thread": "1a2216f3e40f5e95",
+    "date": "2026-11-28",
+    "company": "Agoda",
+    "role": "Software Engineer Internship 2027 (6 months), Gurgaon",
+    "job_id": null,
+    "stage": "applied",
+    "due": null,
+    "detail": "Application received",
+    "emailed": true,
+    "prepped": false
    }
   },
-  "checked": "2026-11-27"
+  "checked": "2026-11-29"
  }
 }
