@@ -6730,5 +6730,13 @@
 "wd:hpe:1216951|2027": [
 "reject",
 "asks for 6+ years"
+],
+"wd:cisco:2031813|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:micron:JR115158|2027": [
+"reject",
+"asks for 3+ years"
 ]
 }

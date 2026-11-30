@@ -851,3 +851,8 @@ stopped a duplicate submission.
 - Workday via curl worked (66 boards, 364 requests, 0 PAUSED); 193 boards scanned, 1 error (Thoughtworks Greenhouse 404, board gone; fix or remove its `ats`). Scan: 0 new, 0 closed, review list empty. No Sheet rows needed.
 - Inbox: 4 threads recorded: Franklin Templeton Associate Software Engineer rejected (not matched to a Sheet row), applications confirmed for CloudSEK SDE Intern Frontend (Live S365 = Applied 29 Nov), Rubrik and Flex (not in Sheet / role unnamed). No prep notes. Digest sent (4 application updates). Hackathons/news skipped (evening run); web_checks not rotated.
 - Detached HEAD: push with `git push origin HEAD:main`.
+
+## 2026-11-30 (08:00 IST watcher run)
+- Workday via curl worked (66 boards, 347 requests, 0 PAUSED); 193 boards scanned, 1 error (Thoughtworks Greenhouse 404, board gone). Scan: 0 new, 6 closed; Live rows 265, 276, 303, 353 (State Street, Citi, JPMorgan, Visa) set Closed, Changelog appended; Akamai/JioStar not open in Sheet. Review list empty.
+- Inbox: 7 threads, all already handled, no updates; no prep notes. Digest sent (3 hackathons; news searches returned only old/aggregator items). Yamaha careers 503; web_checks not rotated.
+- Detached HEAD: push with `git push origin HEAD:main`.
