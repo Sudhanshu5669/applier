@@ -6738,5 +6738,69 @@
 "wd:micron:JR115158|2027": [
 "reject",
 "asks for 3+ years"
+],
+"sr:TheNielsenCompany:3743990017122296|2027": [
+"ok",
+"0 years"
+],
+"jibe:amd:92912|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:boschgroup:744000164254419|2027": [
+"reject",
+"asks for 5+ years"
+],
+"sr:boschgroup:744000164220669|2027": [
+"reject",
+"asks for 2+ years"
+],
+"ef:qualcomm.com:3099210|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:visa:REF090960W|2027": [
+"reject",
+"asks for 3+ years"
+],
+"wd:cisco:2029407|2027": [
+"ok",
+"1 year"
+],
+"wd:intel:JR0289686|2027": [
+"reject",
+"asks for 3+ years"
+],
+"wd:intel:JR0288109|2027": [
+"reject",
+"asks for 3+ years"
+],
+"wd:hpe:1217653|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:zebra:JR104014|2027": [
+"unclear",
+"asks for 8+ years but says it can be waived"
+],
+"wd:thomsonreuters:JREQ205417|2027": [
+"reject",
+"asks for 3+ years"
+],
+"wd:statestreet:R-801562|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:citi:261002145|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:citi:261006936|2027": [
+"reject",
+"asks for 4+ years"
+],
+"wd:citi:261009313|2027": [
+"reject",
+"asks for 5+ years"
 ]
 }

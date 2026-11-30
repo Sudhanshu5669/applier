@@ -861,3 +861,8 @@ stopped a duplicate submission.
 - 7 applications submitted from the Sheet (Live 345, 346, 356, 361, 362, 365, 370); Sheets connector off, so Applied by is not marked yet.
 - Referral drafts made privately (Gmail drafts and LinkedIn texts, nothing sent); no Sheet referral cells touched.
 - Lookup-site notes added to `linkedin.md`.
+
+## 2026-11-30 (18:00 IST watcher run)
+- Workday via curl worked (66 boards, 358 requests, 0 PAUSED); 193 boards scanned, 1 error (Thoughtworks Greenhouse 404, board gone). Scan: 9 new, 5 closed. Sheet: Live rows 371-374 added (Cisco Data Engineer, Qualcomm Associate Engineer, State Street Tech Early Career: Abhinav only; Nielsen AI/ML Data Scientist I: both), Salesforce MTS Backend (206) and Zebra Software Engineer, I (275) set back to Open, 4 set Closed (rows 347, 350, 356, 368), 10 Changelog rows. Review list: AMD Compiler Optimization Engineer and Zebra Enterprise Systems Analyst Advisor rejected.
+- Inbox: 7 threads, all already handled, no updates; no prep notes. Digest sent (1 role: Nielsen). Hackathons/news skipped (evening run); web_checks not rotated.
+- Detached HEAD: push with `git push origin HEAD:main`.
