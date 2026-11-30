@@ -856,3 +856,8 @@ stopped a duplicate submission.
 - Workday via curl worked (66 boards, 347 requests, 0 PAUSED); 193 boards scanned, 1 error (Thoughtworks Greenhouse 404, board gone). Scan: 0 new, 6 closed; Live rows 265, 276, 303, 353 (State Street, Citi, JPMorgan, Visa) set Closed, Changelog appended; Akamai/JioStar not open in Sheet. Review list empty.
 - Inbox: 7 threads, all already handled, no updates; no prep notes. Digest sent (3 hackathons; news searches returned only old/aggregator items). Yamaha careers 503; web_checks not rotated.
 - Detached HEAD: push with `git push origin HEAD:main`.
+
+## 2026-11-30 (one member's machine: /apply + /referrals)
+- 7 applications submitted from the Sheet (Live 345, 346, 356, 361, 362, 365, 370); Sheets connector off, so Applied by is not marked yet.
+- Referral drafts made privately (Gmail drafts and LinkedIn texts, nothing sent); no Sheet referral cells touched.
+- Lookup-site notes added to `linkedin.md`.

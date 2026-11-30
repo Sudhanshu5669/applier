@@ -159,3 +159,12 @@ Notes on LinkedIn's pages, learned while finding referral contacts. Nothing pers
 - A LinkedIn tab left in the background can stop answering screenshots and scripts for minutes; ask the person to keep it
   in front.
 - Flex (flex.one) is `linkedin.com/company/flex-super-app/`; a plain search for "Flex" returns unrelated companies.
+
+- Lookup sites (2026-11-30): Snov returns only initials/first-name guesses for Qualcomm (`rohit@`, `rm@qualcomm.com`): don't
+  use them. Apollo's Qualcomm India addresses are `<first><last initial>@qti.qualcomm.com` (verified). RocketReach free
+  gave 3 Cisco reveals (work `<user>@cisco.com` grade A plus personal gmail) before "out of lookups". Snov's "Get personalized
+  advice" popup closes only with dispatched mousedown/mouseup/click on `.sales-consultation-popup__close`.
+- FamPay staff don't match `keywords=<name> FamPay` on LinkedIn (headlines say "Fam" / "@FamByTrio"); search name + job title.
+- Gmail bulk drafts: one script per draft (Compose, To via execCommand insertText + Enter, subject, body, resume via a
+  DataTransfer on the compose's `input[type=file]`, wait for the attachment name, then `[aria-label="Save & close"]`) made
+  14 drafts with no misfires. Load the PDF once through a temporary page `input[type=file]` + file_upload.

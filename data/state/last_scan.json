@@ -1,125 +1,7 @@
 {
  "date": "2026-11-30",
  "new": [],
- "closed": [
-  {
-   "id": "wd:jiostar:JR12520",
-   "title": "Intern- On Platform Storefront Merchandising",
-   "location": "Bengaluru",
-   "url": "https://jiostar.wd102.myworkdayjobs.com/en-US/JioStar/job/Bengaluru/Intern_JR12520",
-   "posted": "Posted 30+ Days Ago",
-   "kind": "",
-   "_ref": "/job/Bengaluru/Intern_JR12520",
-   "type": "intern",
-   "company_id": "jiostar",
-   "company": "JioStar",
-   "fits": {
-    "abhinav": "No prior experience required"
-   },
-   "last_seen": "2026-11-29",
-   "status": "closed",
-   "first_seen": "2026-11-01",
-   "closed_on": "2026-11-30"
-  },
-  {
-   "id": "wd:statestreet:R-800791",
-   "title": "Technology Early Career Entry Program",
-   "location": "Bangalore India (2 Locations)",
-   "url": "https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Bangalore-India/Technology-Early-Career-Entry-Program_R-800791",
-   "posted": "Posted 24 Days Ago",
-   "kind": "",
-   "_ref": "/job/Bangalore-India/Technology-Early-Career-Entry-Program_R-800791",
-   "type": "fulltime",
-   "company_id": "state-street",
-   "company": "State Street",
-   "fits": {
-    "abhinav": "no experience level stated"
-   },
-   "last_seen": "2026-11-29",
-   "status": "closed",
-   "first_seen": "2026-11-05",
-   "closed_on": "2026-11-30"
-  },
-  {
-   "id": "wd:citi:261008772",
-   "title": "Frontend and Backend Disputes Analyst",
-   "location": "Pune Maharashtra India",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Frontend-and-Backend-Disputes-Analyst_261008772",
-   "posted": "Posted 21 Days Ago",
-   "kind": "",
-   "_ref": "/job/Pune-Maharashtra-India/Frontend-and-Backend-Disputes-Analyst_261008772",
-   "type": "fulltime",
-   "company_id": "citi",
-   "company": "Citi",
-   "fits": {
-    "sudhanshu": "entry-level",
-    "abhinav": "entry-level"
-   },
-   "last_seen": "2026-11-29",
-   "status": "closed",
-   "first_seen": "2026-11-08",
-   "closed_on": "2026-11-30"
-  },
-  {
-   "id": "ohcm:jpmc:210809180",
-   "title": "Technology, Data and Product - India - 2027 ReEntry Program",
-   "location": "India / Bengaluru, Karnataka, India / Mumbai, Maharashtra, India / Hyderabad, Telangana, India",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809180",
-   "posted": "2026-11-16",
-   "kind": "",
-   "_ref": "210809180",
-   "type": "fulltime",
-   "company_id": "jpmorgan",
-   "company": "JPMorgan Chase",
-   "fits": {
-    "abhinav": "no experience level stated"
-   },
-   "last_seen": "2026-11-29",
-   "status": "closed",
-   "first_seen": "2026-11-17",
-   "closed_on": "2026-11-30"
-  },
-  {
-   "id": "wd:visa:REF090607W",
-   "title": "SW Engineer (Python, Kafka, GenAI; Exp: 6 months-24 months only)",
-   "location": "IN   Bengaluru India (IN - Bengaluru, India)",
-   "url": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/SW-Engineer--Python--Kafka--GenAI--Exp--6-months-24-months-only-_REF090607W",
-   "posted": "Posted 5 Days Ago",
-   "kind": "",
-   "_ref": "/job/IN---Bengaluru-India/SW-Engineer--Python--Kafka--GenAI--Exp--6-months-24-months-only-_REF090607W",
-   "type": "fulltime",
-   "company_id": "visa",
-   "company": "Visa",
-   "fits": {
-    "sudhanshu": "6 months-2 years, SW engineer",
-    "abhinav": "6 months-2 years, SW engineer"
-   },
-   "last_seen": "2026-11-29",
-   "status": "closed",
-   "first_seen": "2026-11-26",
-   "closed_on": "2026-11-30"
-  },
-  {
-   "id": "ohcm:akamai:4658",
-   "title": "Software Engineer",
-   "location": "India",
-   "url": "https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4658",
-   "posted": "2026-11-27",
-   "kind": "",
-   "_ref": "4658",
-   "type": "fulltime",
-   "company_id": "akamai",
-   "company": "Akamai",
-   "fits": {
-    "sudhanshu": "0 to 2 years",
-    "abhinav": "0 to 2 years"
-   },
-   "last_seen": "2026-11-29",
-   "status": "closed",
-   "first_seen": "2026-11-27",
-   "closed_on": "2026-11-30"
-  }
- ],
+ "closed": [],
  "open": [
   {
    "id": "gh:rubrik:8166537",
@@ -612,25 +494,6 @@
    "first_seen": "2026-10-15"
   },
   {
-   "id": "ef:paypal.com:R0138414",
-   "title": "Software Engineer, Android",
-   "location": "Bangalore, Karnataka, India",
-   "url": "https://paypal.eightfold.ai/careers/job/274922911270",
-   "posted": "2026-11-19",
-   "kind": "",
-   "_ref": 274922911270,
-   "type": "fulltime",
-   "company_id": "paypal",
-   "company": "PayPal",
-   "fits": {
-    "sudhanshu": "1 year",
-    "abhinav": "1 year"
-   },
-   "last_seen": "2026-11-30",
-   "status": "open",
-   "first_seen": "2026-11-03"
-  },
-  {
    "id": "ef:paypal.com:R0139149",
    "title": "Machine Learning Engineer, Fraud (Crypto & Debit Card)",
    "location": "Bangalore, Karnataka, India / Chennai, Tamil Nadu, India",
@@ -648,6 +511,25 @@
    "last_seen": "2026-11-30",
    "status": "open",
    "first_seen": "2026-11-21"
+  },
+  {
+   "id": "ef:paypal.com:R0138414",
+   "title": "Software Engineer, Android",
+   "location": "Bangalore, Karnataka, India",
+   "url": "https://paypal.eightfold.ai/careers/job/274922911270",
+   "posted": "2026-11-19",
+   "kind": "",
+   "_ref": 274922911270,
+   "type": "fulltime",
+   "company_id": "paypal",
+   "company": "PayPal",
+   "fits": {
+    "sudhanshu": "1 year",
+    "abhinav": "1 year"
+   },
+   "last_seen": "2026-11-30",
+   "status": "open",
+   "first_seen": "2026-11-03"
   },
   {
    "id": "ef:paypal.com:R0138963",
