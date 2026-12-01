@@ -6802,5 +6802,25 @@
 "wd:citi:261009313|2027": [
 "reject",
 "asks for 5+ years"
+],
+"ohcm:oracle:351867|2027": [
+"reject",
+"asks for 10+ years"
+],
+"ohcm:oracle:350308|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:cisco:2030800|2027": [
+"unclear",
+"asks for 2+ years but says it can be waived"
+],
+"wd:cisco:2032930|2027": [
+"ok",
+"1 year"
+],
+"wd:lowes:JR-02611378|2027": [
+"reject",
+"asks for 2+ years"
 ]
 }

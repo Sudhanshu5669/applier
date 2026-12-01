@@ -866,3 +866,8 @@ stopped a duplicate submission.
 - Workday via curl worked (66 boards, 358 requests, 0 PAUSED); 193 boards scanned, 1 error (Thoughtworks Greenhouse 404, board gone). Scan: 9 new, 5 closed. Sheet: Live rows 371-374 added (Cisco Data Engineer, Qualcomm Associate Engineer, State Street Tech Early Career: Abhinav only; Nielsen AI/ML Data Scientist I: both), Salesforce MTS Backend (206) and Zebra Software Engineer, I (275) set back to Open, 4 set Closed (rows 347, 350, 356, 368), 10 Changelog rows. Review list: AMD Compiler Optimization Engineer and Zebra Enterprise Systems Analyst Advisor rejected.
 - Inbox: 7 threads, all already handled, no updates; no prep notes. Digest sent (1 role: Nielsen). Hackathons/news skipped (evening run); web_checks not rotated.
 - Detached HEAD: push with `git push origin HEAD:main`.
+
+## 2026-12-01 (08:00 IST watcher run)
+- Workday via curl worked (66 boards, 346 requests, 0 PAUSED); 193 boards scanned, 1 error (Thoughtworks Greenhouse 404, board gone). Scan: 2 new (Cisco Cloud Engineer added to Live row 375, Abhinav only; Zebra 2027 Internship JR103480 reopened, row 315 set Open), 6 closed (Salesforce MTS Backend row 206, Google SWE II Cloud and AI Security rows 333, 336 set Closed; State Street, Target, Akamai not open in Sheet). Review list: Cisco Software Engineer 2030800 (2-4 yrs) and Oracle Autonomous DB SRE rejected. 5 Changelog rows.
+- Inbox: HPE WLAN Engineer 1217772 and 1217768 "position closed" (Live S203, S214 = Position closed 1 Dec); Franklin Templeton, Rubrik, Flex, Fam, CloudSEK, Agoda, Hevo already handled/blocked. No prep notes. Digest sent (2 updates, 3 hackathons; news: only aggregator results). web_checks not rotated (skipped this run).
+- Detached HEAD: push with `git push origin HEAD:main`.
