@@ -6822,5 +6822,85 @@
 "wd:lowes:JR-02611378|2027": [
 "reject",
 "asks for 2+ years"
+],
+"gh:purestorage:8212406|2027": [
+"unclear",
+"no experience level stated"
+],
+"jibe:amd:93202|2027": [
+"unclear",
+"no experience level stated"
+],
+"jibe:amd:101572|2027": [
+"unclear",
+"asks for 8+ years but says it can be waived"
+],
+"wd:cisco:2026986|2027": [
+"reject",
+"asks for 6+ years"
+],
+"wd:cisco:2032551|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:db:R0457571|2027": [
+"reject",
+"asks for 12+ years"
+],
+"wd:db:R0457549|2027": [
+"reject",
+"asks for 12+ years"
+],
+"wd:db:R0456227|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:db:R0441028|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:philips:595657|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:nasdaq:R0027173|2027": [
+"unclear",
+"asks for 8+ years but says it can be waived"
+],
+"wd:amat:R2632452|2027": [
+"reject",
+"asks for 8+ years"
+],
+"wd:kla:2643524|2027": [
+"unclear",
+"asks for 3+ years but says it can be waived"
+],
+"wd:equifax:J00180363|2027": [
+"reject",
+"asks for 3+ years"
+],
+"wd:barclays:JR-0000137035|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:hp:3170697|2027": [
+"reject",
+"asks for 4+ years"
+],
+"wd:boeing:JR2026524493|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:fmr:2137508|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:citi:261008093|2027": [
+"reject",
+"asks for 8+ years"
+],
+"wd:citi:261009575|2027": [
+"reject",
+"asks for 4+ years"
 ]
 }

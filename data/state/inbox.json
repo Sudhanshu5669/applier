@@ -129,7 +129,8 @@
    "1a226627786f51a4": "1a2266410d0f2a4f",
    "1a2266cf97bb4d4f": "1a2266cf97bb4d4f",
    "1a22f671fdf2e63e": "1a22f671fdf2e63e",
-   "1a22f64b9782a693": "1a22f64b9782a693"
+   "1a22f64b9782a693": "1a22f64b9782a693",
+   "1a231a6d583d98e1": "1a231a6d583d98e1"
   },
   "messages": {
    "1a18325c5b27d4ed": {
@@ -1630,6 +1631,18 @@
     "due": null,
     "detail": "position closed",
     "emailed": true,
+    "prepped": false
+   },
+   "1a231a6d583d98e1": {
+    "thread": "1a231a6d583d98e1",
+    "date": "2026-12-01",
+    "company": "TrueFoundry",
+    "role": null,
+    "job_id": "manual:truefoundry:frontend-intern",
+    "stage": "applied",
+    "due": null,
+    "detail": "",
+    "emailed": false,
     "prepped": false
    }
   },

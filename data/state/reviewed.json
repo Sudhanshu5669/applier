@@ -2644,5 +2644,50 @@
   "verdict": "reject",
   "why": "SRE, Oracle Engineered Systems expertise",
   "date": "2026-12-01"
+ },
+ "wd:db:R0456227": {
+  "verdict": "reject",
+  "why": "AVP program manager",
+  "date": "2026-12-01"
+ },
+ "wd:db:R0441028": {
+  "verdict": "reject",
+  "why": "AVP experienced full stack",
+  "date": "2026-12-01"
+ },
+ "gh:purestorage:8212406": {
+  "verdict": "reject",
+  "why": "Salesforce CRM dev, experienced",
+  "date": "2026-12-01"
+ },
+ "jibe:amd:93202": {
+  "verdict": "reject",
+  "why": "SMTS senior storage",
+  "date": "2026-12-01"
+ },
+ "jibe:amd:101572": {
+  "verdict": "reject",
+  "why": "8-12 yrs firmware",
+  "date": "2026-12-01"
+ },
+ "wd:nasdaq:R0027173": {
+  "verdict": "reject",
+  "why": "Senior Specialist",
+  "date": "2026-12-01"
+ },
+ "wd:kla:2643524": {
+  "verdict": "reject",
+  "why": "3-5 yrs AI/ML",
+  "date": "2026-12-01"
+ },
+ "wd:barclays:JR-0000137035": {
+  "verdict": "reject",
+  "why": "senior technical leader",
+  "date": "2026-12-01"
+ },
+ "wd:fmr:2137508": {
+  "verdict": "reject",
+  "why": "QA engineer",
+  "date": "2026-12-01"
  }
 }
