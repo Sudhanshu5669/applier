@@ -881,3 +881,9 @@ stopped a duplicate submission.
 - Workday PAUSED: Cloudflare challenge on curl at the first request, so 66 Workday boards were not scanned this run (no closures read from them; second scan not rerun). Other boards: 1 error (Thoughtworks Greenhouse 404, board gone). Scan: 1 new (Google SWE II YouTube, Live row 382, fits both). Review list: Microsoft Software Engineering 200069188 rejected (2+ yrs). 1 Changelog row.
 - Inbox: 6 threads, all already handled, no updates; no prep notes. Digest sent (6 roles, TrueFoundry confirmation, 6 hackathons; news: only aggregator/old results). web_checks not rotated.
 - Detached HEAD: push with `git push origin HEAD:main`.
+
+## 2026-12-02 (18:00 IST watcher run)
+- Workday PAUSED again (Cloudflare challenge on curl at the first request; 66 Workday boards not scanned, so no closures read from them). Other boards: 1 error (Thoughtworks Greenhouse 404). Scan: 0 new, 0 closed; 3 Oracle Autonomous Database SRE roles rejected. No Sheet changes.
+- Inbox: 8 threads, all already handled, no updates; no prep notes. Digest sent (5 roles). Hackathons/news skipped (evening run); web_checks not rotated.
+- Digest gotcha: `digest.py --applied` wants Job IDs, not company names. Build the file from the Sheet's Job ID column (N) for rows whose Applied by names the member (Live and Backup).
+- Detached HEAD: push with `git push origin HEAD:main`.
