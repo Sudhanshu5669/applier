@@ -887,3 +887,16 @@ stopped a duplicate submission.
 - Inbox: 8 threads, all already handled, no updates; no prep notes. Digest sent (5 roles). Hackathons/news skipped (evening run); web_checks not rotated.
 - Digest gotcha: `digest.py --applied` wants Job IDs, not company names. Build the file from the Sheet's Job ID column (N) for rows whose Applied by names the member (Live and Backup).
 - Detached HEAD: push with `git push origin HEAD:main`.
+
+## 2026-12-02 (night: Workday-only scan from a member's machine)
+- Both of today's watcher runs had Workday paused (Cloudflare challenge on curl at the first request). Run locally with
+  `APPLIER_WD_GAP=6 py -3.14 scripts/scan.py --only <all Workday ids>`: all 66 boards read, no challenge, 375 requests,
+  ~50 min. HP and Light & Wonder hit network errors and were read on the second pass (0 errors, 10 requests).
+- 8 new: 6 added as Live rows 383-388 (Mastercard SWE I x2, Cisco SE x2, Citi Apps Dev Programmer Analyst 2, Light &
+  Wonder Associate Back-End Engineer); Salesforce MTS Backend (206) and Workday AI Platforms (325) set Open.
+  5 closed: rows 275, 296, 364, 374 set Closed (Intel GPU Logic row 256 already was). 10 Changelog rows.
+- Salesforce JR350272: its description request returned HTTP 403 (Workday also sends that for removed postings), so
+  its Open state and "no experience level stated" are unconfirmed.
+- Review list: Expedia Security Engineer II and Intel Yield Engineer rejected.
+- No inbox, digest or web checks in this run; the next watcher digest should pick up the new roles.
+- `--only` leaves `last_scan.json` holding Workday results only until the next full scan.

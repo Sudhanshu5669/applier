@@ -6946,5 +6946,109 @@
 "ohcm:oracle:350290|2027": [
 "unclear",
 "no experience level stated"
+],
+"wd:mastercard:R-293577|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:mastercard:R-293578|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:expedia:R-109643|2027": [
+"unclear",
+"asks for 2+ years but says it can be waived"
+],
+"wd:expedia:R-111464|2027": [
+"reject",
+"asks for 7+ years"
+],
+"wd:cisco:2030521|2027": [
+"reject",
+"asks for 3+ years"
+],
+"wd:cisco:2031354|2027": [
+"ok",
+"1 year"
+],
+"wd:cisco:2031208|2027": [
+"ok",
+"1 year"
+],
+"wd:cisco:2030565|2027": [
+"reject",
+"asks for 3+ years"
+],
+"wd:cisco:2030911|2027": [
+"reject",
+"asks for 6+ years"
+],
+"wd:cisco:2027860|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:intel:JR0289040|2027": [
+"unclear",
+"asks for 2+ years but says it can be waived"
+],
+"wd:db:R0459887|2027": [
+"reject",
+"asks for 10+ years"
+],
+"wd:philips:593519|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:philips:595660|2027": [
+"reject",
+"asks for 6+ years"
+],
+"wd:philips:595516|2027": [
+"reject",
+"asks for 3+ years"
+],
+"wd:philips:595653|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:philips:595510|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:philips:595655|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:philips:595509|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:transunion:19042479|2027": [
+"reject",
+"asks for 7+ years"
+],
+"wd:transunion:19043488|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:transunion:19043489|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:ebay:R0077730|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:citi:261006947|2027": [
+"ok",
+"1 year"
+],
+"wd:lnw:R322951|2027": [
+"ok",
+"1 year"
+],
+"wd:hp:3170549|2027": [
+"reject",
+"asks for 7+ years"
 ]
 }
