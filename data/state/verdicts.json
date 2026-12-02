@@ -6902,5 +6902,17 @@
 "wd:citi:261009575|2027": [
 "reject",
 "asks for 4+ years"
+],
+"google:116546120816960198|2027": [
+"ok",
+"1 year"
+],
+"amazon:10618395|2027": [
+"reject",
+"asks for 3+ years"
+],
+"ef:microsoft.com:200069188|2027": [
+"unclear",
+"asks for 2+ years but says it can be waived"
 ]
 }

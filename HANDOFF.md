@@ -876,3 +876,8 @@ stopped a duplicate submission.
 - Workday via curl worked (66 boards, 370 requests, 0 PAUSED); 193 boards scanned, 1 error (Thoughtworks Greenhouse 404, board gone). Scan: 3 new, all already in Sheet (Philips Software Intern 596114 and Qualcomm Camera Firmware reopened: Live rows 364, 109 set Open; Target Facility Engineering Analyst row 296 Open, Abhinav only), 3 closed (Rubrik CPD Winter Intern row 4, Amazon Data Engineer I row 297, Zebra 2027 Internship JR103480 row 315 set Closed). 2 Changelog rows. Review list: 9 rejected (Deutsche Bank x2, Pure Storage Salesforce Dev, AMD x2, Nasdaq, KLA, Barclays, Fidelity QA).
 - Inbox: TrueFoundry application confirmed (Live S137 = Applied 1 Dec); CloudSEK/Agoda senders blocked; others already handled. No prep notes. Digest not sent (only the TrueFoundry confirmation and an already-applied Cisco role). Hackathons/news skipped (evening run); web_checks not rotated.
 - Detached HEAD: push with `git push origin HEAD:main`.
+
+## 2026-12-02 (08:00 IST watcher run)
+- Workday PAUSED: Cloudflare challenge on curl at the first request, so 66 Workday boards were not scanned this run (no closures read from them; second scan not rerun). Other boards: 1 error (Thoughtworks Greenhouse 404, board gone). Scan: 1 new (Google SWE II YouTube, Live row 382, fits both). Review list: Microsoft Software Engineering 200069188 rejected (2+ yrs). 1 Changelog row.
+- Inbox: 6 threads, all already handled, no updates; no prep notes. Digest sent (6 roles, TrueFoundry confirmation, 6 hackathons; news: only aggregator/old results). web_checks not rotated.
+- Detached HEAD: push with `git push origin HEAD:main`.

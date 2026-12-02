@@ -2689,5 +2689,10 @@
   "verdict": "reject",
   "why": "QA engineer",
   "date": "2026-12-01"
+ },
+ "ef:microsoft.com:200069188": {
+  "verdict": "reject",
+  "why": "2+ years required",
+  "date": "2026-12-02"
  }
 }
