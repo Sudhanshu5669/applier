@@ -6914,5 +6914,37 @@
 "ef:microsoft.com:200069188|2027": [
 "unclear",
 "asks for 2+ years but says it can be waived"
+],
+"amazon:10616535|2027": [
+"ok",
+"1 year"
+],
+"amazon:10601865|2027": [
+"reject",
+"asks for 3+ years"
+],
+"amazon:10596193|2027": [
+"reject",
+"asks for 3+ years"
+],
+"amazon:10564097|2027": [
+"reject",
+"asks for 3+ years"
+],
+"sr:experian:744000164753980|2027": [
+"reject",
+"asks for 4+ years"
+],
+"ohcm:oracle:351336|2027": [
+"unclear",
+"no experience level stated"
+],
+"ohcm:oracle:350520|2027": [
+"unclear",
+"no experience level stated"
+],
+"ohcm:oracle:350290|2027": [
+"unclear",
+"no experience level stated"
 ]
 }

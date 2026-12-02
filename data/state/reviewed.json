@@ -2694,5 +2694,20 @@
   "verdict": "reject",
   "why": "2+ years required",
   "date": "2026-12-02"
+ },
+ "ohcm:oracle:351336": {
+  "verdict": "reject",
+  "why": "SRE/ops role, experienced-level skills",
+  "date": "2026-12-02"
+ },
+ "ohcm:oracle:350520": {
+  "verdict": "reject",
+  "why": "SRE/ops role, experienced-level skills",
+  "date": "2026-12-02"
+ },
+ "ohcm:oracle:350290": {
+  "verdict": "reject",
+  "why": "SRE/ops role, experienced-level skills",
+  "date": "2026-12-02"
  }
 }

@@ -145,8 +145,9 @@
    "abhinav": "no experience level stated"
   },
   "last_seen": "2026-12-02",
-  "status": "open",
-  "first_seen": "2026-10-15"
+  "status": "closed",
+  "first_seen": "2026-10-15",
+  "closed_on": "2026-12-02"
  },
  "ef:qualcomm.com:3097117": {
   "id": "ef:qualcomm.com:3097117",
@@ -1941,8 +1942,9 @@
    "abhinav": "1 year"
   },
   "last_seen": "2026-12-02",
-  "status": "open",
-  "first_seen": "2026-10-16"
+  "status": "closed",
+  "first_seen": "2026-10-16",
+  "closed_on": "2026-12-02"
  },
  "ef:qualcomm.com:3096456": {
   "id": "ef:qualcomm.com:3096456",
@@ -1959,8 +1961,9 @@
    "abhinav": "no years stated; Qualcomm's entry Engineer level"
   },
   "last_seen": "2026-12-02",
-  "status": "open",
-  "first_seen": "2026-10-16"
+  "status": "closed",
+  "first_seen": "2026-10-16",
+  "closed_on": "2026-12-02"
  },
  "ef:qualcomm.com:3094022": {
   "id": "ef:qualcomm.com:3094022",
@@ -3516,8 +3519,9 @@
    "abhinav": "1 year"
   },
   "last_seen": "2026-12-02",
-  "status": "open",
-  "first_seen": "2026-11-03"
+  "status": "closed",
+  "first_seen": "2026-11-03",
+  "closed_on": "2026-12-02"
  },
  "rippling:rippling:277b7caf-3092-44a7-9e8c-45769e5a3ea5": {
   "id": "rippling:rippling:277b7caf-3092-44a7-9e8c-45769e5a3ea5",
@@ -4631,8 +4635,9 @@
    "abhinav": "1 year"
   },
   "last_seen": "2026-12-02",
-  "status": "open",
-  "first_seen": "2026-11-18"
+  "status": "closed",
+  "first_seen": "2026-11-18",
+  "closed_on": "2026-12-02"
  },
  "amazon:10594150": {
   "id": "amazon:10594150",
@@ -4649,8 +4654,9 @@
    "abhinav": "1 year"
   },
   "last_seen": "2026-12-02",
-  "status": "open",
-  "first_seen": "2026-11-18"
+  "status": "closed",
+  "first_seen": "2026-11-18",
+  "closed_on": "2026-12-02"
  },
  "lever:hevodata:4eccaf98-ba19-42ea-b040-e0976d4dadfe": {
   "id": "lever:hevodata:4eccaf98-ba19-42ea-b040-e0976d4dadfe",
@@ -5929,8 +5935,9 @@
    "abhinav": "no experience level stated"
   },
   "last_seen": "2026-12-02",
-  "status": "open",
-  "first_seen": "2026-11-30"
+  "status": "closed",
+  "first_seen": "2026-11-30",
+  "closed_on": "2026-12-02"
  },
  "wd:cisco:2029407": {
   "id": "wd:cisco:2029407",
@@ -6015,6 +6022,24 @@
   "type": "fulltime",
   "company_id": "google",
   "company": "Google",
+  "fits": {
+   "sudhanshu": "1 year",
+   "abhinav": "1 year"
+  },
+  "last_seen": "2026-12-02",
+  "status": "open",
+  "first_seen": "2026-12-02"
+ },
+ "amazon:10616535": {
+  "id": "amazon:10616535",
+  "title": "Software Development Engineer - Contractor, RoW SC Tech",
+  "location": "Gurugram, Haryana, IND",
+  "url": "https://www.amazon.jobs/en/jobs/10616535/software-development-engineer-contractor-row-sc-tech",
+  "posted": "November 30, 2026",
+  "kind": "full-time",
+  "type": "fulltime",
+  "company_id": "amazon",
+  "company": "Amazon",
   "fits": {
    "sudhanshu": "1 year",
    "abhinav": "1 year"
