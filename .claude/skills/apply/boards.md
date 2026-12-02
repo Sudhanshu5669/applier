@@ -469,3 +469,12 @@ General:
   Flex's form (jobs.lever.co/Flex) has no location or work-authorization questions, only contact, location and links.
 - CloudSEK (Greenhouse job-boards): two required Yes/No dropdowns, Bangalore office 4 days a week and joining immediately.
 - Matrice AI intern Google Form (5 pages, file upload) asks applicants to answer without AI help: leave it to the person.
+
+## Notes from 2026-12-02
+- Mastercard: `<job url>/apply/useMyLastApplication` carries details and the last resume into the new application
+  (delete the old file on My Experience if uploading a new one; the prefilled phone number can be mangled, retype it).
+  Voluntary Disclosures once failed with "Something went wrong (VPS|...)": reopening `<job url>/apply` kept the draft;
+  click through with `[data-automation-id=pageFooterNextButton]`.
+- Unstop listings that point off-site: "Apply" only opens the employer's page and asks "Did you apply?". Check that
+  page exists before treating the role as open.
+- UBS graduate board (`jobs.ubs.com/TGnewUI/Search/Home/Home?partnerid=25008&siteid=5131`) loads; search by location.

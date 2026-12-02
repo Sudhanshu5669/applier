@@ -1478,5 +1478,98 @@
    "abhinav": "0.6-1 yr frontend, found by hand 2026-11-26",
    "sudhanshu": "0.6-1 yr frontend, found by hand 2026-11-26"
   }
+ },
+ {
+  "id": "manual:alaan:sde-intern-64954",
+  "company_id": "alaan",
+  "company": "Alaan",
+  "title": "SDE Intern",
+  "location": "Bengaluru",
+  "url": "https://careers.kula.ai/alaan/64954-sde-intern",
+  "type": "intern",
+  "status": "open",
+  "first_seen": "2026-12-01",
+  "note": "Saved in TryElip. 6-month to 1-year hybrid (3 days/week) internship in Bengaluru; currently pursuing Bachelor's in CS/Eng.",
+  "fits": {
+   "sudhanshu": "0 yrs / currently pursuing Bachelor's",
+   "abhinav": "0 yrs / currently pursuing Bachelor's"
+  }
+ },
+ {
+  "id": "manual:newspace:intern-software-development-144497",
+  "company_id": "newspace",
+  "company": "NewSpace Research and Technologies",
+  "title": "Intern - Software Development",
+  "location": "Bangalore",
+  "url": "https://newspace.keka.com/careers/jobdetails/144497",
+  "type": "intern",
+  "status": "open",
+  "first_seen": "2026-12-01",
+  "note": "Saved in TryElip. 0 years, Qt/QML skillset.",
+  "fits": {
+   "sudhanshu": "0 years",
+   "abhinav": "0 years"
+  }
+ },
+ {
+  "id": "manual:microsoft:software-developer-indeed",
+  "company_id": "microsoft",
+  "company": "Microsoft",
+  "title": "Software Developer",
+  "location": "Remote",
+  "url": "https://in.indeed.com/job/software-developer-d006501f7a9f15a7",
+  "type": "fulltime",
+  "status": "open",
+  "first_seen": "2026-12-01",
+  "note": "Saved in TryElip (Indeed). 0-2 years; fresh graduates and up to 2 yrs welcome.",
+  "fits": {
+   "sudhanshu": "0-2 yrs, freshers welcome",
+   "abhinav": "0-2 yrs, freshers welcome"
+  }
+ },
+ {
+  "id": "manual:visa:software-engineer-internship-unstop-1819764",
+  "company_id": "visa",
+  "company": "Visa Inc.",
+  "title": "Software Engineer Internship",
+  "location": "Bangalore",
+  "url": "https://unstop.com/internships/software-engineer-internship-visa-inc-1819764",
+  "type": "intern",
+  "status": "closed",
+  "first_seen": "2026-12-01",
+  "note": "Saved in TryElip (Unstop). Undergraduate/postgraduate engineering students.",
+  "fits": {
+   "sudhanshu": "student internship",
+   "abhinav": "student internship"
+  }
+ },
+ {
+  "id": "manual:akamai:software-engineer-4495820737",
+  "company_id": "akamai",
+  "company": "Akamai Technologies",
+  "title": "Software Engineer",
+  "location": "Bengaluru",
+  "url": "https://www.linkedin.com/jobs/view/software-engineer-at-akamai-technologies-4495820737",
+  "type": "fulltime",
+  "status": "closed",
+  "closed_on": "2026-12-01",
+  "first_seen": "2026-12-01",
+  "note": "Saved in TryElip. LinkedIn says Not currently accepting applications.",
+  "fits": {
+   "sudhanshu": "0-2 yrs"
+  }
+ },
+ {
+  "id": "manual:appliedmaterials:sw-applications-engineer-r2625151",
+  "company_id": "applied-materials",
+  "company": "Applied Materials",
+  "title": "SW Applications Engineer",
+  "location": "Mumbai",
+  "url": "https://amat.wd1.myworkdayjobs.com/en-US/External/job/MumbaiIND/SW-Applications-Engineer_R2625151",
+  "type": "fulltime",
+  "status": "open",
+  "first_seen": "2026-12-01",
+  "note": "Saved in TryElip. Requires 2-5 years in semiconductor process and defectivity.",
+  "fits": {}
  }
 ]

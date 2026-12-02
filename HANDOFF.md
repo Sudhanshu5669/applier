@@ -900,3 +900,11 @@ stopped a duplicate submission.
 - Review list: Expedia Security Engineer II and Intel Yield Engineer rejected.
 - No inbox, digest or web checks in this run; the next watcher digest should pick up the new roles.
 - `--only` leaves `last_scan.json` holding Workday results only until the next full scan.
+
+## 2026-12-02 (night: /apply run from a member's machine)
+- 2 applications submitted (recorded in `Applied by`). Rows 206 (Salesforce JR350272), 353 (Visa REF090607W) and 379
+  (Visa intern via Unstop, also closed in `manual_jobs.json`) set Closed: the employer pages no longer exist.
+- Row 378 (`manual:microsoft:software-developer-indeed`): the Indeed page shows INR 3.75 LPA, remote; it looks unlikely
+  to be Microsoft's own posting. Check it before sending anyone's resume.
+- UBS graduate board lists no Pune roles; Cisco careers search shows nothing for UHR / 2027; Deutsche Bank unchecked.
+- Committed the manual job entries left uncommitted by an earlier session.
