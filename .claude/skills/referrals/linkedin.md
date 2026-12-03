@@ -173,3 +173,7 @@ Notes on LinkedIn's pages, learned while finding referral contacts. Nothing pers
   mutual connection, so it shows which 1st-degree connection can introduce you to whom. Re-run it after the person makes new
   connections: a connection made two days earlier was the mutual to five Zebra Bengaluru engineers/managers. Engineers there
   rarely list an email (0 of 6), but the mutual's Contact info does, so the draft is an intro ask to the mutual.
+- Sending invites (2026-12-03): in the `preload/custom-invite` dialog the send button is `button[aria-label="Send invitation"]`;
+  a script click works in background tabs (check the textarea text first). The dialog can take a few seconds to close.
+  Confirm on `mynetwork/invitation-manager/sent/`: the "People N" count is reliable, but the list loads only the newest
+  names at first. Many invite dialogs can be prepared in parallel tabs for the person to review before sending.
