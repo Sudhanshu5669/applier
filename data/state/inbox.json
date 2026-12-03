@@ -133,7 +133,8 @@
    "1a231a6d583d98e1": "1a231a6d583d98e1",
    "1a237cc1ad43c363": "1a237cc1ad43c363",
    "1a236efe9809b068": "1a236efe9809b068",
-   "1a23711175bdd569": "1a2371431b7c1793"
+   "1a23711175bdd569": "1a2371431b7c1793",
+   "1a23b7d4521f26e3": "1a23b7d4521f26e3"
   },
   "messages": {
    "1a18325c5b27d4ed": {
@@ -1693,6 +1694,18 @@
     "stage": "applied",
     "due": null,
     "detail": "",
+    "emailed": true,
+    "prepped": false
+   },
+   "1a23b7d4521f26e3": {
+    "thread": "1a23b7d4521f26e3",
+    "date": "2026-12-03",
+    "company": "HackerRank",
+    "role": "Software Development Engineer Intern",
+    "job_id": null,
+    "stage": "rejected",
+    "due": null,
+    "detail": "After assessment",
     "emailed": true,
     "prepped": false
    }

@@ -1,26 +1,6 @@
 {
  "date": "2026-12-03",
- "new": [
-  {
-   "id": "ohcm:ti:25020450",
-   "title": "AI/ML Engineer",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020450",
-   "posted": "2026-12-02",
-   "kind": "",
-   "_ref": "25020450",
-   "type": "fulltime",
-   "company_id": "texas-instruments",
-   "company": "Texas Instruments",
-   "fits": {
-    "sudhanshu": "AI/ML Engineer, JD is a template with XX placeholders, no level stated, nothing senior",
-    "abhinav": "AI/ML Engineer, JD is a template with XX placeholders, no level stated, nothing senior"
-   },
-   "last_seen": "2026-12-03",
-   "status": "open",
-   "first_seen": "2026-12-03"
-  }
- ],
+ "new": [],
  "closed": [],
  "open": [
   {
@@ -60,40 +40,23 @@
    "first_seen": "2026-10-15"
   },
   {
-   "id": "ef:qualcomm.com:3096628",
-   "title": "Automotive Display Software Engineer",
-   "location": "Bangalore, India",
-   "url": "https://careers.qualcomm.com/careers/job/446721164775",
-   "posted": "2026-10-23",
+   "id": "ef:qualcomm.com:3094022",
+   "title": "2027 Campus Hire_Engineer_SW",
+   "location": "Hyderabad, Telangāna, India",
+   "url": "https://careers.qualcomm.com/careers/job/446719783573",
+   "posted": "2026-09-09",
    "kind": "",
-   "_ref": 446721164775,
+   "_ref": 446719783573,
    "type": "fulltime",
    "company_id": "qualcomm",
    "company": "Qualcomm",
    "fits": {
-    "abhinav": "1 year"
+    "sudhanshu": "no experience level stated",
+    "abhinav": "no experience level stated"
    },
    "last_seen": "2026-12-03",
    "status": "open",
-   "first_seen": "2026-10-23"
-  },
-  {
-   "id": "ef:qualcomm.com:3097117",
-   "title": "WLAN- Engineer",
-   "location": "Bangalore, India",
-   "url": "https://careers.qualcomm.com/careers/job/446721334036",
-   "posted": "2026-09-30",
-   "kind": "",
-   "_ref": 446721334036,
-   "type": "fulltime",
-   "company_id": "qualcomm",
-   "company": "Qualcomm",
-   "fits": {
-    "abhinav": "1 year"
-   },
-   "last_seen": "2026-12-03",
-   "status": "open",
-   "first_seen": "2026-10-15"
+   "first_seen": "2026-10-16"
   },
   {
    "id": "ef:qualcomm.com:3088862",
@@ -114,32 +77,13 @@
    "first_seen": "2026-10-16"
   },
   {
-   "id": "ef:qualcomm.com:3094022",
-   "title": "2027 Campus Hire_Engineer_SW",
+   "id": "ef:qualcomm.com:3098955",
+   "title": "Engineer",
    "location": "Hyderabad, Telangāna, India",
-   "url": "https://careers.qualcomm.com/careers/job/446719783573",
-   "posted": "2026-09-09",
+   "url": "https://careers.qualcomm.com/careers/job/446722076274",
+   "posted": "2026-11-13",
    "kind": "",
-   "_ref": 446719783573,
-   "type": "fulltime",
-   "company_id": "qualcomm",
-   "company": "Qualcomm",
-   "fits": {
-    "sudhanshu": "no experience level stated",
-    "abhinav": "no experience level stated"
-   },
-   "last_seen": "2026-12-03",
-   "status": "open",
-   "first_seen": "2026-10-16"
-  },
-  {
-   "id": "ef:qualcomm.com:3096962",
-   "title": "Engineer- Modem Development",
-   "location": "Hyderabad, Telangāna, India",
-   "url": "https://careers.qualcomm.com/careers/job/446721275984",
-   "posted": "2026-11-16",
-   "kind": "",
-   "_ref": 446721275984,
+   "_ref": 446722076274,
    "type": "fulltime",
    "company_id": "qualcomm",
    "company": "Qualcomm",
@@ -148,7 +92,80 @@
    },
    "last_seen": "2026-12-03",
    "status": "open",
-   "first_seen": "2026-10-16"
+   "first_seen": "2026-11-13"
+  },
+  {
+   "id": "ef:qualcomm.com:3098178",
+   "title": "Associate Engineer",
+   "location": "Bangalore, India",
+   "url": "https://careers.qualcomm.com/careers/job/446721997186",
+   "posted": "2026-11-12",
+   "kind": "",
+   "_ref": 446721997186,
+   "type": "fulltime",
+   "company_id": "qualcomm",
+   "company": "Qualcomm",
+   "fits": {
+    "abhinav": "no experience level stated"
+   },
+   "last_seen": "2026-12-03",
+   "status": "open",
+   "first_seen": "2026-11-12"
+  },
+  {
+   "id": "ef:qualcomm.com:3098386",
+   "title": "Associate Engineer - WLAN Firmware",
+   "location": "Bangalore, India",
+   "url": "https://careers.qualcomm.com/careers/job/446721778413",
+   "posted": "2026-10-30",
+   "kind": "",
+   "_ref": 446721778413,
+   "type": "fulltime",
+   "company_id": "qualcomm",
+   "company": "Qualcomm",
+   "fits": {
+    "abhinav": "no experience level stated"
+   },
+   "last_seen": "2026-12-03",
+   "status": "open",
+   "first_seen": "2026-10-30"
+  },
+  {
+   "id": "ef:qualcomm.com:3099399",
+   "title": "DSP Systems Engineer",
+   "location": "Hyderabad, Telangāna, India",
+   "url": "https://careers.qualcomm.com/careers/job/446722206529",
+   "posted": "2026-11-26",
+   "kind": "",
+   "_ref": 446722206529,
+   "type": "fulltime",
+   "company_id": "qualcomm",
+   "company": "Qualcomm",
+   "fits": {
+    "abhinav": "New grads"
+   },
+   "last_seen": "2026-12-03",
+   "status": "open",
+   "first_seen": "2026-11-26"
+  },
+  {
+   "id": "ef:qualcomm.com:3098518",
+   "title": "CPU Software Engineer",
+   "location": "Bangalore, India",
+   "url": "https://careers.qualcomm.com/careers/job/446722234783",
+   "posted": "2026-11-24",
+   "kind": "",
+   "_ref": 446722234783,
+   "type": "fulltime",
+   "company_id": "qualcomm",
+   "company": "Qualcomm",
+   "fits": {
+    "sudhanshu": "1 year",
+    "abhinav": "1 year"
+   },
+   "last_seen": "2026-12-03",
+   "status": "open",
+   "first_seen": "2026-11-20"
   },
   {
    "id": "ef:qualcomm.com:3086600",
@@ -187,22 +204,76 @@
    "first_seen": "2026-10-15"
   },
   {
-   "id": "ef:qualcomm.com:3099399",
-   "title": "DSP Systems Engineer",
-   "location": "Hyderabad, Telangāna, India",
-   "url": "https://careers.qualcomm.com/careers/job/446722206529",
-   "posted": "2026-11-26",
+   "id": "ef:qualcomm.com:3097764",
+   "title": "CPU - Engineer",
+   "location": "Bangalore, India",
+   "url": "https://careers.qualcomm.com/careers/job/446722024119",
+   "posted": "2026-11-24",
    "kind": "",
-   "_ref": 446722206529,
+   "_ref": 446722024119,
    "type": "fulltime",
    "company_id": "qualcomm",
    "company": "Qualcomm",
    "fits": {
-    "abhinav": "New grads"
+    "abhinav": "1 year"
    },
    "last_seen": "2026-12-03",
    "status": "open",
-   "first_seen": "2026-11-26"
+   "first_seen": "2026-11-20"
+  },
+  {
+   "id": "ef:qualcomm.com:3096962",
+   "title": "Engineer- Modem Development",
+   "location": "Hyderabad, Telangāna, India",
+   "url": "https://careers.qualcomm.com/careers/job/446721275984",
+   "posted": "2026-11-16",
+   "kind": "",
+   "_ref": 446721275984,
+   "type": "fulltime",
+   "company_id": "qualcomm",
+   "company": "Qualcomm",
+   "fits": {
+    "abhinav": "1 year"
+   },
+   "last_seen": "2026-12-03",
+   "status": "open",
+   "first_seen": "2026-10-16"
+  },
+  {
+   "id": "ef:qualcomm.com:3097117",
+   "title": "WLAN- Engineer",
+   "location": "Bangalore, India",
+   "url": "https://careers.qualcomm.com/careers/job/446721334036",
+   "posted": "2026-09-30",
+   "kind": "",
+   "_ref": 446721334036,
+   "type": "fulltime",
+   "company_id": "qualcomm",
+   "company": "Qualcomm",
+   "fits": {
+    "abhinav": "1 year"
+   },
+   "last_seen": "2026-12-03",
+   "status": "open",
+   "first_seen": "2026-10-15"
+  },
+  {
+   "id": "ef:qualcomm.com:3096628",
+   "title": "Automotive Display Software Engineer",
+   "location": "Bangalore, India",
+   "url": "https://careers.qualcomm.com/careers/job/446721164775",
+   "posted": "2026-10-23",
+   "kind": "",
+   "_ref": 446721164775,
+   "type": "fulltime",
+   "company_id": "qualcomm",
+   "company": "Qualcomm",
+   "fits": {
+    "abhinav": "1 year"
+   },
+   "last_seen": "2026-12-03",
+   "status": "open",
+   "first_seen": "2026-10-23"
   },
   {
    "id": "ef:qualcomm.com:3095439",
@@ -241,114 +312,22 @@
    "first_seen": "2026-10-16"
   },
   {
-   "id": "ef:qualcomm.com:3098178",
+   "id": "ef:qualcomm.com:3099872",
    "title": "Associate Engineer",
    "location": "Bangalore, India",
-   "url": "https://careers.qualcomm.com/careers/job/446721997186",
-   "posted": "2026-11-12",
+   "url": "https://careers.qualcomm.com/careers/job/446722449458",
+   "posted": "2026-12-03",
    "kind": "",
-   "_ref": 446721997186,
+   "_ref": 446722449458,
    "type": "fulltime",
    "company_id": "qualcomm",
    "company": "Qualcomm",
    "fits": {
-    "abhinav": "no experience level stated"
+    "abhinav": "0 to 2 years"
    },
    "last_seen": "2026-12-03",
    "status": "open",
-   "first_seen": "2026-11-12"
-  },
-  {
-   "id": "ef:qualcomm.com:3097764",
-   "title": "CPU - Engineer",
-   "location": "Bangalore, India",
-   "url": "https://careers.qualcomm.com/careers/job/446722024119",
-   "posted": "2026-11-24",
-   "kind": "",
-   "_ref": 446722024119,
-   "type": "fulltime",
-   "company_id": "qualcomm",
-   "company": "Qualcomm",
-   "fits": {
-    "abhinav": "1 year"
-   },
-   "last_seen": "2026-12-03",
-   "status": "open",
-   "first_seen": "2026-11-20"
-  },
-  {
-   "id": "ef:qualcomm.com:3098518",
-   "title": "CPU Software Engineer",
-   "location": "Bangalore, India",
-   "url": "https://careers.qualcomm.com/careers/job/446722234783",
-   "posted": "2026-11-24",
-   "kind": "",
-   "_ref": 446722234783,
-   "type": "fulltime",
-   "company_id": "qualcomm",
-   "company": "Qualcomm",
-   "fits": {
-    "sudhanshu": "1 year",
-    "abhinav": "1 year"
-   },
-   "last_seen": "2026-12-03",
-   "status": "open",
-   "first_seen": "2026-11-20"
-  },
-  {
-   "id": "ef:qualcomm.com:3098386",
-   "title": "Associate Engineer - WLAN Firmware",
-   "location": "Bangalore, India",
-   "url": "https://careers.qualcomm.com/careers/job/446721778413",
-   "posted": "2026-10-30",
-   "kind": "",
-   "_ref": 446721778413,
-   "type": "fulltime",
-   "company_id": "qualcomm",
-   "company": "Qualcomm",
-   "fits": {
-    "abhinav": "no experience level stated"
-   },
-   "last_seen": "2026-12-03",
-   "status": "open",
-   "first_seen": "2026-10-30"
-  },
-  {
-   "id": "ef:qualcomm.com:3098955",
-   "title": "Engineer",
-   "location": "Hyderabad, Telangāna, India",
-   "url": "https://careers.qualcomm.com/careers/job/446722076274",
-   "posted": "2026-11-13",
-   "kind": "",
-   "_ref": 446722076274,
-   "type": "fulltime",
-   "company_id": "qualcomm",
-   "company": "Qualcomm",
-   "fits": {
-    "abhinav": "1 year"
-   },
-   "last_seen": "2026-12-03",
-   "status": "open",
-   "first_seen": "2026-11-13"
-  },
-  {
-   "id": "ef:microsoft.com:200064597",
-   "title": "Software Engineering",
-   "location": "India, Multiple Locations, Multiple Locations",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557050388",
-   "posted": "2026-10-29",
-   "kind": "",
-   "_ref": 1970393557050388,
-   "type": "fulltime",
-   "company_id": "microsoft",
-   "company": "Microsoft",
-   "fits": {
-    "sudhanshu": "SWE, learn-under-guidance, 1+ yr preferred only",
-    "abhinav": "SWE, learn-under-guidance, 1+ yr preferred only"
-   },
-   "last_seen": "2026-12-03",
-   "status": "open",
-   "first_seen": "2026-10-29"
+   "first_seen": "2026-12-03"
   },
   {
    "id": "gh:hackerrank:8229735",
@@ -407,18 +386,19 @@
    "first_seen": "2026-11-25"
   },
   {
-   "id": "ohcm:oracle:351385",
-   "title": "Advanced Services Engineer 1",
-   "location": "India",
-   "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351385",
-   "posted": "2026-11-25",
+   "id": "ef:paypal.com:R0138639",
+   "title": "Software Engineer",
+   "location": "Bangalore, Karnataka, India",
+   "url": "https://paypal.eightfold.ai/careers/job/274923513430",
+   "posted": "2026-12-03",
    "kind": "",
-   "_ref": "351385",
+   "_ref": 274923513430,
    "type": "fulltime",
-   "company_id": "oracle",
-   "company": "Oracle",
+   "company_id": "paypal",
+   "company": "PayPal",
    "fits": {
-    "abhinav": "no experience level stated"
+    "sudhanshu": "1 year",
+    "abhinav": "1 year"
    },
    "last_seen": "2026-12-03",
    "status": "open",
@@ -440,25 +420,6 @@
    "last_seen": "2026-12-03",
    "status": "open",
    "first_seen": "2026-11-23"
-  },
-  {
-   "id": "google:101733892083327686",
-   "title": "Software Engineer II, Full Stack",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://www.google.com/about/careers/applications/jobs/results/101733892083327686-software-engineer-ii-full-stack",
-   "posted": "2026-11-27",
-   "kind": "",
-   "early": true,
-   "type": "fulltime",
-   "company_id": "google",
-   "company": "Google",
-   "fits": {
-    "sudhanshu": "1 year",
-    "abhinav": "1 year"
-   },
-   "last_seen": "2026-12-03",
-   "status": "open",
-   "first_seen": "2026-11-27"
   },
   {
    "id": "google:111448128854336198",
@@ -1041,7 +1002,7 @@
    "title": "Database Engineer",
    "location": "Bengaluru, Karnataka, India",
    "url": "https://www.netradyne.com/company/careers?gh_jid=4729961005",
-   "posted": "2026-11-25",
+   "posted": "2026-12-03",
    "kind": "",
    "type": "fulltime",
    "company_id": "netradyne",
@@ -1057,6 +1018,7 @@
  "review": [],
  "errors": {
   "nvidia": "Cloudflare challenge (curl): Workday paused for the rest of this run https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs",
+  "microsoft": "HTTP 429 https://apply.careers.microsoft.com/api/pcsx/search?domain=microsoft.com&query=university&location=India&start=0",
   "adobe": "Cloudflare challenge (curl): Workday paused for the rest of this run https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs",
   "salesforce": "Cloudflare challenge (curl): Workday paused for the rest of this run https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/jobs",
   "cohesity": "Cloudflare challenge (curl): Workday paused for the rest of this run https://cohesity.wd5.myworkdayjobs.com/wday/cxs/cohesity/cohesity_careers/jobs",

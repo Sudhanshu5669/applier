@@ -7062,5 +7062,41 @@
 "ohcm:oracle:351385|2027": [
 "unclear",
 "no experience level stated"
+],
+"ashby:sarvam:f46a00ea-a25b-478d-92b9-7a2deb129f5b|2027": [
+"unclear",
+"no experience level stated"
+],
+"jibe:amd:96404|2027": [
+"unclear",
+"no experience level stated"
+],
+"ef:paypal.com:R0138639|2027": [
+"ok",
+"1 year"
+],
+"ashby:openai:bf036b23-cd23-46d0-a02f-4b1483f4698a|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:boschgroup:744000164988028|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:boschgroup:744000164987158|2027": [
+"reject",
+"asks for 3+ years"
+],
+"sr:boschgroup:744000164985698|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:boschgroup:744000164960269|2027": [
+"unclear",
+"asks for 2+ years but says it can be waived"
+],
+"ef:qualcomm.com:3099872|2027": [
+"ok",
+"0 to 2 years"
 ]
 }

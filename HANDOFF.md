@@ -914,3 +914,8 @@ stopped a duplicate submission.
 - Inbox: IsoCode Labs intern rejected (Live S73 = Rejected 2 Dec); Mastercard SWE I R-293577/R-293578 confirmed (S383-384 = Applied 2 Dec; also a referral email for R-293577). No prep notes. Digest sent (5 roles, 2 updates, 4 hackathons; news: only aggregator/old results). web_checks: Yamaha only (search found nothing current); Arcesium 429, Navi 403, Infosys 403, YMSLI and MakeMyTrip 503/timeout.
 - `sheet_rows.py` changelog lists every closed job ever dated today; write only the real changes.
 - Detached HEAD: push with `git push origin HEAD:main`.
+
+
+## 2026-12-03 (18:00 IST watcher run)
+
+Scan: PayPal SWE and Qualcomm Associate Engineer added to Live (they were missing from the Sheet after the morning commit); 8 Live rows set Closed (Google, Oracle, Amazon, TrueFoundry intern, 4 Qualcomm). 6 review-list roles rejected (Sarvam, AMD firmware, 3 Bosch, OpenAI). Workday paused again (Cloudflare challenge via curl), so Workday boards were not scanned. Microsoft got HTTP 429 and Thoughtworks Greenhouse 404 (board slug stale). Web checks: 8 companies tried, almost all blocked (403/429/500); dates rotated. Inbox: 1 new (HackerRank intern, not selected). Digest sent (Cisco, PayPal).

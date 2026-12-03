@@ -1520,7 +1520,7 @@
   "title": "Database Engineer",
   "location": "Bengaluru, Karnataka, India",
   "url": "https://www.netradyne.com/company/careers?gh_jid=4729961005",
-  "posted": "2026-11-25",
+  "posted": "2026-12-03",
   "kind": "",
   "type": "fulltime",
   "company_id": "netradyne",
@@ -5808,8 +5808,9 @@
    "abhinav": "1 year"
   },
   "last_seen": "2026-12-03",
-  "status": "open",
-  "first_seen": "2026-11-27"
+  "status": "closed",
+  "first_seen": "2026-11-27",
+  "closed_on": "2026-12-03"
  },
  "google:121182603511243462": {
   "id": "google:121182603511243462",
@@ -6181,8 +6182,9 @@
    "abhinav": "no experience level stated"
   },
   "last_seen": "2026-12-03",
-  "status": "open",
-  "first_seen": "2026-12-03"
+  "status": "closed",
+  "first_seen": "2026-12-03",
+  "closed_on": "2026-12-03"
  },
  "ohcm:ti:25020450": {
   "id": "ohcm:ti:25020450",
@@ -6198,6 +6200,43 @@
   "fits": {
    "sudhanshu": "AI/ML Engineer, JD is a template with XX placeholders, no level stated, nothing senior",
    "abhinav": "AI/ML Engineer, JD is a template with XX placeholders, no level stated, nothing senior"
+  },
+  "last_seen": "2026-12-03",
+  "status": "open",
+  "first_seen": "2026-12-03"
+ },
+ "ef:qualcomm.com:3099872": {
+  "id": "ef:qualcomm.com:3099872",
+  "title": "Associate Engineer",
+  "location": "Bangalore, India",
+  "url": "https://careers.qualcomm.com/careers/job/446722449458",
+  "posted": "2026-12-03",
+  "kind": "",
+  "_ref": 446722449458,
+  "type": "fulltime",
+  "company_id": "qualcomm",
+  "company": "Qualcomm",
+  "fits": {
+   "abhinav": "0 to 2 years"
+  },
+  "last_seen": "2026-12-03",
+  "status": "open",
+  "first_seen": "2026-12-03"
+ },
+ "ef:paypal.com:R0138639": {
+  "id": "ef:paypal.com:R0138639",
+  "title": "Software Engineer",
+  "location": "Bangalore, Karnataka, India",
+  "url": "https://paypal.eightfold.ai/careers/job/274923513430",
+  "posted": "2026-12-03",
+  "kind": "",
+  "_ref": 274923513430,
+  "type": "fulltime",
+  "company_id": "paypal",
+  "company": "PayPal",
+  "fits": {
+   "sudhanshu": "1 year",
+   "abhinav": "1 year"
   },
   "last_seen": "2026-12-03",
   "status": "open",

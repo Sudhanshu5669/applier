@@ -2724,5 +2724,35 @@
   "verdict": "ok",
   "why": "AI/ML Engineer, JD is a template with XX placeholders, no level stated, nothing senior",
   "date": "2026-12-03"
+ },
+ "ashby:sarvam:f46a00ea-a25b-478d-92b9-7a2deb129f5b": {
+  "verdict": "reject",
+  "why": "'Proven experience' and 'deep understanding' of distributed systems; no entry-level signal",
+  "date": "2026-12-03"
+ },
+ "jibe:amd:96404": {
+  "verdict": "reject",
+  "why": "embedded networking firmware, ASIC bring-up; not SDE-type",
+  "date": "2026-12-03"
+ },
+ "sr:boschgroup:744000164988028": {
+  "verdict": "reject",
+  "why": "5-7 years",
+  "date": "2026-12-03"
+ },
+ "sr:boschgroup:744000164985698": {
+  "verdict": "reject",
+  "why": "3-7 years",
+  "date": "2026-12-03"
+ },
+ "sr:boschgroup:744000164960269": {
+  "verdict": "reject",
+  "why": "platform consultant/operations, not SDE",
+  "date": "2026-12-03"
+ },
+ "ashby:openai:bf036b23-cd23-46d0-a02f-4b1483f4698a": {
+  "verdict": "reject",
+  "why": "customer-facing senior applied engineer, deep technical judgment",
+  "date": "2026-12-03"
  }
 }
