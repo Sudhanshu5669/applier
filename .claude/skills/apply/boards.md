@@ -487,3 +487,21 @@ General:
 ## Notes from 2026-12-03
 - Zebra JR104100: `useMyLastApplication` flow unchanged. "How Did You Hear": click Corporate Websites, wait ~3 s, click
   Company Career Site. Both question pages and the gender dropdown answer by index with script `.click()` and read-back.
+
+## Keka careers (`<company>.keka.com/careers`, 2026-12-04, Convin)
+- "Apply for this job" opens `/careers/applyjob/<id>`. Resume upload (hidden file input) auto-fills name (in CAPS: retype),
+  email, experience years/months, current location, experience and education cards, and a long skills list. Phone is
+  empty: pick +91 in the country select, then type the number. Gender is required.
+- The experience card's "Job Title" came back as the parser's guess and "Currently working here" unticked: fix both.
+- Optional: DOB, current/expected salary (monthly), "Available To Join (in days)", preferred location.
+- A text CAPTCHA sits above "Apply Now": the person types it. Success page: `/careers/success/<id>` "Application Submitted!".
+
+## Lever (2026-12-04, Wayground)
+- `jobs.lever.co/<co>/<id>/apply`: resume `file_upload` to `#resume-upload-input` fills name, email, location (with a
+  selectedLocation), current company and LinkedIn; phone stays empty. Custom questions are textareas named
+  `cards[...][fieldN]`. Success: `/thanks` "Application submitted!".
+
+## Workable (`apply.workable.com/<co>/j/<id>/apply/`, 2026-12-04, Richpanel)
+- Name, email and phone (+91 preselected) typed by hand; the Resume field's file input takes `file_upload` (no autofill
+  needed). Custom questions are plain textareas. Success: `?success` "Your application has been submitted successfully",
+  and a copy is emailed to the applicant.

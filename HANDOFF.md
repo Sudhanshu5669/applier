@@ -935,3 +935,8 @@ Scan: PayPal SWE and Qualcomm Associate Engineer added to Live (they were missin
   dropdowns set by script wrote wrong values; use real clicks and read back.
 - Referrals for that role: 7 profiles opened, 1 email (a mutual connection, intro ask), 3 drafts; nothing sent. linkedin.md:
   2nd-degree search shows which connection is the mutual.
+
+## 2026-12-04 /apply from a member's machine (Startuparena tab)
+- 3 applications from the new "Startuparena fresher jobs" tab (Lever, Keka, Workable); 3 skipped (experience, unpaid, not SDE).
+- Board notes added for Keka (resume parse; text CAPTCHA the person types), Lever and Workable.
+- Many Startuparena companies use Keka/Zoho/Workable and are not in data/companies.json yet.
