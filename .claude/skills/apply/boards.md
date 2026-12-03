@@ -427,6 +427,11 @@ General:
   employer, and a "never employed by Rubrik" option. School list has no Indian colleges: "Other".
 - Zebra: `useMyLastApplication` reattaches the last resume (like Visa): delete it on My Experience and upload the current one.
   On 2026-11-21 the scanner closed the nine 18 Nov intern reqs and JR103237 appeared (same title).
+- Zebra (2026-12-03): setting the Yes/No dropdowns by JS (`button.click()` then `[role=option].click()`) wrote wrong
+  values (one answer landed on the next question) and also matched the header's language/settings buttons. Use real
+  clicks: click the button by `find` ref (it scrolls to y≈350 of a 702-high viewport), then the option below it (Yes ≈ +63 px,
+  No ≈ +97 px), and read every answer back before Submit. The Review page lists all answers as text.
+  "How Did You Hear" also has Social Media > Linkedin for links that came from LinkedIn.
 - Tesla India (`hire-r1.mokahr.com/social-recruitment/tesla/100004142`): job list loads from the category page; use the
   Keyword box to find a role (the job URL is `#/job/<uuid>`). Apply needs an email-code login that creates a Moka account
   on first sign-in (the person does it).

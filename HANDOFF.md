@@ -929,3 +929,9 @@ Scan: PayPal SWE and Qualcomm Associate Engineer added to Live (they were missin
   Workday boards from a member's machine as on 2 Dec; don't try to get around the challenge.
 - One application submitted from a member's machine (a Zebra requisition not yet in the Sheet); its twin requisition
   JR104101 was posted the same day, both closing 6 Dec.
+
+## 2026-12-03 (late) /apply + /referrals from a member's machine
+- 1 application submitted (Zebra intern twin requisition JR104101, not in the Sheet yet; closes 6 Dec). boards.md: Zebra
+  dropdowns set by script wrote wrong values; use real clicks and read back.
+- Referrals for that role: 7 profiles opened, 1 email (a mutual connection, intro ask), 3 drafts; nothing sent. linkedin.md:
+  2nd-degree search shows which connection is the mutual.

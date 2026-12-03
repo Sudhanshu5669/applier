@@ -168,3 +168,8 @@ Notes on LinkedIn's pages, learned while finding referral contacts. Nothing pers
 - Gmail bulk drafts: one script per draft (Compose, To via execCommand insertText + Enter, subject, body, resume via a
   DataTransfer on the compose's `input[type=file]`, wait for the attachment name, then `[aria-label="Save & close"]`) made
   14 drafts with no misfires. Load the PDF once through a temporary page `input[type=file]` + file_upload.
+
+- 2nd-degree search `search/results/people/?keywords=<Company> <City>&network=["S"]` (2026-12-03, Zebra): each card names the
+  mutual connection, so it shows which 1st-degree connection can introduce you to whom. Re-run it after the person makes new
+  connections: a connection made two days earlier was the mutual to five Zebra Bengaluru engineers/managers. Engineers there
+  rarely list an email (0 of 6), but the mutual's Contact info does, so the draft is an intro ask to the mutual.
