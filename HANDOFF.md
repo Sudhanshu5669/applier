@@ -919,3 +919,13 @@ stopped a duplicate submission.
 ## 2026-12-03 (18:00 IST watcher run)
 
 Scan: PayPal SWE and Qualcomm Associate Engineer added to Live (they were missing from the Sheet after the morning commit); 8 Live rows set Closed (Google, Oracle, Amazon, TrueFoundry intern, 4 Qualcomm). 6 review-list roles rejected (Sarvam, AMD firmware, 3 Bosch, OpenAI). Workday paused again (Cloudflare challenge via curl), so Workday boards were not scanned. Microsoft got HTTP 429 and Thoughtworks Greenhouse 404 (board slug stale). Web checks: 8 companies tried, almost all blocked (403/429/500); dates rotated. Inbox: 1 new (HackerRank intern, not selected). Digest sent (Cisco, PayPal).
+
+## 2026-12-03 (night) Workday scanner slowed
+- Workday was paused in the last four watcher runs (2 Dec 08:00 and 18:00, 3 Dec 08:00 and 18:00): Cloudflare challenge
+  on curl. `WD_GAP` raised from 2 s to 6 s (`scripts/applier/ats.py`; scan-jobs step 2 updated: run scan.py in the
+  background, about 50 min). 6 s is what the 2 Dec local Workday-only run used with no challenge.
+- Not proven to fix the cloud runs: both 2 Dec runs and the 3 Dec 08:00 run were challenged on the very first request, which no
+  gap between requests can change. Check the next runs' `Workday:` line. If they still pause at request 1, run the
+  Workday boards from a member's machine as on 2 Dec; don't try to get around the challenge.
+- One application submitted from a member's machine (a Zebra requisition not yet in the Sheet); its twin requisition
+  JR104101 was posted the same day, both closing 6 Dec.

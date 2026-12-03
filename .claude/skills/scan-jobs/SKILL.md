@@ -12,8 +12,10 @@ and `references/sheets.md` before the first Sheet call.
 2. Run `python3 scripts/scan.py`. It prints new, closed and to-review roles and writes
    `data/state/last_scan.json`.
    Workday boards are read from their jobs API (India search, 20 postings per request) through the
-   `curl` command, one request every 2 s, in a lane of their own; every Workday board is scanned
-   each run (`--workday all`, the default). Not from sitemaps: most stop at 100 postings.
+   `curl` command, one request every 6 s (`APPLIER_WD_GAP`), in a lane of their own; every Workday
+   board is scanned each run (`--workday all`, the default). Not from sitemaps: most stop at 100 postings.
+   A full scan therefore takes about 50 minutes: start it as a background command
+   (`python3 -u scripts/scan.py`) and wait for it to finish; a foreground call times out.
    Workday sits behind Cloudflare, which answers Python's urllib with a bot challenge (sent as HTTP
    429) but lets curl through, so curl must be installed (`curl --version`). The summary line
    `Workday: N boards this run (all), ... requests via curl` says how it went. "PAUSED: Cloudflare

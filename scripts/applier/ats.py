@@ -185,7 +185,7 @@ def _workday_sites(cfg):
 # A Cloudflare challenge pauses Workday for the rest of the run at once (retrying never helps); a real
 # 429 waits WD_COOLDOWN and tries once more, and a second one pauses it too.
 WD_CLIENT = os.environ.get("APPLIER_WD_CLIENT") or ("curl" if shutil.which("curl") else "urllib")
-WD_GAP = float(os.environ.get("APPLIER_WD_GAP", 2))
+WD_GAP = float(os.environ.get("APPLIER_WD_GAP", 6))  # 2 s until 3 Dec 2026, when cloud runs kept pausing
 WD_COOLDOWN = 180
 WD_PAUSED = "Workday paused for the rest of this run"
 CHALLENGE = "Cloudflare challenge"

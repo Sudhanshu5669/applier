@@ -478,3 +478,7 @@ General:
 - Unstop listings that point off-site: "Apply" only opens the employer's page and asks "Did you apply?". Check that
   page exists before treating the role as open.
 - UBS graduate board (`jobs.ubs.com/TGnewUI/Search/Home/Home?partnerid=25008&siteid=5131`) loads; search by location.
+
+## Notes from 2026-12-03
+- Zebra JR104100: `useMyLastApplication` flow unchanged. "How Did You Hear": click Corporate Websites, wait ~3 s, click
+  Company Career Site. Both question pages and the gender dropdown answer by index with script `.click()` and read-back.
