@@ -7050,5 +7050,17 @@
 "wd:hp:3170549|2027": [
 "reject",
 "asks for 7+ years"
+],
+"amazon:10600480|2027": [
+"reject",
+"asks for 3+ years"
+],
+"ohcm:ti:25020450|2027": [
+"unclear",
+"no experience level stated"
+],
+"ohcm:oracle:351385|2027": [
+"unclear",
+"no experience level stated"
 ]
 }

@@ -908,3 +908,9 @@ stopped a duplicate submission.
   to be Microsoft's own posting. Check it before sending anyone's resume.
 - UBS graduate board lists no Pune roles; Cisco careers search shows nothing for UHR / 2027; Deutsche Bank unchecked.
 - Committed the manual job entries left uncommitted by an earlier session.
+
+## 2026-12-03 (08:00 IST watcher run)
+- Workday PAUSED a third run running (Cloudflare challenge on curl at the first request; 66 Workday boards not scanned, so no Workday closures read). Other boards: 1 error (Thoughtworks Greenhouse 404), Microsoft HTTP 429 on first scan. Scan: 2 new (Oracle Advanced Services Engineer 1, Abhinav only; TI AI/ML Engineer approved from review list, JD is a template with XX placeholders, both members), 1 closed (Google SWE II Google Cloud, Live row 367 set Closed). Amazon SDE Contractor RoW SC Tech (amazon:10616535) was missing from the Sheet and added. Live rows 389-391; 4 Changelog rows.
+- Inbox: IsoCode Labs intern rejected (Live S73 = Rejected 2 Dec); Mastercard SWE I R-293577/R-293578 confirmed (S383-384 = Applied 2 Dec; also a referral email for R-293577). No prep notes. Digest sent (5 roles, 2 updates, 4 hackathons; news: only aggregator/old results). web_checks: Yamaha only (search found nothing current); Arcesium 429, Navi 403, Infosys 403, YMSLI and MakeMyTrip 503/timeout.
+- `sheet_rows.py` changelog lists every closed job ever dated today; write only the real changes.
+- Detached HEAD: push with `git push origin HEAD:main`.

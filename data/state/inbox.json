@@ -130,7 +130,10 @@
    "1a2266cf97bb4d4f": "1a2266cf97bb4d4f",
    "1a22f671fdf2e63e": "1a22f671fdf2e63e",
    "1a22f64b9782a693": "1a22f64b9782a693",
-   "1a231a6d583d98e1": "1a231a6d583d98e1"
+   "1a231a6d583d98e1": "1a231a6d583d98e1",
+   "1a237cc1ad43c363": "1a237cc1ad43c363",
+   "1a236efe9809b068": "1a236efe9809b068",
+   "1a23711175bdd569": "1a2371431b7c1793"
   },
   "messages": {
    "1a18325c5b27d4ed": {
@@ -1644,8 +1647,56 @@
     "detail": "",
     "emailed": true,
     "prepped": false
+   },
+   "1a237cc1ad43c363": {
+    "thread": "1a237cc1ad43c363",
+    "date": "2026-12-02",
+    "company": "Mastercard",
+    "role": "Software Engineer I",
+    "job_id": "wd:mastercard:R-293577",
+    "stage": "other",
+    "due": null,
+    "detail": "Referred by an employee (referral email)",
+    "emailed": false,
+    "prepped": false
+   },
+   "1a236efe9809b068": {
+    "thread": "1a236efe9809b068",
+    "date": "2026-12-02",
+    "company": "IsoCode Labs",
+    "role": "Software Engineering Intern",
+    "job_id": "manual:isocode-labs:software-engineering-intern",
+    "stage": "rejected",
+    "due": null,
+    "detail": "Not moving ahead after task",
+    "emailed": true,
+    "prepped": false
+   },
+   "1a23711175bdd569": {
+    "thread": "1a23711175bdd569",
+    "date": "2026-12-02",
+    "company": "Mastercard",
+    "role": "Software Engineer I",
+    "job_id": "wd:mastercard:R-293577",
+    "stage": "applied",
+    "due": null,
+    "detail": "",
+    "emailed": true,
+    "prepped": false
+   },
+   "1a2371431b7c1793": {
+    "thread": "1a23711175bdd569",
+    "date": "2026-12-02",
+    "company": "Mastercard",
+    "role": "Software Engineer I",
+    "job_id": "wd:mastercard:R-293578",
+    "stage": "applied",
+    "due": null,
+    "detail": "",
+    "emailed": true,
+    "prepped": false
    }
   },
-  "checked": "2026-12-01"
+  "checked": "2026-12-03"
  }
 }
