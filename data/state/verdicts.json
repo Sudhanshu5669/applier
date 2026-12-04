@@ -7114,5 +7114,21 @@
 "ef:microsoft.com:200069297|2027": [
 "unclear",
 "asks for 4+ years but says it can be waived"
+],
+"gh:rubrik:8405589|2027": [
+"unclear",
+"asks for 2+ years but says it can be waived"
+],
+"jibe:amd:104574|2027": [
+"unclear",
+"asks for 2+ years but says it can be waived"
+],
+"ef:netapp.com:137162|2027": [
+"reject",
+"asks for 9+ years"
+],
+"ohcm:oracle:341673|2027": [
+"unclear",
+"no experience level stated"
 ]
 }

@@ -2769,5 +2769,20 @@
   "verdict": "reject",
   "why": "4+ years required",
   "date": "2026-12-04"
+ },
+ "gh:rubrik:8405589": {
+  "verdict": "reject",
+  "why": "2+ years required",
+  "date": "2026-12-04"
+ },
+ "ohcm:oracle:341673": {
+  "verdict": "reject",
+  "why": "network engineering, not SDE",
+  "date": "2026-12-04"
+ },
+ "jibe:amd:104574": {
+  "verdict": "reject",
+  "why": "BSP/kernel bring-up, 2-4 years",
+  "date": "2026-12-04"
  }
 }

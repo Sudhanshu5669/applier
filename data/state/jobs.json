@@ -5144,7 +5144,7 @@
   "title": "Software Engineer 1",
   "location": "Hyderabad, India",
   "url": "https://job-boards.greenhouse.io/newrelic/jobs/5467941008",
-  "posted": "2026-11-23",
+  "posted": "2026-12-04",
   "kind": "",
   "type": "fulltime",
   "company_id": "new-relic",
@@ -5153,10 +5153,9 @@
    "sudhanshu": "no experience level stated",
    "abhinav": "no experience level stated"
   },
-  "last_seen": "2026-11-23",
-  "status": "closed",
-  "first_seen": "2026-11-23",
-  "closed_on": "2026-11-24"
+  "last_seen": "2026-12-04",
+  "status": "open",
+  "first_seen": "2026-11-23"
  },
  "gh:aptportfolio:4491387002": {
   "id": "gh:aptportfolio:4491387002",
@@ -6204,8 +6203,9 @@
    "abhinav": "AI/ML Engineer, JD is a template with XX placeholders, no level stated, nothing senior"
   },
   "last_seen": "2026-12-04",
-  "status": "open",
-  "first_seen": "2026-12-03"
+  "status": "closed",
+  "first_seen": "2026-12-03",
+  "closed_on": "2026-12-04"
  },
  "ef:qualcomm.com:3099872": {
   "id": "ef:qualcomm.com:3099872",

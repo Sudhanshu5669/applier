@@ -944,3 +944,7 @@ Scan: PayPal SWE and Qualcomm Associate Engineer added to Live (they were missin
 ## 2026-12-04 (08:00 IST watcher run)
 - Workday PAUSED again (Cloudflare challenge on curl; 66 Workday boards not scanned). Other errors: Microsoft HTTP 429, Thoughtworks Greenhouse 404 (stale slug). Scan: 0 new, 2 closed (IBM Data Engineer-Data Platforms-AWS not in Sheet; Google SWE II YouTube, Live row 382 set Closed). Review list: AMD AI Performance Modeling, Oracle ADB SRE, Microsoft IC3 (4+ yrs) rejected. No Live/Backup rows added.
 - Inbox: 3 application confirmations (Zebra 2027 intern, Wayground SE intern, Richpanel Full Stack intern; none in the Sheet); Status column unchanged. No prep notes. Digest sent (3 confirmations, 2 hackathons, 1 news item from an aggregator). web_checks not rotated.
+
+## 2026-12-04 (18:00 IST watcher run)
+- Workday PAUSED again (Cloudflare challenge at the first curl request; 66 boards not scanned). Other errors: Microsoft HTTP 429, Thoughtworks Greenhouse 404 (stale slug). Scan: 1 new (New Relic Software Engineer 1, already in Live row 334), 1 closed (TI AI/ML Engineer, Live row 391 set Closed). Review list: Rubrik Enterprise Apps, Oracle Network Developer 2, AMD BSP rejected. No rows added.
+- Inbox: HackerRank SDE Intern rejected (Live S21 = Rejected 4 Dec); other threads already handled. No prep notes. Digest sent (1 update). Hackathons/news skipped (evening run); web_checks not rotated.
