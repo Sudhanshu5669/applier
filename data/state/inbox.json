@@ -134,7 +134,10 @@
    "1a237cc1ad43c363": "1a237cc1ad43c363",
    "1a236efe9809b068": "1a236efe9809b068",
    "1a23711175bdd569": "1a2371431b7c1793",
-   "1a23b7d4521f26e3": "1a23b7d4521f26e3"
+   "1a23b7d4521f26e3": "1a23b7d4521f26e3",
+   "1a23c877ecccc935": "1a23cf80ca8c68a1",
+   "1a23d2cf2a952342": "1a23d2cf2a952342",
+   "1a23d3156be94bd4": "1a23d3156be94bd4"
   },
   "messages": {
    "1a18325c5b27d4ed": {
@@ -1708,8 +1711,56 @@
     "detail": "After assessment",
     "emailed": true,
     "prepped": false
+   },
+   "1a23c877ecccc935": {
+    "thread": "1a23c877ecccc935",
+    "date": "2026-12-03",
+    "company": "Zebra Technologies",
+    "role": "2027 (6 Month) Internship - (Bengaluru) Software Engineering",
+    "job_id": null,
+    "stage": "applied",
+    "due": null,
+    "detail": "",
+    "emailed": true,
+    "prepped": false
+   },
+   "1a23cf80ca8c68a1": {
+    "thread": "1a23c877ecccc935",
+    "date": "2026-12-03",
+    "company": "Zebra Technologies",
+    "role": "2027 (6 Month) Internship - (Bengaluru) Software Engineering",
+    "job_id": null,
+    "stage": "applied",
+    "due": null,
+    "detail": "",
+    "emailed": true,
+    "prepped": false
+   },
+   "1a23d2cf2a952342": {
+    "thread": "1a23d2cf2a952342",
+    "date": "2026-12-04",
+    "company": "Wayground",
+    "role": "Software Engineer, Intern",
+    "job_id": null,
+    "stage": "applied",
+    "due": null,
+    "detail": "",
+    "emailed": true,
+    "prepped": false
+   },
+   "1a23d3156be94bd4": {
+    "thread": "1a23d3156be94bd4",
+    "date": "2026-12-04",
+    "company": "Richpanel",
+    "role": "Full Stack Developer Intern",
+    "job_id": null,
+    "stage": "applied",
+    "due": null,
+    "detail": "",
+    "emailed": true,
+    "prepped": false
    }
   },
-  "checked": "2026-12-03"
+  "checked": "2026-12-04"
  }
 }

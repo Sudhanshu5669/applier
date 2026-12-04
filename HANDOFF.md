@@ -940,3 +940,7 @@ Scan: PayPal SWE and Qualcomm Associate Engineer added to Live (they were missin
 - 3 applications from the new "Startuparena fresher jobs" tab (Lever, Keka, Workable); 3 skipped (experience, unpaid, not SDE).
 - Board notes added for Keka (resume parse; text CAPTCHA the person types), Lever and Workable.
 - Many Startuparena companies use Keka/Zoho/Workable and are not in data/companies.json yet.
+
+## 2026-12-04 (08:00 IST watcher run)
+- Workday PAUSED again (Cloudflare challenge on curl; 66 Workday boards not scanned). Other errors: Microsoft HTTP 429, Thoughtworks Greenhouse 404 (stale slug). Scan: 0 new, 2 closed (IBM Data Engineer-Data Platforms-AWS not in Sheet; Google SWE II YouTube, Live row 382 set Closed). Review list: AMD AI Performance Modeling, Oracle ADB SRE, Microsoft IC3 (4+ yrs) rejected. No Live/Backup rows added.
+- Inbox: 3 application confirmations (Zebra 2027 intern, Wayground SE intern, Richpanel Full Stack intern; none in the Sheet); Status column unchanged. No prep notes. Digest sent (3 confirmations, 2 hackathons, 1 news item from an aggregator). web_checks not rotated.

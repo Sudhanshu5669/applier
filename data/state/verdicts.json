@@ -7098,5 +7098,21 @@
 "ef:qualcomm.com:3099872|2027": [
 "ok",
 "0 to 2 years"
+],
+"ashby:tekion:9facb0be-685a-4c07-a8fe-bba63d21765c|2027": [
+"reject",
+"asks for 2+ years"
+],
+"jibe:amd:104211|2027": [
+"unclear",
+"no experience level stated"
+],
+"ohcm:oracle:352432|2027": [
+"unclear",
+"no experience level stated"
+],
+"ef:microsoft.com:200069297|2027": [
+"unclear",
+"asks for 4+ years but says it can be waived"
 ]
 }

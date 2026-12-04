@@ -2754,5 +2754,20 @@
   "verdict": "reject",
   "why": "customer-facing senior applied engineer, deep technical judgment",
   "date": "2026-12-03"
+ },
+ "jibe:amd:104211": {
+  "verdict": "reject",
+  "why": "experienced GPU architecture/performance modeling role, not SDE entry level",
+  "date": "2026-12-04"
+ },
+ "ohcm:oracle:352432": {
+  "verdict": "reject",
+  "why": "Oracle systems SRE/ops, not SDE",
+  "date": "2026-12-04"
+ },
+ "ef:microsoft.com:200069297": {
+  "verdict": "reject",
+  "why": "4+ years required",
+  "date": "2026-12-04"
  }
 }
