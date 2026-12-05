@@ -2784,5 +2784,10 @@
   "verdict": "reject",
   "why": "BSP/kernel bring-up, 2-4 years",
   "date": "2026-12-04"
+ },
+ "ohcm:amex:26016825": {
+  "verdict": "reject",
+  "why": "tech ops/support engineering, not SDE",
+  "date": "2026-12-05"
  }
 }

@@ -7130,5 +7130,29 @@
 "ohcm:oracle:341673|2027": [
 "unclear",
 "no experience level stated"
+],
+"gh:databricks:8461163002|2027": [
+"reject",
+"asks for 5+ years"
+],
+"gh:commvault:5491491008|2027": [
+"reject",
+"asks for 2+ years"
+],
+"amazon:10621187|2027": [
+"reject",
+"asks for 3+ years"
+],
+"ohcm:amex:26016825|2027": [
+"unclear",
+"no experience level stated"
+],
+"ohcm:amex:26016820|2027": [
+"reject",
+"asks for 3+ years"
+],
+"ohcm:oracle:352828|2027": [
+"unclear",
+"no experience level stated"
 ]
 }
