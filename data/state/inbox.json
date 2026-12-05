@@ -138,7 +138,9 @@
    "1a23c877ecccc935": "1a23cf80ca8c68a1",
    "1a23d2cf2a952342": "1a23d2cf2a952342",
    "1a23d3156be94bd4": "1a23d3156be94bd4",
-   "1a24081b3e5d43ae": "1a24081b3e5d43ae"
+   "1a24081b3e5d43ae": "1a24081b3e5d43ae",
+   "1a245d2feaf5a1df": "1a245d2feaf5a1df",
+   "1a245c70c03eddd9": "1a245c70c03eddd9"
   },
   "messages": {
    "1a18325c5b27d4ed": {
@@ -1772,8 +1774,32 @@
     "detail": "After assessment, not moving forward",
     "emailed": true,
     "prepped": false
+   },
+   "1a245d2feaf5a1df": {
+    "thread": "1a245d2feaf5a1df",
+    "date": "2026-12-05",
+    "company": "Oracle",
+    "role": null,
+    "job_id": null,
+    "stage": "applied",
+    "due": null,
+    "detail": "application received; role not named in subject",
+    "emailed": true,
+    "prepped": false
+   },
+   "1a245c70c03eddd9": {
+    "thread": "1a245c70c03eddd9",
+    "date": "2026-12-05",
+    "company": "Oracle",
+    "role": "Application Solution Developer 1",
+    "job_id": null,
+    "stage": "other",
+    "due": null,
+    "detail": "referral invite, apply via the link",
+    "emailed": false,
+    "prepped": false
    }
   },
-  "checked": "2026-12-04"
+  "checked": "2026-12-05"
  }
 }

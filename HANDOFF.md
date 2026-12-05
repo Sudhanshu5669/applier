@@ -952,3 +952,8 @@ Scan: PayPal SWE and Qualcomm Associate Engineer added to Live (they were missin
 ## 2026-12-05 (08:00 IST watcher run)
 - Workday PAUSED again (Cloudflare challenge at the first curl request; 66 boards not scanned). Other errors: Thoughtworks Greenhouse 404 (stale slug). Scan: 1 new (Oracle Application Solution Developer 1, both members, Live row 394), 1 closed (New Relic SE 1, row 334 already Closed). Review list: Amex Associate-Tech Ops Engineering rejected. Changelog row added.
 - Inbox: 11 threads, all already handled, no updates; no prep notes. Digest sent (1 priority role, 3 hackathons, 2 news). web_checks: Cognizant (404), Capgemini, LTIMindtree (moved to ltm.com/careers), IMC (nothing listed), Yamaha and Paytm searches (no current fresher SDE posting).
+
+## 2026-12-05 (18:00 IST watcher run)
+- Workday PAUSED again (Cloudflare challenge at the first curl request; 66 boards not scanned). Other errors: Thoughtworks Greenhouse 404 (stale slug). Scan: 0 new, 0 closed, review list empty. No Sheet rows added or closed.
+- Inbox: Oracle application confirmed and an Oracle referral invite (Application Solution Developer 1) recorded; others already handled. No prep notes. Digest sent (4 roles, 1 confirmation). Hackathons/news skipped (evening run); web_checks not rotated.
+- Note: the digest's `--applied` file must be built from the Sheet's Applied by and Job ID columns (Live: E and N; M is Notes). This run built it partly from memory of earlier applies, so a role Sudhanshu already applied to (Amazon 10580013, Mastercard R-293577) may have been listed.
