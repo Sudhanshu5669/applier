@@ -957,3 +957,6 @@ Scan: PayPal SWE and Qualcomm Associate Engineer added to Live (they were missin
 - Workday PAUSED again (Cloudflare challenge at the first curl request; 66 boards not scanned). Other errors: Thoughtworks Greenhouse 404 (stale slug). Scan: 0 new, 0 closed, review list empty. No Sheet rows added or closed.
 - Inbox: Oracle application confirmed and an Oracle referral invite (Application Solution Developer 1) recorded; others already handled. No prep notes. Digest sent (4 roles, 1 confirmation). Hackathons/news skipped (evening run); web_checks not rotated.
 - Note: the digest's `--applied` file must be built from the Sheet's Applied by and Job ID columns (Live: E and N; M is Notes). This run built it partly from memory of earlier applies, so a role Sudhanshu already applied to (Amazon 10580013, Mastercard R-293577) may have been listed.
+
+## 2026-12-06 /referrals from a member's machine
+- 1 company (IsoCode Labs): 3 profiles opened, 0 emails, 2 LinkedIn notes drafted; nothing sent. Referral cells filled on Live 73.

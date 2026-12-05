@@ -177,3 +177,6 @@ Notes on LinkedIn's pages, learned while finding referral contacts. Nothing pers
   a script click works in background tabs (check the textarea text first). The dialog can take a few seconds to close.
   Confirm on `mynetwork/invitation-manager/sent/`: the "People N" count is reliable, but the list loads only the newest
   names at first. Many invite dialogs can be prepared in parallel tabs for the person to review before sending.
+- IsoCode Labs (2026-12-06): company page is `linkedin.com/company/isocode-labs/` (search "isocodelabs" finds it as "iso codelabs").
+  Only 3 members link to the page; people search `"isocode"` finds them, `ICLabs` returns unrelated people. Post search
+  `"IsoCode Labs"` by date gives the founders' hiring post plus job-aggregator reposts, no addresses.
