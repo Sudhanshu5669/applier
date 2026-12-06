@@ -2789,5 +2789,10 @@
   "verdict": "reject",
   "why": "tech ops/support engineering, not SDE",
   "date": "2026-12-05"
+ },
+ "sr:boschgroup:744000165535449": {
+  "verdict": "reject",
+  "why": "embedded/hardware, E&C degree",
+  "date": "2026-12-06"
  }
 }

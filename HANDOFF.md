@@ -981,3 +981,7 @@ Scan: PayPal SWE and Qualcomm Associate Engineer added to Live (they were missin
 - Detached HEAD: push with `git push origin HEAD:main`.
 - Same day, full-time fresher roles from the Startuparena tab: 3 applied (Skylark Drones, SmartDocs, Toddle via Keka);
   State Street, Crowe and Broadridge early-career postings are gone from Workday; 8 skipped (degree/IIT-only/experience/closed).
+
+## 2026-12-06 (18:00 IST watcher run)
+- Workday PAUSED again (Cloudflare challenge at the first curl request; 66 boards not scanned). Other error: Thoughtworks Greenhouse 404 (stale slug). Scan: 0 new, 0 closed. Review list: Bosch Embedded SW Developer rejected. No Sheet rows added or closed.
+- Inbox: 8 threads, all already handled, no updates; no prep notes. No digest sent (nothing new once applied roles were excluded). Hackathons/news skipped (evening run); web_checks not rotated.
