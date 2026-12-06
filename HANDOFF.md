@@ -960,3 +960,10 @@ Scan: PayPal SWE and Qualcomm Associate Engineer added to Live (they were missin
 
 ## 2026-12-06 /referrals from a member's machine
 - 1 company (IsoCode Labs): 3 profiles opened, 0 emails, 2 LinkedIn notes drafted; nothing sent. Referral cells filled on Live 73.
+
+## 2026-12-06 /apply from a member's machine (Startuparena tab, stipend filter)
+- Read all 2,748 rows of the Startuparena tab: 53 SDE/AI intern rows, about 24 at startups not yet applied to. Only one
+  states a stipend near ₹40k/month (iion AI Engineering Intern, Keka, remote, ₹30-40k): 1 application submitted.
+- Stated elsewhere: Datastraw ₹6k, Acowale "10K+"; most others say nothing or "as per company standards".
+  Closed: Selah Digital, Lokal App React Native, Olyv, vecmocon Frappe. Pointo interns ask 1-2 years.
+- The tab has no pay column; Keka pages are server-rendered (curl reads the stipend), Zoho Recruit and Workable need a browser.

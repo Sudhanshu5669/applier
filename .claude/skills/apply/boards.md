@@ -495,6 +495,9 @@ General:
 - The experience card's "Job Title" came back as the parser's guess and "Currently working here" unticked: fix both.
 - Optional: DOB, current/expected salary (monthly), "Available To Join (in days)", preferred location.
 - A text CAPTCHA sits above "Apply Now": the person types it. Success page: `/careers/success/<id>` "Application Submitted!".
+- Companies add their own fields: e.g. salary asked as annual USD, hours-per-day radios, hands-on tool checkboxes,
+  and a required privacy-consent checkbox above the CAPTCHA. The uploaded file name shows with underscores for spaces.
+  The phone country `form_input` works on the hidden native select, not the visible "Select" span.
 
 ## Lever (2026-12-04, Wayground)
 - `jobs.lever.co/<co>/<id>/apply`: resume `file_upload` to `#resume-upload-input` fills name, email, location (with a
