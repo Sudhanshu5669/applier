@@ -140,7 +140,8 @@
    "1a23d3156be94bd4": "1a23d3156be94bd4",
    "1a24081b3e5d43ae": "1a24081b3e5d43ae",
    "1a245d2feaf5a1df": "1a245d2feaf5a1df",
-   "1a245c70c03eddd9": "1a245c70c03eddd9"
+   "1a245c70c03eddd9": "1a245c70c03eddd9",
+   "1a249364a895be0b": "1a249364a895be0b"
   },
   "messages": {
    "1a18325c5b27d4ed": {
@@ -1798,8 +1799,20 @@
     "detail": "referral invite, apply via the link",
     "emailed": false,
     "prepped": false
+   },
+   "1a249364a895be0b": {
+    "thread": "1a249364a895be0b",
+    "date": "2026-12-06",
+    "company": "Karya",
+    "role": null,
+    "job_id": null,
+    "stage": "applied",
+    "due": null,
+    "detail": "",
+    "emailed": true,
+    "prepped": false
    }
   },
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  }
 }

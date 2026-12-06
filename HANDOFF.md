@@ -967,3 +967,9 @@ Scan: PayPal SWE and Qualcomm Associate Engineer added to Live (they were missin
 - Stated elsewhere: Datastraw ₹6k, Acowale "10K+"; most others say nothing or "as per company standards".
   Closed: Selah Digital, Lokal App React Native, Olyv, vecmocon Frappe. Pointo interns ask 1-2 years.
 - The tab has no pay column; Keka pages are server-rendered (curl reads the stipend), Zoho Recruit and Workable need a browser.
+
+## 2026-12-06 (08:00 IST watcher run)
+- Workday PAUSED again (Cloudflare challenge at the first curl request; 66 boards not scanned, no Workday closures read). Other error: Thoughtworks Greenhouse 404 (stale slug). Scan: 0 new, 0 closed, review list empty. No Sheet rows added or closed; Status column unchanged.
+- Inbox: Karya application confirmed (not in the Sheet); 10 other threads already handled. No prep notes. Digest sent (1 confirmation, 3 hackathons; no current news found, only old aggregator results).
+- web_checks: IsoCode Labs (open, remote, ₹50k/month), Ressl AI (404), EA (already closed), Smytten (page shows nothing), Deloitte (redirect), Yamaha and Paytm searches (no current fresher SDE posting) rotated.
+- Detached HEAD: push with `git push origin HEAD:main`.
