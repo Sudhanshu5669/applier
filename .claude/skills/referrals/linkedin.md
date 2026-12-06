@@ -180,3 +180,10 @@ Notes on LinkedIn's pages, learned while finding referral contacts. Nothing pers
 - IsoCode Labs (2026-12-06): company page is `linkedin.com/company/isocode-labs/` (search "isocodelabs" finds it as "iso codelabs").
   Only 3 members link to the page; people search `"isocode"` finds them, `ICLabs` returns unrelated people. Post search
   `"IsoCode Labs"` by date gives the founders' hiring post plus job-aggregator reposts, no addresses.
+
+- Small AI startups (2026-12-06): quote the name in people search (`keywords="LucentraCode"`) to stop LinkedIn's spelling fix
+  ("Growith" becomes "growth"). Company slugs: Growith.io is `/company/growith-io/` (founder headline says "Founder CEO @ Growith"),
+  Kontxt.dev is `/company/kontxtai/` (its People page lists staff whose headlines name another employer; the `"Kontxt.dev"`
+  people search shows "Current: ... at Kontxt.dev"), Concord AI is `/company/concord-ai/` with 0 members linked (find the team through
+  the GitHub org `Get-Concord-AI` contributors), Codvo.ai is `/company/codvo/` (search "Codvo.ai" redirects to Covo AI).
+  kontxt.dev did not load in Chrome.

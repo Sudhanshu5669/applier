@@ -996,3 +996,7 @@ Scan: PayPal SWE and Qualcomm Associate Engineer added to Live (they were missin
 - Workday PAUSED again (Cloudflare challenge at the first curl request; 66 boards not scanned). Other error: Thoughtworks Greenhouse 404 (stale slug). Scan: 2 new (AlphaGrep Devops Engineer, Qualcomm Camera Firmware Engineer, both Abhinav only; Live rows 396-397), 3 closed (Amazon SDE I FinOps FP&A row 13, PayPal SE Web row 342, Oracle Application Solution Developer 1 row 394 set Closed). Review list: Qualcomm FOSS Engineer, Bosch VM Brakes BSW CAN x2 rejected. Changelog rows added.
 - Inbox: 8 threads, all already handled, no updates; no prep notes. No digest sent (nothing new). Hackathons/news skipped (evening run); web_checks not rotated.
 - Detached HEAD: push with `git push origin HEAD:main`.
+
+## 2026-12-06 /referrals from a member's machine (8 AI startups outside the Sheet)
+- 8 companies from an outreach-site list, none in the Sheet: 28 contacts named from LinkedIn search/People pages, 0 profile views, 0 emails.
+- linkedin.md: notes on Growith.io, Kontxt.dev, Concord AI pages.
