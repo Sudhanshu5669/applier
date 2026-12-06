@@ -967,6 +967,12 @@ Scan: PayPal SWE and Qualcomm Associate Engineer added to Live (they were missin
 - Stated elsewhere: Datastraw ₹6k, Acowale "10K+"; most others say nothing or "as per company standards".
   Closed: Selah Digital, Lokal App React Native, Olyv, vecmocon Frappe. Pointo interns ask 1-2 years.
 - The tab has no pay column; Keka pages are server-rendered (curl reads the stipend), Zoho Recruit and Workable need a browser.
+- Later the same day: 6 more Startuparena interns with no stated stipend applied (Karya via Greenhouse; Infilect x2, Oneture,
+  enveu, Minfy via Keka), 1 already applied (Discover Dollar), 1 skipped (CashFlo needs C#/.NET).
+- Keka: filling fields by setting the native input/select value and firing input/change/blur events works (names like
+  `firstName`, `mobilePhone.countryCode`, `gender` = 1 for Male, `workExperience.months`, `currentSalary.amount`,
+  `standardFields.availability.answer`, `candidateConsent`). Several Keka forms can be prepared in tabs and the person types
+  all CAPTCHAs in one go. A second application at the same company can get "already reviewing your application".
 
 ## 2026-12-06 (08:00 IST watcher run)
 - Workday PAUSED again (Cloudflare challenge at the first curl request; 66 boards not scanned, no Workday closures read). Other error: Thoughtworks Greenhouse 404 (stale slug). Scan: 0 new, 0 closed, review list empty. No Sheet rows added or closed; Status column unchanged.
