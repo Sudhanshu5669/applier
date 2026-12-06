@@ -979,3 +979,5 @@ Scan: PayPal SWE and Qualcomm Associate Engineer added to Live (they were missin
 - Inbox: Karya application confirmed (not in the Sheet); 10 other threads already handled. No prep notes. Digest sent (1 confirmation, 3 hackathons; no current news found, only old aggregator results).
 - web_checks: IsoCode Labs (open, remote, ₹50k/month), Ressl AI (404), EA (already closed), Smytten (page shows nothing), Deloitte (redirect), Yamaha and Paytm searches (no current fresher SDE posting) rotated.
 - Detached HEAD: push with `git push origin HEAD:main`.
+- Same day, full-time fresher roles from the Startuparena tab: 3 applied (Skylark Drones, SmartDocs, Toddle via Keka);
+  State Street, Crowe and Broadridge early-career postings are gone from Workday; 8 skipped (degree/IIT-only/experience/closed).
