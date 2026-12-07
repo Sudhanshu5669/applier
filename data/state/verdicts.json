@@ -7158,5 +7158,33 @@
 "sr:boschgroup:744000165535449|2027": [
 "unclear",
 "no experience level stated"
+],
+"gh:alphagrepsecurities:7266949002|2027": [
+"ok",
+"0-2 years"
+],
+"sr:boschgroup:744000165700990|2027": [
+"reject",
+"asks for 5+ years"
+],
+"sr:boschgroup:744000165700455|2027": [
+"reject",
+"asks for 3+ years"
+],
+"sr:boschgroup:744000165674798|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:boschgroup:744000165673799|2027": [
+"unclear",
+"no experience level stated"
+],
+"ef:qualcomm.com:3100267|2027": [
+"ok",
+"0-2 years"
+],
+"ef:qualcomm.com:3100334|2027": [
+"unclear",
+"no experience level stated"
 ]
 }

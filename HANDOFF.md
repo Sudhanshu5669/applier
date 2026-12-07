@@ -991,3 +991,8 @@ Scan: PayPal SWE and Qualcomm Associate Engineer added to Live (they were missin
 - Inbox: 8 threads, all already handled, no updates; no prep notes. Digest sent (2 hackathons only; every open role already applied). No news found (aggregator/old results only). web_checks not rotated.
 - The digest's `--applied` file was reconstructed from Sheet Applied by (Live E) and handoff notes; Cisco 2026331 and Mastercard R-293578 are applied by Sudhanshu.
 - Detached HEAD: push with `git push origin HEAD:main`.
+
+## 2026-12-07 (18:00 IST watcher run)
+- Workday PAUSED again (Cloudflare challenge at the first curl request; 66 boards not scanned). Other error: Thoughtworks Greenhouse 404 (stale slug). Scan: 2 new (AlphaGrep Devops Engineer, Qualcomm Camera Firmware Engineer, both Abhinav only; Live rows 396-397), 3 closed (Amazon SDE I FinOps FP&A row 13, PayPal SE Web row 342, Oracle Application Solution Developer 1 row 394 set Closed). Review list: Qualcomm FOSS Engineer, Bosch VM Brakes BSW CAN x2 rejected. Changelog rows added.
+- Inbox: 8 threads, all already handled, no updates; no prep notes. No digest sent (nothing new). Hackathons/news skipped (evening run); web_checks not rotated.
+- Detached HEAD: push with `git push origin HEAD:main`.

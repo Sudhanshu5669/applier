@@ -425,8 +425,9 @@
    "abhinav": "1 year"
   },
   "last_seen": "2026-12-07",
-  "status": "open",
-  "first_seen": "2026-10-15"
+  "status": "closed",
+  "first_seen": "2026-10-15",
+  "closed_on": "2026-12-07"
  },
  "wd:cisco:2028048": {
   "id": "wd:cisco:2028048",
@@ -5304,8 +5305,9 @@
    "abhinav": "1 year"
   },
   "last_seen": "2026-12-07",
-  "status": "open",
-  "first_seen": "2026-11-25"
+  "status": "closed",
+  "first_seen": "2026-11-25",
+  "closed_on": "2026-12-07"
  },
  "amazon:10611128": {
   "id": "amazon:10611128",
@@ -6260,7 +6262,43 @@
    "abhinav": "no experience level stated"
   },
   "last_seen": "2026-12-07",
+  "status": "closed",
+  "first_seen": "2026-12-05",
+  "closed_on": "2026-12-07"
+ },
+ "ef:qualcomm.com:3100267": {
+  "id": "ef:qualcomm.com:3100267",
+  "title": "Camera Firmware Engineer",
+  "location": "Hyderabad, Telangāna, India",
+  "url": "https://careers.qualcomm.com/careers/job/446722458331",
+  "posted": "2026-12-07",
+  "kind": "",
+  "_ref": 446722458331,
+  "type": "fulltime",
+  "company_id": "qualcomm",
+  "company": "Qualcomm",
+  "fits": {
+   "abhinav": "0-2 years"
+  },
+  "last_seen": "2026-12-07",
   "status": "open",
-  "first_seen": "2026-12-05"
+  "first_seen": "2026-12-07"
+ },
+ "gh:alphagrepsecurities:7266949002": {
+  "id": "gh:alphagrepsecurities:7266949002",
+  "title": "Devops Engineer",
+  "location": "Bangalore ",
+  "url": "https://job-boards.greenhouse.io/alphagrepsecurities/jobs/7266949002",
+  "posted": "2026-12-07",
+  "kind": "",
+  "type": "fulltime",
+  "company_id": "alphagrep",
+  "company": "AlphaGrep Securities",
+  "fits": {
+   "abhinav": "0-2 years"
+  },
+  "last_seen": "2026-12-07",
+  "status": "open",
+  "first_seen": "2026-12-07"
  }
 }
