@@ -985,3 +985,9 @@ Scan: PayPal SWE and Qualcomm Associate Engineer added to Live (they were missin
 ## 2026-12-06 (18:00 IST watcher run)
 - Workday PAUSED again (Cloudflare challenge at the first curl request; 66 boards not scanned). Other error: Thoughtworks Greenhouse 404 (stale slug). Scan: 0 new, 0 closed. Review list: Bosch Embedded SW Developer rejected. No Sheet rows added or closed.
 - Inbox: 8 threads, all already handled, no updates; no prep notes. No digest sent (nothing new once applied roles were excluded). Hackathons/news skipped (evening run); web_checks not rotated.
+
+## 2026-12-07 (08:00 IST watcher run)
+- Workday PAUSED again (Cloudflare challenge at the first curl request; 66 boards not scanned). Other error: Thoughtworks Greenhouse 404 (stale slug). Scan: 1 new (Stripe Software Engineer, New Grad, gh:stripe:8130876; was missing from the Sheet though applied 28 Oct per inbox; added as Live row 395 with Status "Applied 28 Oct", Applied by left empty), 0 closed, review list empty.
+- Inbox: 8 threads, all already handled, no updates; no prep notes. Digest sent (2 hackathons only; every open role already applied). No news found (aggregator/old results only). web_checks not rotated.
+- The digest's `--applied` file was reconstructed from Sheet Applied by (Live E) and handoff notes; Cisco 2026331 and Mastercard R-293578 are applied by Sudhanshu.
+- Detached HEAD: push with `git push origin HEAD:main`.
