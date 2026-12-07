@@ -508,3 +508,9 @@ General:
 - Name, email and phone (+91 preselected) typed by hand; the Resume field's file input takes `file_upload` (no autofill
   needed). Custom questions are plain textareas. Success: `?success` "Your application has been submitted successfully",
   and a copy is emailed to the applicant.
+
+## Ashby form (2026-12-07, Sarvam)
+- `jobs.ashbyhq.com/<co>/<id>/application`, no account. The top "Autofill from resume" box has its own file input; the
+  second one (labelled Resume) attaches the file without rewriting fields. `form_input` works on every text field.
+  Success is a green "Your application was successfully submitted" box on the same URL.
+- A company's own careers page (`sarvam.ai/careers/jobs/<id>`) uses the same job id as its Ashby posting.

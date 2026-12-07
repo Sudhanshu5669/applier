@@ -1000,3 +1000,11 @@ Scan: PayPal SWE and Qualcomm Associate Engineer added to Live (they were missin
 ## 2026-12-06 /referrals from a member's machine (8 AI startups outside the Sheet)
 - 8 companies from an outreach-site list, none in the Sheet: 28 contacts named from LinkedIn search/People pages, 0 profile views, 0 emails.
 - linkedin.md: notes on Growith.io, Kontxt.dev, Concord AI pages.
+
+## 2026-12-06 /referrals from a member's machine (LucentraCode)
+- 2 profiles opened, 2 emails the people published themselves (own portfolio / GitHub README; LinkedIn Contact info had none).
+  Both 2nd/3rd-degree Message buttons were InMails, not free. Company careers page has an open remote AI Engineer Intern
+  role (Tally form); not in the Sheet or companies.json.
+
+## 2026-12-07 /apply from a member's machine (2 links)
+- 1 submitted (Ashby; not in the Sheet), 1 skipped (asks 4-6 years). Ashby form notes added to boards.md.
