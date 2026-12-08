@@ -598,8 +598,9 @@
    "abhinav": "1 year"
   },
   "last_seen": "2026-12-08",
-  "status": "open",
-  "first_seen": "2026-10-16"
+  "status": "closed",
+  "first_seen": "2026-10-16",
+  "closed_on": "2026-12-08"
  },
  "ef:qualcomm.com:3097392": {
   "id": "ef:qualcomm.com:3097392",
@@ -788,8 +789,9 @@
    "abhinav": "no experience level stated"
   },
   "last_seen": "2026-12-08",
-  "status": "open",
-  "first_seen": "2026-10-16"
+  "status": "closed",
+  "first_seen": "2026-10-16",
+  "closed_on": "2026-12-08"
  },
  "gh:purestorage:8131754": {
   "id": "gh:purestorage:8131754",
@@ -3073,7 +3075,7 @@
    "sudhanshu": "SWE, learn-under-guidance, 1+ yr preferred only",
    "abhinav": "SWE, learn-under-guidance, 1+ yr preferred only"
   },
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-08",
   "status": "open",
   "first_seen": "2026-10-29"
  },
@@ -4949,8 +4951,9 @@
    "abhinav": "1 year"
   },
   "last_seen": "2026-12-08",
-  "status": "open",
-  "first_seen": "2026-11-20"
+  "status": "closed",
+  "first_seen": "2026-11-20",
+  "closed_on": "2026-12-08"
  },
  "ef:microsoft.com:200066271": {
   "id": "ef:microsoft.com:200066271",
@@ -5267,8 +5270,9 @@
    "abhinav": "1 year"
   },
   "last_seen": "2026-12-08",
-  "status": "open",
-  "first_seen": "2026-11-25"
+  "status": "closed",
+  "first_seen": "2026-11-25",
+  "closed_on": "2026-12-08"
  },
  "ef:paypal.com:R0139210": {
   "id": "ef:paypal.com:R0139210",
@@ -5868,8 +5872,9 @@
    "abhinav": "no experience level stated"
   },
   "last_seen": "2026-12-08",
-  "status": "open",
-  "first_seen": "2026-11-27"
+  "status": "closed",
+  "first_seen": "2026-11-27",
+  "closed_on": "2026-12-08"
  },
  "wd:ebay:R0069578": {
   "id": "wd:ebay:R0069578",
@@ -6301,5 +6306,60 @@
   "last_seen": "2026-12-08",
   "status": "open",
   "first_seen": "2026-12-07"
+ },
+ "amazon:10623018": {
+  "id": "amazon:10623018",
+  "title": "Software Dev Engineer I, Amazon University Talent Acquisition",
+  "location": "Bengaluru, Karnataka, IND",
+  "url": "https://www.amazon.jobs/en/jobs/10623018/software-dev-engineer-i-amazon-university-talent-acquisition",
+  "posted": "December  8, 2026",
+  "kind": "full-time",
+  "type": "fulltime",
+  "company_id": "amazon",
+  "company": "Amazon",
+  "fits": {
+   "sudhanshu": "no experience level stated",
+   "abhinav": "no experience level stated"
+  },
+  "last_seen": "2026-12-08",
+  "status": "open",
+  "first_seen": "2026-12-08"
+ },
+ "sr:TheNielsenCompany:3743990017299276": {
+  "id": "sr:TheNielsenCompany:3743990017299276",
+  "title": "AI / ML Data Scientist I",
+  "location": "Bengaluru, India",
+  "url": "https://jobs.smartrecruiters.com/TheNielsenCompany/3743990017299276",
+  "posted": "2026-12-08",
+  "kind": "Full-time",
+  "type": "fulltime",
+  "company_id": "nielsen",
+  "company": "Nielsen",
+  "fits": {
+   "sudhanshu": "1 year",
+   "abhinav": "1 year"
+  },
+  "last_seen": "2026-12-08",
+  "status": "open",
+  "first_seen": "2026-12-08"
+ },
+ "ef:netapp.com:137199": {
+  "id": "ef:netapp.com:137199",
+  "title": "Software Engineer",
+  "location": "Bangalore, India Office (BANGALORE)",
+  "url": "https://netapp.eightfold.ai/careers/job/45459888",
+  "posted": "2026-11-10",
+  "kind": "",
+  "_ref": 45459888,
+  "type": "fulltime",
+  "company_id": "netapp",
+  "company": "NetApp",
+  "fits": {
+   "sudhanshu": "no years stated, nothing senior (performance engineering SE)",
+   "abhinav": "no years stated, nothing senior (performance engineering SE)"
+  },
+  "last_seen": "2026-12-08",
+  "status": "open",
+  "first_seen": "2026-12-08"
  }
 }

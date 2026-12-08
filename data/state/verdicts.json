@@ -7190,5 +7190,57 @@
 "gh:elastic:8457046|2027": [
 "unclear",
 "no experience level stated"
+],
+"amazon:10623018|2027": [
+"unclear",
+"no experience level stated"
+],
+"amazon:10622990|2027": [
+"reject",
+"asks for 3+ years"
+],
+"amazon:10622919|2027": [
+"reject",
+"asks for 3+ years"
+],
+"amazon:10622890|2027": [
+"reject",
+"asks for 3+ years"
+],
+"gh:commvault:5391562008|2027": [
+"unclear",
+"no experience level stated"
+],
+"gh:elastic:8462274|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:TheNielsenCompany:3743990017302086|2027": [
+"reject",
+"asks for 5+ years"
+],
+"sr:TheNielsenCompany:3743990017299276|2027": [
+"ok",
+"1 year"
+],
+"jibe:amd:107545|2027": [
+"unclear",
+"asks for 3+ years but says it can be waived"
+],
+"jibe:amd:107544|2027": [
+"unclear",
+"asks for 3+ years but says it can be waived"
+],
+"gh:sigmoid:8936067002|2027": [
+"reject",
+"asks for 2+ years"
+],
+"ef:netapp.com:137199|2027": [
+"unclear",
+"no experience level stated"
+],
+"ef:microsoft.com:200069558|2027": [
+"unclear",
+"asks for 2+ years but says it can be waived"
 ]
 }

@@ -1013,3 +1013,8 @@ Scan: PayPal SWE and Qualcomm Associate Engineer added to Live (they were missin
 - Workday PAUSED again (Cloudflare challenge at curl; 66 boards not scanned). Other errors: Thoughtworks Greenhouse 404 (stale slug), Microsoft HTTP 429 on rescan. Scan: 0 new, 1 closed (HackerRank SDE Intern, Live row 21 set Closed; changelog row added). Review list: Elastic SRE rejected.
 - Inbox: 8 threads, all already handled, no updates; no prep notes. Digest sent (4 hackathons, 1 news). web_checks not rotated.
 - Detached HEAD: push with `git push origin HEAD:main`.
+
+## 2026-12-08 (18:00 IST watcher run)
+- Workday PAUSED again (Cloudflare challenge at curl; 66 boards not scanned). Other errors: Thoughtworks Greenhouse 404 (stale slug), Microsoft HTTP 429. Scan: 3 new (Amazon SDE I University Talent Acquisition, NetApp Software Engineer (approved from review list), Nielsen AI/ML Data Scientist I; Live rows 398-400), 5 set Closed (Pure Storage MTS-Exa, Qualcomm x3, CloudSEK SDE Intern Frontend). Review list: Commvault Gainsight, Elastic Platform Infra, AMD C++ x2 rejected. Changelog rows added.
+- Inbox: Oracle Application Solution Developer 1 rejected (Live S394 = Rejected 8 Dec), Visa Intern rejected (not in Sheet); other confirmations (Zebra, Karya, Wayground, Richpanel, Oracle) already handled/not in Sheet. No prep notes. Digest sent (3 roles, 2 rejections). Hackathons/news skipped (evening run); web_checks not rotated.
+- Detached HEAD: push with `git push origin HEAD:main`.

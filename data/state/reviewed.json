@@ -2814,5 +2814,30 @@
   "verdict": "reject",
   "why": "SRE/infrastructure, outside SDE-only title rules",
   "date": "2026-12-08"
+ },
+ "gh:commvault:5391562008": {
+  "verdict": "reject",
+  "why": "Senior Gainsight developer, 3-6 yrs",
+  "date": "2026-12-08"
+ },
+ "gh:elastic:8462274": {
+  "verdict": "reject",
+  "why": "5+ yrs",
+  "date": "2026-12-08"
+ },
+ "jibe:amd:107545": {
+  "verdict": "reject",
+  "why": "3+ yrs",
+  "date": "2026-12-08"
+ },
+ "jibe:amd:107544": {
+  "verdict": "reject",
+  "why": "3-7 yrs",
+  "date": "2026-12-08"
+ },
+ "ef:netapp.com:137199": {
+  "verdict": "ok",
+  "why": "no years stated, nothing senior (performance engineering SE)",
+  "date": "2026-12-08"
  }
 }

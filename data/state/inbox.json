@@ -141,7 +141,9 @@
    "1a24081b3e5d43ae": "1a24081b3e5d43ae",
    "1a245d2feaf5a1df": "1a245d2feaf5a1df",
    "1a245c70c03eddd9": "1a245c70c03eddd9",
-   "1a249364a895be0b": "1a249364a895be0b"
+   "1a249364a895be0b": "1a249364a895be0b",
+   "1a254da558c1899a": "1a254da558c1899a",
+   "1a2543d881d5c94c": "1a2543d881d5c94c"
   },
   "messages": {
    "1a18325c5b27d4ed": {
@@ -1811,8 +1813,32 @@
     "detail": "",
     "emailed": true,
     "prepped": false
+   },
+   "1a254da558c1899a": {
+    "thread": "1a254da558c1899a",
+    "date": "2026-12-08",
+    "company": "Visa",
+    "role": "Intern",
+    "job_id": null,
+    "stage": "rejected",
+    "due": null,
+    "detail": "",
+    "emailed": true,
+    "prepped": false
+   },
+   "1a2543d881d5c94c": {
+    "thread": "1a2543d881d5c94c",
+    "date": "2026-12-08",
+    "company": "Oracle",
+    "role": "Application Solution Developer 1",
+    "job_id": "ohcm:oracle:352828",
+    "stage": "rejected",
+    "due": null,
+    "detail": "",
+    "emailed": true,
+    "prepped": false
    }
   },
-  "checked": "2026-12-06"
+  "checked": "2026-12-08"
  }
 }
