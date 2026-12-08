@@ -1042,3 +1042,4 @@ Scan: PayPal SWE and Qualcomm Associate Engineer added to Live (they were missin
 - Review list: 24 judged, 2 ok (Cisco Cloud Engineer 2033846 and 2031649: software work under a "Cloud" title, so
   they fit only members whose title rules allow it).
 - No inbox, digest or web checks. `last_scan.json` holds only the last `--only` run until the next full scan.
+- 2026-12-08: `/apply` startup run: 5 applications sent (3 Ashby, 1 Workable, 1 by email); form notes in boards.md.

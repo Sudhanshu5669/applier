@@ -514,3 +514,10 @@ General:
   second one (labelled Resume) attaches the file without rewriting fields. `form_input` works on every text field.
   Success is a green "Your application was successfully submitted" box on the same URL.
 - A company's own careers page (`sarvam.ai/careers/jobs/<id>`) uses the same job id as its Ashby posting.
+
+## Notes from 2026-12-08
+- Ashby: field types differ per company (a "Current CTC" box can be a number input: give plain annual INR). A website field
+  can be required. Resume `file_upload` on the second file input, then `form_input` for the text fields, worked on three boards.
+- Workable on a company domain (`careers.apna.co`): short answer boxes cap at 127 characters and the error shows only after
+  leaving the field; `form_input` did not replace an over-long value, so select all and retype it. Yes/No toggles need a real click.
+- Dover (`jobs.dover.com`): no account; some postings require a video walkthrough link.
