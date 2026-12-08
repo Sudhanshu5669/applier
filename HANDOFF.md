@@ -1008,3 +1008,8 @@ Scan: PayPal SWE and Qualcomm Associate Engineer added to Live (they were missin
 
 ## 2026-12-07 /apply from a member's machine (2 links)
 - 1 submitted (Ashby; not in the Sheet), 1 skipped (asks 4-6 years). Ashby form notes added to boards.md.
+
+## 2026-12-08 (08:00 IST watcher run)
+- Workday PAUSED again (Cloudflare challenge at curl; 66 boards not scanned). Other errors: Thoughtworks Greenhouse 404 (stale slug), Microsoft HTTP 429 on rescan. Scan: 0 new, 1 closed (HackerRank SDE Intern, Live row 21 set Closed; changelog row added). Review list: Elastic SRE rejected.
+- Inbox: 8 threads, all already handled, no updates; no prep notes. Digest sent (4 hackathons, 1 news). web_checks not rotated.
+- Detached HEAD: push with `git push origin HEAD:main`.
