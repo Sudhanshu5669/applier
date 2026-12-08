@@ -1009,6 +1009,11 @@ Scan: PayPal SWE and Qualcomm Associate Engineer added to Live (they were missin
 ## 2026-12-07 /apply from a member's machine (2 links)
 - 1 submitted (Ashby; not in the Sheet), 1 skipped (asks 4-6 years). Ashby form notes added to boards.md.
 
+## 2026-12-07 hiring routes checked for 6 AI startups outside the Sheet
+- No fresher role open at Noveum (all 2+ yrs; hey@noveum.ai takes resumes), Neuphonic (Ashby `neuphonic`), Codvo.ai
+  (its Freshteam board is gone), Kontxt.dev (frontend role closed), Voicegain (contact form has a Careers topic) or
+  Concord AI (no careers page).
+
 ## 2026-12-08 (08:00 IST watcher run)
 - Workday PAUSED again (Cloudflare challenge at curl; 66 boards not scanned). Other errors: Thoughtworks Greenhouse 404 (stale slug), Microsoft HTTP 429 on rescan. Scan: 0 new, 1 closed (HackerRank SDE Intern, Live row 21 set Closed; changelog row added). Review list: Elastic SRE rejected.
 - Inbox: 8 threads, all already handled, no updates; no prep notes. Digest sent (4 hackathons, 1 news). web_checks not rotated.
@@ -1018,3 +1023,22 @@ Scan: PayPal SWE and Qualcomm Associate Engineer added to Live (they were missin
 - Workday PAUSED again (Cloudflare challenge at curl; 66 boards not scanned). Other errors: Thoughtworks Greenhouse 404 (stale slug), Microsoft HTTP 429. Scan: 3 new (Amazon SDE I University Talent Acquisition, NetApp Software Engineer (approved from review list), Nielsen AI/ML Data Scientist I; Live rows 398-400), 5 set Closed (Pure Storage MTS-Exa, Qualcomm x3, CloudSEK SDE Intern Frontend). Review list: Commvault Gainsight, Elastic Platform Infra, AMD C++ x2 rejected. Changelog rows added.
 - Inbox: Oracle Application Solution Developer 1 rejected (Live S394 = Rejected 8 Dec), Visa Intern rejected (not in Sheet); other confirmations (Zebra, Karya, Wayground, Richpanel, Oracle) already handled/not in Sheet. No prep notes. Digest sent (3 roles, 2 rejections). Hackathons/news skipped (evening run); web_checks not rotated.
 - Detached HEAD: push with `git push origin HEAD:main`.
+
+## 2026-12-08: YC Work at a Startup check
+- Read by hand in the person's signed-in Chrome (not scanned). `/jobs/<id>` fetched with `Accept: text/html` carries the
+  job in its `data-page` JSON; a 404 means the posting is gone. The list view's job ids come from the search response it
+  makes when the sort changes.
+- Wider startup sweep (same day): public Ashby/Greenhouse/Lever/Workable APIs for YC slugs, Wellfound role pages (the
+  "N years of exp" tag helps, but read the posting), HN "Who is hiring" via hn.algolia.com. ycombinator.com job pages
+  return 429 after a burst. Companies found are not in `companies.json` yet.
+
+## 2026-12-08 (night: Workday-only scan from a member's machine)
+- All 66 Workday boards read, no Cloudflare challenge. Nasdaq got HTTP 403 once and read fine on a retry.
+- The first full run in the background was stopped by Claude Code for low system memory. What worked: foreground
+  batches of 4 boards (`scan.py --only a,b,c,d`), each saving its own results; keep each call under 10 minutes
+  (Citi alone takes about 8).
+- Sheet: 8 new Live rows 401-408; rows 80, 217, 265, 296 set Open again; rows 232, 280, 283, 298, 325, 344, 370, 383,
+  384, 387, 388 set Closed (all 14 closures in state checked against their own pages). 23 Changelog rows.
+- Review list: 24 judged, 2 ok (Cisco Cloud Engineer 2033846 and 2031649: software work under a "Cloud" title, so
+  they fit only members whose title rules allow it).
+- No inbox, digest or web checks. `last_scan.json` holds only the last `--only` run until the next full scan.
