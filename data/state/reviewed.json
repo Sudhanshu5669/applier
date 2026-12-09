@@ -2964,5 +2964,20 @@
   "verdict": "reject",
   "why": "2+ years required",
   "date": "2026-12-09"
+ },
+ "ohcm:oracle:353126": {
+  "verdict": "reject",
+  "why": "5+ yrs",
+  "date": "2026-12-09"
+ },
+ "gh:gitlab:8970804002": {
+  "verdict": "reject",
+  "why": "QA role",
+  "date": "2026-12-09"
+ },
+ "jibe:amd:101670": {
+  "verdict": "reject",
+  "why": "7-12 yrs BIOS",
+  "date": "2026-12-09"
  }
 }

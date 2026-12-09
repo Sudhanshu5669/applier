@@ -7514,5 +7514,37 @@
 "ef:qualcomm.com:3098200|2027": [
 "reject",
 "asks for 4+ years"
+],
+"amazon:10624127|2027": [
+"reject",
+"asks for 3+ years"
+],
+"gh:twilio:8247112|2027": [
+"reject",
+"asks for 3+ years"
+],
+"gh:commvault:5505391008|2027": [
+"reject",
+"asks for 3+ years"
+],
+"gh:gitlab:8970804002|2027": [
+"unclear",
+"no experience level stated"
+],
+"jibe:amd:101670|2027": [
+"unclear",
+"asks for 7+ years but says it can be waived"
+],
+"sr:boschgroup:744000166211209|2027": [
+"reject",
+"asks for 7+ years"
+],
+"ohcm:oracle:353126|2027": [
+"unclear",
+"asks for 5+ years but says it can be waived"
+],
+"ohcm:oracle:352964|2027": [
+"reject",
+"asks for 3+ years"
 ]
 }

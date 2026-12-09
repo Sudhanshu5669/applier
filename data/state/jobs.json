@@ -1875,8 +1875,9 @@
    "abhinav": "1 year"
   },
   "last_seen": "2026-12-09",
-  "status": "open",
-  "first_seen": "2026-10-16"
+  "status": "closed",
+  "first_seen": "2026-10-16",
+  "closed_on": "2026-12-09"
  },
  "ohcm:ti:25016677": {
   "id": "ohcm:ti:25016677",
