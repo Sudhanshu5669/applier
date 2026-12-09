@@ -7502,5 +7502,17 @@
 "wd:citi:261006753|2027": [
 "reject",
 "asks for 5+ years"
+],
+"amazon:10623362|2027": [
+"reject",
+"asks for 3+ years"
+],
+"ashby:Meraki-Labs:85aac403-7aef-4018-9773-cb1e776c71d1|2027": [
+"reject",
+"asks for 4+ years"
+],
+"ef:qualcomm.com:3098200|2027": [
+"reject",
+"asks for 4+ years"
 ]
 }

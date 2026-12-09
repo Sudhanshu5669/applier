@@ -1043,3 +1043,8 @@ Scan: PayPal SWE and Qualcomm Associate Engineer added to Live (they were missin
   they fit only members whose title rules allow it).
 - No inbox, digest or web checks. `last_scan.json` holds only the last `--only` run until the next full scan.
 - 2026-12-08: `/apply` startup run: 5 applications sent (3 Ashby, 1 Workable, 1 by email); form notes in boards.md.
+
+## 2026-12-09 (08:00 IST watcher run)
+- Workday PAUSED again (Cloudflare challenge at curl; 66 boards not scanned). Other error: Thoughtworks Greenhouse 404 (stale slug). Scan: 0 new, 0 closed. Review list: Microsoft Software Engineering (ef:microsoft.com:200069558, 2+ yrs) rejected. No Sheet rows needed.
+- Inbox: 5 application confirmations (Apna, Composio, Docsdocs, Gridbricks, Binocs.co; none in Sheet), 1 HackerRank marketing mail ignored; no tests/interviews, no prep notes. Digest sent (4 roles, 3 hackathons, 1 news). web_checks not rotated.
+- Detached HEAD: push with `git push origin HEAD:main`.
