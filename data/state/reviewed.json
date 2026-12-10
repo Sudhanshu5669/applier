@@ -2994,5 +2994,10 @@
   "verdict": "ok",
   "why": "junior SDE, works under guidance, no years stated",
   "date": "2026-12-10"
+ },
+ "gh:twilio:8003041": {
+  "verdict": "reject",
+  "why": "2+ years required (SDE 2)",
+  "date": "2026-12-10"
  }
 }

@@ -7558,5 +7558,33 @@
 "ef:qualcomm.com:3100285|2027": [
 "unclear",
 "no experience level stated"
+],
+"gh:mongodb:8333589|2027": [
+"reject",
+"asks for 4+ years"
+],
+"gh:twilio:8003041|2027": [
+"unclear",
+"asks for 2+ years but says it can be waived"
+],
+"sr:grab:744000166374865|2027": [
+"reject",
+"asks for 2+ years"
+],
+"ashby:Meraki-Labs:9f6337f5-add6-46a9-9709-0cd92445c354|2027": [
+"reject",
+"asks for 3+ years"
+],
+"ohcm:amex:26017109|2027": [
+"reject",
+"asks for 8+ years"
+],
+"ef:paypal.com:R0139456|2027": [
+"ok",
+"1 year"
+],
+"ef:netapp.com:137227|2027": [
+"reject",
+"asks for 3+ years"
 ]
 }

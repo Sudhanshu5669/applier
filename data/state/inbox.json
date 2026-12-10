@@ -151,7 +151,8 @@
    "1a2568576b7472e3": "1a2568576b7472e3",
    "1a2569d31610f964": "1a2569d31610f964",
    "1a25adeb827b371c": "1a25adeb827b371c",
-   "1a25b5568639e60a": "1a25b5568639e60a"
+   "1a25b5568639e60a": "1a25b5568639e60a",
+   "1a25e74f4b10b6ad": "1a25e74f4b10b6ad"
   },
   "messages": {
    "1a18325c5b27d4ed": {
@@ -1937,6 +1938,18 @@
     "role": null,
     "job_id": null,
     "stage": "applied",
+    "due": null,
+    "detail": "",
+    "emailed": true,
+    "prepped": false
+   },
+   "1a25e74f4b10b6ad": {
+    "thread": "1a25e74f4b10b6ad",
+    "date": "2026-12-10",
+    "company": "Paytm",
+    "role": "Intern - Telco",
+    "job_id": null,
+    "stage": "rejected",
     "due": null,
     "detail": "",
     "emailed": true,

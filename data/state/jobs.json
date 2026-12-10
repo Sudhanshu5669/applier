@@ -1094,7 +1094,7 @@
   "title": "Software Engineer",
   "location": "India, Telangana, Hyderabad",
   "url": "https://apply.careers.microsoft.com/careers/job/1970393556978214",
-  "posted": "2026-11-06",
+  "posted": "2026-12-10",
   "kind": "",
   "_ref": 1970393556978214,
   "type": "fulltime",
@@ -1104,10 +1104,9 @@
    "sudhanshu": "early-career engineer",
    "abhinav": "early-career engineer"
   },
-  "last_seen": "2026-11-07",
-  "status": "closed",
-  "first_seen": "2026-10-16",
-  "closed_on": "2026-11-08"
+  "last_seen": "2026-12-10",
+  "status": "open",
+  "first_seen": "2026-10-16"
  },
  "google:83262703669256902": {
   "id": "google:83262703669256902",
@@ -1917,7 +1916,7 @@
   "title": "Interim Engineering Intern_2027_SW",
   "location": "Hyderabad, Telangāna, India",
   "url": "https://careers.qualcomm.com/careers/job/446719785836",
-  "posted": "2026-09-15",
+  "posted": "2026-12-10",
   "kind": "",
   "_ref": 446719785836,
   "type": "intern",
@@ -1927,10 +1926,9 @@
    "sudhanshu": "2027 campus intern (software)",
    "abhinav": "2027 campus intern (software)"
   },
-  "last_seen": "2026-11-10",
-  "status": "closed",
-  "first_seen": "2026-10-16",
-  "closed_on": "2026-11-10"
+  "last_seen": "2026-12-10",
+  "status": "open",
+  "first_seen": "2026-10-16"
  },
  "ef:qualcomm.com:3095428": {
   "id": "ef:qualcomm.com:3095428",
@@ -3077,7 +3075,7 @@
    "sudhanshu": "SWE, learn-under-guidance, 1+ yr preferred only",
    "abhinav": "SWE, learn-under-guidance, 1+ yr preferred only"
   },
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-10",
   "status": "open",
   "first_seen": "2026-10-29"
  },
@@ -6556,6 +6554,25 @@
   "fits": {
    "sudhanshu": "junior SDE, works under guidance, no years stated",
    "abhinav": "junior SDE, works under guidance, no years stated"
+  },
+  "last_seen": "2026-12-10",
+  "status": "open",
+  "first_seen": "2026-12-10"
+ },
+ "ef:paypal.com:R0139456": {
+  "id": "ef:paypal.com:R0139456",
+  "title": "Software Engineer, Android",
+  "location": "Bangalore, Karnataka, India / Chennai, Tamil Nadu, India",
+  "url": "https://paypal.eightfold.ai/careers/job/274923892411",
+  "posted": "2026-12-10",
+  "kind": "",
+  "_ref": 274923892411,
+  "type": "fulltime",
+  "company_id": "paypal",
+  "company": "PayPal",
+  "fits": {
+   "sudhanshu": "1 year",
+   "abhinav": "1 year"
   },
   "last_seen": "2026-12-10",
   "status": "open",
