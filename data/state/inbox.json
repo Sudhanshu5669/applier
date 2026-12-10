@@ -149,7 +149,9 @@
    "1a256a17276ef8fe": "1a256a17276ef8fe",
    "1a2568d31c607355": "1a2568d31c607355",
    "1a2568576b7472e3": "1a2568576b7472e3",
-   "1a2569d31610f964": "1a2569d31610f964"
+   "1a2569d31610f964": "1a2569d31610f964",
+   "1a25adeb827b371c": "1a25adeb827b371c",
+   "1a25b5568639e60a": "1a25b5568639e60a"
   },
   "messages": {
    "1a18325c5b27d4ed": {
@@ -1915,8 +1917,32 @@
     "detail": "",
     "emailed": false,
     "prepped": false
+   },
+   "1a25adeb827b371c": {
+    "thread": "1a25adeb827b371c",
+    "date": "2026-12-09",
+    "company": "Zebra Technologies",
+    "role": "2027 (6 Month) Internship - (Bengaluru) Software Engineering",
+    "job_id": null,
+    "stage": "applied",
+    "due": null,
+    "detail": "",
+    "emailed": true,
+    "prepped": false
+   },
+   "1a25b5568639e60a": {
+    "thread": "1a25b5568639e60a",
+    "date": "2026-12-09",
+    "company": "HUD",
+    "role": null,
+    "job_id": null,
+    "stage": "applied",
+    "due": null,
+    "detail": "",
+    "emailed": true,
+    "prepped": false
    }
   },
-  "checked": "2026-12-09"
+  "checked": "2026-12-10"
  }
 }

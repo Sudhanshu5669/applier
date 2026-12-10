@@ -7546,5 +7546,17 @@
 "ohcm:oracle:352964|2027": [
 "reject",
 "asks for 3+ years"
+],
+"ashby:commure:e527db6b-fed8-4321-b500-8f783ddefa48|2027": [
+"unclear",
+"asks for 5+ years but says it can be waived"
+],
+"ohcm:oracle:352946|2027": [
+"unclear",
+"no experience level stated"
+],
+"ef:qualcomm.com:3100285|2027": [
+"unclear",
+"no experience level stated"
 ]
 }

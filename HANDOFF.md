@@ -1053,3 +1053,8 @@ Scan: PayPal SWE and Qualcomm Associate Engineer added to Live (they were missin
 - Workday PAUSED again (Cloudflare challenge at curl; 66 boards not scanned). Other errors: Thoughtworks Greenhouse 404 (stale slug), Microsoft HTTP 429. Scan: 0 new, 1 closed (Texas Instruments Software Engineer, Live row 192 set Closed; changelog row added). Review list: Oracle NetSuite Java Full Stack (5+ yrs), GitLab QA Engineer, AMD BIOS/UEFI (7-12 yrs) rejected.
 - Inbox: 9 threads, all already handled, no updates; no prep notes. Digest sent (1 role: Citi Application Developer Programmer Analyst). Hackathons/news skipped (evening run); web_checks not rotated.
 - Detached HEAD: push with `git push origin HEAD:main`.
+
+## 2026-12-10 (08:00 IST watcher run)
+- Workday PAUSED again (Cloudflare challenge at curl; 66 boards not scanned). Other errors: Thoughtworks Greenhouse 404 (stale slug), Microsoft HTTP 429. Scan: 1 new (Oracle Software Developer Engineer, approved from review list; Live row 409), 1 closed (NetApp Software Engineer, Live row 399 set Closed). Review list: Qualcomm DDR Lead (4-8 yrs) and Commure Security Eng (5+ yrs) rejected. Changelog rows added.
+- Inbox: 2 application confirmations (Zebra 2027 intern, HUD; HUD not in Sheet), no tests/interviews, no prep notes. Digest sent (1 role, 4 hackathons, 2 news). web_checks not rotated.
+- Detached HEAD: push with `git push origin HEAD:main`.

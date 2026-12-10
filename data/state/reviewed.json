@@ -2979,5 +2979,20 @@
   "verdict": "reject",
   "why": "7-12 yrs BIOS",
   "date": "2026-12-09"
+ },
+ "ef:qualcomm.com:3100285": {
+  "verdict": "reject",
+  "why": "Lead engineer, 4-8 yrs, DDR",
+  "date": "2026-12-10"
+ },
+ "ashby:commure:e527db6b-fed8-4321-b500-8f783ddefa48": {
+  "verdict": "reject",
+  "why": "5+ yrs security",
+  "date": "2026-12-10"
+ },
+ "ohcm:oracle:352946": {
+  "verdict": "ok",
+  "why": "junior SDE, works under guidance, no years stated",
+  "date": "2026-12-10"
  }
 }
