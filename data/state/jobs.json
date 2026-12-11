@@ -1104,7 +1104,7 @@
    "sudhanshu": "early-career engineer",
    "abhinav": "early-career engineer"
   },
-  "last_seen": "2026-12-10",
+  "last_seen": "2026-12-11",
   "status": "open",
   "first_seen": "2026-10-16"
  },
@@ -3076,7 +3076,7 @@
    "sudhanshu": "SWE, learn-under-guidance, 1+ yr preferred only",
    "abhinav": "SWE, learn-under-guidance, 1+ yr preferred only"
   },
-  "last_seen": "2026-12-10",
+  "last_seen": "2026-12-11",
   "status": "open",
   "first_seen": "2026-10-29"
  },
@@ -5145,8 +5145,9 @@
    "abhinav": "1 year"
   },
   "last_seen": "2026-12-11",
-  "status": "open",
-  "first_seen": "2026-11-23"
+  "status": "closed",
+  "first_seen": "2026-11-23",
+  "closed_on": "2026-12-11"
  },
  "gh:newrelic:5467941008": {
   "id": "gh:newrelic:5467941008",
@@ -5352,8 +5353,9 @@
    "abhinav": "no experience level stated"
   },
   "last_seen": "2026-12-11",
-  "status": "open",
-  "first_seen": "2026-11-25"
+  "status": "closed",
+  "first_seen": "2026-11-25",
+  "closed_on": "2026-12-11"
  },
  "wd:cisco:2025113": {
   "id": "wd:cisco:2025113",
@@ -6579,5 +6581,23 @@
   "last_seen": "2026-12-11",
   "status": "open",
   "first_seen": "2026-12-10"
+ },
+ "google:142947946210435782": {
+  "id": "google:142947946210435782",
+  "title": "Software Engineer, Security/Privacy",
+  "location": "Hyderabad, Telangana, India",
+  "url": "https://www.google.com/about/careers/applications/jobs/results/142947946210435782-software-engineer-security-privacy",
+  "posted": "2026-12-11",
+  "kind": "",
+  "early": true,
+  "type": "fulltime",
+  "company_id": "google",
+  "company": "Google",
+  "fits": {
+   "abhinav": "1 year"
+  },
+  "last_seen": "2026-12-11",
+  "status": "open",
+  "first_seen": "2026-12-11"
  }
 }

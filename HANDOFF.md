@@ -1093,3 +1093,8 @@ Scan: PayPal SWE and Qualcomm Associate Engineer added to Live (they were missin
     (one said 7+ in the text), so read the posting.
   - YC Work at a Startup: the list's search response (hook XMLHttpRequest, change the sort, scroll) gives all job ids.
   - LinkedIn post search was nearly useless for startup hiring; job search with a past-3-days filter was better.
+
+## 2026-12-11 (18:00 IST watcher run)
+- Workday PAUSED again (Cloudflare challenge at curl; 66 boards not scanned). Other error: Thoughtworks Greenhouse 404 (stale slug). Scan: 1 new (Google Software Engineer, Security/Privacy, Abhinav only; Live row 411), 2 closed (Amazon SDE Shiptech row 331, Hevo Data Associate SDE- Pune row 340 set Closed). Review list: Databricks AI FDE rejected. Changelog rows appended (use append_values; update_values hits the grid limit).
+- Inbox: 11 threads, all already handled, no updates; no prep notes. Digest not sent (nothing new). Hackathons/news skipped (evening run); web_checks not rotated.
+- Detached HEAD: push with `git push origin HEAD:main`.

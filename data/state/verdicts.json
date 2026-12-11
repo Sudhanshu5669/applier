@@ -7594,5 +7594,29 @@
 "sr:boschgroup:744000166471249|2027": [
 "reject",
 "asks for 5+ years"
+],
+"google:142947946210435782|2027": [
+"ok",
+"1 year"
+],
+"amazon:10624515|2027": [
+"reject",
+"asks for 3+ years"
+],
+"gh:databricks:8878949002|2027": [
+"unclear",
+"no experience level stated"
+],
+"gh:databricks:8878948002|2027": [
+"reject",
+"asks for 6+ years"
+],
+"gh:databricks:8876613002|2027": [
+"reject",
+"asks for 3+ years"
+],
+"ef:netapp.com:137446|2027": [
+"reject",
+"asks for 5+ years"
 ]
 }

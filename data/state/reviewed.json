@@ -2999,5 +2999,10 @@
   "verdict": "reject",
   "why": "2+ years required (SDE 2)",
   "date": "2026-12-10"
+ },
+ "gh:databricks:8878949002": {
+  "verdict": "reject",
+  "why": "customer-facing FDE, extensive years of experience",
+  "date": "2026-12-11"
  }
 }
