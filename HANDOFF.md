@@ -1063,3 +1063,8 @@ Scan: PayPal SWE and Qualcomm Associate Engineer added to Live (they were missin
 - Workday PAUSED again (Cloudflare challenge at curl; 66 boards not scanned). Other error: Thoughtworks Greenhouse 404 (stale slug). Scan: 3 new (PayPal Software Engineer, Android R0139456 added to Live row 410; Microsoft SE and Qualcomm Interim Intern 2027 already in Sheet), 0 closed. Review list: Twilio SE (L2) Applied Search rejected (2+ yrs). Changelog row added.
 - Inbox: Paytm Intern - Telco rejected (not in Sheet), Zebra/HUD/Visa mails already handled; no tests/interviews, no prep notes, Status column unchanged. Digest sent (1 role). Hackathons/news skipped (evening run); web_checks not rotated.
 - Detached HEAD: push with `git push origin HEAD:main`.
+
+## 2026-12-11 (08:00 IST watcher run)
+- Workday PAUSED again (Cloudflare challenge at curl; 66 boards not scanned). Other error: Thoughtworks Greenhouse 404 (stale slug). Scan: 0 new, 2 closed (PayPal Software Engineer R0138639, Live row 392 set Closed; Bosch senior lab engineer not in Sheet). Review list empty. Changelog row added.
+- Inbox: 11 threads, all already handled, no updates; no prep notes. Digest sent (4 hackathons, 2 news). web_checks: Yamaha (ymsli.com 503; search found nothing current) and TrueFoundry (page title only) rotated.
+- Detached HEAD: push with `git push origin HEAD:main`.

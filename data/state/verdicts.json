@@ -7586,5 +7586,13 @@
 "ef:netapp.com:137227|2027": [
 "reject",
 "asks for 3+ years"
+],
+"lever:Sprinto:ee4bc6df-2ada-447e-a407-904a3ef0cb9a|2027": [
+"reject",
+"asks for 2+ years"
+],
+"sr:boschgroup:744000166471249|2027": [
+"reject",
+"asks for 5+ years"
 ]
 }
