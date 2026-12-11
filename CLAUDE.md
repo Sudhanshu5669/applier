@@ -11,7 +11,8 @@ exists, `me/NOTES.md` (this machine's person: resume queue, personal rules).
 ## Privacy rule (do not break)
 
 - `me/` is this machine's person only: `me/profile.toml`, `me/resume.tex`, `me/resumes/`,
-  `me/NOTES.md`, `me/apply_answers.md` (form answers), `me/apply_log.md`.
+  `me/NOTES.md`, `me/apply_answers.md` (form answers), `me/apply_log.md`, and the evidence/matching
+  data (`me/seeds.toml`, `me/evidence/`, `me/profile/`, `me/matches/`, `me/briefs/`, `me/cache/`, `me/index/`, `me/journal/`).
   It is git-ignored. Never commit it, never copy it elsewhere in the repo, never upload it
   anywhere except that person's own Drive folder.
 - Make resumes only for the person in `me/profile.toml`. If asked to make or edit a resume
@@ -42,7 +43,44 @@ exists, `me/NOTES.md` (this machine's person: resume queue, personal rules).
 | `.claude/skills/apply/boards.md` | How each job board's application form behaves (for `/apply`) |
 | `.claude/skills/referrals/linkedin.md` | How LinkedIn's pages behave (for `/referrals`) |
 
-Commands (skills): `/scan-jobs`, `/tailor-resume`, `/apply`, `/referrals`, `/onboard`, `/discover`.
+Commands (skills): `/scan-jobs`, `/tailor-resume`, `/apply`, `/referrals`, `/onboard`, `/discover`,
+plus the evidence/matching set from the former Applier-2 (below): `/onboard-evidence`, `/capture-linkedin`,
+`/match`, `/insights`, `/tailor`, `/parse-jds`, `/log`.
+
+## Evidence & matching (merged from Applier-2)
+
+`applier2/` builds an evidence profile of the person on this machine (GitHub, LinkedIn, site, resume, journal)
+and matches it requirement by requirement against the open roles the scanner finds. Run it with
+`.venv/Scripts/python -m applier2 <run|crawl|profile|jobs|jds|index|match|dashboard|brief|search|build-resume|status|journal|serve|eval-search>`.
+Local UI: `start-ui.cmd` or `python -m applier2 serve --open` (127.0.0.1:8765): **Tailor** at `/` (paste a JD, see which
+projects to show, drag and drop to edit, download the PDF), Fit Map `/fit`, Resume Library `/resumes`, Profile `/profile`,
+Journal `/journal`.
+Settings in `config.toml` (`[applier] root = "."`: it reads this repo's jobs, `team.toml`, `me/profile.toml`, `me/resume.tex`).
+Needs the `.venv` (Python 3.12, `requirements.txt`) and `models/` (ONNX, git-ignored; downloads once). The scanner and
+`scripts/` stay stdlib-only and don't need the venv.
+
+| Path | What |
+|---|---|
+| `applier2/studio.py`, `templates/studio.html` | The Tailor page: JD analysis, auto-tailor, one-page fit, .tex <-> editable document, PDF build. Drafts in `me/studio/` |
+| `tests/` | `.venv/Scripts/python -m unittest discover -s tests` (pure logic; no model, Tectonic or personal data) |
+| `applier2/` | Crawlers (`crawl/`), profile, ONNX embeddings (`embed.py`), vector stores (`store/`), JD parsing, matching, briefs, local UI |
+| `data/skills.toml` | Skill taxonomy (aliases, packages, file globs) |
+| `data/cache/jd/` | Cached JDs + parsed requirements (git-ignored) |
+| `templates/{dashboard,journal,profile,resumes}.html`, `templates/me/seeds.toml` | UI pages and the seeds template |
+| `config.toml`, `docker-compose.yml`, `requirements.txt` | Matching settings, optional pgvector/OpenSearch, Python deps |
+| `me/HANDOFF-matching.md` | Personal handoff of the matching tooling (private; the shared `HANDOFF.md` stays counts-only) |
+
+Rules for the evidence side:
+- **Evidence or nothing.** Every claim in a brief or resume traces to an evidence item (URL, repo, PR, resume line).
+  Never invent numbers, scope, skills or titles. A skill goes on a resume only if it's on the base resume, in
+  `defendable_skills`, or the person confirmed it.
+- **One person.** Crawl only the person in `me/profile.toml` and accounts reachable from their own profiles.
+  LinkedIn only through `/capture-linkedin` (their own profile) or their data export.
+- **The matching code never writes the Sheet or scanner state** (`data/state/`, `team.toml`, `data/companies.json`).
+  Resumes it builds go in `me/resumes/` like `/tailor-resume`'s; the Sheet's Resume cell is still written by `/tailor-resume`.
+- **Polite crawling:** cached HTTP with ETags, per-host delays, robots.txt, a generic User-Agent (no personal details).
+- `/tailor` (evidence-driven) and `/tailor-resume` (Sheet-driven) both end in `build_resume.py`/Tectonic; run
+  `scripts/build_resume.py --check` before any resume is sent.
 
 ## The Sheet
 

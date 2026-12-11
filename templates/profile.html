@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Profile &amp; Evidence · Applier</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme:dark;
+  --bg:#0a2540;--bg2:#071b30;--panel:#0e2e50;--panel2:#123760;
+  --ink:#ffffff;--mut:#a3bed8;--line:rgba(143,211,255,.16);--line2:rgba(143,211,255,.32);
+  --sky:#8fd3ff;--pink:#ff5c8a;--green:#7be0b0;--amber:#fbbf24;
+  --mono:"JetBrains Mono",ui-monospace,monospace;
+}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--bg);color:var(--ink)}
+body{font:15px/1.5 "Hanken Grotesk",system-ui,sans-serif}
+a{color:var(--sky);text-decoration:none}
+a:hover{text-decoration:underline}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--sky);outline-offset:2px}
+
+.topnav{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 18px;background:var(--bg2);border-bottom:1px solid var(--line);flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.brand-title{font-weight:700;font-size:17px;letter-spacing:-.02em}
+.navlinks{display:flex;gap:4px;align-items:center;flex-wrap:wrap}
+.navlinks a{padding:6px 12px;border-radius:8px;color:var(--mut);font-size:14px;font-weight:500}
+.navlinks a:hover{color:var(--ink);background:var(--panel);text-decoration:none}
+.navlinks a.act{background:var(--panel2);color:var(--sky);font-weight:600}
+
+.wrap{max-width:1240px;margin:0 auto;padding:24px max(3vw,16px) 60px}
+.hero{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:20px}
+h1{margin:0;font-size:clamp(26px,3.2vw,38px);font-weight:400;letter-spacing:-.02em}
+h2{margin:0 0 10px;font-size:19px;font-weight:600}
+.sub{color:var(--mut);margin:6px 0 0;font-size:14.5px}
+
+.btn{background:transparent;border:1px solid var(--line2);border-radius:8px;padding:6px 12px;min-height:36px;cursor:pointer;font-size:13.5px;font-weight:500}
+.btn:hover{border-color:var(--sky);background:rgba(143,211,255,.06)}
+.btn.pri{background:var(--sky);color:#0a2540;border-color:var(--sky);font-weight:600}
+.inp,.sel{background:var(--panel);border:1px solid var(--line2);border-radius:8px;padding:8px 11px;min-height:38px;font-size:14px}
+
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;margin-bottom:22px}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.stat b{display:block;font-size:30px;font-weight:300;line-height:1.05}
+.stat span{font-size:12.5px;color:var(--mut)}
+
+.tabs{display:flex;gap:6px;border-bottom:1px solid var(--line);margin-bottom:18px;overflow-x:auto}
+.tab{background:none;border:0;border-bottom:2px solid transparent;padding:10px 14px;color:var(--mut);font-weight:600;cursor:pointer;white-space:nowrap}
+.tab.act{color:var(--sky);border-bottom-color:var(--sky)}
+
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:18px}
+.pill{display:inline-block;font-size:11.5px;font-weight:600;border-radius:999px;padding:2px 8px;border:1px solid var(--line2);color:var(--mut)}
+.pill.ok{border-color:rgba(123,224,176,.45);color:var(--green)}
+.pill.pink{border-color:rgba(255,92,138,.5);color:var(--pink)}
+.pill.sky{border-color:rgba(143,211,255,.45);color:var(--sky)}
+
+.bar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:14px}
+.sk-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px}
+.sk-card{background:rgba(10,37,64,.55);border:1px solid var(--line);border-radius:10px;padding:11px 12px;cursor:pointer;text-align:left;width:100%}
+.sk-card:hover,.sk-card.sel{border-color:var(--sky);background:var(--panel2)}
+.sk-top{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px}
+.meter{height:6px;background:rgba(143,211,255,.12);border-radius:3px;overflow:hidden;margin:6px 0}
+.meter i{display:block;height:100%;background:var(--sky)}
+
+.proj-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:12px}
+.proj-card{background:rgba(10,37,64,.55);border:1px solid var(--line);border-radius:12px;padding:13px 14px;display:flex;flex-direction:column;gap:8px}
+
+.ev-item{border-top:1px solid var(--line);padding:10px 0}
+.ev-item:first-child{border-top:0}
+.toast{position:fixed;right:18px;bottom:18px;background:#06182c;border:1px solid var(--sky);border-radius:10px;padding:10px 14px;font-size:13.5px;display:none}
+</style>
+</head>
+<body>
+<header class="topnav">
+  <div class="brand">
+    <span class="brand-title">Applier</span>
+    <nav class="navlinks" aria-label="Workspace">
+      <a href="/">Tailor</a>
+      <a href="/fit">Fit Map</a>
+      <a href="/resumes">Resume Library</a>
+      <a href="/profile" class="act">Profile &amp; Evidence</a>
+      <a href="/journal">Work Journal</a>
+    </nav>
+  </div>
+  <div style="display:flex;gap:8px;flex-wrap:wrap">
+    <button class="btn" id="btnRebuildDash" type="button">Rebuild Fit Map</button>
+    <button class="btn pri" id="btnRebuildProf" type="button">Rebuild Profile</button>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1 id="pName">Profile &amp; Evidence</h1>
+      <p class="sub" id="pMeta"></p>
+    </div>
+    <div id="pAccounts" style="display:flex;gap:8px;flex-wrap:wrap"></div>
+  </div>
+
+  <div class="stats" id="stats"></div>
+
+  <div class="tabs" id="tabs">
+    <button class="tab act" data-t="skills" type="button">Skills</button>
+    <button class="tab" data-t="projects" type="button">Projects</button>
+    <button class="tab" data-t="search" type="button">Search Evidence</button>
+    <button class="tab" data-t="background" type="button">Experience &amp; Background</button>
+  </div>
+
+  <div id="view"></div>
+</div>
+<div class="toast" id="toast"></div>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let D=null,TAB='skills',SK_FILTER='all',SK_CAT='all',SK_Q='',SEL_SK=null,PR_Q='',PR_FILT='all',EV_Q='',EV_RES=null;
+
+function toast(msg){const t=$('toast');t.textContent=msg;t.style.display='block';setTimeout(()=>t.style.display='none',3000)}
+
+async function api(url,body){
+  const opts=body?{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)}:{};
+  const r=await fetch(url,opts);const j=await r.json();if(!r.ok)throw new Error(j.error||r.status);return j;
+}
+
+async function load(){
+  D=await api('/api/profile');
+  const p=D.profile||{};const per=p.person||{};const st=D.status||{};
+  $('pName').textContent=per.name?`${per.name} — Evidence Profile`:'Profile & Evidence';
+  $('pMeta').textContent=[per.current_role,per.location,per.graduation?`Grad ${per.graduation}`:'',per.cgpa?`CGPA ${per.cgpa}`:''].filter(Boolean).join(' · ');
+  $('pAccounts').innerHTML=Object.entries(p.accounts||{}).map(([k,u])=>`<a class="pill sky" href="${esc(u)}" target="_blank" rel="noopener">${esc(k)} ↗</a>`).join('');
+
+  const missingStrong=(p.skills||[]).filter(s=>!s.on_resume&&s.strength>=0.35&&s.cat!=='concept').length;
+  $('stats').innerHTML=[
+    [st.evidence_count||0,'evidence items ('+(st.evidence_files||[]).join(', ')+')'],
+    [(p.skills||[]).length,`skills · ${missingStrong} strong not on resume`],
+    [(p.projects||[]).length,'ranked projects & repos'],
+    [st.jobs_matched||0,`roles matched (${st.jobs_without_jd||0} missing JD)`],
+    [st.store||'local',`vector store · ${D.base?.synced?'base synced':'base out of sync'}`],
+  ].map(([b,s])=>`<div class="stat"><b>${esc(b)}</b><span>${esc(s)}</span></div>`).join('');
+  render();
+}
+
+function render(){
+  document.querySelectorAll('#tabs .tab').forEach(b=>b.classList.toggle('act',b.dataset.t===TAB));
+  if(TAB==='skills') renderSkills();
+  if(TAB==='projects') renderProjects();
+  if(TAB==='search') renderSearch();
+  if(TAB==='background') renderBg();
+}
+
+function renderSkills(){
+  const skills=D.profile?.skills||[];
+  const cats=['all',...new Set(skills.map(s=>s.cat))];
+  const list=skills.filter(s=>{
+    if(SK_FILTER==='missing_strong'&&!(!s.on_resume&&s.strength>=0.35&&s.cat!=='concept'))return false;
+    if(SK_FILTER==='on_resume'&&!s.on_resume)return false;
+    if(SK_FILTER==='defendable'&&!s.defendable)return false;
+    if(SK_CAT!=='all'&&s.cat!==SK_CAT)return false;
+    if(SK_Q&&!s.name.toLowerCase().includes(SK_Q.toLowerCase()))return false;
+    return true;
+  });
+
+  let html=`<div class="bar">
+    <input class="inp" id="skSearch" placeholder="Filter skills…" value="${esc(SK_Q)}">
+    <select class="sel" id="skFilter">
+      <option value="all" ${SK_FILTER==='all'?'selected':''}>All skills (${skills.length})</option>
+      <option value="missing_strong" ${SK_FILTER==='missing_strong'?'selected':''}>Strong in code, missing from resume</option>
+      <option value="on_resume" ${SK_FILTER==='on_resume'?'selected':''}>On base resume</option>
+      <option value="defendable" ${SK_FILTER==='defendable'?'selected':''}>Defendable</option>
+    </select>
+    <select class="sel" id="skCat">${cats.map(c=>`<option value="${esc(c)}" ${SK_CAT===c?'selected':''}>${c==='all'?'All categories':c}</option>`).join('')}</select>
+    <span style="color:var(--mut);font-size:13px">${list.length} shown</span>
+  </div>`;
+
+  if(SEL_SK){
+    const s=skills.find(x=>x.name===SEL_SK);
+    if(s){
+      const evs=(s.evidence||[]).map(id=>D.evidence_by_id?.[id]).filter(Boolean);
+      html+=`<div class="panel">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:8px">
+          <h2 style="margin:0">${esc(s.name)} <span class="pill sky">${esc(s.tier)} · ${Math.round(s.strength*100)}%</span></h2>
+          <button class="btn" id="btnCloseSk" type="button">Close</button>
+        </div>
+        <p style="margin:0 0 10px;font-size:13px;color:var(--mut)">Signals: ${Object.entries(s.signals||{}).map(([k,v])=>`${k} ${v}`).join(' · ')}</p>
+        ${evs.map(e=>`<div class="ev-item">
+          <div style="display:flex;justify-content:space-between;gap:8px">
+            <b>${esc(e.title)} <span class="pill">${esc(e.kind)}</span></b>
+            ${e.url?`<a href="${esc(e.url)}" target="_blank" rel="noopener">open ↗</a>`:''}
+          </div>
+          <p style="margin:4px 0 0;font-size:13px;color:var(--mut)">${esc(e.text)}</p>
+        </div>`).join('')||'<p style="color:var(--mut)">No evidence items attached.</p>'}
+      </div>`;
+    }
+  }
+
+  html+=`<div class="sk-grid">${list.map(s=>`<button class="sk-card ${SEL_SK===s.name?'sel':''}" data-sk="${esc(s.name)}" type="button">
+    <div class="sk-top"><b>${esc(s.name)}</b><span style="font-size:13px;color:var(--sky)">${Math.round(s.strength*100)}%</span></div>
+    <div class="meter"><i style="width:${s.strength*100}%"></i></div>
+    <div style="display:flex;gap:5px;flex-wrap:wrap;margin-top:6px">
+      <span class="pill">${esc(s.tier)}</span>
+      ${s.on_resume?'<span class="pill ok">on resume</span>':(s.defendable?'<span class="pill sky">defendable</span>':'<span class="pill pink">not on resume</span>')}
+    </div>
+  </button>`).join('')}</div>`;
+  $('view').innerHTML=html;
+}
+
+function renderProjects(){
+  const projs=D.profile?.projects||[];
+  const list=projs.filter(p=>{
+    if(PR_FILT==='on'&&!p.on_resume)return false;
+    if(PR_FILT==='off'&&p.on_resume)return false;
+    if(PR_Q){
+      const h=[p.title,p.summary,...(p.skills||[])].join(' ').toLowerCase();
+      if(!h.includes(PR_Q.toLowerCase()))return false;
+    }
+    return true;
+  });
+  let html=`<div class="bar">
+    <input class="inp" id="prSearch" placeholder="Search projects or stack…" value="${esc(PR_Q)}">
+    <select class="sel" id="prFilt">
+      <option value="all" ${PR_FILT==='all'?'selected':''}>All (${projs.length})</option>
+      <option value="off" ${PR_FILT==='off'?'selected':''}>Not on base resume</option>
+      <option value="on" ${PR_FILT==='on'?'selected':''}>On base resume</option>
+    </select>
+  </div>
+  <div class="proj-grid">${list.map(p=>`<div class="proj-card">
+    <div style="display:flex;justify-content:space-between;gap:8px;align-items:flex-start">
+      <div><b>${esc(p.title)}</b>${p.on_resume?' <span class="pill ok">on resume</span>':''}</div>
+      <span class="pill sky">${p.score}</span>
+    </div>
+    <div style="font-size:12px;color:var(--mut)">${[p.loc?`${p.loc} LOC`:'',p.commits_mine?`${p.commits_mine} commits`:'',p.stars?`${p.stars}★`:'',p.source].filter(Boolean).join(' · ')}</div>
+    <p style="margin:0;font-size:13px;color:var(--mut)">${esc(p.summary||'')}</p>
+    <div style="display:flex;gap:5px;flex-wrap:wrap">${(p.skills||[]).slice(0,8).map(s=>`<span class="pill">${esc(s)}</span>`).join('')}</div>
+    <div style="display:flex;gap:12px;font-size:13px;margin-top:auto">
+      ${p.url?`<a href="${esc(p.url)}" target="_blank" rel="noopener">Repo ↗</a>`:''}
+      ${p.homepage?`<a href="${esc(p.homepage)}" target="_blank" rel="noopener">Live ↗</a>`:''}
+    </div>
+  </div>`).join('')}</div>`;
+  $('view').innerHTML=html;
+}
+
+function renderSearch(){
+  let html=`<div class="panel"><form id="evForm" style="display:flex;gap:8px">
+    <input class="inp" id="evInp" style="flex:1" placeholder="Search all crawled evidence (e.g. websocket, postgres, router, kubernetes)…" value="${esc(EV_Q)}">
+    <button class="btn pri" type="submit">Search</button>
+  </form></div>`;
+  if(EV_RES){
+    html+=`<div class="panel"><h2>${EV_RES.length} match${EV_RES.length===1?'':'es'}</h2>`;
+    html+=EV_RES.length?EV_RES.map(e=>`<div class="ev-item">
+      <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap">
+        <b>${esc(e.title)} <span class="pill">${esc(e.kind)}</span> <span class="pill">${esc(e.source)}</span></b>
+        ${e.url?`<a href="${esc(e.url)}" target="_blank" rel="noopener">link ↗</a>`:''}
+      </div>
+      <p style="margin:4px 0;font-size:13.5px;color:var(--mut)">${esc(e.text)}</p>
+      <div>${(e.skills||[]).map(s=>`<span class="pill sky">${esc(s)}</span>`).join(' ')}</div>
+    </div>`).join(''):'<p style="color:var(--mut)">No evidence items matched all words.</p>';
+    html+=`</div>`;
+  }
+  $('view').innerHTML=html;
+}
+
+function renderBg(){
+  const p=D.profile||{};
+  let html='';
+  const block=(title,rows,fn)=>{
+    if(!rows?.length)return;
+    html+=`<div class="panel"><h2>${title}</h2>${rows.map(fn).join('')}</div>`;
+  };
+  block('Experience',p.experience,x=>`<div class="ev-item"><b>${esc(x.title)}</b> <span class="pill">${esc(x.date||x.source)}</span><p style="margin:4px 0 0;font-size:13.5px;color:var(--mut)">${esc(x.text)}</p></div>`);
+  block('Open Source PRs',p.open_source,o=>`<div class="ev-item"><a href="${esc(o.url)}" target="_blank" rel="noopener"><b>${esc(o.title)}</b> ↗</a> <span class="pill ok">${esc(o.state||'pr')}</span> <span class="pill">${o.stars||0}★</span></div>`);
+  block('Competitive Programming',p.competitive,c=>`<div class="ev-item"><a href="${esc(c.url)}" target="_blank" rel="noopener"><b>${esc(c.title)}</b> ↗</a><p style="margin:4px 0 0;font-size:13.5px;color:var(--mut)">${esc(c.text)}</p></div>`);
+  block('Achievements & Education',[...(p.achievements||[]),...(p.education||[])],a=>`<div class="ev-item"><b>${esc(a.title)}</b><p style="margin:4px 0 0;font-size:13.5px;color:var(--mut)">${esc(a.text)}</p></div>`);
+  if(D.status?.notes?.length){
+    html+=`<div class="panel"><h2>Crawler Notes</h2><ul style="margin:0;padding-left:18px;color:var(--mut)">${D.status.notes.map(n=>`<li>${esc(n)}</li>`).join('')}</ul></div>`;
+  }
+  $('view').innerHTML=html||'<p style="color:var(--mut)">No background items found.</p>';
+}
+
+$('tabs').addEventListener('click',e=>{
+  const b=e.target.closest('.tab');if(!b)return;
+  TAB=b.dataset.t;render();
+});
+$('view').addEventListener('input',e=>{
+  if(e.target.id==='skSearch'){SK_Q=e.target.value;renderSkills();$('skSearch').focus()}
+  if(e.target.id==='prSearch'){PR_Q=e.target.value;renderProjects();$('prSearch').focus()}
+});
+$('view').addEventListener('change',e=>{
+  if(e.target.id==='skFilter'){SK_FILTER=e.target.value;renderSkills()}
+  if(e.target.id==='skCat'){SK_CAT=e.target.value;renderSkills()}
+  if(e.target.id==='prFilt'){PR_FILT=e.target.value;renderProjects()}
+});
+$('view').addEventListener('click',e=>{
+  if(e.target.id==='btnCloseSk'){SEL_SK=null;renderSkills();return}
+  const c=e.target.closest('.sk-card');if(c){SEL_SK=SEL_SK===c.dataset.sk?null:c.dataset.sk;renderSkills()}
+});
+$('view').addEventListener('submit',async e=>{
+  if(e.target.id==='evForm'){
+    e.preventDefault();
+    EV_Q=$('evInp').value;
+    const r=await api('/api/evidence/search?q='+encodeURIComponent(EV_Q));
+    EV_RES=r.results;renderSearch();
+  }
+});
+$('btnRebuildProf').addEventListener('click',async()=>{
+  D=await api('/api/profile/rebuild',{});render();toast('Profile rebuilt from evidence');
+});
+$('btnRebuildDash').addEventListener('click',async()=>{
+  await api('/api/dashboard/rebuild',{});toast('Fit Map HTML rebuilt');
+});
+
+load();
+}
+</script>
+</body>
+</html>

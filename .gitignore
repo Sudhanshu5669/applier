@@ -17,3 +17,7 @@ record.json
 
 # Workday sitemap cache (scripts/applier/ats.py), reused for 3 hours within a watcher run
 data/cache/
+
+# Matching/evidence tooling (applier2/): ONNX models download here, local venv
+/models/
+.venv/

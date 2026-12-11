@@ -1068,3 +1068,28 @@ Scan: PayPal SWE and Qualcomm Associate Engineer added to Live (they were missin
 - Workday PAUSED again (Cloudflare challenge at curl; 66 boards not scanned). Other error: Thoughtworks Greenhouse 404 (stale slug). Scan: 0 new, 2 closed (PayPal Software Engineer R0138639, Live row 392 set Closed; Bosch senior lab engineer not in Sheet). Review list empty. Changelog row added.
 - Inbox: 11 threads, all already handled, no updates; no prep notes. Digest sent (4 hackathons, 2 news). web_checks: Yamaha (ymsli.com 503; search found nothing current) and TrueFoundry (page title only) rotated.
 - Detached HEAD: push with `git push origin HEAD:main`.
+
+## 2026-12-09 /apply (Sudhanshu's machine)
+- Applied: Zebra 2027 (6 Month) Internship Software Engineering JR104331 (Live row 408; Applied by + Resume set). Board note (Workday phone prefill, dropdown mis-clicks) in boards.md.
+
+## 2026-12-09 /apply startups (Sudhanshu's machine)
+- 4 more startup applications sent (3 YC Work at a Startup messages, 1 Ashby); board notes in boards.md. Not in the Sheet.
+
+## 2026-12-09 /apply from LinkedIn search (Sudhanshu's machine)
+- LinkedIn Jobs past-24h Easy Apply search: 4 applications sent (none in the Sheet), 4 skipped for pay, degree or term rules. LinkedIn Easy Apply notes added to boards.md.
+
+## 2026-12-10 Applier-2 merged into this repo
+- The evidence/matching tooling (`applier2/`, `config.toml`, `data/skills.toml`, 7 skills, UI templates) now lives here; `config.toml` `[applier] root = "."`. Skill `/onboard` of Applier-2 was renamed `/onboard-evidence` (applier's `/onboard` unchanged). See CLAUDE.md "Evidence & matching". Needs `.venv` (Python 3.12) and `models/` (git-ignored). Old `E:\Sudhanshu\Projects\Applier-2` folder left in place, not deleted.
+
+## 2026-12-10 Tailor UI + repo tidy
+- New Tailor page at `/` (`start-ui.cmd` / `python -m applier2 serve --open`): paste a JD, ranked projects/bullets, skill gaps, auto-tailor, drag-and-drop editing, one-page fit, PDF download named `<First> <Role>.pdf`. Code: `applier2/studio.py`, `templates/studio.html`; tests in `tests/` (13, stdlib unittest). Fit Map moved to `/fit`; old Resume Studio kept as `/resumes` ("Resume Library").
+- Known limits: ranking is skills + bi-encoder similarity (no cross-encoder, for speed); regex JD parser unless an LLM parse is cached; drag-and-drop verified with synthetic events (Chrome automation can't start native drags), not yet by hand.
+
+## 2026-12-11 startup lead search from a member's machine
+- Read-only search (nothing applied); the list stays in that member's `me/`. Methods that worked, for next time:
+  - Wellfound: `/role/l/<role>/india?page=N` and `/location/india` carry all listings in `__NEXT_DATA__`
+    (`yearsExperienceMin`, pay, date). Fetching them in the signed-in tab with ~2.5 s gaps gave ~2,400 listings with
+    no block. Job links need the title slug (`/jobs/<id>-<slug>`); the bare id 404s. "0 years" tags are often wrong
+    (one said 7+ in the text), so read the posting.
+  - YC Work at a Startup: the list's search response (hook XMLHttpRequest, change the sort, scroll) gives all job ids.
+  - LinkedIn post search was nearly useless for startup hiring; job search with a past-3-days filter was better.

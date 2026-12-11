@@ -1,0 +1,1142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Resume Studio · Applier</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme:dark;
+  --bg:#0a2540;--bg2:#071b30;--panel:#0e2e50;--panel2:#123760;--panel3:#164170;
+  --ink:#ffffff;--mut:#a3bed8;--line:rgba(143,211,255,.16);--line2:rgba(143,211,255,.32);
+  --sky:#8fd3ff;--pink:#ff5c8a;--green:#7be0b0;--amber:#fbbf24;--white:#eef5fc;
+  --mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--ink)}
+body{font:15px/1.5 "Hanken Grotesk",system-ui,sans-serif;display:flex;flex-direction:column;overflow:hidden}
+a{color:var(--sky);text-decoration:none}
+a:hover{text-decoration:underline}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--sky);outline-offset:2px}
+
+/* Top bar */
+.topnav{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 18px;background:var(--bg2);border-bottom:1px solid var(--line);flex-shrink:0;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.brand-title{font-weight:700;font-size:17px;letter-spacing:-.02em;color:var(--ink)}
+.navlinks{display:flex;gap:4px;align-items:center;flex-wrap:wrap}
+.navlinks a{padding:6px 12px;border-radius:8px;color:var(--mut);font-size:14px;font-weight:500}
+.navlinks a:hover{color:var(--ink);background:var(--panel);text-decoration:none}
+.navlinks a.act{background:var(--panel2);color:var(--sky);font-weight:600}
+.nav-actions{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+
+/* Buttons & inputs */
+.btn{background:transparent;border:1px solid var(--line2);border-radius:8px;padding:6px 12px;min-height:34px;cursor:pointer;font-size:13px;font-weight:500;display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.btn:hover{border-color:var(--sky);background:rgba(143,211,255,.06)}
+.btn:disabled{opacity:.45;cursor:default}
+.btn.pri{background:var(--sky);color:#0a2540;border-color:var(--sky);font-weight:600}
+.btn.pri:hover{filter:brightness(1.06)}
+.btn.ok{background:var(--green);color:#062116;border-color:var(--green);font-weight:600}
+.btn.bad{border-color:rgba(255,92,138,.5);color:var(--pink)}
+.btn.bad:hover{background:rgba(255,92,138,.12);border-color:var(--pink)}
+.btn.sm{min-height:28px;padding:3px 9px;font-size:12px;border-radius:6px}
+.inp,.sel,textarea.field{background:var(--panel);border:1px solid var(--line2);border-radius:8px;padding:7px 10px;font-size:14px;color:var(--ink)}
+.inp{min-height:34px}
+.sel{min-height:34px}
+
+/* Badges */
+.pill{display:inline-flex;align-items:center;gap:4px;font-size:11.5px;font-weight:600;border-radius:999px;padding:2px 8px;border:1px solid var(--line2);color:var(--mut);white-space:nowrap}
+.pill.ok{border-color:rgba(123,224,176,.45);color:var(--green);background:rgba(123,224,176,.08)}
+.pill.pink{border-color:rgba(255,92,138,.5);color:var(--pink);background:rgba(255,92,138,.1)}
+.pill.amber{border-color:rgba(251,191,36,.45);color:var(--amber);background:rgba(251,191,36,.08)}
+.pill.sky{border-color:rgba(143,211,255,.45);color:var(--sky);background:rgba(143,211,255,.08)}
+
+/* Main 3-pane workspace */
+.studio{display:grid;grid-template-columns:300px minmax(0,1.25fr) minmax(360px,0.95fr);flex:1;min-height:0;overflow:hidden}
+.pane{display:flex;flex-direction:column;min-height:0;border-right:1px solid var(--line);overflow:hidden}
+.pane:last-child{border-right:0}
+.scroll{flex:1;overflow-y:auto;padding:14px}
+
+/* Left sidebar */
+.lib-top{padding:12px;border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:8px;background:rgba(7,27,48,.4)}
+.chips{display:flex;gap:5px;flex-wrap:wrap}
+.chip-f{background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:3px 10px;font-size:12px;color:var(--mut);cursor:pointer}
+.chip-f.act{background:var(--sky);color:#0a2540;border-color:var(--sky);font-weight:600}
+.lib-sec{margin:12px 0 6px;font-size:11.5px;text-transform:uppercase;letter-spacing:.06em;color:var(--mut);font-weight:700;display:flex;justify-content:space-between;align-items:center}
+.rcard{width:100%;text-align:left;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px 11px;margin-bottom:7px;cursor:pointer;display:flex;flex-direction:column;gap:5px;transition:border-color .12s,background .12s}
+.rcard:hover{background:var(--panel2);border-color:var(--line2)}
+.rcard.sel{background:var(--panel2);border-color:var(--sky);box-shadow:inset 3px 0 0 var(--sky)}
+.rcard-top{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
+.rcard-title{font-weight:600;font-size:13.5px;line-height:1.25;overflow-wrap:anywhere}
+.rcard-sub{font-size:12px;color:var(--mut);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rcard-tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:2px}
+details.arch summary{cursor:pointer;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--mut);padding:8px 2px;user-select:none}
+
+/* Center workbench */
+.wb-head{padding:12px 16px;border-bottom:1px solid var(--line);background:rgba(7,27,48,.35);display:flex;flex-direction:column;gap:10px;flex-shrink:0}
+.wb-row{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.wb-title{font-size:19px;font-weight:600;letter-spacing:-.02em;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.tabs{display:flex;gap:4px;border-bottom:1px solid var(--line);padding:0 16px;background:var(--bg2);flex-shrink:0;overflow-x:auto}
+.tab{background:none;border:0;border-bottom:2px solid transparent;padding:10px 12px;color:var(--mut);font-size:13.5px;font-weight:600;cursor:pointer;white-space:nowrap}
+.tab:hover{color:var(--ink)}
+.tab.act{color:var(--sky);border-bottom-color:var(--sky)}
+
+.banner{border:1px solid var(--line2);background:var(--panel);border-radius:10px;padding:11px 13px;margin-bottom:12px}
+.banner.warn{border-color:rgba(255,92,138,.48);background:rgba(255,92,138,.08)}
+.banner.amber{border-color:rgba(251,191,36,.45);background:rgba(251,191,36,.07)}
+.banner h4{margin:0 0 6px;font-size:14px;display:flex;align-items:center;justify-content:space-between;gap:8px}
+.new-item{border-top:1px solid var(--line);padding:8px 0;display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+.new-item:first-of-type{border-top:0}
+
+/* Structured composer */
+.submode{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:12px;flex-wrap:wrap}
+.seg{display:inline-flex;border:1px solid var(--line2);border-radius:8px;overflow:hidden}
+.seg button{background:var(--panel);border:0;padding:5px 12px;font-size:13px;cursor:pointer;color:var(--mut)}
+.seg button.act{background:var(--sky);color:#0a2540;font-weight:600}
+
+.sec-box{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:14px}
+.sec-head{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+.sec-head h3{margin:0;font-size:15px;color:var(--sky);letter-spacing:.01em}
+
+.entry-card{background:rgba(10,37,64,.55);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin-bottom:10px}
+.entry-card:last-child{margin-bottom:0}
+.entry-head{display:flex;justify-content:space-between;align-items:flex-start;gap:8px;margin-bottom:8px}
+.entry-title{font-weight:600;font-size:14px}
+.entry-sub{font-size:12.5px;color:var(--mut)}
+.grp-lbl{font-size:11.5px;text-transform:uppercase;letter-spacing:.05em;color:var(--sky);margin:8px 0 4px;font-weight:700}
+
+.bul{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:start;padding:7px 8px;border-radius:8px;border:1px solid transparent;background:rgba(18,55,96,.42);margin-bottom:6px}
+.bul:hover{border-color:var(--line)}
+.bul.isnew{border-color:rgba(255,92,138,.45);background:rgba(255,92,138,.06)}
+.bul-txt{font-size:13.5px;line-height:1.45;overflow-wrap:anywhere}
+.bul-acts{display:flex;gap:3px;flex-shrink:0}
+.icon-btn{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:2px 7px;font-size:12px;cursor:pointer;color:var(--mut)}
+.icon-btn:hover{border-color:var(--sky);color:var(--ink)}
+.icon-btn:disabled{opacity:.3;cursor:default}
+
+.sk-row{margin-bottom:10px}
+.sk-cat{font-size:12.5px;font-weight:700;color:var(--mut);margin-bottom:5px}
+.sk-chips{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.sk-pill{display:inline-flex;align-items:center;gap:4px;background:var(--panel2);border:1px solid var(--line2);border-radius:8px;padding:3px 7px;font-size:12.5px}
+.sk-pill.hit{border-color:var(--green);background:rgba(123,224,176,.12)}
+.sk-pill button{background:none;border:0;color:var(--mut);cursor:pointer;padding:0 2px;font-size:11px;line-height:1}
+.sk-pill button:hover{color:var(--ink)}
+
+/* Code editor */
+.tex-wrap{display:flex;flex-direction:column;height:100%;min-height:420px}
+.tex-editor{width:100%;flex:1;min-height:460px;background:#061729;border:1px solid var(--line2);border-radius:10px;padding:12px;font:13px/1.55 var(--mono);color:#e6f1fc;resize:vertical;tab-size:2}
+.log-box{background:#061729;border:1px solid rgba(255,92,138,.4);border-radius:8px;padding:10px;font:12px/1.45 var(--mono);color:#ffb3c7;white-space:pre-wrap;max-height:180px;overflow:auto;margin-top:10px}
+
+/* Diff */
+.diff-pre{background:#061729;border:1px solid var(--line);border-radius:10px;padding:12px;font:12.5px/1.5 var(--mono);overflow-x:auto;white-space:pre}
+.dl-add{color:var(--green);background:rgba(123,224,176,.08);display:block}
+.dl-del{color:var(--pink);background:rgba(255,92,138,.09);display:block}
+.dl-hdr{color:var(--sky);display:block}
+
+/* ATS / Check */
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin-bottom:12px}
+.stat-card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:11px 13px}
+.stat-card b{font-size:26px;font-weight:300;display:block;line-height:1.1}
+.stat-card span{font-size:12.5px;color:var(--mut)}
+.req-row{border-top:1px solid var(--line);padding:9px 0}
+.req-row:first-child{border-top:0}
+.ats-text{background:#061729;border:1px solid var(--line);border-radius:10px;padding:12px;font:12.5px/1.5 var(--mono);white-space:pre-wrap;max-height:360px;overflow:auto}
+
+/* Right preview pane */
+.prev-head{padding:10px 14px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;background:rgba(7,27,48,.35)}
+.prev-frame{width:100%;height:100%;border:0;background:#1e293b}
+.prev-empty{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:24px;text-align:center;color:var(--mut)}
+
+/* Modal */
+.modal-bg{position:fixed;inset:0;background:rgba(3,12,24,.72);display:none;align-items:center;justify-content:center;padding:16px;z-index:50}
+.modal-bg.on{display:flex}
+.modal{width:min(560px,100%);max-height:90vh;overflow-y:auto;background:var(--bg);border:1px solid var(--line2);border-radius:14px;padding:18px 20px}
+.modal h3{margin:0 0 12px;font-size:19px}
+.fg{display:flex;flex-direction:column;gap:5px;margin-bottom:12px}
+.fg label{font-size:13px;color:var(--mut);font-weight:500}
+.toast{position:fixed;right:18px;bottom:18px;background:#06182c;border:1px solid var(--sky);border-radius:10px;padding:10px 14px;font-size:13.5px;z-index:60;box-shadow:0 8px 24px rgba(0,0,0,.45);display:none}
+.toast.err{border-color:var(--pink);color:#ffd2df}
+
+@media(max-width:1180px){
+  body{overflow:auto;height:auto}
+  .studio{grid-template-columns:270px minmax(0,1fr);overflow:visible}
+  .pane{overflow:visible}
+  .pane.preview-pane{grid-column:1/-1;min-height:680px;border-top:1px solid var(--line)}
+}
+@media(max-width:780px){
+  .studio{grid-template-columns:1fr}
+  .pane{border-right:0;border-bottom:1px solid var(--line)}
+}
+</style>
+</head>
+<body>
+<header class="topnav">
+  <div class="brand">
+    <span class="brand-title">Applier</span>
+    <nav class="navlinks" aria-label="Workspace">
+      <a href="/">Tailor</a>
+      <a href="/fit">Fit Map</a>
+      <a href="/resumes" class="act">Resume Library</a>
+      <a href="/profile">Profile &amp; Evidence</a>
+      <a href="/journal">Work Journal</a>
+    </nav>
+  </div>
+  <div class="nav-actions">
+    <span id="baseSyncPill"></span>
+    <button class="btn" id="btnAddJob" type="button">+ Add Role</button>
+    <button class="btn pri" id="btnNewResume" type="button">+ New Resume</button>
+  </div>
+</header>
+
+<div class="studio">
+  <!-- LEFT: LIBRARY -->
+  <aside class="pane" aria-label="Resume library">
+    <div class="lib-top">
+      <input class="inp" id="libSearch" type="search" placeholder="Filter resumes, companies, roles…">
+      <div class="chips" id="libFilters">
+        <button class="chip-f act" data-f="all" type="button">All</button>
+        <button class="chip-f" data-f="unverified" type="button">Needs verify</button>
+        <button class="chip-f" data-f="applied" type="button">Applied</button>
+        <button class="chip-f" data-f="archived" type="button">Archived</button>
+      </div>
+    </div>
+    <div class="scroll" id="libList"></div>
+  </aside>
+
+  <!-- CENTER: WORKBENCH -->
+  <main class="pane" id="workbench">
+    <div class="wb-head" id="wbHead"></div>
+    <div class="tabs" role="tablist" id="wbTabs">
+      <button class="tab act" data-tab="compose" type="button">Compose &amp; .tex</button>
+      <button class="tab" data-tab="ats" type="button">Job Fit &amp; ATS</button>
+      <button class="tab" data-tab="diff" type="button">Diff vs Base</button>
+      <button class="tab" data-tab="brief" type="button">Brief &amp; Tracker</button>
+    </div>
+    <div class="scroll" id="wbBody"></div>
+  </main>
+
+  <!-- RIGHT: PDF PREVIEW -->
+  <section class="pane preview-pane" aria-label="PDF preview">
+    <div class="prev-head" id="prevHead"></div>
+    <div id="prevBody" style="flex:1;display:flex;min-height:0"></div>
+  </section>
+</div>
+
+<!-- NEW RESUME MODAL -->
+<div class="modal-bg" id="newModal">
+  <div class="modal" role="dialog" aria-modal="true" aria-label="Create tailored resume">
+    <h3>Create Tailored Resume</h3>
+    <div class="fg">
+      <label for="nrJob">Target job (optional — links match pack &amp; ATS check)</label>
+      <select class="sel" id="nrJob"></select>
+    </div>
+    <div class="fg">
+      <label for="nrSource">Start from</label>
+      <select class="sel" id="nrSource"></select>
+    </div>
+    <div class="fg">
+      <label for="nrName">Filename (under <code>me/resumes/</code>)</label>
+      <input class="inp" id="nrName" placeholder="e.g. cloudsek-sde-intern-frontend.tex">
+    </div>
+    <div class="fg" id="nrPackOpts" style="gap:8px;margin-top:6px">
+      <label style="display:flex;align-items:center;gap:8px;color:var(--ink);cursor:pointer">
+        <input type="checkbox" id="nrOptSkills" checked> Reorder Skills lines to lead with this role's top skills
+      </label>
+      <label style="display:flex;align-items:center;gap:8px;color:var(--ink);cursor:pointer">
+        <input type="checkbox" id="nrOptBullets"> Reorder project/experience bullets by JD relevance
+      </label>
+      <label style="display:flex;align-items:center;gap:8px;color:var(--ink);cursor:pointer">
+        <input type="checkbox" id="nrOptBuild" checked> Compile PDF with Tectonic immediately
+      </label>
+    </div>
+    <div style="display:flex;justify-content:flex-end;gap:8px;margin-top:16px">
+      <button class="btn" id="nrCancel" type="button">Cancel</button>
+      <button class="btn pri" id="nrCreate" type="button">Create Resume</button>
+    </div>
+  </div>
+</div>
+
+<!-- ADD EXTRA ROLE MODAL -->
+<div class="modal-bg" id="jobModal">
+  <div class="modal" role="dialog" aria-modal="true" aria-label="Add role not in applier">
+    <h3>Add Role (<code>me/jobs_extra.json</code>)</h3>
+    <p style="margin:0 0 12px;font-size:13px;color:var(--mut)">Add a startup or external posting not listed in applier. Optionally paste its JD so you can run <code>/parse-jds</code> or tailor right away.</p>
+    <div class="fg"><label for="ajCo">Company</label><input class="inp" id="ajCo" placeholder="e.g. LucentraCode"></div>
+    <div class="fg"><label for="ajTitle">Role title</label><input class="inp" id="ajTitle" placeholder="e.g. AI Engineer Intern"></div>
+    <div class="fg"><label for="ajUrl">Posting URL</label><input class="inp" id="ajUrl" placeholder="https://..."></div>
+    <div class="fg"><label for="ajType">Type</label><select class="sel" id="ajType"><option value="intern">Intern</option><option value="fulltime">Full-time</option></select></div>
+    <div class="fg"><label for="ajNote">Note (apply link, deadline, etc.)</label><input class="inp" id="ajNote" placeholder="e.g. Apply via Tally form"></div>
+    <div class="fg"><label for="ajJd">Job description text (optional)</label><textarea class="field" id="ajJd" rows="5" placeholder="Paste the job description here..."></textarea></div>
+    <div style="display:flex;justify-content:flex-end;gap:8px">
+      <button class="btn" id="ajCancel" type="button">Cancel</button>
+      <button class="btn pri" id="ajSave" type="button">Save Role</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const slug=s=>String(s||'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+const fmtBytes=b=>b<1024?b+' B':(b/1024).toFixed(1)+' KB';
+const fmtTime=ts=>ts?new Date(ts*1000).toLocaleDateString(undefined,{month:'short',day:'numeric',hour:'2-digit',minute:'2-digit'}):'';
+
+const S={
+  data:null,       // /api/resumes payload
+  profile:null,    // /api/profile payload (lazy for project picker)
+  sel:null,        // {source:'local'|'base'|'archive', name, rel}
+  cur:null,        // /api/resume payload
+  tab:'compose',   // compose | ats | diff | brief
+  composeMode:'structured', // structured | tex
+  libFilter:'all',
+  libQuery:'',
+  dirtyTex:false,
+  draftTex:'',
+  lastBuild:null,
+  atsJobId:'',
+  atsData:null,
+  diffTarget:'base:',
+  diffData:null,
+  editingBullet:null, // bullet id currently being edited inline
+  addingBulletFor:null,
+  showProjectPicker:false,
+  addingSkillCat:null,
+};
+
+let toastTimer=null;
+function toast(msg,isErr=false){
+  const t=$('toast');
+  t.textContent=msg;
+  t.className='toast'+(isErr?' err':'');
+  t.style.display='block';
+  clearTimeout(toastTimer);
+  toastTimer=setTimeout(()=>t.style.display='none',3600);
+}
+
+async function api(url,body){
+  const opts=body?{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)}:{};
+  const r=await fetch(url,opts);
+  const j=await r.json();
+  if(!r.ok)throw new Error(j.error||('HTTP '+r.status));
+  return j;
+}
+
+function buildPill(r){
+  if(r.build_state==='ok') return '<span class="pill ok">1p ✓</span>';
+  if(r.build_state==='overflow') return `<span class="pill pink">${r.pages}p !</span>`;
+  if(r.build_state==='stale') return '<span class="pill amber">stale</span>';
+  if(r.build_state==='unbuilt') return '<span class="pill amber">unbuilt</span>';
+  return '<span class="pill">PDF only</span>';
+}
+
+function statusPill(st){
+  const cls=st==='applied'||st==='interview'?'ok':st==='ready'||st==='verified'?'sky':'';
+  return `<span class="pill ${cls}">${esc(st||'draft')}</span>`;
+}
+
+async function loadList(keepSel=true){
+  S.data=await api('/api/resumes');
+  const b=S.data.base||{};
+  $('baseSyncPill').innerHTML=b.exists
+    ?(b.synced?'<span class="pill ok" title="applier/me/resume.tex and resume.pdf match">Base synced ✓</span>'
+               :`<span class="pill pink" title="${esc(b.warning)}">Base PDF out of sync!</span>`)
+    :'';
+  renderLibrary();
+  if(!keepSel||!S.sel){
+    const params=new URLSearchParams(location.search);
+    const qResume=params.get('resume');
+    const qJob=params.get('job');
+    if(qResume){
+      await selectResume('local',qResume);
+    }else if(qJob){
+      const hit=S.data.resumes.find(r=>r.job_id===qJob);
+      if(hit) await selectResume('local',hit.name);
+      else{
+        if(S.data.resumes.length) await selectResume('local',S.data.resumes[0].name);
+        openNewModal(qJob);
+      }
+    }else if(S.data.resumes.length){
+      await selectResume('local',S.data.resumes[0].name);
+    }else{
+      await selectResume('base','resume.tex');
+    }
+  }
+}
+
+function renderLibrary(){
+  if(!S.data)return;
+  const q=S.libQuery.trim().toLowerCase();
+  const base=S.data.base||{};
+  const isBaseSel=S.sel&&S.sel.source==='base';
+  let html=`<div class="lib-sec"><span>Base Resume (read-only)</span></div>`;
+  html+=`<button class="rcard ${isBaseSel?'sel':''}" data-src="base" data-name="resume.tex" type="button">
+    <div class="rcard-top"><span class="rcard-title">applier / resume.tex</span>${base.synced?'<span class="pill ok">synced</span>':'<span class="pill pink">out of sync</span>'}</div>
+    <div class="rcard-sub">Source template for all tailored resumes</div>
+  </button>`;
+
+  const filtered=S.data.resumes.filter(r=>{
+    if(S.libFilter==='archived'){if(!r.archived)return false}
+    else{if(r.archived)return false}
+    if(S.libFilter==='unverified'&&r.unverified===0)return false;
+    if(S.libFilter==='applied'&&r.status!=='applied'&&r.status!=='interview')return false;
+    if(q){
+      const hay=[r.name,r.job?.company,r.job?.title,r.notes,r.status].filter(Boolean).join(' ').toLowerCase();
+      if(!hay.includes(q))return false;
+    }
+    return true;
+  });
+
+  html+=`<div class="lib-sec"><span>Tailored &amp; Local (${filtered.length})</span></div>`;
+  if(!filtered.length){
+    html+=`<p style="font-size:13px;color:var(--mut);padding:6px 2px">No resumes match this filter.</p>`;
+  }else{
+    for(const r of filtered){
+      const act=S.sel&&S.sel.source==='local'&&S.sel.name===r.name;
+      const title=r.job?`${r.job.company} · ${r.job.title}`:r.stem;
+      html+=`<button class="rcard ${act?'sel':''}" data-src="local" data-name="${esc(r.name)}" type="button">
+        <div class="rcard-top"><span class="rcard-title">${esc(title)}</span>${r.job?.score!=null?`<span class="pill sky">${Math.round(r.job.score)}</span>`:''}</div>
+        <div class="rcard-sub">${esc(r.name)}</div>
+        <div class="rcard-tags">${buildPill(r)}${statusPill(r.status)}${r.unverified?`<span class="pill pink">${r.unverified} verify</span>`:''}${r.job?.closed?'<span class="pill pink">closed</span>':''}</div>
+      </button>`;
+    }
+  }
+
+  if(S.data.general_pdfs?.length){
+    html+=`<details class="arch"><summary>Applier General PDFs (${S.data.general_pdfs.length})</summary>`;
+    for(const g of S.data.general_pdfs){
+      if(q&&!g.name.toLowerCase().includes(q))continue;
+      const act=S.sel&&S.sel.source==='archive'&&S.sel.name===g.rel;
+      html+=`<button class="rcard ${act?'sel':''}" data-src="archive" data-name="${esc(g.rel)}" type="button">
+        <div class="rcard-top"><span class="rcard-title">${esc(g.name)}</span><span class="pill">read-only</span></div>
+      </button>`;
+    }
+    html+=`</details>`;
+  }
+  if(S.data.archive?.length){
+    const archHits=S.data.archive.filter(a=>!q||a.name.toLowerCase().includes(q));
+    html+=`<details class="arch"><summary>Applier Archive (${archHits.length})</summary>`;
+    for(const a of archHits){
+      const act=S.sel&&S.sel.source==='archive'&&S.sel.name===a.rel;
+      html+=`<button class="rcard ${act?'sel':''}" data-src="archive" data-name="${esc(a.rel)}" type="button">
+        <div class="rcard-top"><span class="rcard-title">${esc(a.name)}</span><span class="pill">${esc(a.kind)}</span></div>
+      </button>`;
+    }
+    html+=`</details>`;
+  }
+  $('libList').innerHTML=html;
+}
+
+async function selectResume(source,name){
+  if(S.dirtyTex&&!confirm('You have unsaved .tex edits. Discard them?'))return;
+  S.sel={source,name};
+  S.dirtyTex=false;
+  S.lastBuild=null;
+  S.editingBullet=null;
+  S.addingBulletFor=null;
+  S.showProjectPicker=false;
+  S.addingSkillCat=null;
+  renderLibrary();
+  S.cur=await api(`/api/resume?source=${encodeURIComponent(source)}&name=${encodeURIComponent(name)}`);
+  S.draftTex=S.cur.tex||'';
+  S.atsJobId=S.cur.job_id||'';
+  S.atsData=null;
+  S.diffData=null;
+  if(source==='local'){
+    const u=new URL(location.href);
+    u.searchParams.set('resume',name);
+    u.searchParams.delete('job');
+    history.replaceState(null,'',u);
+  }
+  renderAll();
+  if(S.tab==='ats') loadAts();
+  if(S.tab==='diff') loadDiff();
+}
+
+function renderAll(){
+  renderHeader();
+  renderTabs();
+  renderBody();
+  renderPreview();
+}
+
+function renderHeader(){
+  const c=S.cur;
+  if(!c){$('wbHead').innerHTML='';return}
+  const jobOpts=['<option value="">— No linked job (general) —</option>']
+    .concat((S.data?.jobs||[]).map(j=>`<option value="${esc(j.id)}" ${j.id===(c.job_id||'')?'selected':''}>${j.score!=null?`[${Math.round(j.score)}] `:''}${esc(j.company)} — ${esc(j.title)}</option>`))
+    .join('');
+
+  if(c.readonly){
+    $('wbHead').innerHTML=`
+      <div class="wb-row">
+        <div class="wb-title">${esc(c.name)} <span class="pill">read-only (${esc(c.source)})</span></div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap">
+          ${c.tex?`<button class="btn pri" id="btnCloneToLocal" type="button">Clone to Applier</button>`:''}
+        </div>
+      </div>
+      ${c.source==='base'&&c.base&&!c.base.synced?`<div class="banner warn" style="margin:0"><b>Base PDF out of sync:</b> ${esc(c.base.warning)}</div>`:''}
+    `;
+    return;
+  }
+
+  $('wbHead').innerHTML=`
+    <div class="wb-row">
+      <div class="wb-title">
+        <span>${esc(c.name)}</span>
+        ${buildPill(c)}
+        ${c.unverified?`<span class="pill pink">${c.unverified} % NEW</span>`:''}
+        ${S.dirtyTex?'<span class="pill amber">unsaved</span>':''}
+      </div>
+      <div style="display:flex;gap:6px;flex-wrap:wrap">
+        ${c.has_tex?`<button class="btn" id="btnSaveTex" type="button" title="Ctrl+S">Save</button>
+        <button class="btn pri" id="btnBuildTex" type="button" title="Ctrl+Enter">Build PDF</button>`:''}
+        <button class="btn" id="btnCloneLocal" type="button">Duplicate</button>
+        <button class="btn bad" id="btnDeleteRes" type="button">Delete</button>
+      </div>
+    </div>
+    <div class="wb-row" style="font-size:13px">
+      <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;flex:1">
+        <label style="color:var(--mut)">Job:</label>
+        <select class="sel" id="linkJobSel" style="max-width:340px;flex:1">${jobOpts}</select>
+        ${c.job?.url?`<a href="${esc(c.job.url)}" target="_blank" rel="noopener">Posting ↗</a>`:''}
+        ${c.job?`<a href="/?job=${encodeURIComponent(c.job.id)}" title="Open in Fit Map">Fit Map</a>`:''}
+      </div>
+      <div style="display:flex;gap:8px;align-items:center">
+        <label style="color:var(--mut)">Status:</label>
+        <select class="sel" id="statusSel">
+          ${['draft','verified','ready','applied','interview','archived'].map(st=>`<option value="${st}" ${c.status===st?'selected':''}>${st}</option>`).join('')}
+        </select>
+      </div>
+    </div>`;
+}
+
+function renderTabs(){
+  document.querySelectorAll('#wbTabs .tab').forEach(b=>{
+    b.classList.toggle('act',b.dataset.tab===S.tab);
+    const c=S.cur;
+    b.disabled=(!c||(!c.has_tex&&!c.tex&&(b.dataset.tab==='compose'||b.dataset.tab==='diff')));
+  });
+}
+
+function renderBody(){
+  const c=S.cur;
+  if(!c){$('wbBody').innerHTML='<p style="color:var(--mut)">Select a resume on the left.</p>';return}
+  if(S.tab==='compose'){
+    if(!c.tex&&!c.has_tex){
+      $('wbBody').innerHTML=`<div class="banner"><h4>PDF-only file</h4><p style="margin:0;color:var(--mut)">This resume has no <code>.tex</code> source in <code>me/resumes/</code>. You can inspect its extracted ATS text in the <b>Job Fit &amp; ATS</b> tab, link it to a job, and track notes/export filename in <b>Brief &amp; Tracker</b>.</p></div>`;
+      return;
+    }
+    renderCompose();
+  }else if(S.tab==='ats'){
+    renderAts();
+  }else if(S.tab==='diff'){
+    renderDiff();
+  }else if(S.tab==='brief'){
+    renderBrief();
+  }
+}
+
+function renderCompose(){
+  const c=S.cur;
+  const st=c.structured||{sections:[],unverified:[]};
+  let html='';
+
+  if(S.lastBuild&&(!S.lastBuild.ok||S.lastBuild.error)){
+    html+=`<div class="banner warn"><h4>${S.lastBuild.pages>1?`Overflow: ${S.lastBuild.pages} pages (must fit 1 page)`:'Tectonic compile error'}</h4>
+      <div class="log-box" style="margin-top:4px">${esc(S.lastBuild.error)}</div></div>`;
+  }
+
+  if(!c.readonly&&st.unverified&&st.unverified.length){
+    html+=`<div class="banner warn">
+      <h4><span>${st.unverified.length} unverified line${st.unverified.length>1?'s':''} (<code>% NEW - verify</code>)</span>
+      <button class="btn sm ok" id="btnConfirmAllNew" type="button">Confirm all</button></h4>
+      <p style="margin:0 0 8px;font-size:13px;color:var(--mut)">Verify these facts match your repo/work before removing the marker and sending the resume.</p>
+      ${st.unverified.map(u=>`<div class="new-item">
+        <div>
+          <div style="font-size:13.5px">${esc(u.preview||u.comment)}</div>
+          <div style="font-size:12px;color:var(--mut)">Line ${u.line}${u.note?` · ${esc(u.note)}`:''} ${u.url?`· <a href="${esc(u.url)}" target="_blank" rel="noopener">source ↗</a>`:''}</div>
+        </div>
+        <div style="display:flex;gap:5px;flex-shrink:0">
+          <button class="btn sm ok act-confirm-new" data-line="${u.line}" type="button">Confirm ✓</button>
+          <button class="btn sm bad act-remove-new" data-line="${u.line}" type="button">Remove</button>
+        </div>
+      </div>`).join('')}
+    </div>`;
+  }
+
+  html+=`<div class="submode">
+    <div class="seg">
+      <button class="${S.composeMode==='structured'?'act':''}" data-cm="structured" type="button">Structured Editor</button>
+      <button class="${S.composeMode==='tex'?'act':''}" data-cm="tex" type="button">LaTeX Source</button>
+    </div>
+    <div style="display:flex;gap:6px;flex-wrap:wrap">
+      ${!c.readonly&&c.job_id?`<button class="btn sm" id="btnPackReorderSkills" type="button" title="Move JD's lead skills to the front of each Skills line">Sort Skills for ${esc(c.job?.company||'Job')}</button>
+      <button class="btn sm" id="btnPackReorderBullets" type="button" title="Sort bullets by JD relevance inside each group">Sort Bullets for ${esc(c.job?.company||'Job')}</button>`:''}
+    </div>
+  </div>`;
+
+  if(S.composeMode==='tex'){
+    html+=`<div class="tex-wrap">
+      <textarea class="tex-editor" id="texEditor" ${c.readonly?'readonly':''} spellcheck="false">${esc(S.draftTex)}</textarea>
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-top:8px;font-size:12.5px;color:var(--mut)">
+        <span>${S.draftTex.split('\n').length} lines · ${S.draftTex.length} chars</span>
+        <span>${c.readonly?'Read-only view':'Ctrl+S to save · Ctrl+Enter to save &amp; compile'}</span>
+      </div>
+    </div>`;
+    $('wbBody').innerHTML=html;
+    return;
+  }
+
+  // Structured view
+  const jobLead=new Set((S.atsData?.lead_with_skills||[]).map(x=>x.toLowerCase()));
+  for(const sec of st.sections){
+    const isSkills=sec.kind.includes('skill');
+    const isProjects=sec.kind.includes('project');
+    html+=`<div class="sec-box"><div class="sec-head"><h3>${esc(sec.title)}</h3>
+      ${!c.readonly&&isProjects?`<button class="btn sm" id="btnToggleProjPicker" type="button">+ Insert project from profile</button>`:''}
+    </div>`;
+
+    if(isProjects&&S.showProjectPicker&&!c.readonly){
+      html+=renderProjectPicker();
+    }
+
+    if(isSkills){
+      sec.bullets.forEach((b,catIdx)=>{
+        html+=`<div class="sk-row"><div class="sk-cat">${esc(b.skills_cat||'Skills')}</div><div class="sk-chips">`;
+        (b.skills_items||[]).forEach((item,idx,arr)=>{
+          const hit=jobLead.has(item.toLowerCase());
+          html+=`<span class="sk-pill ${hit?'hit':''}">${esc(item)}
+            ${!c.readonly?`<button class="act-sk-mv" data-bid="${esc(b.id)}" data-idx="${idx}" data-d="-1" title="Move left" ${idx===0?'disabled':''}>←</button>
+            <button class="act-sk-mv" data-bid="${esc(b.id)}" data-idx="${idx}" data-d="1" title="Move right" ${idx===arr.length-1?'disabled':''}>→</button>
+            <button class="act-sk-rm" data-bid="${esc(b.id)}" data-idx="${idx}" title="Remove" ${arr.length<=1?'disabled':''}>✕</button>`:''}
+          </span>`;
+        });
+        if(!c.readonly){
+          if(S.addingSkillCat===catIdx){
+            const defs=(S.data?.defendable_skills||[]).map(s=>`<option value="${esc(s)}">`).join('');
+            html+=`<span style="display:inline-flex;gap:4px;align-items:center">
+              <input class="inp" id="addSkInp" list="defSkList" placeholder="Skill name" style="min-height:28px;padding:2px 8px;width:150px;font-size:12.5px">
+              <datalist id="defSkList">${defs}</datalist>
+              <button class="btn sm pri act-sk-add-go" data-cat="${catIdx}" type="button">Add</button>
+              <button class="btn sm act-sk-add-cancel" type="button">Cancel</button>
+            </span>`;
+          }else{
+            html+=`<button class="btn sm act-sk-add-open" data-cat="${catIdx}" type="button">+ Skill</button>`;
+          }
+        }
+        html+=`</div></div>`;
+      });
+    }else{
+      sec.entries.forEach((ent,eIdx)=>{
+        const h0=ent.head[0]||'Entry';
+        const h1=ent.head.slice(1).filter(Boolean).join(' · ');
+        html+=`<div class="entry-card">
+          <div class="entry-head">
+            <div><div class="entry-title">${esc(h0)}</div>${h1?`<div class="entry-sub">${esc(h1)}</div>`:''}</div>
+            ${!c.readonly?`<div class="bul-acts">
+              <button class="icon-btn act-ent-mv" data-eid="${esc(ent.id)}" data-d="-1" title="Move up" ${eIdx===0?'disabled':''}>↑</button>
+              <button class="icon-btn act-ent-mv" data-eid="${esc(ent.id)}" data-d="1" title="Move down" ${eIdx===sec.entries.length-1?'disabled':''}>↓</button>
+              ${isProjects?`<button class="icon-btn act-ent-del" data-eid="${esc(ent.id)}" title="Remove project">✕</button>`:''}
+            </div>`:''}
+          </div>`;
+        let lastGrp='';
+        ent.bullets.forEach((b,bIdx)=>{
+          if(b.group&&b.group!==lastGrp){lastGrp=b.group;html+=`<div class="grp-lbl">${esc(b.group)}</div>`}
+          const prevSame=bIdx>0&&ent.bullets[bIdx-1].group===b.group;
+          const nextSame=bIdx<ent.bullets.length-1&&ent.bullets[bIdx+1].group===b.group;
+          if(S.editingBullet===b.id&&!c.readonly){
+            html+=`<div class="bul" style="grid-template-columns:1fr">
+              <textarea class="field" id="editBulInp" rows="3" style="width:100%;font-family:var(--mono);font-size:12.5px">${esc(b.raw)}</textarea>
+              <div style="display:flex;gap:6px;justify-content:flex-end;margin-top:6px">
+                <button class="btn sm act-bul-cancel" type="button">Cancel</button>
+                <button class="btn sm pri act-bul-save" data-bid="${esc(b.id)}" type="button">Save bullet</button>
+              </div>
+            </div>`;
+          }else{
+            html+=`<div class="bul ${b.has_new?'isnew':''}">
+              <div class="bul-txt">${esc(b.text)}${b.has_new?' <span class="pill pink" style="margin-left:4px">NEW</span>':''}</div>
+              ${!c.readonly?`<div class="bul-acts">
+                <button class="icon-btn act-bul-mv" data-bid="${esc(b.id)}" data-d="-1" title="Move up" ${prevSame?'':'disabled'}>↑</button>
+                <button class="icon-btn act-bul-mv" data-bid="${esc(b.id)}" data-d="1" title="Move down" ${nextSame?'':'disabled'}>↓</button>
+                <button class="icon-btn act-bul-edit" data-bid="${esc(b.id)}" title="Edit LaTeX">Edit</button>
+                <button class="icon-btn act-bul-del" data-bid="${esc(b.id)}" title="Delete">✕</button>
+              </div>`:''}
+            </div>`;
+          }
+        });
+        if(!c.readonly&&!sec.kind.includes('education')){
+          if(S.addingBulletFor===ent.id){
+            html+=`<div style="margin-top:8px;padding:8px;border:1px dashed var(--line2);border-radius:8px">
+              <textarea class="field" id="addBulInp" rows="2" style="width:100%;font-family:var(--mono);font-size:12.5px" placeholder="Built \\textbf{X} using ..."></textarea>
+              <div style="display:flex;justify-content:space-between;align-items:center;margin-top:6px;gap:8px;flex-wrap:wrap">
+                <label style="font-size:12px;color:var(--mut);display:flex;align-items:center;gap:6px"><input type="checkbox" id="addBulNew" checked> Tag <code>% NEW - verify</code></label>
+                <div style="display:flex;gap:6px">
+                  <button class="btn sm act-bul-add-cancel" type="button">Cancel</button>
+                  <button class="btn sm pri act-bul-add-go" data-eid="${esc(ent.id)}" type="button">Add bullet</button>
+                </div>
+              </div>
+            </div>`;
+          }else{
+            html+=`<button class="btn sm act-bul-add-open" data-eid="${esc(ent.id)}" type="button" style="margin-top:4px">+ Bullet</button>`;
+          }
+        }
+        html+=`</div>`;
+      });
+      if(sec.bullets.length&&!sec.entries.length){
+        sec.bullets.forEach(b=>{
+          html+=`<div class="bul"><div class="bul-txt">${esc(b.text)}</div></div>`;
+        });
+      }
+    }
+    html+=`</div>`;
+  }
+  $('wbBody').innerHTML=html;
+}
+
+function renderProjectPicker(){
+  const projs=S.profile?.profile?.projects||[];
+  if(!projs.length) return '<div class="banner"><p style="margin:0;font-size:13px;color:var(--mut)">Loading profile projects…</p></div>';
+  const top=projs.slice(0,18);
+  return `<div class="banner" style="margin-bottom:12px">
+    <h4><span>Insert a crawled project (marked <code>% NEW - verify</code>)</span><button class="btn sm" id="btnCloseProjPicker" type="button">Close</button></h4>
+    <div style="max-height:240px;overflow-y:auto;display:grid;gap:6px">
+      ${top.map(p=>`<div style="display:flex;justify-content:space-between;align-items:center;gap:8px;padding:6px 8px;background:rgba(10,37,64,.6);border-radius:8px">
+        <div style="min-width:0">
+          <div style="font-weight:600;font-size:13px">${esc(p.title)} ${p.on_resume?'<span class="pill sky">on base</span>':''}</div>
+          <div style="font-size:12px;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${esc((p.skills||[]).slice(0,6).join(', '))}${p.loc?` · ${p.loc} LOC`:''}</div>
+        </div>
+        <button class="btn sm pri act-proj-ins" data-key="${esc(p.key)}" type="button">Insert</button>
+      </div>`).join('')}
+    </div>
+  </div>`;
+}
+
+async function loadAts(){
+  const c=S.cur;if(!c)return;
+  const jid=S.atsJobId||'';
+  $('wbBody').innerHTML='<p style="color:var(--mut)">Running ATS &amp; job fit check…</p>';
+  S.atsData=await api(`/api/resumes/check?source=${encodeURIComponent(c.source)}&name=${encodeURIComponent(c.source==='archive'?c.rel:c.name)}&job_id=${encodeURIComponent(jid)}`);
+  renderAts();
+}
+
+function renderAts(){
+  const d=S.atsData;
+  const jobs=S.data?.jobs||[];
+  const jobOpts=['<option value="">— No job selected (ATS text check only) —</option>']
+    .concat(jobs.map(j=>`<option value="${esc(j.id)}" ${j.id===S.atsJobId?'selected':''}>${j.score!=null?`[${Math.round(j.score)}] `:''}${esc(j.company)} — ${esc(j.title)}</option>`))
+    .join('');
+
+  let html=`<div style="display:flex;gap:8px;align-items:center;margin-bottom:12px;flex-wrap:wrap">
+    <label style="font-size:13px;color:var(--mut)">Test against job:</label>
+    <select class="sel" id="atsJobSel" style="flex:1;max-width:440px">${jobOpts}</select>
+    <button class="btn sm" id="btnRefreshAts" type="button">Re-check</button>
+  </div>`;
+
+  if(!d){$('wbBody').innerHTML=html+'<p style="color:var(--mut)">Loading…</p>';return}
+
+  if(d.ats_warnings?.length){
+    html+=`<div class="banner warn"><h4>Checks</h4><ul style="margin:0;padding-left:18px;font-size:13px">${d.ats_warnings.map(w=>`<li>${esc(w)}</li>`).join('')}</ul></div>`;
+  }
+
+  if(d.has_pack){
+    const covCount=d.jd_covered.length;
+    const totalSk=covCount+d.jd_addable.length+d.jd_missing.length;
+    html+=`<div class="grid2">
+      <div class="stat-card"><b>${d.score!=null?Math.round(d.score):'–'}</b><span>Pack match score / 100</span></div>
+      <div class="stat-card"><b>${covCount} / ${totalSk}</b><span>JD skills present in this .tex</span></div>
+      <div class="stat-card"><b>${d.jd_addable.length}</b><span>Evidence-backed skills you can add</span></div>
+    </div>`;
+
+    html+=`<div class="sec-box"><div class="sec-head"><h3>Skills vs JD</h3>
+      ${!S.cur.readonly&&d.lead_with_skills?.length?`<button class="btn sm pri" id="btnAtsReorderSkills" type="button">Lead with top JD skills</button>`:''}
+    </div>`;
+    if(d.jd_covered.length){
+      html+=`<p style="margin:0 0 8px;font-size:13px"><b style="color:var(--green)">In this resume:</b> ${d.jd_covered.map(x=>`<span class="pill ok">${esc(x.skill)}</span>`).join(' ')}</p>`;
+    }
+    if(d.jd_addable.length){
+      html+=`<div style="margin:8px 0;font-size:13px"><b style="color:var(--sky)">In your evidence, missing from this .tex:</b><div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:6px">
+        ${d.jd_addable.map(x=>`<span class="sk-pill">${esc(x.skill)} <span style="color:var(--mut)">(${Math.round(x.strength*100)}%${x.defendable?' · defendable':''})</span>
+          ${!S.cur.readonly?`<button class="btn sm act-ats-add-sk" data-sk="${esc(x.skill)}" type="button" style="margin-left:4px;min-height:22px;padding:1px 6px">+ Add</button>`:''}
+        </span>`).join('')}
+      </div></div>`;
+    }
+    if(d.jd_missing.length){
+      html+=`<p style="margin:8px 0 0;font-size:13px"><b style="color:var(--pink)">Missing in evidence:</b> ${d.jd_missing.map(x=>`<span class="pill pink">${esc(x.skill)}</span>`).join(' ')}</p>`;
+    }
+    html+=`</div>`;
+
+    if(d.projects_not_on_resume?.length){
+      html+=`<div class="sec-box"><div class="sec-head"><h3>Projects not on base resume that fit this role</h3></div>`;
+      for(const p of d.projects_not_on_resume){
+        html+=`<div class="req-row">
+          <div style="display:flex;justify-content:space-between;gap:8px;align-items:center">
+            <b>${esc(p.title)}</b>
+            ${p.url?`<a href="${esc(p.url)}" target="_blank" rel="noopener" style="font-size:12.5px">GitHub ↗</a>`:''}
+          </div>
+          <p style="margin:4px 0;font-size:12.5px;color:var(--mut)">${esc(p.summary||'')}</p>
+          <div style="font-size:12px;color:var(--sky)">Covers: ${(p.covers||[]).map(esc).join(' · ')}</div>
+        </div>`;
+      }
+      html+=`</div>`;
+    }
+
+    html+=`<div class="sec-box"><div class="sec-head"><h3>Requirements (${d.requirements.length})</h3></div>`;
+    for(const r of d.requirements){
+      const pct=Math.round((r.coverage||0)*100);
+      const col=pct>=70?'var(--green)':pct>=35?'var(--sky)':'var(--pink)';
+      html+=`<div class="req-row">
+        <div style="display:flex;justify-content:space-between;gap:10px">
+          <span style="font-size:13.5px">${esc(r.text)}</span>
+          <b style="color:${col};font-size:13px;white-space:nowrap">${pct}%</b>
+        </div>
+        <div style="font-size:12px;color:var(--mut);margin-top:3px">
+          ${r.skills_in_resume?.length?`In .tex: <span style="color:var(--green)">${r.skills_in_resume.map(esc).join(', ')}</span> · `:''}
+          ${r.keyword_hits?.length?`Keywords in .tex: ${r.keyword_hits.map(esc).join(', ')}`:''}
+        </div>
+      </div>`;
+    }
+    html+=`</div>`;
+  }
+
+  html+=`<div class="sec-box"><div class="sec-head"><h3>Extracted PDF Text (what an ATS parser reads)</h3></div>
+    <div class="ats-text">${esc(d.pdf_text||'(Build the PDF to inspect extracted ATS text.)')}</div>
+  </div>`;
+  $('wbBody').innerHTML=html;
+}
+
+async function loadDiff(){
+  const c=S.cur;if(!c||!c.has_tex)return;
+  const [rs,rn]=S.diffTarget.split(':');
+  $('wbBody').innerHTML='<p style="color:var(--mut)">Computing diff…</p>';
+  S.diffData=await api(`/api/resumes/diff?name=${encodeURIComponent(c.name)}&right_source=${encodeURIComponent(rs)}&right_name=${encodeURIComponent(rn||'')}`);
+  renderDiff();
+}
+
+function renderDiff(){
+  const d=S.diffData;
+  const peers=(S.data?.resumes||[]).filter(r=>r.has_tex&&r.name!==S.cur?.name);
+  const opts=['<option value="base:">Base resume (applier/me/resume.tex)</option>']
+    .concat(peers.map(r=>`<option value="local:${esc(r.name)}" ${S.diffTarget===('local:'+r.name)?'selected':''}>${esc(r.name)}</option>`))
+    .join('');
+
+  let html=`<div style="display:flex;gap:8px;align-items:center;margin-bottom:12px;flex-wrap:wrap">
+    <label style="font-size:13px;color:var(--mut)">Compare against:</label>
+    <select class="sel" id="diffTargetSel">${opts}</select>
+  </div>`;
+  if(!d){$('wbBody').innerHTML=html;return}
+  const sm=d.summary||{};
+  html+=`<div class="sec-box"><div class="sec-head"><h3>Semantic changes vs ${esc(d.right)}</h3></div>
+    <div style="display:grid;gap:6px;font-size:13px">
+      <div><b>Skills added:</b> ${sm.skills_added?.length?sm.skills_added.map(s=>`<span class="pill ok">+ ${esc(s)}</span>`).join(' '):'<span style="color:var(--mut)">none</span>'}</div>
+      <div><b>Skills removed:</b> ${sm.skills_removed?.length?sm.skills_removed.map(s=>`<span class="pill pink">- ${esc(s)}</span>`).join(' '):'<span style="color:var(--mut)">none</span>'}</div>
+      <div><b>Projects added:</b> ${sm.projects_added?.length?sm.projects_added.map(s=>`<span class="pill ok">+ ${esc(s)}</span>`).join(' '):'<span style="color:var(--mut)">none</span>'}</div>
+      <div><b>Projects removed:</b> ${sm.projects_removed?.length?sm.projects_removed.map(s=>`<span class="pill pink">- ${esc(s)}</span>`).join(' '):'<span style="color:var(--mut)">none</span>'}</div>
+    </div>
+  </div>`;
+
+  if(!d.has_changes){
+    html+=`<div class="banner"><p style="margin:0;color:var(--mut)">Identical to ${esc(d.right)}.</p></div>`;
+  }else{
+    const lines=d.unified.split('\n').map(ln=>{
+      if(ln.startsWith('+++')||ln.startsWith('---')||ln.startsWith('@@')) return `<span class="dl-hdr">${esc(ln)}</span>`;
+      if(ln.startsWith('+')) return `<span class="dl-add">${esc(ln)}</span>`;
+      if(ln.startsWith('-')) return `<span class="dl-del">${esc(ln)}</span>`;
+      return `<span>${esc(ln)}\n</span>`;
+    }).join('');
+    html+=`<div class="diff-pre">${lines}</div>`;
+  }
+  $('wbBody').innerHTML=html;
+}
+
+function renderBrief(){
+  const c=S.cur;
+  let html='';
+  if(!c.readonly){
+    html+=`<div class="sec-box"><div class="sec-head"><h3>Application &amp; Export Settings</h3><button class="btn sm pri" id="btnSaveMeta" type="button">Save metadata</button></div>
+      <div class="grid2">
+        <div class="fg" style="margin:0"><label for="mExport">Download filename (when exporting PDF)</label><input class="inp" id="mExport" value="${esc(c.export_name||'')}" placeholder="e.g. Sudhanshu-Bhartiya-AI-Intern.pdf"></div>
+        <div class="fg" style="margin:0"><label for="mAppliedAt">Applied date</label><input class="inp" id="mAppliedAt" type="date" value="${esc(c.applied_at||'')}"></div>
+      </div>
+      <div class="fg" style="margin-top:10px"><label for="mNotes">Notes</label><textarea class="field" id="mNotes" rows="3" placeholder="Form link, recruiter contact, what you changed, follow-up...">${esc(c.notes||'')}</textarea></div>
+      <label style="font-size:13px;color:var(--mut);display:inline-flex;align-items:center;gap:8px;cursor:pointer"><input type="checkbox" id="mArchived" ${c.archived?'checked':''}> Archive this resume</label>
+    </div>`;
+  }
+  html+=`<div class="sec-box"><div class="sec-head"><h3>Match Brief</h3>
+    ${c.job_id?`<button class="btn sm" id="btnGenBrief" type="button">${c.brief?'Regenerate brief':'Generate brief'}</button>`:''}
+  </div>`;
+  if(!c.job_id){
+    html+=`<p style="margin:0;font-size:13px;color:var(--mut)">Link this resume to a job in the header to view or generate its evidence brief.</p>`;
+  }else if(!c.brief){
+    html+=`<p style="margin:0;font-size:13px;color:var(--mut)">No brief written yet in <code>me/briefs/</code>. Click <b>Generate brief</b> to create it from the match pack.</p>`;
+  }else{
+    html+=`<pre style="white-space:pre-wrap;font:13px/1.55 var(--mono);margin:0;color:var(--white)">${esc(c.brief)}</pre>`;
+  }
+  html+=`</div>`;
+  $('wbBody').innerHTML=html;
+}
+
+function renderPreview(){
+  const c=S.cur;
+  if(!c){$('prevHead').innerHTML='';$('prevBody').innerHTML='';return}
+  const dlName=c.export_name||c.pdf_name||'resume.pdf';
+  const url=c.pdf_url?`${c.pdf_url}&t=${Date.now()}`:'';
+  $('prevHead').innerHTML=`
+    <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+      <b style="font-size:14px">PDF Preview</b>
+      ${c.pages?`<span class="pill ${c.pages===1?'ok':'pink'}">${c.pages} page${c.pages===1?'':'s'}</span>`:''}
+      ${c.pdf_size?`<span style="font-size:12px;color:var(--mut)">${fmtBytes(c.pdf_size)}</span>`:''}
+      ${c.mtime?`<span style="font-size:12px;color:var(--mut)">${fmtTime(c.mtime)}</span>`:''}
+    </div>
+    <div style="display:flex;gap:6px">
+      ${url?`<a class="btn sm" href="${url}" target="_blank" rel="noopener">Open tab</a>
+      <a class="btn sm pri" href="${url}&download=1&filename=${encodeURIComponent(dlName)}">Download PDF</a>`:''}
+    </div>`;
+  if(!url){
+    $('prevBody').innerHTML=`<div class="prev-empty"><p>No PDF compiled yet for this <code>.tex</code>.</p>${!c.readonly&&c.has_tex?`<button class="btn pri" id="btnBuildFromPrev" type="button">Compile with Tectonic</button>`:''}</div>`;
+  }else{
+    $('prevBody').innerHTML=`<iframe class="prev-frame" src="${url}#view=FitH" title="Resume PDF preview"></iframe>`;
+  }
+}
+
+async function saveTex(compileNow=false){
+  if(!S.cur||S.cur.readonly||!S.cur.has_tex)return;
+  const res=await api('/api/resumes/save',{name:S.cur.name,tex:S.draftTex,compile:compileNow});
+  S.cur=res;S.draftTex=res.tex;S.dirtyTex=false;S.lastBuild=res.build||null;
+  await loadList(true);
+  renderAll();
+  if(compileNow){
+    if(res.build?.ok) toast(`Built 1-page PDF in ${res.build.ms||0} ms ✓`);
+    else toast(res.build?.error||'Build failed',true);
+  }else toast('Saved .tex');
+}
+
+async function buildOnly(){
+  if(!S.cur||S.cur.readonly||!S.cur.has_tex)return;
+  if(S.dirtyTex) return saveTex(true);
+  const res=await api('/api/resumes/build',{name:S.cur.name});
+  S.cur=res;S.lastBuild=res.build||null;
+  await loadList(true);
+  renderAll();
+  if(res.build?.ok) toast(`Built 1-page PDF in ${res.build.ms||0} ms ✓`);
+  else toast(res.build?.error||'Build failed',true);
+}
+
+async function mutate(op,params={}){
+  const res=await api('/api/resumes/mutate',{name:S.cur.name,op,params});
+  S.cur=res;S.draftTex=res.tex;S.dirtyTex=false;
+  await loadList(true);
+  renderAll();
+  if(S.tab==='ats') loadAts();
+}
+
+function openNewModal(preJobId=''){
+  const jobs=S.data?.jobs||[];
+  $('nrJob').innerHTML='<option value="">— General / custom resume —</option>'
+    +jobs.map(j=>`<option value="${esc(j.id)}" ${j.id===preJobId?'selected':''}>${j.score!=null?`[${Math.round(j.score)}] `:''}${esc(j.company)} — ${esc(j.title)}</option>`).join('');
+  const locals=(S.data?.resumes||[]).filter(r=>r.has_tex);
+  $('nrSource').innerHTML='<option value="base:">Base resume (applier/me/resume.tex)</option>'
+    +locals.map(r=>`<option value="local:${esc(r.name)}">Clone: ${esc(r.name)}</option>`).join('');
+  const j=jobs.find(x=>x.id===preJobId);
+  $('nrName').value=j?`${slug(j.company).slice(0,30)}-${slug(j.title).slice(0,40)}.tex`:'';
+  $('newModal').classList.add('on');
+}
+
+// Event wiring
+$('libSearch').addEventListener('input',e=>{S.libQuery=e.target.value;renderLibrary()});
+$('libFilters').addEventListener('click',e=>{
+  const b=e.target.closest('.chip-f');if(!b)return;
+  S.libFilter=b.dataset.f;
+  document.querySelectorAll('#libFilters .chip-f').forEach(x=>x.classList.toggle('act',x===b));
+  renderLibrary();
+});
+$('libList').addEventListener('click',async e=>{
+  const c=e.target.closest('.rcard');if(!c)return;
+  try{await selectResume(c.dataset.src,c.dataset.name)}catch(err){toast(err.message,true)}
+});
+
+$('wbTabs').addEventListener('click',e=>{
+  const t=e.target.closest('.tab');if(!t||t.disabled)return;
+  S.tab=t.dataset.tab;
+  renderTabs();renderBody();
+  if(S.tab==='ats') loadAts();
+  if(S.tab==='diff') loadDiff();
+});
+
+$('wbHead').addEventListener('click',async e=>{
+  try{
+    if(e.target.id==='btnSaveTex') await saveTex(false);
+    if(e.target.id==='btnBuildTex') await buildOnly();
+    if(e.target.id==='btnCloneToLocal'){
+      const name=prompt('New filename under me/resumes/:',S.cur.name.endsWith('.tex')?S.cur.name:'cloned.tex');
+      if(!name)return;
+      const created=await api('/api/resumes/create',{name,from_source:S.cur.source,from_name:S.cur.rel,compile_now:true});
+      await loadList(true);await selectResume('local',created.name);toast('Cloned to me/resumes/'+created.name);
+    }
+    if(e.target.id==='btnCloneLocal'){
+      const name=prompt('Duplicate as (under me/resumes/):',S.cur.stem+'-v2.tex');
+      if(!name)return;
+      const created=await api('/api/resumes/create',{name,job_id:S.cur.job_id||'',from_source:'local',from_name:S.cur.name,compile_now:true});
+      await loadList(true);await selectResume('local',created.name);toast('Duplicated as '+created.name);
+    }
+    if(e.target.id==='btnDeleteRes'){
+      if(!confirm(`Delete ${S.cur.name} (and its compiled PDF if any)?`))return;
+      await api('/api/resumes/delete',{name:S.cur.name});
+      S.sel=null;S.cur=null;await loadList(false);toast('Deleted');
+    }
+  }catch(err){toast(err.message,true)}
+});
+
+$('wbHead').addEventListener('change',async e=>{
+  try{
+    if(e.target.id==='linkJobSel'){
+      S.cur=await api('/api/resumes/meta',{name:S.cur.name,patch:{job_id:e.target.value}});
+      S.atsJobId=S.cur.job_id||'';S.atsData=null;
+      await loadList(true);renderHeader();if(S.tab==='ats')loadAts();if(S.tab==='brief')renderBrief();
+      toast('Linked job updated');
+    }
+    if(e.target.id==='statusSel'){
+      S.cur=await api('/api/resumes/meta',{name:S.cur.name,patch:{status:e.target.value}});
+      await loadList(true);renderHeader();toast('Status: '+e.target.value);
+    }
+  }catch(err){toast(err.message,true)}
+});
+
+$('prevBody').addEventListener('click',async e=>{
+  if(e.target.id==='btnBuildFromPrev'){try{await buildOnly()}catch(err){toast(err.message,true)}}
+});
+
+$('wbBody').addEventListener('input',e=>{
+  if(e.target.id==='texEditor'){
+    S.draftTex=e.target.value;
+    if(!S.dirtyTex){S.dirtyTex=true;renderHeader()}
+  }
+});
+
+$('wbBody').addEventListener('keydown',e=>{
+  if(e.target.id==='texEditor'&&(e.ctrlKey||e.metaKey)){
+    if(e.key==='s'){e.preventDefault();saveTex(false).catch(err=>toast(err.message,true))}
+    if(e.key==='Enter'){e.preventDefault();saveTex(true).catch(err=>toast(err.message,true))}
+  }
+});
+
+$('wbBody').addEventListener('change',async e=>{
+  if(e.target.id==='atsJobSel'){S.atsJobId=e.target.value;loadAts().catch(err=>toast(err.message,true))}
+  if(e.target.id==='diffTargetSel'){S.diffTarget=e.target.value;loadDiff().catch(err=>toast(err.message,true))}
+});
+
+$('wbBody').addEventListener('click',async e=>{
+  const t=e.target;
+  try{
+    if(t.dataset.cm){S.composeMode=t.dataset.cm;renderCompose();return}
+    if(t.id==='btnConfirmAllNew'){await mutate('confirm_all_new');toast('Confirmed all % NEW lines')}
+    if(t.classList.contains('act-confirm-new')){await mutate('confirm_new',{line:+t.dataset.line});toast('Confirmed line')}
+    if(t.classList.contains('act-remove-new')){if(confirm('Remove this unverified line from .tex?')){await mutate('remove_new_block',{line:+t.dataset.line});toast('Removed line')}}
+    if(t.id==='btnPackReorderSkills'||t.id==='btnAtsReorderSkills'){await mutate('reorder_skills',{job_id:S.tab==='ats'?S.atsJobId:S.cur.job_id});toast('Reordered Skills lines')}
+    if(t.id==='btnPackReorderBullets'){await mutate('reorder_bullets_pack',{job_id:S.cur.job_id});toast('Reordered bullets by pack relevance')}
+    if(t.classList.contains('act-sk-mv')){await mutate('move_skill_item',{bullet_id:t.dataset.bid,index:+t.dataset.idx,delta:+t.dataset.d})}
+    if(t.classList.contains('act-sk-rm')){await mutate('remove_skill_item',{bullet_id:t.dataset.bid,index:+t.dataset.idx})}
+    if(t.classList.contains('act-sk-add-open')){S.addingSkillCat=+t.dataset.cat;renderCompose();$('addSkInp')?.focus()}
+    if(t.classList.contains('act-sk-add-cancel')){S.addingSkillCat=null;renderCompose()}
+    if(t.classList.contains('act-sk-add-go')){
+      const val=$('addSkInp')?.value.trim();if(!val)return;
+      S.addingSkillCat=null;await mutate('add_skill',{skill:val,cat_index:+t.dataset.cat});toast('Added '+val);
+    }
+    if(t.classList.contains('act-ats-add-sk')){await mutate('add_skill',{skill:t.dataset.sk,cat_index:-1});toast('Added '+t.dataset.sk+' to Skills')}
+    if(t.classList.contains('act-bul-mv')){await mutate('move_bullet',{bullet_id:t.dataset.bid,delta:+t.dataset.d})}
+    if(t.classList.contains('act-bul-edit')){S.editingBullet=t.dataset.bid;renderCompose()}
+    if(t.classList.contains('act-bul-cancel')){S.editingBullet=null;renderCompose()}
+    if(t.classList.contains('act-bul-save')){
+      const raw=$('editBulInp')?.value.trim();if(!raw)return;
+      S.editingBullet=null;await mutate('update_bullet',{bullet_id:t.dataset.bid,raw});toast('Updated bullet');
+    }
+    if(t.classList.contains('act-bul-del')){if(confirm('Delete this bullet?')){await mutate('delete_bullet',{bullet_id:t.dataset.bid});toast('Deleted bullet')}}
+    if(t.classList.contains('act-bul-add-open')){S.addingBulletFor=t.dataset.eid;renderCompose();$('addBulInp')?.focus()}
+    if(t.classList.contains('act-bul-add-cancel')){S.addingBulletFor=null;renderCompose()}
+    if(t.classList.contains('act-bul-add-go')){
+      const raw=$('addBulInp')?.value.trim();if(!raw)return;
+      const mark=$('addBulNew')?.checked;
+      S.addingBulletFor=null;await mutate('add_bullet',{entry_id:t.dataset.eid,raw,mark_new:mark});toast('Added bullet');
+    }
+    if(t.classList.contains('act-ent-mv')){await mutate('move_entry',{entry_id:t.dataset.eid,delta:+t.dataset.d})}
+    if(t.classList.contains('act-ent-del')){if(confirm('Remove this project from the resume?')){await mutate('delete_entry',{entry_id:t.dataset.eid});toast('Removed project')}}
+    if(t.id==='btnToggleProjPicker'){
+      S.showProjectPicker=!S.showProjectPicker;
+      if(S.showProjectPicker&&!S.profile) S.profile=await api('/api/profile');
+      renderCompose();
+    }
+    if(t.id==='btnCloseProjPicker'){S.showProjectPicker=false;renderCompose()}
+    if(t.classList.contains('act-proj-ins')){
+      const p=(S.profile?.profile?.projects||[]).find(x=>x.key===t.dataset.key);
+      if(!p)return;
+      S.showProjectPicker=false;
+      await mutate('insert_project',{title:p.title,stack:(p.skills||[]).slice(0,5).join(', '),url:p.url||'',homepage:p.homepage||'',bullets:[p.summary?p.summary.slice(0,180):'']});
+      toast('Inserted '+p.title+' (% NEW - verify)');
+    }
+    if(t.id==='btnRefreshAts') await loadAts();
+    if(t.id==='btnSaveMeta'){
+      S.cur=await api('/api/resumes/meta',{name:S.cur.name,patch:{
+        export_name:$('mExport').value,applied_at:$('mAppliedAt').value,notes:$('mNotes').value,archived:$('mArchived').checked
+      }});
+      await loadList(true);renderHeader();renderPreview();toast('Saved metadata');
+    }
+    if(t.id==='btnGenBrief'){
+      const res=await api('/api/resumes/brief',{job_id:S.cur.job_id});
+      S.cur.brief=res.brief;renderBrief();toast('Brief generated in me/briefs/');
+    }
+  }catch(err){toast(err.message,true)}
+});
+
+// Modals
+$('btnNewResume').addEventListener('click',()=>openNewModal(''));
+$('nrCancel').addEventListener('click',()=>$('newModal').classList.remove('on'));
+$('nrJob').addEventListener('change',e=>{
+  const j=(S.data?.jobs||[]).find(x=>x.id===e.target.value);
+  if(j) $('nrName').value=`${slug(j.company).slice(0,30)}-${slug(j.title).slice(0,40)}.tex`;
+});
+$('nrCreate').addEventListener('click',async()=>{
+  try{
+    const [fs,fn]=$('nrSource').value.split(':');
+    $('nrCreate').disabled=true;
+    const res=await api('/api/resumes/create',{
+      name:$('nrName').value.trim(),
+      job_id:$('nrJob').value,
+      from_source:fs,from_name:fn||'',
+      apply_skill_order:$('nrOptSkills').checked,
+      apply_bullet_order:$('nrOptBullets').checked,
+      compile_now:$('nrOptBuild').checked,
+    });
+    $('newModal').classList.remove('on');
+    await loadList(true);
+    await selectResume('local',res.name);
+    toast('Created '+res.name);
+  }catch(err){toast(err.message,true)}
+  finally{$('nrCreate').disabled=false}
+});
+
+$('btnAddJob').addEventListener('click',()=>$('jobModal').classList.add('on'));
+$('ajCancel').addEventListener('click',()=>$('jobModal').classList.remove('on'));
+$('ajSave').addEventListener('click',async()=>{
+  try{
+    $('ajSave').disabled=true;
+    const res=await api('/api/jobs/extra',{
+      company:$('ajCo').value,title:$('ajTitle').value,url:$('ajUrl').value,
+      type:$('ajType').value,note:$('ajNote').value,jd_text:$('ajJd').value
+    });
+    $('jobModal').classList.remove('on');
+    ['ajCo','ajTitle','ajUrl','ajNote','ajJd'].forEach(id=>$(id).value='');
+    await loadList(true);
+    toast('Added '+res.job.company+' · '+res.job.title);
+  }catch(err){toast(err.message,true)}
+  finally{$('ajSave').disabled=false}
+});
+
+loadList(false).catch(err=>toast(err.message,true));
+}
+</script>
+</body>
+</html>

@@ -521,3 +521,21 @@ General:
 - Workable on a company domain (`careers.apna.co`): short answer boxes cap at 127 characters and the error shows only after
   leaving the field; `form_input` did not replace an over-long value, so select all and retype it. Yes/No toggles need a real click.
 - Dover (`jobs.dover.com`): no account; some postings require a video walkthrough link.
+
+## Notes from 2026-12-09
+- Zebra Workday (`useMyLastApplication`): the prefilled phone came back as "078883 20918" (leading 0): retype 10 digits. Dropdown picks by
+  coordinate: a click on an option made right after a scroll can land one row off (answered No instead of Yes twice). Open one dropdown,
+  screenshot, click the option, wait 1 s, then read all `main button[aria-haspopup]` texts back. A click on the next dropdown right after
+  a pick sometimes only closes the old list: click again. Graduation list has Fall 2026 / Spring 2026 / Summer 2026 / Fall 2027 / Spring 2027.
+
+## YC Work at a Startup and hud (2026-12-09)
+- Work at a Startup (signed in): Apply opens a "Reach out to <founder>" box, not a form. Needs 50+ characters, no resume upload. A grey "This may not
+  be a match" note can show: ignore it. Send turns the button into "Applied". Dialog buttons sit at about (1007, 612) with a long message in the box,
+  (1007, 555) with a short one: screenshot first.
+- hud on Ashby: Location is a combobox (type "Pune", click the first suggestion); the start-date box takes typed MM/DD/YYYY; Yes/No are real clicks;
+  the hidden reCAPTCHA field needed nothing. Success: green "Your application was successfully submitted" box.
+
+## LinkedIn Easy Apply (2026-12-09)
+- Search URL that works: `linkedin.com/jobs/search/?keywords=<words>&location=India&geoId=102713980&f_TPR=r86400&sortBy=DD` (`f_AL=true` = Easy Apply only; `r3600` doesn't really limit to the last hour). The page is a list + detail pane; card clicks by coordinate often do nothing, use `find` refs. get_page_text returns the whole list plus the job; a JS filter on `main.innerText` for year/degree/stipend lines is shorter (output over ~1,000 characters is cut).
+- Resume step: no file input until "Upload resume" is clicked once; then `find` shows a hidden `file-input` and `file_upload` works. The new file becomes the preselected top entry for the next applications (check the 12/9-dated top row is selected). Radios have no readable labels or values: click them by coordinate. Dialog is 4-5 pages: contact (prefilled), resume, optional "top choice" (skip), questions, review. Untick "Follow <company>" before Submit.
+- Prefilled answers (e.g. Bachelor's completed: No, English: Native or bilingual) come from LinkedIn's saved profile; read them before Review.

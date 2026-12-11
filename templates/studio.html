@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tailor · Applier</title>
+<style>
+:root{
+  color-scheme:dark;
+  --bg:#0a2540;--bg2:#071b30;--panel:#0e2e50;--panel2:#123760;--panel3:#18426f;
+  --ink:#fff;--mut:#a3bed8;--line:rgba(143,211,255,.16);--line2:rgba(143,211,255,.34);
+  --sky:#8fd3ff;--pink:#ff5c8a;--green:#7be0b0;--amber:#fbbf24;--red:#ff7a8a;
+  --mono:"JetBrains Mono",ui-monospace,Consolas,monospace;
+}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--ink)}
+body{font:14px/1.45 "Hanken Grotesk",system-ui,"Segoe UI",sans-serif;display:flex;flex-direction:column}
+a{color:var(--sky);text-decoration:none}a:hover{text-decoration:underline}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--sky);outline-offset:2px}
+
+.topnav{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 16px;background:var(--bg2);border-bottom:1px solid var(--line);flex-wrap:wrap;flex:none}
+.brand{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.brand-title{font-weight:700;font-size:17px;letter-spacing:-.02em}
+.navlinks{display:flex;gap:4px;flex-wrap:wrap}
+.navlinks a{padding:6px 12px;border-radius:8px;color:var(--mut);font-weight:500}
+.navlinks a:hover{color:var(--ink);background:var(--panel);text-decoration:none}
+.navlinks a.act{background:var(--panel2);color:var(--sky);font-weight:600}
+
+.btn{background:var(--panel2);border:1px solid var(--line2);border-radius:8px;padding:6px 12px;cursor:pointer;font-weight:500;white-space:nowrap}
+.btn:hover{background:var(--panel3)}
+.btn:disabled{opacity:.5;cursor:default}
+.btn.pri{background:var(--sky);color:#06223d;border-color:var(--sky);font-weight:700}
+.btn.pri:hover{filter:brightness(1.08)}
+.btn.sm{padding:2px 8px;font-size:12px;border-radius:6px}
+.btn.ghost{background:transparent;border-color:var(--line)}
+.tag{display:inline-block;font-size:11px;padding:1px 7px;border-radius:99px;border:1px solid var(--line2);color:var(--mut);white-space:nowrap}
+.tag.g{color:var(--green);border-color:rgba(123,224,176,.5)}
+.tag.a{color:var(--amber);border-color:rgba(251,191,36,.5)}
+.tag.r{color:var(--red);border-color:rgba(255,122,138,.5)}
+.tag.s{color:var(--sky);border-color:rgba(143,211,255,.5)}
+
+.grid{flex:1;min-height:0;display:grid;grid-template-columns:minmax(300px,350px) minmax(420px,1fr) minmax(360px,520px);gap:0}
+.col{overflow:auto;padding:14px;border-right:1px solid var(--line);min-height:0}
+.col:last-child{border-right:0}
+h2{font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--mut);margin:18px 0 8px;font-weight:600}
+h2:first-child{margin-top:0}
+label.f{display:block;font-size:12px;color:var(--mut);margin:8px 0 3px}
+input[type=text],textarea,select{width:100%;background:var(--bg2);border:1px solid var(--line);border-radius:8px;padding:7px 9px}
+textarea{resize:vertical}
+input[type=text]:focus,textarea:focus{border-color:var(--sky);outline:none}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.row>*{flex:0 0 auto}.row>.grow{flex:1 1 120px}
+.muted{color:var(--mut)}.small{font-size:12px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:9px 11px;margin:6px 0}
+
+/* analysis */
+.meter{height:8px;border-radius:99px;background:var(--bg2);overflow:hidden;border:1px solid var(--line)}
+.meter>i{display:block;height:100%;background:linear-gradient(90deg,var(--pink),var(--amber),var(--green))}
+.bar{height:5px;border-radius:99px;background:var(--bg2);overflow:hidden;margin-top:5px}
+.bar>i{display:block;height:100%;background:var(--sky)}
+.chips{display:flex;flex-wrap:wrap;gap:5px;margin-top:6px}
+.chip{display:inline-flex;align-items:center;gap:4px;padding:2px 8px;border-radius:99px;font-size:12px;background:var(--bg2);border:1px solid var(--line2)}
+.chip.g{border-color:rgba(123,224,176,.6);color:var(--green)}
+.chip.a{border-color:rgba(251,191,36,.6);color:var(--amber);cursor:pointer}
+.chip.r{border-color:rgba(255,122,138,.5);color:var(--red);cursor:pointer}
+.chip.b{border-color:var(--line);color:var(--mut);text-decoration:line-through}
+.blk .t{display:flex;gap:8px;align-items:baseline;justify-content:space-between}
+.blk .t a{font-weight:600;color:var(--ink);cursor:pointer}
+.blk .pct{font-family:var(--mono);color:var(--sky)}
+.blk.off{opacity:.88;border-style:dashed}
+
+/* editor */
+.sec{background:var(--bg2);border:1px solid var(--line);border-radius:12px;margin:0 0 12px;padding:8px 10px 10px}
+.sec>.sh{display:flex;align-items:center;gap:8px;padding:2px 0 6px;border-bottom:1px solid var(--line);margin-bottom:8px}
+.sec>.sh b{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--sky)}
+.h{cursor:grab;color:var(--mut);user-select:none;padding:0 4px;border-radius:4px;font-size:15px;line-height:1}
+.h:hover{background:var(--panel2);color:var(--ink)}
+.ent{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:8px 9px;margin:0 0 8px}
+.ent.flash{animation:fl 1.3s}@keyframes fl{0%,40%{box-shadow:0 0 0 2px var(--sky)}100%{box-shadow:none}}
+.ent .eh{display:flex;gap:7px;align-items:flex-start}
+.ent .ef{flex:1;display:grid;grid-template-columns:1fr 1fr;gap:5px}
+.ent .ef.one{grid-template-columns:1fr}
+.ent .ef input{background:var(--bg2);padding:4px 7px;font-size:13px}
+.ent .ef input.big{font-weight:700}
+.ent .ef .full{grid-column:1/-1}
+.blt{display:flex;gap:6px;align-items:flex-start;margin:5px 0 0 14px}
+.blt textarea{background:var(--bg2);padding:4px 7px;font-size:13px;min-height:30px;overflow:hidden;line-height:1.4}
+.blt.grp{margin-left:6px}
+.blt.grp input{font-weight:600;font-size:12px;color:var(--sky);background:transparent;border:0;border-bottom:1px dashed var(--line2);border-radius:0;padding:2px}
+.rel{flex:none;width:4px;align-self:stretch;border-radius:4px;background:var(--line)}
+.x{background:none;border:0;color:var(--mut);cursor:pointer;padding:0 4px;font-size:16px;line-height:1}.x:hover{color:var(--red)}
+.add{background:none;border:1px dashed var(--line2);border-radius:8px;color:var(--mut);padding:3px 10px;cursor:pointer;font-size:12px;margin:6px 0 0 14px}
+.add:hover{color:var(--sky);border-color:var(--sky)}
+.sk{display:flex;gap:7px;align-items:flex-start;margin:0 0 7px}
+.sk input.cat{width:150px;flex:none;font-weight:700;background:transparent;border:0;border-bottom:1px dashed var(--line2);border-radius:0;padding:3px 2px}
+.sk .chips{margin:0;flex:1}
+.sk .chip{cursor:default}
+.sk .chip.inj{border-color:rgba(123,224,176,.6)}
+.sk .chip .h{font-size:11px;padding:0 2px}
+.sk .chip input{width:90px;background:transparent;border:0;padding:0;font-size:12px}
+.drop-before{box-shadow:0 -3px 0 0 var(--sky)}
+.drop-end{box-shadow:0 3px 0 0 var(--sky)}
+.dragging{opacity:.35}
+.bullets,.entries,.chips,#benchStash{min-height:10px}.over{outline:2px dashed var(--sky);outline-offset:2px;border-radius:8px}
+.bench{margin-top:16px;border:1px dashed var(--line2);border-radius:12px;padding:10px}
+.bench .ent{opacity:.95}
+#trash{margin-top:10px;padding:12px;text-align:center;border:2px dashed var(--line2);border-radius:12px;color:var(--mut)}
+#trash.over{border-color:var(--red);color:var(--red);background:rgba(255,122,138,.08)}
+.bench .empty{color:var(--mut);font-size:12px;padding:4px}
+
+/* preview */
+.pv{display:flex;flex-direction:column;height:100%}
+.pv .bar2{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:8px}
+.pv iframe{flex:1;min-height:420px;width:100%;border:1px solid var(--line2);border-radius:8px;background:#fff}
+.err{white-space:pre-wrap;font:12px var(--mono);color:var(--red);background:var(--bg2);border:1px solid rgba(255,122,138,.4);border-radius:8px;padding:8px;max-height:200px;overflow:auto;margin-bottom:8px}
+#toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--panel3);border:1px solid var(--sky);border-radius:10px;padding:9px 14px;max-width:80vw;opacity:0;pointer-events:none;transition:opacity .2s;z-index:9}
+#toast.on{opacity:1}
+details>summary{cursor:pointer;color:var(--mut);font-size:12px}
+.spin{display:inline-block;width:11px;height:11px;border:2px solid var(--line2);border-top-color:var(--sky);border-radius:50%;animation:sp .8s linear infinite;vertical-align:-1px}
+@keyframes sp{to{transform:rotate(360deg)}}
+@media (max-width:1100px){body{display:block;height:auto}.grid{display:block}.col{border-right:0;border-bottom:1px solid var(--line)}.pv iframe{min-height:600px}}
+</style>
+</head>
+<body>
+<header class="topnav">
+  <div class="brand">
+    <span class="brand-title">Applier</span>
+    <nav class="navlinks" aria-label="Workspace">
+      <a href="/" class="act">Tailor</a>
+      <a href="/fit">Fit Map</a>
+      <a href="/resumes">Resume Library</a>
+      <a href="/profile">Profile &amp; Evidence</a>
+      <a href="/journal">Work Journal</a>
+    </nav>
+  </div>
+  <div class="row small muted" id="status"></div>
+</header>
+
+<main class="grid">
+  <!-- LEFT: job description + analysis -->
+  <aside class="col" id="left">
+    <h2>Job</h2>
+    <div class="row">
+      <div class="grow"><label class="f" for="company">Company</label><input type="text" id="company" placeholder="e.g. Acme"></div>
+      <div class="grow"><label class="f" for="title">Role</label><input type="text" id="title" placeholder="Software Engineer Intern"></div>
+    </div>
+    <label class="f" for="jd">Job description</label>
+    <textarea id="jd" rows="9" placeholder="Paste the whole posting here."></textarea>
+    <div class="row" style="margin-top:8px">
+      <button class="btn pri" id="btnAnalyze" type="button">Analyze</button>
+      <select id="drafts" class="grow" title="Saved drafts"><option value="">Open a saved draft…</option></select>
+    </div>
+    <div id="analysis"></div>
+  </aside>
+
+  <!-- MIDDLE: resume editor -->
+  <section class="col" id="mid">
+    <div class="row" style="margin-bottom:10px">
+      <button class="btn pri" id="btnTailor" type="button" disabled title="Pick the best projects, order bullets and skills for this posting">Auto-tailor</button>
+      <select id="maxProj" title="Projects to keep"><option value="2">2 projects</option><option value="3" selected>3 projects</option><option value="4">4 projects</option></select>
+      <button class="btn" id="btnFit" type="button" title="Drop the least relevant bullets until it is one page">Fit to one page</button>
+      <span class="grow"></span>
+      <button class="btn ghost" id="btnUndo" type="button" title="Ctrl+Z">Undo</button>
+      <button class="btn ghost" id="btnRedo" type="button" title="Ctrl+Y">Redo</button>
+      <button class="btn ghost" id="btnReset" type="button" title="Start again from your base resume">Reset</button>
+    </div>
+    <div id="sections"></div>
+    <div class="bench" id="benchBox">
+      <h2 style="margin-top:0">Bench <span class="muted" style="text-transform:none;letter-spacing:0;font-weight:400">(drag onto the resume)</span></h2>
+      <div id="benchEntries" class="drop" data-accept="entry" data-owner="bench"></div>
+      <div id="benchStash" class="drop" data-accept="bullet" data-owner="stash"></div>
+      <div id="trash" class="drop" data-accept="section entry bullet chip skillline" data-owner="trash">Drop here to remove</div>
+    </div>
+  </section>
+
+  <!-- RIGHT: preview + downloads -->
+  <aside class="col pv" id="right">
+    <div class="bar2">
+      <span id="pages" class="tag">no build yet</span>
+      <span id="cov" class="tag s" hidden></span>
+      <span class="grow"></span>
+      <button class="btn pri" id="dlPdf" type="button">Download PDF</button>
+      <button class="btn" id="dlTex" type="button">.tex</button>
+    </div>
+    <div class="row" style="margin-bottom:8px">
+      <button class="btn sm" id="btnSave" type="button" title="Keep this version in me/resumes/ with the other tailored resumes">Save to library</button>
+      <span class="small muted" id="saved"></span>
+    </div>
+    <div id="err"></div>
+    <iframe id="pdf" title="Resume preview"></iframe>
+  </aside>
+</main>
+<div id="toast" role="status"></div>
+
+<script>
+'use strict';
+const $ = (s, r = document) => r.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const uid = () => 'x' + Math.random().toString(36).slice(2, 10);
+const slug = s => (s || '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 60);
+
+const S = { doc: null, bench: [], analysis: null, first: 'Resume', warnings: [], base: null,
+            hist: [], fut: [], buildSeq: 0, building: false, lastBuild: null, v: 0 };
+let dragging = null, buildTimer = 0, saveTimer = 0;
+
+async function api(path, body) {
+  const r = await fetch(path, body === undefined ? {} : { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+  const j = await r.json().catch(() => ({ error: 'bad response' }));
+  if (!r.ok) throw new Error(j.error || r.statusText);
+  return j;
+}
+function toast(msg, ms = 3200) { const t = $('#toast'); t.textContent = msg; t.classList.add('on'); clearTimeout(t._t); t._t = setTimeout(() => t.classList.remove('on'), ms); }
+const draftId = () => slug(($('#company').value || '') + '-' + ($('#title').value || '')) || 'scratch';
+
+/* ---------- model helpers ---------- */
+const snapshot = () => JSON.stringify({ doc: S.doc, bench: S.bench });
+function commit() {                      // call after every structural change
+  S.hist.push(S._last); if (S.hist.length > 80) S.hist.shift();
+  S.fut = []; S._last = snapshot(); renderAll(); changed();
+}
+function undo(redo) {
+  const from = redo ? S.fut : S.hist, to = redo ? S.hist : S.fut;
+  if (!from.length) return;
+  to.push(S._last); S._last = from.pop();
+  const s = JSON.parse(S._last); S.doc = s.doc; S.bench = s.bench; renderAll(); changed();
+}
+function changed() { clearTimeout(buildTimer); buildTimer = setTimeout(() => build(), 650); clearTimeout(saveTimer); saveTimer = setTimeout(saveDraft, 2500); setStatus('editing…'); }
+function setStatus(t) { $('#status').textContent = t; }
+
+function* allEntries() {
+  for (const s of S.doc.sections) for (const e of s.items) if (e.type === 'entry') yield [e, s];
+}
+function findItem(id) {
+  for (const s of S.doc.sections) {
+    if (s.id === id) return s;
+    for (const it of s.items) {
+      if (it.id === id) return it;
+      for (const b of it.items || []) if (b.id === id) return b;
+    }
+  }
+  for (const e of S.bench) { if (e.id === id) return e; for (const b of e.items) if (b.id === id) return b; }
+  return null;
+}
+const ptitle = s => /project/i.test(s.title);
+const label = e => e.name !== undefined ? e.name : [e.head[0], e.head[2]].filter(Boolean).join(' | ');
+
+/* ---------- rendering ---------- */
+function relColor(score) { // 0..1 -> bar color
+  if (score == null) return 'var(--line)';
+  return score >= .5 ? 'var(--green)' : score >= .25 ? 'var(--amber)' : 'var(--pink)';
+}
+function bulletRel(id) {
+  if (!S.analysis) return null;
+  for (const b of S.analysis.blocks) for (const x of b.bullets) if (x.id === id) return x.score;
+  return null;
+}
+const jdHas = chip => {
+  if (!S.analysis) return false;
+  const c = chip.toLowerCase();
+  return Object.keys(S.analysis.jd_skills).some(k => {
+    const kk = k.toLowerCase();
+    return c === kk || new RegExp('(^|[^a-z0-9+#.])' + kk.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '($|[^a-z0-9+#.])').test(c);
+  });
+};
+
+function entryHTML(e, inBench) {
+  const raw = e.raw ? '<span class="tag">LaTeX</span>' : '';
+  const blk = S.analysis && S.analysis.blocks.find(b => b.id === e.id);
+  const sc = blk ? `<span class="tag s" title="${esc(blk.best_requirement)}">${Math.round(blk.score * 100)}% fit</span>` : '';
+  let head;
+  if (e.name !== undefined) {
+    head = `<div class="ef"><input type="text" class="big full" data-id="${e.id}" data-f="name" value="${esc(e.name)}" placeholder="Project name">
+            <input type="text" class="full" data-id="${e.id}" data-f="stack" value="${esc(e.stack)}" placeholder="Tech stack, comma separated"></div>`;
+  } else {
+    const ph = ['Organisation', 'Dates', 'Role / degree', 'Location'];
+    head = `<div class="ef">${e.head.map((v, i) => `<input type="text" data-id="${e.id}" data-f="h${i}" value="${esc(v)}" placeholder="${ph[i]}">`).join('')}</div>`;
+  }
+  const items = e.items.map(it => it.type === 'group'
+    ? `<div class="blt grp" data-item="${it.id}"><span class="h" draggable="true" data-kind="bullet" data-id="${it.id}" title="Drag">⠿</span><input type="text" data-id="${it.id}" data-f="group" value="${esc(it.text)}"><button class="x" data-act="delbullet" data-id="${it.id}" title="Remove">×</button></div>`
+    : `<div class="blt" data-item="${it.id}"><span class="rel" style="background:${relColor(bulletRel(it.id))}" title="${bulletRel(it.id) == null ? '' : 'Relevance to this posting: ' + Math.round(bulletRel(it.id) * 100) + '%'}"></span>
+        <span class="h" draggable="true" data-kind="bullet" data-id="${it.id}" title="Drag to reorder or move">⠿</span>
+        <textarea rows="1" data-id="${it.id}" data-f="bullet" spellcheck="true">${esc(it.text)}</textarea>
+        ${it.draft ? '<span class="tag a" title="Drafted from the repo description. Edit it into a real bullet.">draft</span>' : ''}${it.raw ? '<span class="tag">LaTeX</span>' : ''}
+        <button class="x" data-act="delbullet" data-id="${it.id}" title="Remove (goes to the bench)">×</button></div>`).join('');
+  const src = e.source ? `<a class="small" href="${esc(e.source.url)}" target="_blank" rel="noopener">${esc(e.source.title)}</a> <span class="small muted">${(e.source.loc || 0).toLocaleString()} lines</span>` : '';
+  return `<div class="ent" id="el-${e.id}" data-item="${e.id}">
+    <div class="eh"><span class="h" draggable="true" data-kind="entry" data-id="${e.id}" title="Drag to reorder, or to the bench to remove">⠿</span>${head}
+      <div style="display:flex;flex-direction:column;gap:4px;align-items:flex-end">${sc}${raw}<button class="x" data-act="delentry" data-id="${e.id}" title="${inBench ? 'Delete' : 'Move to bench'}">×</button></div></div>
+    ${src ? `<div style="margin:4px 0 0 22px">${src}</div>` : ''}
+    <div class="bullets drop" data-accept="bullet" data-owner="${e.id}">${items}</div>
+    <button class="add" data-act="addbullet" data-id="${e.id}">+ bullet</button></div>`;
+}
+
+function skillsHTML(s) {
+  return `<div class="skilllines drop" data-accept="skillline" data-owner="${s.id}">` + s.items.map(it => it.type === 'skillline'
+    ? `<div class="sk" data-item="${it.id}"><span class="h" draggable="true" data-kind="skillline" data-id="${it.id}" title="Drag to reorder">⠿</span>
+        <input type="text" class="cat" data-id="${it.id}" data-f="cat" value="${esc(it.cat)}">
+        <div class="chips drop" data-accept="chip" data-owner="${it.id}">${it.chips.map((c, i) =>
+          `<span class="chip ${jdHas(c) ? 'inj' : ''}" data-item="${it.id}:${i}" title="${jdHas(c) ? 'Asked for in this posting' : ''}"><span class="h" draggable="true" data-kind="chip" data-id="${it.id}" data-i="${i}">⠿</span>${esc(c)}<button class="x" data-act="delchip" data-id="${it.id}" data-i="${i}">×</button></span>`).join('')}
+          <input type="text" class="chip" style="width:90px" data-act="addchip" data-id="${it.id}" placeholder="+ add"></div></div>`
+    : `<div class="sk" data-item="${it.id}"><span class="h" draggable="true" data-kind="skillline" data-id="${it.id}">⠿</span><input type="text" data-id="${it.id}" data-f="rawline" value="${esc(it.text)}" style="flex:1"></div>`).join('') + '</div>';
+}
+
+function renderEditor() {
+  const keepScroll = $('#mid').scrollTop;
+  $('#sections').innerHTML = `<div class="drop" data-accept="section" data-owner="root" id="secList">` + S.doc.sections.map(s => `
+    <div class="sec" data-item="${s.id}"><div class="sh"><span class="h" draggable="true" data-kind="section" data-id="${s.id}" title="Drag to reorder sections">⠿</span><b>${esc(s.title)}</b>
+      ${ptitle(s) ? '<button class="btn sm ghost" data-act="newproject" data-id="' + s.id + '">+ new project</button>' : ''}</div>
+      ${s.kind === 'skills' ? skillsHTML(s)
+        : `<div class="entries drop" data-accept="entry" data-owner="${s.id}">${s.items.map(e => entryHTML(e, false)).join('')}</div>`}
+    </div>`).join('') + '</div>';
+  const entries = S.bench.filter(e => !e.stash), stash = S.bench.filter(e => e.stash);
+  $('#benchEntries').innerHTML = entries.length ? entries.map(e => entryHTML(e, true)).join('') : '<div class="empty">Projects you take off the resume, and your other GitHub projects, wait here.</div>';
+  $('#benchStash').innerHTML = stash.length ? '<div class="small muted" style="margin:8px 0 2px">Removed bullets (drag back into a project)</div>' + stash.map(e => {
+    const b = e.items[0]; return `<div class="blt" data-item="${b.id}" style="margin-left:0"><span class="h" draggable="true" data-kind="bullet" data-id="${b.id}" data-stash="${e.id}">⠿</span><div class="small">${esc(b.text)}</div></div>`; }).join('') : '';
+  $('#mid').scrollTop = keepScroll;
+  autosize();
+}
+function autosize() { document.querySelectorAll('.blt textarea').forEach(t => { t.style.height = '0'; t.style.height = (t.scrollHeight + 2) + 'px'; }); }
+
+function renderAnalysis() {
+  const a = S.analysis, el = $('#analysis');
+  $('#btnTailor').disabled = !a;
+  if (!a) { el.innerHTML = ''; return; }
+  const cov = a.coverage;
+  const have = coveredNow(), gaps = a.gaps.filter(g => !have.has(g.skill));
+  const reqs = a.requirements;
+  el.innerHTML = `
+    <h2>Skills the posting asks for</h2>
+    <div class="row small"><span>${cov.pct}% of the posting's skills are on this resume</span></div>
+    <div class="meter" style="margin:5px 0 8px"><i style="width:${cov.pct}%"></i></div>
+    <div class="chips">${Object.entries(a.jd_skills).sort((x, y) => y[1] - x[1]).map(([k]) => {
+      const g = gaps.find(x => x.skill === k);
+      if (!g) return `<span class="chip g" title="On your resume">✓ ${esc(k)}</span>`;
+      const t = { addable: 'You have evidence for this. Click to add it to Skills.', thin: 'Thin evidence. Click only if you can defend it in an interview.',
+                  unproven: 'No evidence in your GitHub or resume. Click only if you really know it.', blocked: 'On your never-claim list.' }[g.state];
+      return `<span class="chip ${g.state === 'addable' ? 'a' : g.state === 'blocked' ? 'b' : 'r'}" ${g.state === 'blocked' ? '' : `data-act="addskill" data-skill="${esc(k)}" data-state="${g.state}"`} title="${esc(t)}">${g.state === 'addable' ? '+' : g.state === 'blocked' ? '⊘' : '?'} ${esc(k)}</span>`;
+    }).join('')}</div>
+    <h2>Which projects to show</h2>
+    <div class="small muted">Ranked by skills and by how closely the text matches the posting${a.semantic ? '' : ' (skills only: the embedding model is not available)'}.</div>
+    ${a.blocks.map(b => `<div class="card blk ${b.on_resume ? '' : 'off'}">
+      <div class="t"><a data-act="goto" data-id="${b.id}">${esc(b.label)}</a><span class="pct">${Math.round(b.score * 100)}%</span></div>
+      <div class="bar"><i style="width:${Math.round(b.score * 100)}%"></i></div>
+      <div class="chips">${b.matched.slice(0, 6).map(m => `<span class="chip g">${esc(m)}</span>`).join('') || '<span class="muted small">no skills in common</span>'}</div>
+      ${b.best_requirement ? `<div class="small muted" style="margin-top:5px">Closest ask: ${esc(b.best_requirement.slice(0, 110))}</div>` : ''}
+      <div class="row" style="margin-top:6px"><span class="tag ${currentOn(b.id) ? 'g' : ''}">${currentOn(b.id) ? 'on the resume' : 'on the bench'}</span>
+        ${b.section.toLowerCase() === 'education' ? '' : `<button class="btn sm" data-act="${currentOn(b.id) ? 'tobench' : 'frombench'}" data-id="${b.id}">${currentOn(b.id) ? 'Remove' : 'Add to resume'}</button>`}</div>
+    </div>`).join('')}
+    <details style="margin-top:10px"><summary>${reqs.length} requirements read from the posting</summary>
+      ${reqs.map(r => `<div class="small" style="margin:4px 0"><span class="tag">${esc(r.section)}</span> ${esc(r.text)}</div>`).join('')}</details>`;
+}
+const currentOn = id => { for (const [e] of allEntries()) if (e.id === id) return true; return false; };
+function coveredNow() { // skills visible on the resume right now (server's last coverage, else analysis)
+  const c = (S.lastBuild && S.lastBuild.coverage) || (S.analysis && S.analysis.coverage);
+  return new Set(c ? c.covered : []);
+}
+function renderAll() { renderEditor(); renderAnalysis(); }
+
+/* ---------- editing ---------- */
+const root = document;
+root.addEventListener('input', e => {
+  const t = e.target, id = t.dataset.id, f = t.dataset.f;
+  if (!id || !f) return;
+  const o = findItem(id); if (!o) return;
+  if (f === 'bullet' || f === 'group' || f === 'rawline') o.text = t.value;
+  else if (f === 'name' || f === 'stack' || f === 'tail') o[f] = t.value;
+  else if (/^h\d$/.test(f)) o.head[+f[1]] = t.value;
+  else if (f === 'cat') o.cat = t.value;
+  if (f === 'bullet') { t.style.height = '0'; t.style.height = (t.scrollHeight + 2) + 'px'; }
+  changed();
+});
+root.addEventListener('change', e => { if (e.target.dataset.f) { S.hist.push(S._last); S._last = snapshot(); S.fut = []; } });
+root.addEventListener('keydown', e => {
+  const t = e.target;
+  if (t.matches && t.matches('textarea[data-f=bullet],input[type=text]') && (e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'b') {
+    e.preventDefault(); const a = t.selectionStart, b = t.selectionEnd, v = t.value;
+    t.value = v.slice(0, a) + '**' + v.slice(a, b) + '**' + v.slice(b); t.setSelectionRange(a + 2, b + 2); t.dispatchEvent(new Event('input', { bubbles: true })); return;
+  }
+  if (t.dataset && t.dataset.act === 'addchip' && e.key === 'Enter') { e.preventDefault(); const v = t.value; t.value = ''; addChip(t.dataset.id, v); return; }
+  if (!/^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName) && (e.ctrlKey || e.metaKey)) {
+    if (e.key.toLowerCase() === 'z') { e.preventDefault(); undo(e.shiftKey); }
+    if (e.key.toLowerCase() === 'y') { e.preventDefault(); undo(true); }
+  }
+});
+root.addEventListener('focusout', e => { const t = e.target; if (t.dataset && t.dataset.act === 'addchip' && t.value.trim()) { const v = t.value; t.value = ''; addChip(t.dataset.id, v); } });
+function addChip(id, v) { v = v.trim(); if (!v) return; const l = findItem(id); l.chips.push(v); commit(); }
+
+function toStash(b) { S.bench.push({ id: uid(), type: 'entry', cmd: 'proj', raw: false, name: 'removed bullet', stack: '', tail: '', items: [b], stash: true }); }
+function removeFrom(kind, id, i) {   // takes the thing out of wherever it lives; returns it
+  if (kind === 'section') { const k = S.doc.sections.findIndex(s => s.id === id); return k < 0 ? null : S.doc.sections.splice(k, 1)[0]; }
+  if (kind === 'skillline') { for (const s of S.doc.sections) { const k = s.items.findIndex(x => x.id === id); if (k >= 0) return s.items.splice(k, 1)[0]; } return null; }
+  if (kind === 'chip') { const l = findItem(id); return l ? l.chips.splice(i, 1)[0] : null; }
+  if (kind === 'entry') {
+    for (const s of S.doc.sections) { const k = s.items.findIndex(x => x.id === id); if (k >= 0) return s.items.splice(k, 1)[0]; }
+    const k = S.bench.findIndex(x => x.id === id); return k < 0 ? null : S.bench.splice(k, 1)[0];
+  }
+  if (kind === 'bullet') {
+    for (const [e] of allEntries()) { const k = e.items.findIndex(x => x.id === id); if (k >= 0) return e.items.splice(k, 1)[0]; }
+    for (const e of S.bench) { const k = e.items.findIndex(x => x.id === id); if (k >= 0) { const b = e.items.splice(k, 1)[0]; if (e.stash) S.bench.splice(S.bench.indexOf(e), 1); return b; } }
+  }
+  return null;
+}
+function arrayFor(kind, owner) {
+  if (owner === 'root') return S.doc.sections;
+  if (owner === 'bench') return S.bench;
+  if (owner === 'stash') return null;
+  const o = findItem(owner); if (!o) return null;
+  if (kind === 'chip') return o.chips;
+  return o.items;
+}
+function dropAt(kind, owner, idx, d) {
+  if (owner === 'trash') {
+    const o = removeFrom(kind, d.id, d.i);
+    if (kind === 'bullet' && o) toStash(o);
+    else if (kind === 'entry' && o && !o.stash) S.bench.push(o);
+    commit(); return;
+  }
+  if (owner === 'stash') { const o = removeFrom(kind, d.id, d.i); if (o) toStash(o); commit(); return; }
+  const o = removeFrom(kind, d.id, d.i); if (o == null) return;
+  const arr = arrayFor(kind, owner);
+  if (!arr) { return; }
+  arr.splice(Math.min(idx, arr.length), 0, o); commit();
+}
+
+root.addEventListener('click', async e => {
+  const b = e.target.closest('[data-act]'); if (!b || b.tagName === 'INPUT') return;
+  const act = b.dataset.act, id = b.dataset.id;
+  if (act === 'delbullet') { const o = removeFrom('bullet', id); if (o) toStash(o); commit(); }
+  else if (act === 'delentry') { const was = S.bench.some(x => x.id === id); const o = removeFrom('entry', id); if (o && !was) S.bench.push(o); commit(); }
+  else if (act === 'delchip') { removeFrom('chip', id, +b.dataset.i); commit(); }
+  else if (act === 'addbullet') { const en = findItem(id); en.items.push({ id: uid(), type: 'bullet', text: '', raw: false }); commit(); const t = document.querySelector(`#el-${id} .blt:last-of-type textarea`); if (t) t.focus(); }
+  else if (act === 'newproject') { const s = findItem(id); s.items.push({ id: uid(), type: 'entry', cmd: 'proj', raw: false, name: 'New project', stack: '', tail: '', items: [{ id: uid(), type: 'bullet', text: '', raw: false }] }); commit(); }
+  else if (act === 'tobench') { const o = removeFrom('entry', id); if (o) S.bench.push(o); commit(); toast('Moved to the bench.'); }
+  else if (act === 'frombench') { addFromBench(id); }
+  else if (act === 'goto') { const el = document.getElementById('el-' + id); if (el) { el.scrollIntoView({ behavior: 'smooth', block: 'center' }); el.classList.remove('flash'); void el.offsetWidth; el.classList.add('flash'); } }
+  else if (act === 'addskill') { addSkill(b.dataset.skill, b.dataset.state); }
+});
+
+function addFromBench(id) {
+  const o = removeFrom('entry', id); if (!o) return;
+  const sec = S.doc.sections.find(ptitle); if (!sec) { S.bench.push(o); return toast('No Projects section on the resume.'); }
+  const sc = x => { const b = S.analysis && S.analysis.blocks.find(k => k.id === x.id); return b ? b.score : 0; };
+  let i = sec.items.findIndex(x => sc(x) < sc(o)); if (i < 0) i = sec.items.length;
+  sec.items.splice(i, 0, o); commit(); toast('Added. Check the page count, then trim bullets if needed.');
+}
+function addSkill(skill, state) {
+  if (state !== 'addable' && !confirm(`Add "${skill}" to your Skills?\n\nOnly do this if you can answer interview questions about it.`)) return;
+  const sec = S.doc.sections.find(s => s.kind === 'skills'); if (!sec) return;
+  const lines = sec.items.filter(x => x.type === 'skillline');
+  const line = lines.find(l => /framework|tech|tool/i.test(l.cat)) || lines[lines.length - 1];
+  line.chips.unshift(skill); commit(); toast(`Added ${skill} to ${line.cat}.`);
+}
+
+/* ---------- drag and drop ---------- */
+root.addEventListener('dragstart', e => {
+  const h = e.target.closest ? e.target.closest('.h[draggable]') : null; if (!h) return;
+  dragging = { kind: h.dataset.kind, id: h.dataset.id, i: h.dataset.i != null ? +h.dataset.i : undefined };
+  e.dataTransfer.setData('text/plain', dragging.kind); e.dataTransfer.effectAllowed = 'move';
+  const box = h.closest('[data-item]'); if (box) { e.dataTransfer.setDragImage(box, 12, 12); setTimeout(() => box.classList.add('dragging'), 0); }
+});
+root.addEventListener('dragend', () => { dragging = null; clearMarks(); document.querySelectorAll('.dragging').forEach(x => x.classList.remove('dragging')); });
+function clearMarks() { document.querySelectorAll('.drop-before,.drop-end,.over').forEach(x => x.classList.remove('drop-before', 'drop-end', 'over')); }
+function pickZone(e) {
+  let z = e.target.closest ? e.target.closest('.drop') : null;
+  while (z && !(dragging && z.dataset.accept.split(' ').includes(dragging.kind))) z = z.parentElement ? z.parentElement.closest('.drop') : null;
+  return z;
+}
+function indexIn(z, e) {
+  const kids = [...z.children].filter(c => c.dataset.item && !c.classList.contains('dragging'));
+  const chips = z.dataset.accept === 'chip';
+  for (let i = 0; i < kids.length; i++) {
+    const r = kids[i].getBoundingClientRect();
+    if (chips ? (e.clientY < r.top || (e.clientY <= r.bottom && e.clientX < r.left + r.width / 2)) : e.clientY < r.top + r.height / 2) return [i, kids];
+  }
+  return [kids.length, kids];
+}
+root.addEventListener('dragover', e => {
+  if (!dragging) return; const z = pickZone(e); clearMarks(); if (!z) return;
+  e.preventDefault(); e.dataTransfer.dropEffect = 'move';
+  if (z.id === 'trash') { z.classList.add('over'); return; }
+  const [i, kids] = indexIn(z, e);
+  if (i < kids.length) kids[i].classList.add('drop-before'); else if (kids.length) kids[kids.length - 1].classList.add('drop-end'); else z.classList.add('over');
+});
+root.addEventListener('drop', e => {
+  if (!dragging) return; const z = pickZone(e); if (!z) return; e.preventDefault();
+  const d = dragging, [i] = indexIn(z, e); clearMarks(); dragging = null;
+  dropAt(d.kind, z.dataset.owner, i, d);
+});
+
+/* ---------- build / preview ---------- */
+async function build(wait) {
+  const seq = ++S.buildSeq; S.building = true;
+  $('#pages').innerHTML = '<span class="spin"></span> building'; setStatus('building…');
+  try {
+    const r = await api('/api/studio/build', { doc: S.doc, id: draftId(), jd_skills: S.analysis ? S.analysis.jd_skills : null });
+    if (seq !== S.buildSeq) return r;
+    S.lastBuild = r; showBuild(r);
+    return r;
+  } catch (err) { if (seq === S.buildSeq) { $('#err').innerHTML = `<div class="err">${esc(err.message)}</div>`; $('#pages').textContent = 'build failed'; } }
+  finally { if (seq === S.buildSeq) S.building = false; }
+}
+function showBuild(r) {
+  const p = $('#pages');
+  p.className = 'tag ' + (r.ok ? 'g' : 'r');
+  p.textContent = r.pages ? (r.pages === 1 ? '1 page' : `${r.pages} pages: too long`) : 'build failed';
+  $('#err').innerHTML = r.error && !r.pages ? `<div class="err">${esc(r.error)}</div>` : '';
+  const c = $('#cov'); if (r.coverage) { c.hidden = false; c.textContent = `${r.coverage.pct}% of posting skills shown`; } else c.hidden = true;
+  if (r.pages) $('#pdf').src = `/api/studio/file?id=${encodeURIComponent(draftId())}&kind=pdf&v=${r.v}#toolbar=0&navpanes=0&view=FitH`;
+  setStatus(r.ok ? 'ready' : 'needs attention');
+  if (S.analysis && r.coverage) { S.analysis.coverage = r.coverage; renderAnalysis(); }
+}
+function fileName(ext) { const t = $('#title').value.trim() || 'Resume'; return `${S.first} ${t}`.replace(/\s+/g, ' ') ; }
+async function download(kind) {
+  clearTimeout(buildTimer); const r = await build();
+  if (!r || !r.pages) return toast('The resume did not build. Check the error above.');
+  if (r.pages > 1 && !confirm(`The resume is ${r.pages} pages. Download anyway?`)) return;
+  const a = document.createElement('a');
+  a.href = `/api/studio/file?id=${encodeURIComponent(draftId())}&kind=${kind}&download=1&filename=${encodeURIComponent(fileName())}&v=${r.v}`;
+  document.body.appendChild(a); a.click(); a.remove();
+  saveDraft();
+}
+async function saveDraft(toLibrary) {
+  try {
+    const r = await api('/api/studio/save', { id: draftId(), company: $('#company').value, title: $('#title').value, jd: $('#jd').value,
+      doc: S.doc, bench: S.bench, analysis: S.analysis, to_library: !!toLibrary });
+    $('#saved').textContent = toLibrary ? `Saved to me/resumes/${r.library}` : 'draft saved ' + new Date().toLocaleTimeString();
+    if (toLibrary) toast(`Saved to your resume library as ${r.library}`);
+    refreshDrafts();
+  } catch (err) { $('#saved').textContent = 'save failed: ' + err.message; }
+}
+
+/* ---------- actions ---------- */
+$('#btnAnalyze').onclick = async () => {
+  const btn = $('#btnAnalyze'); btn.disabled = true; btn.textContent = 'Analyzing…';
+  try {
+    S.analysis = await api('/api/studio/analyze', { jd: $('#jd').value, doc: S.doc, bench: S.bench });
+    renderAll(); build(); toast('Done. Press Auto-tailor to apply the suggestions, or drag things yourself.');
+  } catch (err) { toast(err.message, 6000); }
+  btn.disabled = false; btn.textContent = 'Analyze';
+};
+$('#btnTailor').onclick = async () => {
+  try {
+    const r = await api('/api/studio/tailor', { doc: S.doc, bench: S.bench, analysis: S.analysis, max_projects: +$('#maxProj').value });
+    S.doc = r.doc; S.bench = r.bench; commit();
+    toast(r.changes.length ? r.changes.slice(0, 3).join(' · ') : 'Already in the best order.', 6000);
+  } catch (err) { toast(err.message, 6000); }
+};
+$('#btnFit').onclick = async () => {
+  const b = $('#btnFit'); b.disabled = true; b.textContent = 'Fitting…';
+  try {
+    const r = await api('/api/studio/fit', { doc: S.doc, bench: S.bench, analysis: S.analysis, id: draftId(), max_projects: +$('#maxProj').value });
+    S.doc = r.doc; S.bench = r.bench; S.lastBuild = r.build; commit(); showBuild(r.build);
+    toast(r.removed.length ? `Trimmed: ${r.removed.map(x => x.text === 'whole project' ? x.entry + ' (project)' : x.entry).join(', ')}. It is all on the bench.` : (r.build.pages > 1 ? 'Could not fit without removing a whole project.' : 'Already one page.'), 6000);
+  } catch (err) { toast(err.message, 6000); }
+  b.disabled = false; b.textContent = 'Fit to one page';
+};
+$('#btnUndo').onclick = () => undo(false);
+$('#btnRedo').onclick = () => undo(true);
+$('#btnReset').onclick = () => { if (confirm('Discard your edits and start again from the base resume?')) { S.doc = JSON.parse(JSON.stringify(S.base.doc)); S.bench = JSON.parse(JSON.stringify(S.base.bench)); S.analysis = null; commit(); } };
+$('#dlPdf').onclick = () => download('pdf');
+$('#dlTex').onclick = () => download('tex');
+$('#btnSave').onclick = () => saveDraft(true);
+for (const id of ['company', 'title']) $('#' + id).addEventListener('change', () => { changed(); });
+
+async function refreshDrafts(list) {
+  list = list || (await api('/api/studio/base')).drafts;
+  const sel = $('#drafts'); sel.innerHTML = '<option value="">Open a saved draft…</option>' +
+    list.map(d => `<option value="${esc(d.id)}">${esc((d.company || '—') + ' · ' + (d.title || d.id))} (${esc(d.saved)})</option>`).join('');
+}
+$('#drafts').onchange = async e => {
+  if (!e.target.value) return;
+  try {
+    const d = await api('/api/studio/draft?id=' + encodeURIComponent(e.target.value));
+    $('#company').value = d.company || ''; $('#title').value = d.title || ''; $('#jd').value = d.jd || '';
+    S.doc = d.doc; S.bench = d.bench || []; S.analysis = d.analysis || null; S.hist = []; S.fut = []; S._last = snapshot(); renderAll(); build(); toast('Draft opened.');
+  } catch (err) { toast(err.message); }
+  e.target.value = '';
+};
+
+(async function init() {
+  setStatus('loading…');
+  try {
+    const b = await api('/api/studio/base');
+    S.base = JSON.parse(JSON.stringify(b)); S.doc = b.doc; S.bench = b.bench; S.first = (b.name || 'Resume').split(' ')[0];
+    S.warnings = b.warnings; S._last = snapshot(); renderAll(); refreshDrafts(b.drafts);
+    if (b.warnings.length) toast(b.warnings[0], 8000);
+    build();
+  } catch (err) { $('#sections').innerHTML = `<div class="err">${esc(err.message)}</div>`; setStatus('error'); }
+})();
+</script>
+</body>
+</html>
