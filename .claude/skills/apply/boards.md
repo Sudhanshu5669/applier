@@ -539,3 +539,8 @@ General:
 - Search URL that works: `linkedin.com/jobs/search/?keywords=<words>&location=India&geoId=102713980&f_TPR=r86400&sortBy=DD` (`f_AL=true` = Easy Apply only; `r3600` doesn't really limit to the last hour). The page is a list + detail pane; card clicks by coordinate often do nothing, use `find` refs. get_page_text returns the whole list plus the job; a JS filter on `main.innerText` for year/degree/stipend lines is shorter (output over ~1,000 characters is cut).
 - Resume step: no file input until "Upload resume" is clicked once; then `find` shows a hidden `file-input` and `file_upload` works. The new file becomes the preselected top entry for the next applications (check the 12/9-dated top row is selected). Radios have no readable labels or values: click them by coordinate. Dialog is 4-5 pages: contact (prefilled), resume, optional "top choice" (skip), questions, review. Untick "Follow <company>" before Submit.
 - Prefilled answers (e.g. Bachelor's completed: No, English: Native or bilingual) come from LinkedIn's saved profile; read them before Review.
+
+## Notes from 2026-12-12 (Lever, CLO Virtual Fashion)
+- The resume parse now also filled the phone (+91...) and current company. Card questions set by the native value setter plus
+  input/change events stayed set. A ref click on "Submit application" only scrolled it into view; a coordinate click submitted
+  (`/thanks`, "Application submitted!"). Posting text can ask for things the form has no field for (a 200-word note): the form wins.
