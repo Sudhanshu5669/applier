@@ -7626,5 +7626,241 @@
 "ohcm:oracle:346271|2027": [
 "reject",
 "asks for 4+ years"
+],
+"wd:nvidia:JR2031433|2027": [
+"ok",
+"1 year"
+],
+"wd:ms:PT-JR047645|2027": [
+"unclear",
+"asks for 3+ years yet also says 'recent graduates'"
+],
+"wd:cisco:2031810|2027": [
+"unclear",
+"asks for 5+ years but says it can be waived"
+],
+"wd:cisco:2032669|2027": [
+"reject",
+"asks for 7+ years"
+],
+"wd:cisco:2030795|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:cisco:2030983|2027": [
+"reject",
+"asks for 7+ years"
+],
+"wd:cisco:2030951|2027": [
+"reject",
+"asks for 4+ years"
+],
+"wd:cisco:2031618|2027": [
+"ok",
+"0 years"
+],
+"wd:cisco:2026657|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:cisco:2032632|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:cisco:2033370|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:cisco:2030943|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:cisco:2032494|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:intel:JR0290008|2027": [
+"reject",
+"asks for 3+ years"
+],
+"wd:intel:JR0289394|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:intel:JR0289992|2027": [
+"reject",
+"asks for 7+ years"
+],
+"wd:db:R0449228|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:hpe:1204969|2027": [
+"unclear",
+"asks for 5+ years but says it can be waived"
+],
+"wd:hpe:1219913|2027": [
+"unclear",
+"no description"
+],
+"wd:jiostar:JR12693|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:philips:590924|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:kla:2643681|2027": [
+"unclear",
+"asks for 2+ years but says it can be waived"
+],
+"wd:synchronyfinancial:2603180|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:ebay:R0077570|2027": [
+"unclear",
+"asks for 5+ years but says it can be waived"
+],
+"wd:hp:3171743|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:hp:3171744|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:hp:3171746|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:hp:3171748|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:hp:3171749|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:hp:3171747|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:hp:3171719|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:hp:3171722|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:hp:3171725|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:hp:3171728|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:hp:3171731|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:hp:3171733|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:hp:3171734|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:hp:3171735|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:hp:3171736|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:hp:3171737|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:hp:3171740|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:statestreet:R-802063|2027": [
+"reject",
+"asks for 4+ years"
+],
+"wd:citi:261000624|2027": [
+"reject",
+"asks for 4+ years"
+],
+"wd:citi:261000615|2027": [
+"reject",
+"asks for 4+ years"
+],
+"wd:citi:26998303|2027": [
+"reject",
+"asks for 6+ years"
+],
+"wd:citi:261007375|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:citi:261010921|2027": [
+"reject",
+"asks for 4+ years"
+],
+"wd:citi:261004674|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:citi:261007008|2027": [
+"reject",
+"asks for 3+ years"
+],
+"wd:citi:261006831|2027": [
+"reject",
+"asks for 4+ years"
+],
+"wd:citi:261011723|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:citi:261010499|2027": [
+"reject",
+"asks for 4+ years"
+],
+"wd:citi:261010846|2027": [
+"reject",
+"asks for 4+ years"
+],
+"wd:citi:261011231|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:citi:261012946|2027": [
+"reject",
+"asks for 4+ years"
+],
+"wd:citi:261010616|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:citi:261013289|2027": [
+"ok",
+"entry-level"
+],
+"wd:citi:261006743|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:citi:261005640|2027": [
+"unclear",
+"no experience level stated"
 ]
 }

@@ -41,7 +41,7 @@
  },
  "ef:qualcomm.com:3088862": {
   "verdict": "ok",
-  "why": "1\u20133 years",
+  "why": "1–3 years",
   "date": "2026-10-16"
  },
  "ef:microsoft.com:200062074": {
@@ -201,7 +201,7 @@
  },
  "gh:observeai:5432596008": {
   "verdict": "ok",
-  "why": "1\u20135 years",
+  "why": "1–5 years",
   "date": "2026-10-16"
  },
  "sr:interviewbit:108121718": {
@@ -231,7 +231,7 @@
  },
  "lever:mindtickle:d62b36db-b088-48c7-a606-4ed458e30208": {
   "verdict": "ok",
-  "why": "1\u20133 years",
+  "why": "1–3 years",
   "date": "2026-10-16"
  },
  "sr:unacademy:743999672726735": {
@@ -301,7 +301,7 @@
  },
  "ashby:Meraki-Labs:958edd0a-edca-4da9-b65e-2aac4c6564fe": {
   "verdict": "ok",
-  "why": "1\u20135 years; internships and projects count",
+  "why": "1–5 years; internships and projects count",
   "date": "2026-10-16"
  },
  "ashby:Meraki-Labs:a4cf68d9-40c1-43f8-84cd-7ec262fc1bd6": {
@@ -3004,5 +3004,55 @@
   "verdict": "reject",
   "why": "customer-facing FDE, extensive years of experience",
   "date": "2026-12-11"
+ },
+ "wd:ms:PT-JR047645": {
+  "verdict": "reject",
+  "why": "3-5 years",
+  "date": "2026-12-12"
+ },
+ "wd:cisco:2031810": {
+  "verdict": "reject",
+  "why": "Bachelors + 5 years; data role",
+  "date": "2026-12-12"
+ },
+ "wd:intel:JR0289394": {
+  "verdict": "reject",
+  "why": "lab/hardware engineering, onsite lab",
+  "date": "2026-12-12"
+ },
+ "wd:hpe:1204969": {
+  "verdict": "reject",
+  "why": "5+ years, 24x7 technical support",
+  "date": "2026-12-12"
+ },
+ "wd:hpe:1219913": {
+  "verdict": "reject",
+  "why": "5-8 years",
+  "date": "2026-12-12"
+ },
+ "wd:jiostar:JR12693": {
+  "verdict": "reject",
+  "why": "broadcast IT support, 24x7 shifts",
+  "date": "2026-12-12"
+ },
+ "wd:kla:2643681": {
+  "verdict": "reject",
+  "why": "2-4 years, LabVIEW/hardware",
+  "date": "2026-12-12"
+ },
+ "wd:ebay:R0077570": {
+  "verdict": "reject",
+  "why": "5+ years",
+  "date": "2026-12-12"
+ },
+ "wd:citi:261011723": {
+  "verdict": "reject",
+  "why": "7+ years mainframe",
+  "date": "2026-12-12"
+ },
+ "wd:citi:261005640": {
+  "verdict": "reject",
+  "why": "2-5 years",
+  "date": "2026-12-12"
  }
 }

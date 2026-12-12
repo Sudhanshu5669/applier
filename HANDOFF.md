@@ -1112,3 +1112,9 @@ Scan: PayPal SWE and Qualcomm Associate Engineer added to Live (they were missin
 - Scan: 0 new, 0 closed, review list empty. Workday PAUSED by a Cloudflare challenge (curl) after the first request, so 66 Workday boards (+ Thoughtworks Greenhouse 404) errored: 67 errors; Workday roles were not refreshed this run. Not rerun.
 - Sheet: no row changes. Inbox: Rubrik Winter Intern and CPD Winter Intern rejected 12 Dec (Live S324, S4); 6 application confirmations (CLO Virtual Fashion, EarnIn, Greenland, Infystent, SambaNova, Zenotalent; none in Sheet). Digest sent (updates only). Hackathons/news skipped (evening run).
 - web_checks: athenahealth posting 410 gone; Quantbox page still shows an open form (unverified date). Others not checked.
+
+## 2026-12-12 (evening, Workday scan from a member's machine)
+- Full scan with `--workday all` locally: all 66 Workday boards read, 417 curl requests, no Cloudflare pause (the cloud watcher is still challenged; local runs get through). Run it with `.venv/Scripts/python` (system `python` here is <3.11, no `tomllib`), and set `PYTHONUTF8=1` for `sheet_rows.py` on Windows (cp1252 can't read `jobs.json`).
+- 3 new rows: Cisco Software Engineer 2031618 and Citi Application Development Programmer Analyst (Python) 261013289 (both fit Sudhanshu and Abhinav), NVIDIA Power Architecture Engineer JR2031433 (Abhinav); Live 412-414. Target Apprentice - Technology R0000483032 not added (same role as the hand-added row 130).
+- 11 set Closed (Live 80, 160, 217, 265, 296, 329, 404-408); Salesforce AMTS JR356580 back to Open (row 118). Changelog rows appended.
+- Review list: 10 rejected (3+ years, hardware/lab, support). Thoughtworks Greenhouse still 404 (stale slug, several runs now).
