@@ -152,7 +152,16 @@
    "1a2569d31610f964": "1a2569d31610f964",
    "1a25adeb827b371c": "1a25adeb827b371c",
    "1a25b5568639e60a": "1a25b5568639e60a",
-   "1a25e74f4b10b6ad": "1a25e74f4b10b6ad"
+   "1a25e74f4b10b6ad": "1a25e74f4b10b6ad",
+   "1a2660e1c91f3368": "1a2660e1c91f3368",
+   "1a26672b59f5a8c0": "1a26672b59f5a8c0",
+   "1a2667478b162bf5": "1a2667478b162bf5",
+   "1a2665fe9b5fff6f": "1a2665fe9b5fff6f",
+   "1a2665c2c05ff0d6": "1a2665c2c05ff0d6",
+   "1a2665994874ada7": "1a2665994874ada7",
+   "1a2665719d20b86a": "1a2665719d20b86a",
+   "1a2662efef69c56a": "1a2662efef69c56a",
+   "1a26629dbdc6ece7": "1a26629dbdc6ece7"
   },
   "messages": {
    "1a18325c5b27d4ed": {
@@ -1954,8 +1963,116 @@
     "detail": "",
     "emailed": true,
     "prepped": false
+   },
+   "1a2660e1c91f3368": {
+    "thread": "1a2660e1c91f3368",
+    "date": "2026-12-11",
+    "company": "HackerRank",
+    "role": null,
+    "job_id": null,
+    "stage": "ignore",
+    "due": null,
+    "detail": "",
+    "emailed": false,
+    "prepped": false
+   },
+   "1a26672b59f5a8c0": {
+    "thread": "1a26672b59f5a8c0",
+    "date": "2026-12-12",
+    "company": "Certa",
+    "role": null,
+    "job_id": null,
+    "stage": "applied",
+    "due": null,
+    "detail": "",
+    "emailed": true,
+    "prepped": false
+   },
+   "1a2667478b162bf5": {
+    "thread": "1a2667478b162bf5",
+    "date": "2026-12-12",
+    "company": "Certa",
+    "role": null,
+    "job_id": null,
+    "stage": "applied",
+    "due": null,
+    "detail": "",
+    "emailed": true,
+    "prepped": false
+   },
+   "1a2665fe9b5fff6f": {
+    "thread": "1a2665fe9b5fff6f",
+    "date": "2026-12-12",
+    "company": "Swift",
+    "role": null,
+    "job_id": null,
+    "stage": "applied",
+    "due": null,
+    "detail": "",
+    "emailed": true,
+    "prepped": false
+   },
+   "1a2665c2c05ff0d6": {
+    "thread": "1a2665c2c05ff0d6",
+    "date": "2026-12-11",
+    "company": "BuildUForward",
+    "role": "Software Development Internship",
+    "job_id": null,
+    "stage": "applied",
+    "due": null,
+    "detail": "",
+    "emailed": true,
+    "prepped": false
+   },
+   "1a2665994874ada7": {
+    "thread": "1a2665994874ada7",
+    "date": "2026-12-11",
+    "company": "Cypherock Wallet",
+    "role": null,
+    "job_id": null,
+    "stage": "applied",
+    "due": null,
+    "detail": "",
+    "emailed": true,
+    "prepped": false
+   },
+   "1a2665719d20b86a": {
+    "thread": "1a2665719d20b86a",
+    "date": "2026-12-11",
+    "company": "SoraSignals",
+    "role": null,
+    "job_id": null,
+    "stage": "applied",
+    "due": null,
+    "detail": "",
+    "emailed": true,
+    "prepped": false
+   },
+   "1a2662efef69c56a": {
+    "thread": "1a2662efef69c56a",
+    "date": "2026-12-11",
+    "company": "ethereal labs",
+    "role": null,
+    "job_id": null,
+    "stage": "applied",
+    "due": null,
+    "detail": "",
+    "emailed": true,
+    "prepped": false
+   },
+   "1a26629dbdc6ece7": {
+    "thread": "1a26629dbdc6ece7",
+    "date": "2026-12-11",
+    "company": "Rezifi",
+    "role": null,
+    "job_id": null,
+    "stage": "applied",
+    "due": null,
+    "detail": "",
+    "emailed": true,
+    "prepped": false
    }
   },
-  "checked": "2026-12-10"
+  "checked": "2026-12-12"
  }
 }

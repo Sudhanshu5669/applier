@@ -1098,3 +1098,9 @@ Scan: PayPal SWE and Qualcomm Associate Engineer added to Live (they were missin
 - Workday PAUSED again (Cloudflare challenge at curl; 66 boards not scanned). Other error: Thoughtworks Greenhouse 404 (stale slug). Scan: 1 new (Google Software Engineer, Security/Privacy, Abhinav only; Live row 411), 2 closed (Amazon SDE Shiptech row 331, Hevo Data Associate SDE- Pune row 340 set Closed). Review list: Databricks AI FDE rejected. Changelog rows appended (use append_values; update_values hits the grid limit).
 - Inbox: 11 threads, all already handled, no updates; no prep notes. Digest not sent (nothing new). Hackathons/news skipped (evening run); web_checks not rotated.
 - Detached HEAD: push with `git push origin HEAD:main`.
+
+## 2026-12-12 (08:00 IST watcher run)
+- Workday PAUSED again (Cloudflare challenge at curl; 66 boards not scanned). Other errors: Microsoft HTTP 429, JPMorgan HTTP 302, Thoughtworks Greenhouse 404 (stale slug). Scan: 0 new, 0 closed, review list empty. No Sheet changes needed.
+- Inbox: 8 application confirmations (Certa, Swift, BuildUForward, Cypherock Wallet, SoraSignals, ethereal labs, Rezifi; none in the Sheet), no tests/interviews, no prep notes. Digest sent (8 confirmations, 3 hackathons, 1 news). web_checks: Pramana, DiscoverDollar (pages unverified), Onsurity (503), Yamaha (no current posting found).
+- Note: the cloud run's applied-ids file was rebuilt by hand (Live Applied by column is ~1000 rows); a digest that lists roles already applied means the file was incomplete.
+- Detached HEAD: push with `git push origin HEAD:main`.

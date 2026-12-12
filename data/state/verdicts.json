@@ -7618,5 +7618,13 @@
 "ef:netapp.com:137446|2027": [
 "reject",
 "asks for 5+ years"
+],
+"amazon:10590906|2027": [
+"reject",
+"asks for 3+ years"
+],
+"ohcm:oracle:346271|2027": [
+"reject",
+"asks for 4+ years"
 ]
 }
