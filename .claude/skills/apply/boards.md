@@ -544,3 +544,5 @@ General:
 - The resume parse now also filled the phone (+91...) and current company. Card questions set by the native value setter plus
   input/change events stayed set. A ref click on "Submit application" only scrolled it into view; a coordinate click submitted
   (`/thanks`, "Application submitted!"). Posting text can ask for things the form has no field for (a 200-word note): the form wins.
+- Greenhouse job-boards (2026-12-12, Greenland): picking India in the phone-country list rewrote a typed 10-digit number to
+  "078883 20918" (trunk 0). Select all in the phone box and retype the 10 digits after choosing the country; it then reads "78883 20918".

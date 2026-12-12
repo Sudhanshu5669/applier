@@ -1106,4 +1106,4 @@ Scan: PayPal SWE and Qualcomm Associate Engineer added to Live (they were missin
 - Detached HEAD: push with `git push origin HEAD:main`.
 
 ## 2026-12-12 (/apply, one role)
-- 1 application via Lever (role not in the Sheet). Board note added: Lever's resume parse now fills phone and company; Submit needed a coordinate click.
+- 2 applications (Lever, Greenhouse; neither role in the Sheet). Board note added: Lever's resume parse now fills phone and company; Submit needed a coordinate click.
