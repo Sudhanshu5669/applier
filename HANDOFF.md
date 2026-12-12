@@ -1107,3 +1107,8 @@ Scan: PayPal SWE and Qualcomm Associate Engineer added to Live (they were missin
 
 ## 2026-12-12 (/apply, one role)
 - 2 applications (Lever, Greenhouse; neither role in the Sheet). Board note added: Lever's resume parse now fills phone and company; Submit needed a coordinate click.
+
+## 2026-12-12 (18:00 IST watcher run)
+- Scan: 0 new, 0 closed, review list empty. Workday PAUSED by a Cloudflare challenge (curl) after the first request, so 66 Workday boards (+ Thoughtworks Greenhouse 404) errored: 67 errors; Workday roles were not refreshed this run. Not rerun.
+- Sheet: no row changes. Inbox: Rubrik Winter Intern and CPD Winter Intern rejected 12 Dec (Live S324, S4); 6 application confirmations (CLO Virtual Fashion, EarnIn, Greenland, Infystent, SambaNova, Zenotalent; none in Sheet). Digest sent (updates only). Hackathons/news skipped (evening run).
+- web_checks: athenahealth posting 410 gone; Quantbox page still shows an open form (unverified date). Others not checked.
