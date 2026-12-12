@@ -1104,3 +1104,6 @@ Scan: PayPal SWE and Qualcomm Associate Engineer added to Live (they were missin
 - Inbox: 8 application confirmations (Certa, Swift, BuildUForward, Cypherock Wallet, SoraSignals, ethereal labs, Rezifi; none in the Sheet), no tests/interviews, no prep notes. Digest sent (8 confirmations, 3 hackathons, 1 news). web_checks: Pramana, DiscoverDollar (pages unverified), Onsurity (503), Yamaha (no current posting found).
 - Note: the cloud run's applied-ids file was rebuilt by hand (Live Applied by column is ~1000 rows); a digest that lists roles already applied means the file was incomplete.
 - Detached HEAD: push with `git push origin HEAD:main`.
+
+## 2026-12-12 (/apply, one role)
+- 1 application via Lever (role not in the Sheet). Board note added: Lever's resume parse now fills phone and company; Submit needed a coordinate click.
