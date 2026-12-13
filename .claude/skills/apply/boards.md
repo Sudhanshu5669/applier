@@ -549,3 +549,6 @@ General:
 
 ## Lever (2026-12-13, Weekday)
 - Staffing-style postings ("for one of our clients") use a short form: resume, name, email, phone, location, current company, LinkedIn, then custom cards (current salary in lakhs per annum as a text box, notice period as a select). After the resume parse (~10 s) name, email, location, company and LinkedIn were filled (LinkedIn as http://: retype with https://); phone stayed empty. Native value setter + input/change events set the card fields; a coordinate click on Submit went to `/thanks`.
+
+## Keka (2026-12-13, GoKwik)
+- Some tenants make Current Salary, Expected Salary and Available To Join required. The phone country is a custom list: click it, click the search box, type "India", then click "India (+91)" (the first hit is British Indian Ocean Territory). `form_input` works on the name, phone, experience-months and gender fields; salary boxes reformat to "44,000". The CAPTCHA is typed by the person; success page `/careers/success/<id>`.

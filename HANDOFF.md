@@ -1130,3 +1130,4 @@ Scan: PayPal SWE and Qualcomm Associate Engineer added to Live (they were missin
 
 ## 2026-12-13 /apply (Lever)
 - 1 application submitted (Lever staffing-style intern form). Board note added to boards.md.
+- 2026-12-13: 1 more application (Keka form with required salary fields; board note in boards.md).
