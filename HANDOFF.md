@@ -1118,3 +1118,8 @@ Scan: PayPal SWE and Qualcomm Associate Engineer added to Live (they were missin
 - 3 new rows: Cisco Software Engineer 2031618 and Citi Application Development Programmer Analyst (Python) 261013289 (both fit Sudhanshu and Abhinav), NVIDIA Power Architecture Engineer JR2031433 (Abhinav); Live 412-414. Target Apprentice - Technology R0000483032 not added (same role as the hand-added row 130).
 - 11 set Closed (Live 80, 160, 217, 265, 296, 329, 404-408); Salesforce AMTS JR356580 back to Open (row 118). Changelog rows appended.
 - Review list: 10 rejected (3+ years, hardware/lab, support). Thoughtworks Greenhouse still 404 (stale slug, several runs now).
+
+## 2026-12-13 (08:00 IST watcher run)
+- Workday PAUSED again (Cloudflare challenge at curl; 66 boards not scanned) plus Thoughtworks Greenhouse 404 (stale slug): 67 errors. Scan: 0 new, 0 closed, review list empty. No Sheet changes (Citi 261013289, row 414, still has empty Applied by, so the digest listed it).
+- Inbox: 22 threads, 1 new (HackerRank Orchestrate marketing, ignored); no updates, no prep notes. Digest sent (1 role, 2 hackathons, 1 news). web_checks: Apple (404, already closed), AryaXAI (title only), Cornerstone (blank); Jar/Magi/Matrice are forms, not checked.
+- Detached HEAD: push with `git push origin HEAD:main`.
