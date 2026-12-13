@@ -546,3 +546,6 @@ General:
   (`/thanks`, "Application submitted!"). Posting text can ask for things the form has no field for (a 200-word note): the form wins.
 - Greenhouse job-boards (2026-12-12, Greenland): picking India in the phone-country list rewrote a typed 10-digit number to
   "078883 20918" (trunk 0). Select all in the phone box and retype the 10 digits after choosing the country; it then reads "78883 20918".
+
+## Lever (2026-12-13, Weekday)
+- Staffing-style postings ("for one of our clients") use a short form: resume, name, email, phone, location, current company, LinkedIn, then custom cards (current salary in lakhs per annum as a text box, notice period as a select). After the resume parse (~10 s) name, email, location, company and LinkedIn were filled (LinkedIn as http://: retype with https://); phone stayed empty. Native value setter + input/change events set the card fields; a coordinate click on Submit went to `/thanks`.

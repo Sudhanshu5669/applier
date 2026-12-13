@@ -1123,3 +1123,10 @@ Scan: PayPal SWE and Qualcomm Associate Engineer added to Live (they were missin
 - Workday PAUSED again (Cloudflare challenge at curl; 66 boards not scanned) plus Thoughtworks Greenhouse 404 (stale slug): 67 errors. Scan: 0 new, 0 closed, review list empty. No Sheet changes (Citi 261013289, row 414, still has empty Applied by, so the digest listed it).
 - Inbox: 22 threads, 1 new (HackerRank Orchestrate marketing, ignored); no updates, no prep notes. Digest sent (1 role, 2 hackathons, 1 news). web_checks: Apple (404, already closed), AryaXAI (title only), Cornerstone (blank); Jar/Magi/Matrice are forms, not checked.
 - Detached HEAD: push with `git push origin HEAD:main`.
+
+## 2026-12-13 startup lead search from a member's machine
+- Read-only search (nothing applied, no shared state written); the list stays in that member's `me/`. Coverage numbers: 330 ATS slugs probed (13 untracked boards with India roles, nearly all already handled), Wellfound ~1,190 India listings, YC India hiring directory (53), LinkedIn fresh-24h searches.
+- Lessons: untracked ATS boards are nearly exhausted, so new supply is on Keka, Workable and Wellfound. Keka list pages for some tenants return 403 in Chrome. YC job pages carry the years field in the header ("Experience 3+ years"). Many web-search-found YC and Peerlist postings are already closed, so open each one before listing it.
+
+## 2026-12-13 /apply (Lever)
+- 1 application submitted (Lever staffing-style intern form). Board note added to boards.md.
