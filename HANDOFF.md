@@ -1131,3 +1131,8 @@ Scan: PayPal SWE and Qualcomm Associate Engineer added to Live (they were missin
 ## 2026-12-13 /apply (Lever)
 - 1 application submitted (Lever staffing-style intern form). Board note added to boards.md.
 - 2026-12-13: 1 more application (Keka form with required salary fields; board note in boards.md).
+
+## 2026-12-13 startup apply run (Sudhanshu's machine)
+- 12 startup applications sent (Wellfound, LinkedIn, Ashby, Internshala, Instahyre, company form). None are Sheet rows, so the Sheet was not touched.
+- Board findings added to `.claude/skills/apply/boards.md` (Work at a Startup weekly cap of 5, among others).
+- The member's follow-up list is private, in `me/`.

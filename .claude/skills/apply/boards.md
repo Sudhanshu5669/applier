@@ -552,3 +552,12 @@ General:
 
 ## Keka (2026-12-13, GoKwik)
 - Some tenants make Current Salary, Expected Salary and Available To Join required. The phone country is a custom list: click it, click the search box, type "India", then click "India (+91)" (the first hit is British Indian Ocean Territory). `form_input` works on the name, phone, experience-months and gender fields; salary boxes reformat to "44,000". The CAPTCHA is typed by the person; success page `/careers/success/<id>`.
+
+## Notes from 2026-12-13 (startup run)
+- Work at a Startup caps applications at 5 per week; the sixth Send fails with a red line. Spend them on the best roles.
+- Wellfound: some postings refuse applicants outside a set location (the button blocks); log as blocked.
+- Instahyre: one-click Apply then shows the next job in the same dialog; don't click again by habit.
+- Internshala: the application form can take a custom resume upload, and has a "No" option for immediate availability with a text box.
+- Youform (`app.youform.com`): one question per screen; the file input takes `file_upload`; click the Next button (Enter is unreliable).
+- Google Forms with a file question: the Drive picker is a cross-origin frame, so fill the rest and hand over the upload.
+- LinkedIn guest endpoints (`/jobs-guest/jobs/api/seeMoreJobPostings/search`, `/jobPosting/<id>`) are good for bulk screening from a signed-in tab.
