@@ -40,6 +40,14 @@ General:
   resume upload only. Right-to-work options are long ("Yes - I am a citizen"). Voluntary Disclosures: DOB,
   ethnicity, orientation, gender, pronoun, disability, military are all optional; only the terms box is
   required. Submit lands on Candidate Home with an "Application Submitted" popup. (2026-11-11)
+- Barclays (2026-12-14): `useMyLastApplication` after an earlier Barclays application prefills My Information
+  (name, address, phone) and the OLD resume file: delete it and upload the new one. "How did you hear" and all 10
+  screening questions start empty. Right-to-work options: "Yes - I am a citizen" / "Yes - I am not a citizen but have
+  the relevant visa..." / two "No" options; the adjustment question adds "Prefer not to say". Reading the list of a
+  question button via `aria-controls` and clicking the option by exact text, one at a time, set all 10 correctly.
+  Watch the grade: some "Software Engineer" titles are VP-graded (the description has "Vice President Expectations").
+- The Playwright browser works for Workday when Claude in Chrome isn't connected: hand the sign-in screen over, the
+  person signs in in that window, the session holds for the whole form.
 - Matching questionnaire buttons by walking up to an ancestor whose text fits a pattern fails: the first
   button's ancestors soon contain every question, so every pattern matches button 0. Answer by index
   (after reading the question order) or stop at the nearest ancestor holding exactly one button.
