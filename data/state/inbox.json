@@ -171,7 +171,15 @@
    "1a269c198820fb30": "1a269c198820fb30",
    "1a26a409f107cfc1": "1a26a409f107cfc1",
    "1a269ea5a805bb69": "1a269ea5a805bb69",
-   "1a26cdeae8148171": "1a26cdeae8148171"
+   "1a26cdeae8148171": "1a26cdeae8148171",
+   "1a26f9f1251c2b06": "1a26f9f1251c2b06",
+   "1a26f9a59388c497": "1a26f9a59388c497",
+   "1a26e7df53f9093f": "1a26e7df53f9093f",
+   "1a26de8790baf32a": "1a26de8790baf32a",
+   "1a26f9d964ced1e4": "1a26f9d964ced1e4",
+   "1a26f9c537faba2e": "1a26f9c537faba2e",
+   "1a26f9c06ef2308c": "1a26f9c06ef2308c",
+   "1a26ecbc179aa455": "1a26ecbc179aa455"
   },
   "messages": {
    "1a18325c5b27d4ed": {
@@ -2213,8 +2221,104 @@
     "detail": "",
     "emailed": false,
     "prepped": false
+   },
+   "1a26f9f1251c2b06": {
+    "thread": "1a26f9f1251c2b06",
+    "date": "2026-12-13",
+    "company": "TrueFoundry",
+    "role": null,
+    "job_id": null,
+    "stage": "applied",
+    "due": null,
+    "detail": "",
+    "emailed": true,
+    "prepped": false
+   },
+   "1a26f9a59388c497": {
+    "thread": "1a26f9a59388c497",
+    "date": "2026-12-13",
+    "company": "OakNorth",
+    "role": null,
+    "job_id": null,
+    "stage": "applied",
+    "due": null,
+    "detail": "",
+    "emailed": true,
+    "prepped": false
+   },
+   "1a26e7df53f9093f": {
+    "thread": "1a26e7df53f9093f",
+    "date": "2026-12-13",
+    "company": "Weekday",
+    "role": "Software Engineer Intern",
+    "job_id": null,
+    "stage": "applied",
+    "due": null,
+    "detail": "",
+    "emailed": true,
+    "prepped": false
+   },
+   "1a26de8790baf32a": {
+    "thread": "1a26de8790baf32a",
+    "date": "2026-12-13",
+    "company": "Wisdom AI",
+    "role": "Software Engineer, Backend",
+    "job_id": null,
+    "stage": "applied",
+    "due": null,
+    "detail": "",
+    "emailed": true,
+    "prepped": false
+   },
+   "1a26f9d964ced1e4": {
+    "thread": "1a26f9d964ced1e4",
+    "date": "2026-12-13",
+    "company": "SonicAI",
+    "role": "Software Engineer Intern",
+    "job_id": null,
+    "stage": "applied",
+    "due": null,
+    "detail": "",
+    "emailed": true,
+    "prepped": false
+   },
+   "1a26f9c537faba2e": {
+    "thread": "1a26f9c537faba2e",
+    "date": "2026-12-13",
+    "company": "Agentic Universe",
+    "role": "Software Development Engineer Interns",
+    "job_id": null,
+    "stage": "applied",
+    "due": null,
+    "detail": "",
+    "emailed": true,
+    "prepped": false
+   },
+   "1a26f9c06ef2308c": {
+    "thread": "1a26f9c06ef2308c",
+    "date": "2026-12-13",
+    "company": "Cliperact",
+    "role": "Software Engineer - Javascript",
+    "job_id": null,
+    "stage": "applied",
+    "due": null,
+    "detail": "",
+    "emailed": true,
+    "prepped": false
+   },
+   "1a26ecbc179aa455": {
+    "thread": "1a26ecbc179aa455",
+    "date": "2026-12-13",
+    "company": "HackerRank",
+    "role": null,
+    "job_id": null,
+    "stage": "ignore",
+    "due": null,
+    "detail": "",
+    "emailed": false,
+    "prepped": false
    }
   },
-  "checked": "2026-12-13"
+  "checked": "2026-12-14"
  }
 }

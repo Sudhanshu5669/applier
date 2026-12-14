@@ -7862,5 +7862,33 @@
 "wd:citi:261005640|2027": [
 "unclear",
 "no experience level stated"
+],
+"amazon:10627463|2027": [
+"reject",
+"asks for 3+ years"
+],
+"amazon:10627460|2027": [
+"reject",
+"asks for 3+ years"
+],
+"sr:boschgroup:744000166829990|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:boschgroup:744000166830198|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:boschgroup:744000166829988|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:boschgroup:744000166828438|2027": [
+"reject",
+"asks for 3+ years"
+],
+"sr:boschgroup:744000166828398|2027": [
+"unclear",
+"no experience level stated"
 ]
 }

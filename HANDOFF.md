@@ -1136,3 +1136,8 @@ Scan: PayPal SWE and Qualcomm Associate Engineer added to Live (they were missin
 - 14 startup applications sent (Wellfound, LinkedIn, Ashby, Internshala, Instahyre, company forms). None are Sheet rows, so the Sheet was not touched.
 - Board findings added to `.claude/skills/apply/boards.md` (Work at a Startup weekly cap of 5, among others).
 - The member's follow-up list is private, in `me/`.
+
+## 2026-12-14 (08:00 IST watcher run)
+- Workday PAUSED again (Cloudflare challenge at curl; 66 boards not scanned) plus Thoughtworks Greenhouse 404 (stale slug): 67 errors. Scan: 0 new, 0 closed. Review list: 4 Bosch roles rejected (embedded/Linux driver, 3-6 yrs). No Sheet changes.
+- Inbox: 7 application confirmations (TrueFoundry, OakNorth, Weekday, Wisdom AI, SonicAI, Agentic Universe, Cliperact; none in Sheet), no tests/interviews, no prep notes. Digest sent (1 role: Cisco SE 2031618, row 413, Applied by still empty; 7 confirmations, 2 news; no hackathon fit). web_checks: Thermo Fisher, Siemens EDA, Toprankers, Kapture CX, Harman (all gone/already closed); Yamaha no current posting.
+- Note: the digest's applied-ids file must include every Live row with Sudhanshu in Applied by (Hevo, ION, Graviton, Qualcomm 3094028, Cisco 2027309/2026331 were wrongly listed until added).
