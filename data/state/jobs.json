@@ -4293,17 +4293,17 @@
  },
  "ef:qualcomm.com:3098178": {
   "id": "ef:qualcomm.com:3098178",
-  "title": "Associate Engineer",
+  "title": "Engineer",
   "location": "Bangalore, India",
   "url": "https://careers.qualcomm.com/careers/job/446721997186",
-  "posted": "2026-11-12",
+  "posted": "2026-12-14",
   "kind": "",
   "_ref": 446721997186,
   "type": "fulltime",
   "company_id": "qualcomm",
   "company": "Qualcomm",
   "fits": {
-   "abhinav": "no experience level stated"
+   "abhinav": "Associate Engineer, bachelor's only, works under supervision"
   },
   "last_seen": "2026-12-14",
   "status": "open",
@@ -6665,5 +6665,23 @@
   "last_seen": "2026-12-12",
   "status": "open",
   "first_seen": "2026-12-12"
+ },
+ "ef:qualcomm.com:3100448": {
+  "id": "ef:qualcomm.com:3100448",
+  "title": "Engineer -  Audio DSP",
+  "location": "Hyderabad, Telangāna, India",
+  "url": "https://careers.qualcomm.com/careers/job/446722629747",
+  "posted": "2026-12-14",
+  "kind": "",
+  "_ref": 446722629747,
+  "type": "fulltime",
+  "company_id": "qualcomm",
+  "company": "Qualcomm",
+  "fits": {
+   "abhinav": "1 year"
+  },
+  "last_seen": "2026-12-14",
+  "status": "open",
+  "first_seen": "2026-12-14"
  }
 }

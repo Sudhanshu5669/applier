@@ -1141,3 +1141,9 @@ Scan: PayPal SWE and Qualcomm Associate Engineer added to Live (they were missin
 - Workday PAUSED again (Cloudflare challenge at curl; 66 boards not scanned) plus Thoughtworks Greenhouse 404 (stale slug): 67 errors. Scan: 0 new, 0 closed. Review list: 4 Bosch roles rejected (embedded/Linux driver, 3-6 yrs). No Sheet changes.
 - Inbox: 7 application confirmations (TrueFoundry, OakNorth, Weekday, Wisdom AI, SonicAI, Agentic Universe, Cliperact; none in Sheet), no tests/interviews, no prep notes. Digest sent (1 role: Cisco SE 2031618, row 413, Applied by still empty; 7 confirmations, 2 news; no hackathon fit). web_checks: Thermo Fisher, Siemens EDA, Toprankers, Kapture CX, Harman (all gone/already closed); Yamaha no current posting.
 - Note: the digest's applied-ids file must include every Live row with Sudhanshu in Applied by (Hevo, ION, Graviton, Qualcomm 3094028, Cisco 2027309/2026331 were wrongly listed until added).
+
+## 2026-12-14 (18:00 IST watcher run)
+- Workday PAUSED again (Cloudflare challenge at curl; 66 boards not scanned) plus Thoughtworks Greenhouse 404 (stale slug); Microsoft 429 on the first scan. Scan: 1 new (Qualcomm Engineer - Audio DSP, Abhinav only; Live row 415), 0 closed. Review list: Qualcomm Linux Audio Device Drivers rejected, Qualcomm Associate Engineer 3098178 ok (already in Sheet row). Changelog row appended.
+- Inbox: 27 threads, all already handled; no updates, no prep notes. Digest not sent (nothing new; applied-ids file needed Hevo, ION, Graviton, Qualcomm 3094028, Cisco 2027309/2026331 again). Hackathons/news skipped (evening run).
+- web_checks: Intentwise gone (already closed); SymphonyAI 403, Epsilon/LinkedIn 429, Oracle not fetched.
+- Detached HEAD: push with `git push origin HEAD:main`.

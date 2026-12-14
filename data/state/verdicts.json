@@ -7890,5 +7890,33 @@
 "sr:boschgroup:744000166828398|2027": [
 "unclear",
 "no experience level stated"
+],
+"amazon:10627794|2027": [
+"reject",
+"for 2028 graduates"
+],
+"sr:boschgroup:744000166910799|2027": [
+"reject",
+"asks for 3+ years"
+],
+"sr:boschgroup:744000166909859|2027": [
+"reject",
+"asks for 3+ years"
+],
+"ef:qualcomm.com:3100441|2027": [
+"unclear",
+"no experience level stated"
+],
+"ef:qualcomm.com:3100448|2027": [
+"ok",
+"1 year"
+],
+"ef:qualcomm.com:3092426|2027": [
+"reject",
+"asks for 4+ years"
+],
+"ef:qualcomm.com:3094548|2027": [
+"reject",
+"asks for 2+ years"
 ]
 }
