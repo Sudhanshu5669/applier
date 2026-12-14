@@ -1147,3 +1147,13 @@ Scan: PayPal SWE and Qualcomm Associate Engineer added to Live (they were missin
 - Inbox: 27 threads, all already handled; no updates, no prep notes. Digest not sent (nothing new; applied-ids file needed Hevo, ION, Graviton, Qualcomm 3094028, Cisco 2027309/2026331 again). Hackathons/news skipped (evening run).
 - web_checks: Intentwise gone (already closed); SymphonyAI 403, Epsilon/LinkedIn 429, Oracle not fetched.
 - Detached HEAD: push with `git push origin HEAD:main`.
+
+## 2026-12-14 (Workday scan from a member's machine)
+- Full scan `--workday all` locally: **Workday PAUSED by a Cloudflare challenge (curl) after 105 requests**, so ~15 of 66
+  Workday boards were read and 51 errored (plus Thoughtworks Greenhouse 404). Local runs are now challenged too, not only
+  the cloud watcher. Not rerun.
+- Scan: 2 new (PayPal Software Engineer - Back End R0139457 and Backend R0139459, Bangalore/Chennai, both members;
+  Live 416-417; JD asks 1+ years), 1 closed (Salesforce AMTS JR356580, Live 118 set Closed again). Review list empty.
+  3 Changelog rows. No inbox, digest or web checks this run.
+- /apply on a Zomato SmartRecruiters link: skipped (posting from 2016 on the old `Zomato1` account). Eternal's careers page
+  says it takes applications only through employee referrals; noted in boards.md and companies.json.
