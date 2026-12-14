@@ -7918,5 +7918,29 @@
 "ef:qualcomm.com:3094548|2027": [
 "reject",
 "asks for 2+ years"
+],
+"ef:paypal.com:R0139459|2027": [
+"ok",
+"1 year"
+],
+"ef:paypal.com:R0139457|2027": [
+"ok",
+"1 year"
+],
+"wd:cisco:2031998|2027": [
+"reject",
+"asks for 3+ years"
+],
+"wd:cisco:2029894|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:cisco:2029906|2027": [
+"reject",
+"asks for 3+ years"
+],
+"wd:intel:JR0289775|2027": [
+"reject",
+"asks for 3+ years"
 ]
 }

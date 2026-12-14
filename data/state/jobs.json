@@ -465,7 +465,7 @@
    "sudhanshu": "1 year",
    "abhinav": "1 year"
   },
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-14",
   "status": "open",
   "first_seen": "2026-10-15"
  },
@@ -484,7 +484,7 @@
    "sudhanshu": "1 year",
    "abhinav": "1 year"
   },
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-14",
   "status": "open",
   "first_seen": "2026-10-15"
  },
@@ -675,8 +675,9 @@
    "abhinav": "graduating in"
   },
   "last_seen": "2026-12-12",
-  "status": "open",
-  "first_seen": "2026-10-16"
+  "status": "closed",
+  "first_seen": "2026-10-16",
+  "closed_on": "2026-12-14"
  },
  "wd:salesforce:JR356834": {
   "id": "wd:salesforce:JR356834",
@@ -2159,7 +2160,7 @@
    "sudhanshu": "1 year",
    "abhinav": "1 year"
   },
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-14",
   "status": "open",
   "first_seen": "2026-10-16"
  },
@@ -2690,7 +2691,7 @@
    "sudhanshu": "0-2 years",
    "abhinav": "0-2 years"
   },
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-14",
   "status": "open",
   "first_seen": "2026-10-22"
  },
@@ -3135,7 +3136,7 @@
    "sudhanshu": "1 year",
    "abhinav": "1 year"
   },
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-14",
   "status": "open",
   "first_seen": "2026-10-30"
  },
@@ -4071,7 +4072,7 @@
    "sudhanshu": "New Grad",
    "abhinav": "New Grad"
   },
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-14",
   "status": "open",
   "first_seen": "2026-11-10"
  },
@@ -4133,7 +4134,7 @@
    "sudhanshu": "no experience level stated",
    "abhinav": "no experience level stated"
   },
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-14",
   "status": "open",
   "first_seen": "2026-11-10"
  },
@@ -4354,7 +4355,7 @@
   "title": "Cloud Engineer",
   "location": "Bangalore India (Bangalore, India)",
   "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Cloud-Engineer_2025380-1",
-  "posted": "Posted 30 Days Ago",
+  "posted": "Posted 30+ Days Ago",
   "kind": "",
   "_ref": "/job/Bangalore-India/Cloud-Engineer_2025380-1",
   "type": "fulltime",
@@ -4363,7 +4364,7 @@
   "fits": {
    "abhinav": "1 year"
   },
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-14",
   "status": "open",
   "first_seen": "2026-11-12"
  },
@@ -5481,7 +5482,7 @@
   "title": "Software Engineer",
   "location": "Bangalore India (Bangalore, India)",
   "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2026638-1",
-  "posted": "Posted 16 Days Ago",
+  "posted": "Posted 18 Days Ago",
   "kind": "",
   "_ref": "/job/Bangalore-India/Software-Engineer_2026638-1",
   "type": "fulltime",
@@ -5491,7 +5492,7 @@
    "sudhanshu": "0 years",
    "abhinav": "0 years"
   },
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-14",
   "status": "open",
   "first_seen": "2026-11-26"
  },
@@ -5555,7 +5556,7 @@
   "title": "UI Engineer",
   "location": "Bangalore India (Bangalore, India)",
   "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/UI-Engineer_2030282-1",
-  "posted": "Posted 24 Days Ago",
+  "posted": "Posted 26 Days Ago",
   "kind": "",
   "_ref": "/job/Bangalore-India/UI-Engineer_2030282-1",
   "type": "fulltime",
@@ -5564,7 +5565,7 @@
   "fits": {
    "abhinav": "up to 4 yrs ceiling, no minimum, UI engineer"
   },
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-14",
   "status": "open",
   "first_seen": "2026-11-26"
  },
@@ -5591,7 +5592,7 @@
   "title": "Power Architecture Engineer",
   "location": "India Bengaluru (India, Bengaluru)",
   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/Power-Architecture-Engineer_JR2028991",
-  "posted": "Posted 16 Days Ago",
+  "posted": "Posted 18 Days Ago",
   "kind": "",
   "_ref": "/job/India-Bengaluru/Power-Architecture-Engineer_JR2028991",
   "type": "fulltime",
@@ -5600,7 +5601,7 @@
   "fits": {
    "abhinav": "1 year"
   },
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-14",
   "status": "open",
   "first_seen": "2026-11-26"
  },
@@ -5609,7 +5610,7 @@
   "title": "Power Architecture Engineer",
   "location": "India Bengaluru (India, Bengaluru)",
   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/Power-Architecture-Engineer_JR2005131",
-  "posted": "Posted 16 Days Ago",
+  "posted": "Posted 18 Days Ago",
   "kind": "",
   "_ref": "/job/India-Bengaluru/Power-Architecture-Engineer_JR2005131",
   "type": "fulltime",
@@ -5618,7 +5619,7 @@
   "fits": {
    "abhinav": "1 year"
   },
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-14",
   "status": "open",
   "first_seen": "2026-11-26"
  },
@@ -5627,7 +5628,7 @@
   "title": "Power Architecture Engineer",
   "location": "India Bengaluru (India, Bengaluru)",
   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/Power-Architecture-Engineer_JR2010141-1",
-  "posted": "Posted 16 Days Ago",
+  "posted": "Posted 18 Days Ago",
   "kind": "",
   "_ref": "/job/India-Bengaluru/Power-Architecture-Engineer_JR2010141-1",
   "type": "fulltime",
@@ -5636,7 +5637,7 @@
   "fits": {
    "abhinav": "1 year"
   },
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-14",
   "status": "open",
   "first_seen": "2026-11-26"
  },
@@ -5663,7 +5664,7 @@
   "title": "Software Engineer",
   "location": "Bangalore India (Bangalore, India)",
   "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2030036-1",
-  "posted": "Posted 16 Days Ago",
+  "posted": "Posted 18 Days Ago",
   "kind": "",
   "_ref": "/job/Bangalore-India/Software-Engineer_2030036-1",
   "type": "fulltime",
@@ -5673,7 +5674,7 @@
    "sudhanshu": "0-2 years",
    "abhinav": "0-2 years"
   },
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-14",
   "status": "open",
   "first_seen": "2026-11-26"
  },
@@ -5779,7 +5780,7 @@
   "title": "Power Architecture Engineer",
   "location": "India Bengaluru (India, Bengaluru)",
   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/Power-Architecture-Engineer_JR2030662",
-  "posted": "Posted 15 Days Ago",
+  "posted": "Posted 17 Days Ago",
   "kind": "",
   "_ref": "/job/India-Bengaluru/Power-Architecture-Engineer_JR2030662",
   "type": "fulltime",
@@ -5788,7 +5789,7 @@
   "fits": {
    "abhinav": "1 year"
   },
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-14",
   "status": "open",
   "first_seen": "2026-11-27"
  },
@@ -5970,7 +5971,7 @@
   "title": "Data Engineer",
   "location": "Bangalore India (2 Locations)",
   "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Data-Engineer_2029407-1",
-  "posted": "Posted 12 Days Ago",
+  "posted": "Posted 14 Days Ago",
   "kind": "",
   "_ref": "/job/Bangalore-India/Data-Engineer_2029407-1",
   "type": "fulltime",
@@ -5979,7 +5980,7 @@
   "fits": {
    "abhinav": "1 year"
   },
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-14",
   "status": "open",
   "first_seen": "2026-11-30"
  },
@@ -6025,7 +6026,7 @@
   "title": "Cloud Engineer",
   "location": "Bangalore India (2 Locations)",
   "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Cloud-Engineer_2032930-1",
-  "posted": "Posted 12 Days Ago",
+  "posted": "Posted 14 Days Ago",
   "kind": "",
   "_ref": "/job/Bangalore-India/Cloud-Engineer_2032930-1",
   "type": "fulltime",
@@ -6034,7 +6035,7 @@
   "fits": {
    "abhinav": "1 year"
   },
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-14",
   "status": "open",
   "first_seen": "2026-12-01"
  },
@@ -6121,7 +6122,7 @@
   "title": "Software Engineer",
   "location": "Bangalore India (Bangalore, India)",
   "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2031354",
-  "posted": "Posted 10 Days Ago",
+  "posted": "Posted 12 Days Ago",
   "kind": "",
   "_ref": "/job/Bangalore-India/Software-Engineer_2031354",
   "type": "fulltime",
@@ -6131,7 +6132,7 @@
    "sudhanshu": "1 year",
    "abhinav": "1 year"
   },
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-14",
   "status": "open",
   "first_seen": "2026-12-02"
  },
@@ -6140,7 +6141,7 @@
   "title": "Software Engineer",
   "location": "Bangalore India (Bangalore, India)",
   "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2031208-1",
-  "posted": "Posted 10 Days Ago",
+  "posted": "Posted 12 Days Ago",
   "kind": "",
   "_ref": "/job/Bangalore-India/Software-Engineer_2031208-1",
   "type": "fulltime",
@@ -6150,7 +6151,7 @@
    "sudhanshu": "1 year",
    "abhinav": "1 year"
   },
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-14",
   "status": "open",
   "first_seen": "2026-12-02"
  },
@@ -6387,7 +6388,7 @@
   "title": "Software Engineer",
   "location": "Bangalore India (Bangalore, India)",
   "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2032521-1",
-  "posted": "Posted 5 Days Ago",
+  "posted": "Posted 7 Days Ago",
   "kind": "",
   "_ref": "/job/Bangalore-India/Software-Engineer_2032521-1",
   "type": "fulltime",
@@ -6397,7 +6398,7 @@
    "sudhanshu": "1 year",
    "abhinav": "1 year"
   },
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-14",
   "status": "open",
   "first_seen": "2026-12-08"
  },
@@ -6523,7 +6524,7 @@
   "title": "Cloud Engineer",
   "location": "Bangalore India (Bangalore, India)",
   "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Cloud-Engineer_2033846-1",
-  "posted": "Posted 4 Days Ago",
+  "posted": "Posted 6 Days Ago",
   "kind": "",
   "_ref": "/job/Bangalore-India/Cloud-Engineer_2033846-1",
   "type": "fulltime",
@@ -6532,7 +6533,7 @@
   "fits": {
    "abhinav": "no years stated; full-stack development"
   },
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-14",
   "status": "open",
   "first_seen": "2026-12-08"
  },
@@ -6541,7 +6542,7 @@
   "title": "Cloud Engineer",
   "location": "Bangalore India (Bangalore, India)",
   "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Cloud-Engineer_2031649-1",
-  "posted": "Posted 9 Days Ago",
+  "posted": "Posted 11 Days Ago",
   "kind": "",
   "_ref": "/job/Bangalore-India/Cloud-Engineer_2031649-1",
   "type": "fulltime",
@@ -6550,7 +6551,7 @@
   "fits": {
    "abhinav": "no years stated; Java/Python services for an AI agent platform"
   },
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-14",
   "status": "open",
   "first_seen": "2026-12-08"
  },
@@ -6615,7 +6616,7 @@
   "title": "Power Architecture Engineer",
   "location": "India Bengaluru (India, Bengaluru)",
   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/Power-Architecture-Engineer_JR2031433-1",
-  "posted": "Posted Yesterday",
+  "posted": "Posted 3 Days Ago",
   "kind": "",
   "_ref": "/job/India-Bengaluru/Power-Architecture-Engineer_JR2031433-1",
   "type": "fulltime",
@@ -6624,7 +6625,7 @@
   "fits": {
    "abhinav": "1 year"
   },
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-14",
   "status": "open",
   "first_seen": "2026-12-12"
  },
@@ -6633,7 +6634,7 @@
   "title": "Software Engineer",
   "location": "Bangalore India (Bangalore, India)",
   "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2031618-2",
-  "posted": "Posted 2 Days Ago",
+  "posted": "Posted 4 Days Ago",
   "kind": "",
   "_ref": "/job/Bangalore-India/Software-Engineer_2031618-2",
   "type": "fulltime",
@@ -6643,7 +6644,7 @@
    "sudhanshu": "0 years",
    "abhinav": "0 years"
   },
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-14",
   "status": "open",
   "first_seen": "2026-12-12"
  },
@@ -6678,6 +6679,44 @@
   "company_id": "qualcomm",
   "company": "Qualcomm",
   "fits": {
+   "abhinav": "1 year"
+  },
+  "last_seen": "2026-12-14",
+  "status": "open",
+  "first_seen": "2026-12-14"
+ },
+ "ef:paypal.com:R0139459": {
+  "id": "ef:paypal.com:R0139459",
+  "title": "Software Engineer - Backend",
+  "location": "Bangalore, Karnataka, India / Chennai, Tamil Nadu, India",
+  "url": "https://paypal.eightfold.ai/careers/job/274923892377",
+  "posted": "2026-12-14",
+  "kind": "",
+  "_ref": 274923892377,
+  "type": "fulltime",
+  "company_id": "paypal",
+  "company": "PayPal",
+  "fits": {
+   "sudhanshu": "1 year",
+   "abhinav": "1 year"
+  },
+  "last_seen": "2026-12-14",
+  "status": "open",
+  "first_seen": "2026-12-14"
+ },
+ "ef:paypal.com:R0139457": {
+  "id": "ef:paypal.com:R0139457",
+  "title": "Software Engineer - Back End",
+  "location": "Bangalore, Karnataka, India / Chennai, Tamil Nadu, India",
+  "url": "https://paypal.eightfold.ai/careers/job/274923892379",
+  "posted": "2026-12-14",
+  "kind": "",
+  "_ref": 274923892379,
+  "type": "fulltime",
+  "company_id": "paypal",
+  "company": "PayPal",
+  "fits": {
+   "sudhanshu": "1 year",
    "abhinav": "1 year"
   },
   "last_seen": "2026-12-14",
