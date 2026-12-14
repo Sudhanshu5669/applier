@@ -308,6 +308,9 @@ General:
   remove the chip and search "+91". Application Questions: AI-matching opt-in/out, basic requirements, work
   eligibility, sponsorship, years (No prior / 0-2 / ...), third-party KLA work. Workday Select One buttons: click,
   type the option's first letters, Enter.
+- SmartRecruiters: check a posting's age first with the public API (`api.smartrecruiters.com/v1/companies/<co>/postings/<id>`,
+  `releasedDate`). Zomato's `Zomato1` account still shows a 2016 "Software Engineer - Back End" (Gurugram) as active; Eternal
+  (Zomato, Blinkit) says on eternal.com/careers that it takes applications only through employee referrals (2026-12-14).
 - SmartRecruiters oneclick-ui (Bosch, 2026-10-31): the form is built from shadow-DOM web components; `find`,
   `read_page` and `file_upload` can't reach the inputs and screenshots may time out for a few minutes after
   load. Text inputs can be set by walking shadow roots (native value setter + composed input/change events);
