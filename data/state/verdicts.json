@@ -7942,5 +7942,17 @@
 "wd:intel:JR0289775|2027": [
 "reject",
 "asks for 3+ years"
+],
+"ef:paypal.com:R0139494|2027": [
+"ok",
+"1 year"
+],
+"ohcm:oracle:353803|2027": [
+"reject",
+"asks for 3+ years"
+],
+"ohcm:oracle:353823|2027": [
+"reject",
+"asks for 3+ years"
 ]
 }

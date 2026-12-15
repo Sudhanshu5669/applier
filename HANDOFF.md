@@ -1157,3 +1157,9 @@ Scan: PayPal SWE and Qualcomm Associate Engineer added to Live (they were missin
   3 Changelog rows. No inbox, digest or web checks this run.
 - /apply on a Zomato SmartRecruiters link: skipped (posting from 2016 on the old `Zomato1` account). Eternal's careers page
   says it takes applications only through employee referrals; noted in boards.md and companies.json.
+
+## 2026-12-15 (08:00 IST watcher run)
+- Workday PAUSED again (Cloudflare challenge at curl after 1 request; 66 boards not scanned) plus Thoughtworks Greenhouse 404 (stale slug): 67 errors. Scan: 1 new (PayPal Software Engineer, iOS, fits Sudhanshu + Abhinav; added to Live row 418, Changelog row appended), 0 closed, review list empty. Second scan skipped.
+- Inbox: 27 threads from the queries, all already handled; no updates, no prep notes. Digest sent (3 PayPal roles, 3 hackathons: Syntax Hacks 2026, HACKRISE'26, AI Agent Innovation Challenge; no news: searches gave only aggregator/old items). web_checks not rotated this run (skipped).
+- Applied lists built with a temporary TEXTJOIN formula in Changelog!H1:H2 (cleared). Detached HEAD: push with `git push origin HEAD:main`.
+
