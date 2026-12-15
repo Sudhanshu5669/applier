@@ -41,7 +41,7 @@
  },
  "ef:qualcomm.com:3088862": {
   "verdict": "ok",
-  "why": "1–3 years",
+  "why": "1\u20133 years",
   "date": "2026-10-16"
  },
  "ef:microsoft.com:200062074": {
@@ -201,7 +201,7 @@
  },
  "gh:observeai:5432596008": {
   "verdict": "ok",
-  "why": "1–5 years",
+  "why": "1\u20135 years",
   "date": "2026-10-16"
  },
  "sr:interviewbit:108121718": {
@@ -231,7 +231,7 @@
  },
  "lever:mindtickle:d62b36db-b088-48c7-a606-4ed458e30208": {
   "verdict": "ok",
-  "why": "1–3 years",
+  "why": "1\u20133 years",
   "date": "2026-10-16"
  },
  "sr:unacademy:743999672726735": {
@@ -301,7 +301,7 @@
  },
  "ashby:Meraki-Labs:958edd0a-edca-4da9-b65e-2aac4c6564fe": {
   "verdict": "ok",
-  "why": "1–5 years; internships and projects count",
+  "why": "1\u20135 years; internships and projects count",
   "date": "2026-10-16"
  },
  "ashby:Meraki-Labs:a4cf68d9-40c1-43f8-84cd-7ec262fc1bd6": {
@@ -3084,5 +3084,80 @@
   "verdict": "ok",
   "why": "Associate Engineer, bachelor's only, works under supervision",
   "date": "2026-12-14"
+ },
+ "ef:qualcomm.com:3099881": {
+  "verdict": "reject",
+  "why": "2 yrs, ECE",
+  "date": "2026-12-15"
+ },
+ "ef:qualcomm.com:3099261": {
+  "verdict": "reject",
+  "why": "ARM architecture/firmware, systems",
+  "date": "2026-12-15"
+ },
+ "ef:qualcomm.com:3100116": {
+  "verdict": "reject",
+  "why": "automation, no entry signal",
+  "date": "2026-12-15"
+ },
+ "ef:netapp.com:137419": {
+  "verdict": "reject",
+  "why": "5+ yrs services",
+  "date": "2026-12-15"
+ },
+ "ohcm:akamai:4756": {
+  "verdict": "ok",
+  "why": "6+ months experience, Python/Go SE",
+  "date": "2026-12-15"
+ },
+ "sr:boschgroup:744000167187116": {
+  "verdict": "reject",
+  "why": "Bosch embedded/DevOps/automotive, outside SDE rules",
+  "date": "2026-12-15"
+ },
+ "sr:boschgroup:744000167114330": {
+  "verdict": "reject",
+  "why": "Bosch embedded/DevOps/automotive, outside SDE rules",
+  "date": "2026-12-15"
+ },
+ "sr:boschgroup:744000167095498": {
+  "verdict": "reject",
+  "why": "Bosch embedded/DevOps/automotive, outside SDE rules",
+  "date": "2026-12-15"
+ },
+ "sr:boschgroup:744000167095418": {
+  "verdict": "reject",
+  "why": "Bosch embedded/DevOps/automotive, outside SDE rules",
+  "date": "2026-12-15"
+ },
+ "sr:boschgroup:744000167095240": {
+  "verdict": "reject",
+  "why": "Bosch embedded/DevOps/automotive, outside SDE rules",
+  "date": "2026-12-15"
+ },
+ "sr:boschgroup:744000167094478": {
+  "verdict": "reject",
+  "why": "Bosch embedded/DevOps/automotive, outside SDE rules",
+  "date": "2026-12-15"
+ },
+ "sr:boschgroup:744000167093763": {
+  "verdict": "reject",
+  "why": "Bosch embedded/DevOps/automotive, outside SDE rules",
+  "date": "2026-12-15"
+ },
+ "sr:boschgroup:744000167094298": {
+  "verdict": "reject",
+  "why": "Bosch embedded/DevOps/automotive, outside SDE rules",
+  "date": "2026-12-15"
+ },
+ "sr:boschgroup:744000167091548": {
+  "verdict": "reject",
+  "why": "Bosch embedded/DevOps/automotive, outside SDE rules",
+  "date": "2026-12-15"
+ },
+ "sr:boschgroup:744000167088911": {
+  "verdict": "reject",
+  "why": "Bosch embedded/DevOps/automotive, outside SDE rules",
+  "date": "2026-12-15"
  }
 }

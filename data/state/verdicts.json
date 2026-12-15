@@ -7954,5 +7954,101 @@
 "ohcm:oracle:353823|2027": [
 "reject",
 "asks for 3+ years"
+],
+"ashby:tekion:2023617b-6ebc-45a6-9585-665ae33fb734|2027": [
+"reject",
+"asks for 2+ years"
+],
+"amazon:10618709|2027": [
+"reject",
+"asks for 3+ years"
+],
+"ohcm:amex:26016777|2027": [
+"unclear",
+"no experience level stated"
+],
+"ohcm:akamai:4756|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:boschgroup:744000167187116|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:boschgroup:744000167117062|2027": [
+"reject",
+"asks for 7+ years"
+],
+"sr:boschgroup:744000167116495|2027": [
+"reject",
+"asks for 3+ years"
+],
+"sr:boschgroup:744000167114330|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:boschgroup:744000167095498|2027": [
+"unclear",
+"no experience level stated"
+],
+"ef:netapp.com:137419|2027": [
+"unclear",
+"asks for 5+ years but says it can be waived"
+],
+"sr:boschgroup:744000167095418|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:boschgroup:744000167095240|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:boschgroup:744000167094478|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:boschgroup:744000167093763|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:boschgroup:744000167094298|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:boschgroup:744000167091548|2027": [
+"unclear",
+"asks for 5+ years but says it can be waived"
+],
+"ohcm:ti:25020869|2027": [
+"reject",
+"asks for 5+ years"
+],
+"sr:boschgroup:744000167088911|2027": [
+"unclear",
+"no experience level stated"
+],
+"ef:microsoft.com:200071282|2027": [
+"reject",
+"asks for 3+ years"
+],
+"ef:qualcomm.com:3099881|2027": [
+"unclear",
+"asks for 2+ years but says it can be waived"
+],
+"ef:qualcomm.com:3098629|2027": [
+"reject",
+"asks for 2+ years"
+],
+"ef:qualcomm.com:3100260|2027": [
+"unclear",
+"no experience level stated"
+],
+"ef:qualcomm.com:3099261|2027": [
+"unclear",
+"no experience level stated"
+],
+"ef:qualcomm.com:3100116|2027": [
+"unclear",
+"no experience level stated"
 ]
 }

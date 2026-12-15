@@ -1166,3 +1166,9 @@ Scan: PayPal SWE and Qualcomm Associate Engineer added to Live (they were missin
 
 ## 2026-12-15 /apply on insiderOne (Sudhanshu's machine)
 - insiderOne search "insiderone" (46 pages, 1,091 roles, all one company "insiderOne AI"): 7 applied on page 1 (Java, ML x4, Java Full Stack x2); 2 FDE roles were already in. insiderOne caps applications to one company at 10 per 24 h, so ~223 other tech-titled roles are waiting. Board notes in boards.md.
+
+## 2026-12-15 (18:00 IST watcher run) - Workday blocked by Cloudflare again
+- **Workday PAUSED after 1 request ("Cloudflare challenge (curl)")**: 66 Workday boards not scanned, plus Thoughtworks Greenhouse 404; 126 other boards fine. Not rerun on purpose. Workday roles were not seen this run.
+- Scan: 2 new (Amex Data Engineer I, Qualcomm Associate Engineer, both Abhinav only; Live rows 402-403), Akamai Software Engineer (reviewed ok, 6+ months; fits both; row 401), Nielsen AI/ML Data Scientist I (row 371) set Closed. Review list: 14 rejected (Bosch x10, Qualcomm x3, NetApp 5+ yrs).
+- Inbox: 27 threads (application confirmations from small companies/Wellfound/Unstop, Rubrik rejections, HackerRank Orchestrate marketing), all already handled; no updates; no prep notes. Digest sent (Akamai). Hackathons/news and web_checks skipped (evening run).
+- Applied-ids built with temporary TEXTJOIN formulas in Changelog!H1:H2 (cleared). Detached HEAD: push with `git push origin HEAD:main`.
