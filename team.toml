@@ -47,6 +47,9 @@ events = true                # hackathons and hiring news in the morning digest 
 # Since 2026-11-22: a fitting role at these companies tops the digest in a "Priority companies"
 # section and leads the subject line ("PRIORITY: ..."). Regexes on the company name.
 priority_companies = ['\boracle\b', '\bsamsung\b', '\byamaha\b', '\bpaytm\b']
+# Since 2026-12-15: hackathons whose source, host or name matches these are emailed in a "Priority
+# hackathons" section at the top, with a reminder when one is about to start (scripts/events.py).
+priority_event_hosts = ['hackerrank']
 
 [[members]]
 id = "abhinav"

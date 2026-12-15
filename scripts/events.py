@@ -3,10 +3,14 @@
 
     python3 scripts/events.py --member sudhanshu > events.json
 
-Reads lablab.ai, Devpost, Devfolio and Unstop (stdlib only). Keeps events that are online or
+Reads HackerRank, lablab.ai, Devpost, Devfolio and Unstop (stdlib only). Keeps events that are online or
 in India, still taking registrations or submissions for at least a day, and not emailed to this
 member before (data/state/events_seen.json, written by `digest.py --sent`). Prints a JSON list,
 soonest deadline first; the watcher picks the few worth emailing and says why in one line.
+
+Priority events (team.toml `priority_event_hosts`, regexes on source/host/name; Sudhanshu: HackerRank)
+get `"priority": true`. They skip the per-source cap, and one that hasn't started is listed a second
+time when it is within 2 days of starting (key `<key>#soon`), so a sign-up isn't missed.
 A source that fails is listed under "errors" and skipped.
 """
 
@@ -16,6 +20,7 @@ import json
 import re
 import sys
 import time
+import tomllib
 import urllib.request
 from pathlib import Path
 
@@ -132,24 +137,56 @@ def unstop():
     return out
 
 
+def hackerrank():
+    """Contests that haven't ended (upcoming or live). Orchestrate rounds, hackathons, hiring contests."""
+    d = json.loads(get("https://www.hackerrank.com/rest/contests/upcoming?offset=0&limit=50"))
+    out = []
+    for c in d.get("models", []):
+        if c.get("ended") or c.get("archived"):
+            continue
+        start = time.strftime("%Y-%m-%d", time.gmtime(c["epoch_starttime"])) if c.get("epoch_starttime") else ""
+        end = time.strftime("%Y-%m-%d", time.gmtime(c["epoch_endtime"])) if c.get("epoch_endtime") else ""
+        out.append({"key": f"hackerrank:{c['slug']}", "source": "HackerRank", "name": c["name"].strip(),
+                    "host": c.get("organization_name") or "HackerRank",
+                    "url": f"https://www.hackerrank.com/contests/{c['slug']}", "mode": "Online",
+                    "starts": start, "deadline": end, "live": bool(c.get("started")), "prize": "",
+                    "themes": [(c.get("track") or {}).get("name", "")],
+                    "about": text(c.get("description"), 200) or ("Live now" if c.get("started") else "Not started")})
+    return out
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--member", required=True)
     a = ap.parse_args()
+    team = tomllib.loads((ROOT / "team.toml").read_text(encoding="utf-8"))
+    mine = next((m for m in team.get("members", []) if m.get("id") == a.member), {})
+    prio = [re.compile(p, re.I) for p in mine.get("priority_event_hosts", [])]
     seen = json.loads(SEEN.read_text(encoding="utf-8")).get(a.member, {}) if SEEN.exists() else {}
     soon = time.strftime("%Y-%m-%d", time.gmtime(time.time() + 86400))
     events, errors = [], []
-    for name, fn in (("lablab.ai", lablab), ("Devpost", devpost), ("Devfolio", devfolio), ("Unstop", unstop)):
+    for name, fn in (("HackerRank", hackerrank), ("lablab.ai", lablab), ("Devpost", devpost),
+                     ("Devfolio", devfolio), ("Unstop", unstop)):
         try:
             events += fn()
         except Exception as e:  # one site down shouldn't stop the others
             errors.append(f"{name}: {e}")
-    keep = [e for e in events if e["key"] not in seen
-            and not (e["deadline"] and e["deadline"] < soon)]
+    today = time.strftime("%Y-%m-%d", time.gmtime())
+    in2 = time.strftime("%Y-%m-%d", time.gmtime(time.time() + 2 * 86400))
+    for e in events:
+        e["priority"] = any(p.search(f"{e['source']} {e['host']} {e['name']}") for p in prio)
+    keep = []
+    for e in events:
+        if e["deadline"] and e["deadline"] < soon:
+            continue
+        if e["key"] not in seen:
+            keep.append(e)
+        elif e["priority"] and today < e.get("starts", "") <= in2 and f"{e['key']}#soon" not in seen:
+            keep.append({**e, "key": f"{e['key']}#soon", "reminder": True})  # starts within 2 days
     keep.sort(key=lambda e: (e["mode"] != "Online", e["deadline"] or "9999"))
     per = {}
-    keep = [e for e in keep if per.setdefault(e["source"], []).append(e) or len(per[e["source"]]) <= PER_SOURCE]
-    keep.sort(key=lambda e: e["deadline"] or "9999")
+    keep = [e for e in keep if e["priority"] or per.setdefault(e["source"], []).append(e) or len(per[e["source"]]) <= PER_SOURCE]
+    keep.sort(key=lambda e: (not e["priority"], e["deadline"] or "9999"))
     print(json.dumps({"events": keep, "dropped_seen_or_past": len(events) - len(keep),
                       "errors": errors}, indent=1, ensure_ascii=False))
 

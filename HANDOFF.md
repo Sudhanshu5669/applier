@@ -1173,3 +1173,12 @@ Scan: PayPal SWE and Qualcomm Associate Engineer added to Live (they were missin
 - Inbox: 27 threads (application confirmations from small companies/Wellfound/Unstop, Rubrik rejections, HackerRank Orchestrate marketing), all already handled; no updates; no prep notes. Digest sent (Akamai). Hackathons/news and web_checks skipped (evening run).
 - Applied-ids built with temporary TEXTJOIN formulas in Changelog!H1:H2 (cleared). Detached HEAD: push with `git push origin HEAD:main`.
 ## 2026-12-15 /apply (Sudhanshu): Akamai Software Engineer 4756 (Live 401) applied; Oracle notes in boards.md.
+
+## 2026-12-15 Priority hackathons in the digest
+- `scripts/events.py` now reads HackerRank's contest list (`/rest/contests/upcoming`: live and upcoming
+  contests, Orchestrate rounds included). New `team.toml` member option `priority_event_hosts` (regexes on
+  source/host/name; Sudhanshu: `hackerrank`) marks events `priority`: not capped per source, and re-listed
+  once when they start within 2 days (key `<key>#soon`).
+- `scripts/digest.py`: priority events get a "Priority hackathons" block at the top (HTML and text),
+  lead the subject ("PRIORITY HACKATHON: ...") and are never cut by MAX_EVENTS. The scan-jobs watcher
+  step 8 passes them through. Note HackerRank's `visible` flag is false even for live public contests; don't filter on it.

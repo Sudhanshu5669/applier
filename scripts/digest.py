@@ -14,7 +14,9 @@ Also, when there is something to say:
 - --extras, written by the watcher: {"prep": [...], "events": [...], "news": [...]}
   prep:   {"message", "thread", "company", "role", "stage", "due", "format", "topics": [], "practice": [{"name", "url"}],
            "tips": [], "sources": []}
-  events: {"key", "name", "url", "host", "mode", "deadline", "prize", "why"}
+  events: {"key", "name", "url", "host", "mode", "deadline", "prize", "why"}; plus "priority": true, "starts",
+          "live", "reminder" as scripts/events.py sets them: priority ones get their own section at the top,
+          are named in the subject and are never cut by MAX_EVENTS
   news:   {"key", "title", "url", "source", "why"}
 
 Writes {"subject", "body" (plain text), "html" (the same email for Gmail's htmlBody), "send",
@@ -52,6 +54,17 @@ MAX_ROLES = 60   # ~1.3 KB of HTML each; Gmail clips an email past ~100 KB, and 
 MAX_PREP, MAX_EVENTS, MAX_NEWS = 4, 8, 6
 URGENT_HOURS = 48
 FONT = "font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;"
+
+
+def event_when(ev):
+    """'Live now, ends 18 Dec' / 'Starts 20 Dec, ends 21 Dec' / 'Starts in 2 days' for a hackathon."""
+    sd, dd = ev.get("starts"), ev.get("deadline")
+    end = f"ends {inbox.short_day(dd)}" if dd else ""
+    if ev.get("live"):
+        return ", ".join(w for w in ("Live now", end) if w)
+    if sd:
+        return ", ".join(w for w in (f"Starts {inbox.short_day(sd)}", end) if w)
+    return f"closes {inbox.short_day(dd)}" if dd else ""
 
 
 def short_company(name):
@@ -160,6 +173,12 @@ def text_body(m, n, stats, sections, names, tier, sheet, x):
         if x["received"]:
             lines.append(f"Applications confirmed: {tally(x['received'])}")
         lines.append("")
+    if x["pevents"]:
+        lines += ["PRIORITY HACKATHONS: sign up now, challenges may stay hidden until you have", "-" * 40]
+        for ev in x["pevents"]:
+            lines += [f"{'STARTS SOON: ' if ev.get('reminder') else ''}{ev['name']} ({ev.get('host') or ''})",
+                      f"   {' · '.join(f for f in (ev.get('mode'), event_when(ev), ev.get('prize')) if f)}",
+                      f"   {ev.get('why', '')}", f"   {ev['url']}", ""]
     for p in x["prep"]:
         lines += [f"HOW TO PREPARE: {p['company']}, {p['role']} ({STAGE_WORD.get(p.get('stage'), '')})", "-" * 40]
         if p.get("format"):
@@ -186,9 +205,9 @@ def text_body(m, n, stats, sections, names, tier, sheet, x):
     if n:
         lines += ["ASK FOR A REFERRAL FIRST",
                   "If you know someone at " + ", ".join(names) + ", message them before you apply.", ""]
-    if x["events"]:
+    if x["oevents"]:
         lines += ["HACKATHONS AND EVENTS", "-" * 40]
-        for ev in x["events"]:
+        for ev in x["oevents"]:
             facts = " · ".join(f for f in (ev.get("mode"), f"closes {inbox.short_day(ev['deadline'])}" if ev.get("deadline") else "",
                                            ev.get("prize")) if f)
             lines += [f"{ev['name']} ({ev.get('host') or ''})", f"   {facts}", f"   {ev.get('why', '')}", f"   {ev['url']}", ""]
@@ -250,6 +269,20 @@ def html_body(m, n, stats, sections, names, tier, sheet, x, headline, preview):
 <div style="font-size:16px;font-weight:700;color:#a50e0e">Coming up</div>
 <div style="font-size:13px;color:#5f6368;margin-bottom:4px">Online tests and interviews from your inbox, soonest first.</div>
 {''.join(rows)}</td></tr></table></td></tr>""")
+    if x["pevents"]:
+        cards = []
+        for ev in x["pevents"]:
+            facts = " &middot; ".join(e(f) for f in (ev.get("mode"), event_when(ev), ev.get("prize")) if f)
+            cards.append(f"""<div style="padding:10px 0;border-top:1px solid #e1bee7">
+<div style="font-size:12px;color:#7b1fa2;font-weight:600;text-transform:uppercase">{'Starts soon &middot; ' if ev.get('reminder') else ''}{e(ev.get('host') or '')}</div>
+<div style="font-size:16px;font-weight:600;margin:2px 0 4px"><a href="{e(ev['url'])}" style="color:#202124;text-decoration:none">{e(ev['name'])}</a></div>
+<div style="font-size:13px;color:#5f6368;margin-bottom:6px">{facts}</div>
+<div style="font-size:13px;color:#3c4043;line-height:1.5;margin-bottom:8px">{e(ev.get('why', ''))}</div>
+<a href="{e(ev['url'])}" style="padding:6px 14px;background:#7b1fa2;color:#fff;border-radius:6px;font-size:13px;font-weight:600;text-decoration:none">Open and sign up</a></div>""")
+        body.append(f"""<tr><td style="padding:16px 0 0"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#f3e5f5;border-radius:8px"><tr><td style="padding:14px 16px">
+<div style="font-size:16px;font-weight:700;color:#7b1fa2">Priority hackathons</div>
+<div style="font-size:13px;color:#5f6368;margin-bottom:4px">Sign up as soon as you see these; the challenges can stay hidden until you have.</div>
+{''.join(cards)}</td></tr></table></td></tr>""")
     if x["updates"] or x["outcomes"] or x["received"]:
         body.append(heading("Application updates", "From your inbox since the last email"))
         for t in x["updates"]:
@@ -288,9 +321,9 @@ def html_body(m, n, stats, sections, names, tier, sheet, x, headline, preview):
 <div style="font-size:15px;font-weight:700;color:#202124;margin-bottom:6px">Ask for a referral first</div>
 <div style="font-size:14px;color:#3c4043;line-height:1.5">If you know someone at {e(', '.join(names))}, message them before you apply. Each role's &ldquo;People you know there&rdquo; link opens LinkedIn with your 1st and 2nd connections at that company.</div>
 </td></tr></table></td></tr>""")
-    if x["events"]:
-        body.append(heading("Hackathons and events", "Open for registration, online or in India", len(x["events"])))
-        for ev in x["events"]:
+    if x["oevents"]:
+        body.append(heading("Hackathons and events", "Open for registration, online or in India", len(x["oevents"])))
+        for ev in x["oevents"]:
             facts = " &middot; ".join(e(f) for f in (ev.get("mode"), f"closes {inbox.short_day(ev['deadline'])}" if ev.get("deadline") else "",
                                                     ev.get("prize")) if f)
             body.append(box(f"""<div style="font-size:12px;color:#5f6368;font-weight:600;text-transform:uppercase">{e(ev.get('host') or '')}</div>
@@ -414,7 +447,10 @@ def main():
 
     extra = json.loads(Path(a.extras).read_text(encoding="utf-8")) if a.extras else {}
     x = inbox_news(a.member, extra)
-    x["events"] = (extra.get("events") or [])[:MAX_EVENTS]
+    evs = extra.get("events") or []
+    x["pevents"] = [ev for ev in evs if ev.get("priority")]
+    x["oevents"] = [ev for ev in evs if not ev.get("priority")][:max(MAX_EVENTS - len(x["pevents"]), 3)]
+    x["events"] = x["pevents"] + x["oevents"]
     x["news"] = (extra.get("news") or [])[:MAX_NEWS]
 
     top = [j for j in roles if focus(j) == 0]
@@ -425,15 +461,18 @@ def main():
     more = len(names) - len(lead)
     big = x["big"]
     stats = [f"{len(first)} at priority companies" if first else "",
+             f"{len(x['pevents'])} priority hackathon{'' if len(x['pevents']) == 1 else 's'}" if x["pevents"] else "",
              f"{len(x['urgent'])} due within 48 hours" if x["urgent"] else "",
              f"{len(x['outcomes'])} decision{'' if len(x['outcomes']) == 1 else 's'}" if x["outcomes"] else "",
              f"{len(top)} best fit" if top else "",
              f"{sum(tier(j) >= 2 for j in roles)} pay ₹20 LPA+" if n else "",
              f"{sum(j.get('type') == 'intern' for j in roles)} internships" if n else "",
-             f"{len(x['events'])} hackathons" if x["events"] else ""]
+             f"{len(x['oevents'])} hackathons" if x["oevents"] else ""]
     stats = " · ".join(s for s in stats if s)
 
     subject = []
+    for ev in x["pevents"][:2]:
+        subject.append(f"PRIORITY HACKATHON: {ev['name']} ({event_when(ev)})")
     if first:
         j0 = first[0]
         subject.append(f"PRIORITY: {short_company(j0['company'])} {j0['title']}"
@@ -451,11 +490,12 @@ def main():
         subject.append(f"{len(x['fresh'])} application updates")
     if not subject and (x["events"] or x["news"]):
         subject.append("Hackathons and news for you")
-    if x["urgent"] and not first:
+    if x["urgent"] and not first and not x["pevents"]:
         subject[0] = "Due soon: " + subject[0]
     subject = " · ".join(subject)
 
     headline = (f"{short_company(first[0]['company'])} has a role for you" if first
+                else "a priority hackathon needs you" if x["pevents"]
                 else f"{n} role{'' if n == 1 else 's'} to apply to" if n and not (x["urgent"] or big)
                 else "something needs you soon" if x["urgent"]
                 else "news on your applications" if big else "here's your update")

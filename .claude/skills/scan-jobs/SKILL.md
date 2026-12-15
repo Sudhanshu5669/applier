@@ -93,8 +93,12 @@ and `references/sheets.md` before the first Sheet call.
    "sources": [urls]}`. Say plainly when the format isn't published; never invent a format,
    question or date. Keep it to what fits in one email card (4–6 topics, 3–5 practice links).
 8. **Hackathons and news** (members with `events = true`; the first run of the day only, i.e. the
-   08:00 IST run): `python3 scripts/events.py --member <id>` lists open hackathons from lablab.ai,
-   Devpost, Devfolio and Unstop not sent before. Pick at most 6 that fit the member's `focus` in
+   08:00 IST run): `python3 scripts/events.py --member <id>` lists open hackathons from HackerRank,
+   lablab.ai, Devpost, Devfolio and Unstop not sent before. Entries with `"priority": true` (hosts in
+   the member's `priority_event_hosts`; Sudhanshu: HackerRank) are always kept: copy them into
+   `extras.json` unchanged (including `priority`, `starts`, `live`, `reminder`) with a one-line `why`;
+   `digest.py` puts them in a "Priority hackathons" section at the top and in the subject. Of the
+   rest, pick at most 6 that fit the member's `focus` in
    `team.toml` (online first; skip quizzes, design-only, hardware, women-only unless the member
    fits, and paid-entry college fests), each with a one-line `why`. Then do 2–3 WebSearches for news a
    2027-batch SDE job seeker in India should know this week: off-campus drives and new-grad programs
