@@ -581,3 +581,9 @@ General:
 
 ## Akamai Oracle (`fa-extu-saasfaprod1`, CX_1, 2026-12-15)
 - Same flow as other Oracle boards: email + terms, then (returning email) "Confirm Your Identity": last name, then a 6-digit email code the person types. Section 1 is one page: old resume attached from the earlier profile (Remove Resume, then `file_upload` on the "Upload Resume" input), contact and address prefilled, 3 questions (conflicts free text, sanctions Yes/No buttons that need a coordinate click, ever worked at Akamai list), Experience entry needed (Add Experience), Skills required (prefilled), typed-name e-signature, Submit. My Applications then lists it as "Under Consideration".
+
+## micro1 (`jobs.micro1.ai/post/<id>`, 2026-12-16)
+- Two steps: (1) first/last name, phone (country India preselected, type digits only), LinkedIn URL, country/state/city (type to search, click the option), resume .pdf (the file input is hidden: `find` it and use file_upload); (2) screening questions, then Submit.
+- Screening asks hourly rate in USD, Yes/No commitments (hours per week, sign the contract in 24h, per-task pay with a weekly minimum), GitHub plus 1-2 repos, core languages (multi-select, type to search) and a Q7 "proof of work". Q7 says "skip if you answered above" but it is REQUIRED: Submit only shows a "Please answer all questions" toast and nothing else.
+- After Submit: "Processing" for ~10 s, then a success page with an AI interview (about 30 min, camera, microphone, screen share, a day or two to finish). The interview is the candidate's own to take.
+- Roles are contractor gigs paid per approved task (AI training data and RL environment work), not jobs.

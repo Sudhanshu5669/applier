@@ -1192,3 +1192,6 @@ Scan: PayPal SWE and Qualcomm Associate Engineer added to Live (they were missin
   reminder windows (MM-DD) taken from their 2025/2026 editions. One `priority` reminder per year per entry
   (key `calendar:<id>:<year>`), skipped when a scanned listing already matches. Dates move: verify on the official page
   and edit the file. Razorpay's page shows no end date or graduation years, so its entry says to check both.
+
+## 2026-12-16 /apply on a micro1 link
+- Applied to 1 role (micro1 Software Engineer - Backend, contractor). Board notes added to `.claude/skills/apply/boards.md` (micro1 section: required Q7, hidden file input, AI interview after submit).
