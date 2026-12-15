@@ -1195,3 +1195,9 @@ Scan: PayPal SWE and Qualcomm Associate Engineer added to Live (they were missin
 
 ## 2026-12-16 /apply on a micro1 link
 - Applied to 1 role (micro1 Software Engineer - Backend, contractor). Board notes added to `.claude/skills/apply/boards.md` (micro1 section: required Q7, hidden file input, AI interview after submit).
+
+## 2026-12-16 LinkedIn Easy Apply sweep
+- Four Easy Apply applications and two Internshala applications sent for the person on this machine (plus micro1 earlier), nine postings read and skipped on pay, years or degree, one blocked on an answer (AWS on an Internshala form). Details are in the private apply log.
+- `APPLY_LIST.md` has a new "16 Dec sweep" section. Note that file is tracked in git (unlike `me/`).
+- New LinkedIn notes in `.claude/skills/apply/boards.md` (number fields, off-screen card refs, saved resume copy).
+- LinkedIn's Easy Apply results for software intern roles are exhausted for the past week; the next round should use company career pages or Wellfound.

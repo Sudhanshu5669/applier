@@ -587,3 +587,20 @@ General:
 - Screening asks hourly rate in USD, Yes/No commitments (hours per week, sign the contract in 24h, per-task pay with a weekly minimum), GitHub plus 1-2 repos, core languages (multi-select, type to search) and a Q7 "proof of work". Q7 says "skip if you answered above" but it is REQUIRED: Submit only shows a "Please answer all questions" toast and nothing else.
 - After Submit: "Processing" for ~10 s, then a success page with an AI interview (about 30 min, camera, microphone, screen share, a day or two to finish). The interview is the candidate's own to take.
 - Roles are contractor gigs paid per approved task (AI training data and RL environment work), not jobs.
+
+## LinkedIn Easy Apply sweep (2026-12-16)
+- Pages: contact info, resume, "Mark as top choice" (optional Premium page: just Next), questions, review. A few postings route
+  through Lever and then have 4 pages (contact, resume, one question, review); no resume extras.
+- After one submit LinkedIn saves that resume as a new file at the top of the list (the first entry then shows today's date and is
+  preselected). It is the same bytes, so leaving it selected is fine; check the date and name on the review page.
+- Number fields ("years of engineering experience") accept whole numbers only: "0.6" and "0 years 7 months" showed "Invalid input".
+  Use 0. The red error can stay on screen until the Review click revalidates; check the review page, not the field.
+- The employer's Yes/No questions (Gurugram office, 6 months, start within 30 days, React app, JavaScript, API integration, GitHub)
+  are all true for him; answers were taken from `me/apply_answers.md` and the resume.
+- The card list is long, so `find` refs for cards below the fold are "off-screen": a click on that ref does nothing (or hits the
+  neighbouring Dismiss button). Use `scroll_to` on the ref, take a screenshot, then click the card by coordinates.
+- Read a posting's pay, years and degree lines with JS on `main.innerText` after "About the job" (filter lines by stipend, INR, year,
+  degree, bachelor, experience). Postings that say "Stipend is 8k", "unpaid first 3 months" or "students currently pursuing should not
+  apply" turn up often; check before opening the form. The question page of the form can also reveal a low stipend.
+- Easy Apply keywords that returned real software roles: "software engineer intern", "backend developer intern", "software developer
+  fresher", "AI engineer intern". After those four the results were already applied to or off-profile.

@@ -6,6 +6,42 @@ I have not emailed or texted anyone.
 
 Resume to attach: `me/upload/startups/Sudhanshu Software Engineer.pdf`
 
+## 16 Dec sweep (30 minutes of LinkedIn Easy Apply, past week, India)
+
+### Applied today (7)
+| Company, role | Where, pay | Link |
+|---|---|---|
+| **SAR Logistics**, AI Product Engineer Intern | Mumbai on-site, **₹50k/month**, 6 months then full time; builds internal systems with Claude | https://www.linkedin.com/jobs/view/4499966624 |
+| **Varicash**, Software Developer Intern | Bengaluru (Whitefield), on-site, 6 months then full-time offer; **stipend not stated**, so ask before accepting | https://www.linkedin.com/jobs/view/4501263047 |
+| **Jobgether** (for a partner), Associate GenAI Engineer | Remote/hybrid India, agents and RAG, final-year students welcome; **pay not stated** | https://www.linkedin.com/jobs/view/4501418411 |
+| **Onified.ai**, Frontend Developer Intern | Gurugram on-site, 6 months, "Paid" with no amount (second Onified role; Backend applied 9 Dec) | https://www.linkedin.com/jobs/view/4499315162 |
+| **QuickHyre**, Software Development Intern (Internshala) | Remote, **₹50–70k/month**, 6 months; 1,000+ applicants, Internshala match "Strong" | https://internshala.com/internship/detail/work-from-home-software-development-internship-at-quickhyre1795586070 |
+| **Nexaora**, Full Stack Development Intern (Internshala) | Remote, **₹20–25k/month**, 3 months, offer up to ₹7 LPA after. Calls itself an ed-tech firm for freshers: **never pay for a course or training** | https://internshala.com/internship/detail/work-from-home-full-stack-development-internship-at-nexaora1796389771 |
+| **micro1**, Software Engineer Backend (contractor) | Remote, per approved task; **AI interview is yours to take by 17 Dec 7:03 pm** (link was emailed to you) | https://jobs.micro1.ai/post/e5a0105a-1535-4ea8-97ff-d6ff43441e42 |
+
+Also found already applied by you on LinkedIn: **Kovaan** (Software Engineering Intern, AI & Full-Stack, Bengaluru; paid 6 months with PPO track).
+All four LinkedIn forms used the "Sudhanshu Software Engineer" resume (same bytes as your current one, `--check` passed) and "Follow company" was unticked.
+
+### Needs your answer or call
+- **Humanity Founders** (sent 13 Dec via Internshala) is now "In-touch" and Internshala shows **"Assignment due by 20th Dec: Submit"**. Open it in Internshala (My Applications, then the Humanity Founders row) and do the assignment yourself.
+- **Mariox Software** (Internshala), Full Stack Development Intern, ₹25–30k/month remote, 1 month: the form asks "Have you deployed applications on AWS (EC2, Lambda, S3, RDS)?". AWS is not on your resume. Tell me yes or no and I will finish it.
+- **Idea Elan India**, Full Stack Developer (Freshers), remote, ₹3.5–5 LPA: asks for a Bachelor's degree ("recent graduates welcome"). Your no-finished-degree rule would skip it. https://www.linkedin.com/jobs/view/4497923381
+- **Adoraxe**, Software Engineer Associate - Intern / Fresher, Mumbai on-site: it is really a web-scraping role and pay is not stated. https://www.linkedin.com/jobs/view/4500309202
+- **Codeatrix** (Internshala, ₹20–27k, part-time full-stack): not applied; earlier note says training-style with 1,000+ applicants. https://internshala.com/internship/detail/work-from-home-part-time-full-stack-development-internship-at-codeatrix1796714971
+
+### Skipped, and why
+- Underpin Services full-stack intern (₹15k): the work is writing tests and reviewing PRs (QA).
+- Superkreatives Junior Web Development Intern: ₹8k/month, under your ₹15k remote floor.
+- Zephvion Fullstack Product Engineer: first 3 months unpaid.
+- SystemRound Software Engineer Intern (Growth): ₹8–12k/month and half growth work.
+- Zoca Forward Deployed Engineer: asks 1–2 years. Scoutit AI Engineer: asks 1–5 years. Experiencious Full Stack Engineer (Vadodara): 6 months to 1 year, pay not stated.
+- TalentRabbit Associate Software Engineer (remote, GCC client): wants fresh graduates with a finished degree. Astranova Mobility Full Stack Engineer (Gurugram): asks 1–3 years.
+- Mente Consultancies ML intern: says students still studying should not apply.
+- Mannlöwe Junior Engineer Interns (Pune): SAP/ERP consulting, wants a finished degree. Farmvaidya AI Agri Voice AI Intern: support/analysis work, no pay stated.
+- Not software: marketing, testing, DevOps, cyber security, iOS (Chinese posting), Shopify and the unpaid MERN internship.
+
+LinkedIn's Easy Apply intern results are now empty for software roles, so more finds need a different source (company career pages or Wellfound).
+
 ## Your pay floor (13 Dec)
 Remote: ₹15k/month. On-site: Gurugram ₹30k; Mumbai, Pune, Bangalore or Hyderabad ₹40k.
 - Already sent but below it: **Sure** (Mumbai, ₹20k), **Agentic Universe** (Bengaluru, ₹25–30k), **SubSpace**
