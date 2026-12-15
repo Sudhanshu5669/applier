@@ -1172,3 +1172,4 @@ Scan: PayPal SWE and Qualcomm Associate Engineer added to Live (they were missin
 - Scan: 2 new (Amex Data Engineer I, Qualcomm Associate Engineer, both Abhinav only; Live rows 402-403), Akamai Software Engineer (reviewed ok, 6+ months; fits both; row 401), Nielsen AI/ML Data Scientist I (row 371) set Closed. Review list: 14 rejected (Bosch x10, Qualcomm x3, NetApp 5+ yrs).
 - Inbox: 27 threads (application confirmations from small companies/Wellfound/Unstop, Rubrik rejections, HackerRank Orchestrate marketing), all already handled; no updates; no prep notes. Digest sent (Akamai). Hackathons/news and web_checks skipped (evening run).
 - Applied-ids built with temporary TEXTJOIN formulas in Changelog!H1:H2 (cleared). Detached HEAD: push with `git push origin HEAD:main`.
+## 2026-12-15 /apply (Sudhanshu): Akamai Software Engineer 4756 (Live 401) applied; Oracle notes in boards.md.

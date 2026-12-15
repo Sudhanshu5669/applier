@@ -578,3 +578,6 @@ General:
 - Hard cap: 10 applications to the same company per 24 h (the whole `q=insiderone` list is one company, "insiderOne AI"). The 11th shows a toast and the button sticks on "Applying..."; do not retry, wait ~5 h. Pick the roles to spend the 10 on.
 - Skills the role "screens for" can be left unproved: the application goes in with "2 of 4 steps done"; proving a skill is a separate 10-minute live challenge.
 - Iframe automation (same-origin hidden frames) does not submit; use real page navigation.
+
+## Akamai Oracle (`fa-extu-saasfaprod1`, CX_1, 2026-12-15)
+- Same flow as other Oracle boards: email + terms, then (returning email) "Confirm Your Identity": last name, then a 6-digit email code the person types. Section 1 is one page: old resume attached from the earlier profile (Remove Resume, then `file_upload` on the "Upload Resume" input), contact and address prefilled, 3 questions (conflicts free text, sanctions Yes/No buttons that need a coordinate click, ever worked at Akamai list), Experience entry needed (Add Experience), Skills required (prefilled), typed-name e-signature, Submit. My Applications then lists it as "Under Consideration".
