@@ -27,7 +27,7 @@ All four LinkedIn forms used the "Sudhanshu Software Engineer" resume (same byte
 - **Mariox Software** (Internshala), Full Stack Development Intern, ₹25–30k/month remote, 1 month: the form asks "Have you deployed applications on AWS (EC2, Lambda, S3, RDS)?". AWS is not on your resume. Tell me yes or no and I will finish it.
 - **Idea Elan India**, Full Stack Developer (Freshers), remote, ₹3.5–5 LPA: asks for a Bachelor's degree ("recent graduates welcome"). Your no-finished-degree rule would skip it. https://www.linkedin.com/jobs/view/4497923381
 - **Adoraxe**, Software Engineer Associate - Intern / Fresher, Mumbai on-site: it is really a web-scraping role and pay is not stated. https://www.linkedin.com/jobs/view/4500309202
-- **Codeatrix** (Internshala, ₹20–27k, part-time full-stack): not applied; earlier note says training-style with 1,000+ applicants. https://internshala.com/internship/detail/work-from-home-part-time-full-stack-development-internship-at-codeatrix1796714971
+- **Codeatrix** (₹20–27k), **OpalCode** (backend ₹18–25k, full-stack ₹20–28k) and **Vega Visionary Training FZE** (₹15–20k), all on Internshala: part-time, 2-month, "mentor-led" programmes with 1,000+ applicants. They read like training schemes, so I did not apply. Links: https://internshala.com/internship/detail/work-from-home-backend-development-internship-at-opalcode1796997995 and https://internshala.com/internship/detail/work-from-home-part-time-full-stack-development-internship-at-codeatrix1796714971 https://internshala.com/internship/detail/work-from-home-part-time-full-stack-development-internship-at-codeatrix1796714971
 
 ### Skipped, and why
 - Underpin Services full-stack intern (₹15k): the work is writing tests and reviewing PRs (QA).
