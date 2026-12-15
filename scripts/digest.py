@@ -58,6 +58,8 @@ FONT = "font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica
 
 def event_when(ev):
     """'Live now, ends 18 Dec' / 'Starts 20 Dec, ends 21 Dec' / 'Starts in 2 days' for a hackathon."""
+    if ev.get("when"):
+        return ev["when"]
     sd, dd = ev.get("starts"), ev.get("deadline")
     end = f"ends {inbox.short_day(dd)}" if dd else ""
     if ev.get("live"):

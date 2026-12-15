@@ -1182,3 +1182,13 @@ Scan: PayPal SWE and Qualcomm Associate Engineer added to Live (they were missin
 - `scripts/digest.py`: priority events get a "Priority hackathons" block at the top (HTML and text),
   lead the subject ("PRIORITY HACKATHON: ...") and are never cut by MAX_EVENTS. The scan-jobs watcher
   step 8 passes them through. Note HackerRank's `visible` flag is false even for live public contests; don't filter on it.
+
+## 2026-12-15 More hackathon sources and a watch calendar
+- `scripts/events.py` also reads HackerEarth (public extension feed: only a few featured challenges) and Luma
+  (`api.lu.ma/discover`, queries hackathon/buildathon/orchestrate; kept when the name says hackathon/buildathon and the
+  event is in India by country or Asia/Kolkata time zone, or is a HackerRank Orchestrate; Luma's location data is poor,
+  many events have no city).
+- `data/event_calendar.json`: Flipkart GRiD, HackOn with Amazon, Walmart Sparkathon and the Razorpay AI Buildathon with
+  reminder windows (MM-DD) taken from their 2025/2026 editions. One `priority` reminder per year per entry
+  (key `calendar:<id>:<year>`), skipped when a scanned listing already matches. Dates move: verify on the official page
+  and edit the file. Razorpay's page shows no end date or graduation years, so its entry says to check both.

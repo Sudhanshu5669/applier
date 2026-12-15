@@ -94,7 +94,10 @@ and `references/sheets.md` before the first Sheet call.
    question or date. Keep it to what fits in one email card (4–6 topics, 3–5 practice links).
 8. **Hackathons and news** (members with `events = true`; the first run of the day only, i.e. the
    08:00 IST run): `python3 scripts/events.py --member <id>` lists open hackathons from HackerRank,
-   lablab.ai, Devpost, Devfolio and Unstop not sent before. Entries with `"priority": true` (hosts in
+   HackerEarth, Luma (India-based hackathon/buildathon events), lablab.ai, Devpost, Devfolio and
+   Unstop not sent before, plus one reminder a year per entry of `data/event_calendar.json`
+   (Flipkart GRiD, HackOn with Amazon, Walmart Sparkathon, Razorpay AI Buildathon; `source: "Calendar"`,
+   already `priority`, with `why` and `when` filled in: pass them through unchanged). Entries with `"priority": true` (hosts in
    the member's `priority_event_hosts`; Sudhanshu: HackerRank) are always kept: copy them into
    `extras.json` unchanged (including `priority`, `starts`, `live`, `reminder`) with a one-line `why`;
    `digest.py` puts them in a "Priority hackathons" section at the top and in the subject. Of the

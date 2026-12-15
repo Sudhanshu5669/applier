@@ -34,8 +34,9 @@ exists, `me/NOTES.md` (this machine's person: resume queue, personal rules).
 | `scripts/sheet_rows.py` | Turn state into Sheet rows |
 | `scripts/digest.py` | Email digest for a member (`email_digest = true`): open roles, inbox updates, prep notes, hackathons, news; sent by the watcher |
 | `scripts/inbox.py` | Application status from the member's own Gmail (`track_inbox = true`), reading only senders in `data/email_senders.json` |
-| `scripts/events.py` | Open hackathons (HackerRank, lablab.ai, Devpost, Devfolio, Unstop) for the digest (`events = true`); hosts in a member's `priority_event_hosts` go in the digest's top "Priority hackathons" section |
+| `scripts/events.py` | Open hackathons (HackerRank, HackerEarth, Luma, lablab.ai, Devpost, Devfolio, Unstop) for the digest (`events = true`); hosts in a member's `priority_event_hosts` go in the digest's top "Priority hackathons" section |
 | `data/state/inbox.json` | Per member: Gmail threads handled and one entry per hiring email (company, role, Job ID, stage, dates; no email text) |
+| `data/event_calendar.json` | Annual hiring hackathons (Flipkart GRiD, HackOn, Sparkathon, Razorpay buildathon) with reminder windows; `events.py` emits one priority reminder a year |
 | `scripts/jd.py <job id>` | Print a job description |
 | `scripts/probe.py "Company"` | Find which job board a company uses |
 | `scripts/build_resume.py me/resumes/x.tex` | Compile with Tectonic, check one page. `--check` before any resume is uploaded or attached: fails if `me/resume.pdf` was replaced by hand since `me/resume.tex` was built (sync the .tex, then rebuild with `--synced`) |

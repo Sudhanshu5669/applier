@@ -3,7 +3,8 @@
 
     python3 scripts/events.py --member sudhanshu > events.json
 
-Reads HackerRank, lablab.ai, Devpost, Devfolio and Unstop (stdlib only). Keeps events that are online or
+Reads HackerRank, HackerEarth, Luma, lablab.ai, Devpost, Devfolio and Unstop (stdlib only), plus
+data/event_calendar.json: annual hiring hackathons that get one priority reminder a year. Keeps events that are online or
 in India, still taking registrations or submissions for at least a day, and not emailed to this
 member before (data/state/events_seen.json, written by `digest.py --sent`). Prints a JSON list,
 soonest deadline first; the watcher picks the few worth emailing and says why in one line.
@@ -26,6 +27,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SEEN = ROOT / "data" / "state" / "events_seen.json"
+CALENDAR = ROOT / "data" / "event_calendar.json"
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130 Safari/537.36"
 PER_SOURCE = 15   # Unstop alone lists ~200 college hackathons; keep the mix
 MONTHS = {m: i for i, m in enumerate("jan feb mar apr may jun jul aug sep oct nov dec".split(), 1)}
@@ -155,6 +157,64 @@ def hackerrank():
     return out
 
 
+def hackerearth():
+    """HackerEarth's public feed (the one its browser extension reads): ongoing and upcoming challenges."""
+    out = []
+    for c in json.loads(get("https://www.hackerearth.com/chrome-extension/events/")).get("response", []):
+        if c.get("college"):
+            continue
+        out.append({"key": "hackerearth:" + c["url"].rstrip("/").rsplit("/", 1)[-1], "source": "HackerEarth",
+                    "name": c["title"].strip(), "host": "HackerEarth", "url": c["url"], "mode": "Online",
+                    "starts": day(c.get("start_utc_tz", "").replace(" ", "T")), "deadline": day(c.get("end_utc_tz", "").replace(" ", "T")),
+                    "live": c.get("status") == "ONGOING", "prize": "", "themes": [c.get("challenge_type", "")],
+                    "about": text(c.get("description"), 200)})
+    return out
+
+
+LUMA_NAME = re.compile(r"hack|build-?a-?thon|orchestrate|build (day|sprint)", re.I)
+
+
+def luma():
+    """Luma's public discover search. Events there are RSVP pages, often local meetups: keep those whose
+    name says hackathon/buildathon and that are in India (country or Asia/Kolkata time zone), plus any
+    Orchestrate."""
+    out = {}
+    for q in ("hackathon", "buildathon", "orchestrate"):
+        d = json.loads(get(f"https://api.lu.ma/discover/get-paginated-events?pagination_limit=50&query={q}"))
+        for en in d.get("entries", []):
+            e = en["event"]
+            g = e.get("geo_address_info") or {}
+            in_india = g.get("country") == "India" or e.get("timezone") == "Asia/Kolkata"
+            if not LUMA_NAME.search(e["name"]) or not (in_india or re.search(r"hackerrank.*orchestrate", e["name"], re.I)):
+                continue
+            hosts = [h.get("name") for h in en.get("hosts", []) if h.get("name")]
+            out[e["api_id"]] = {"key": f"luma:{e['url']}", "source": "Luma", "name": e["name"].strip(),
+                                "host": hosts[0] if hosts else (en.get("calendar") or {}).get("name", ""),
+                                "url": f"https://luma.com/{e['url']}",
+                                "mode": g.get("city") or ("India" if in_india else "Online"),
+                                "starts": day(e.get("start_at")), "deadline": day(e.get("end_at")), "prize": "",
+                                "themes": [], "about": text((en.get("calendar") or {}).get("description_short"), 200)}
+    return list(out.values())
+
+
+def calendar_reminders(events, today):
+    """One priority reminder per year for each recurring hiring hackathon whose window is open now,
+    unless a scanned listing already covers it."""
+    if not CALENDAR.exists():
+        return []
+    md, out = today[5:], []
+    for c in json.loads(CALENDAR.read_text(encoding="utf-8")).get("entries", []):
+        if not (c["remind_from"] <= md <= c["until"]):
+            continue
+        if any(re.search(c["match"], f"{e['name']} {e['host']}", re.I) for e in events):
+            continue
+        out.append({"key": f"calendar:{c['id']}:{today[:4]}", "source": "Calendar", "name": c["name"],
+                    "host": c["host"], "url": c["url"], "mode": "Check the page", "starts": "", "deadline": "",
+                    "when": c["when"], "why": c["note"], "prize": "", "themes": [], "about": c["note"],
+                    "priority": True, "calendar": True})
+    return out
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--member", required=True)
@@ -165,16 +225,18 @@ def main():
     seen = json.loads(SEEN.read_text(encoding="utf-8")).get(a.member, {}) if SEEN.exists() else {}
     soon = time.strftime("%Y-%m-%d", time.gmtime(time.time() + 86400))
     events, errors = [], []
-    for name, fn in (("HackerRank", hackerrank), ("lablab.ai", lablab), ("Devpost", devpost),
-                     ("Devfolio", devfolio), ("Unstop", unstop)):
+    for name, fn in (("HackerRank", hackerrank), ("HackerEarth", hackerearth), ("Luma", luma),
+                     ("lablab.ai", lablab), ("Devpost", devpost), ("Devfolio", devfolio), ("Unstop", unstop)):
         try:
             events += fn()
         except Exception as e:  # one site down shouldn't stop the others
             errors.append(f"{name}: {e}")
     today = time.strftime("%Y-%m-%d", time.gmtime())
     in2 = time.strftime("%Y-%m-%d", time.gmtime(time.time() + 2 * 86400))
+    events += calendar_reminders(events, today)
     for e in events:
-        e["priority"] = any(p.search(f"{e['source']} {e['host']} {e['name']}") for p in prio)
+        e.setdefault("priority", False)
+        e["priority"] = e["priority"] or any(p.search(f"{e['source']} {e['host']} {e['name']}") for p in prio)
     keep = []
     for e in events:
         if e["deadline"] and e["deadline"] < soon:

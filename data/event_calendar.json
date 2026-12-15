@@ -1,0 +1,25 @@
+{
+ "_about": "Recurring hiring hackathons the scanners can miss (annual, run on the company's own site). scripts/events.py emits one priority reminder per year while today is inside [remind_from, until] (MM-DD), unless a scanned listing already matches `match`. Dates below come from the 2025/2026 editions; check the official page, they move.",
+ "entries": [
+  {"id": "flipkart-grid", "name": "Flipkart GRiD", "host": "Flipkart",
+   "match": "flipkart\\s*grid|\\bgrid\\s*\\d", "remind_from": "05-25", "until": "07-12",
+   "url": "https://flipkartearlycareers.hirepro.in/grid8.0.html",
+   "when": "Usually opens mid-June; the 2026 edition (GRiD 8.0) ran 19 Jun to 12 Jul",
+   "note": "Flipkart's campus challenge; top performers are routed into internship and SDE interviews. Link is the 2026 edition's page; the next one may have a new link."},
+  {"id": "amazon-hackon", "name": "HackOn with Amazon", "host": "Amazon",
+   "match": "hackon", "remind_from": "03-25", "until": "05-28",
+   "url": "https://www.talentd.in/articles/hackon-with-amazon-6-0-hackathon",
+   "when": "Season 6 applications closed 28 May 2026; the opening date was not confirmed, so reminders start late March",
+   "note": "Prize pool about Rs 2.25 lakh plus pre-placement interviews. Link is a third-party write-up of season 6; search for the official Amazon page."},
+  {"id": "walmart-sparkathon", "name": "Walmart Sparkathon", "host": "Walmart Global Tech India",
+   "match": "sparkathon", "remind_from": "05-20", "until": "08-16",
+   "url": "https://public.walmart.com/content/converge/en_in/sparkathon.html",
+   "when": "2025 closed 14 Jul per Walmart's FAQ (a third-party site says 16 Aug); 2024 closed 16 Aug. No 2026 edition was announced",
+   "note": "Walmart's retail-tech hackathon in India; a possible route to Walmart interviews. Check the official page for the year's dates."},
+  {"id": "razorpay-buildathon", "name": "Razorpay AI Buildathon", "host": "Razorpay",
+   "match": "razorpay", "remind_from": "01-01", "until": "12-31",
+   "url": "https://razorpay.com/buildathon",
+   "when": "Rolling; no deadline on the page",
+   "note": "Razorpay's page: student-only, 6 or 12 month AI Builder Internship, Rs 75,000 a month, in person in Bangalore from September, no resume screening (pick a track, build, show your work). It lists no graduation years or end date, so check it is still open and that 2027 graduates qualify."}
+ ]
+}
