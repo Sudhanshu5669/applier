@@ -1163,3 +1163,6 @@ Scan: PayPal SWE and Qualcomm Associate Engineer added to Live (they were missin
 - Inbox: 27 threads from the queries, all already handled; no updates, no prep notes. Digest sent (3 PayPal roles, 3 hackathons: Syntax Hacks 2026, HACKRISE'26, AI Agent Innovation Challenge; no news: searches gave only aggregator/old items). web_checks not rotated this run (skipped).
 - Applied lists built with a temporary TEXTJOIN formula in Changelog!H1:H2 (cleared). Detached HEAD: push with `git push origin HEAD:main`.
 
+
+## 2026-12-15 /apply on insiderOne (Sudhanshu's machine)
+- insiderOne search "insiderone" (46 pages, 1,091 roles, all one company "insiderOne AI"): 7 applied on page 1 (Java, ML x4, Java Full Stack x2); 2 FDE roles were already in. insiderOne caps applications to one company at 10 per 24 h, so ~223 other tech-titled roles are waiting. Board notes in boards.md.

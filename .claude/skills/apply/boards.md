@@ -572,3 +572,9 @@ General:
 - Youform (`app.youform.com`): one question per screen; the file input takes `file_upload`; click the Next button (Enter is unreliable).
 - Google Forms with a file question: the Drive picker is a cross-origin frame, so fill the rest and hand over the upload.
 - LinkedIn guest endpoints (`/jobs-guest/jobs/api/seeMoreJobPostings/search`, `/jobPosting/<id>`) are good for bulk screening from a signed-in tab.
+
+## insiderOne (`insiderone.in/jobs`, 2026-12-15)
+- Signed-in profile applies in two clicks: "Apply with verified profile" opens a review dialog, "Confirm & apply" submits (no form; resume is the one saved on the profile). A page can show "Apply with verified profile" for a few seconds before it switches to "Application received": wait ~4 s and re-check before clicking.
+- Hard cap: 10 applications to the same company per 24 h (the whole `q=insiderone` list is one company, "insiderOne AI"). The 11th shows a toast and the button sticks on "Applying..."; do not retry, wait ~5 h. Pick the roles to spend the 10 on.
+- Skills the role "screens for" can be left unproved: the application goes in with "2 of 4 steps done"; proving a skill is a separate 10-minute live challenge.
+- Iframe automation (same-origin hidden frames) does not submit; use real page navigation.
