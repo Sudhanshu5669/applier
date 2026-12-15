@@ -36,6 +36,7 @@ All four LinkedIn forms used the "Sudhanshu Software Engineer" resume (same byte
 - SystemRound Software Engineer Intern (Growth): ₹8–12k/month and half growth work.
 - Zoca Forward Deployed Engineer: asks 1–2 years. Scoutit AI Engineer: asks 1–5 years. Experiencious Full Stack Engineer (Vadodara): 6 months to 1 year, pay not stated.
 - TalentRabbit Associate Software Engineer (remote, GCC client): wants fresh graduates with a finished degree. Astranova Mobility Full Stack Engineer (Gurugram): asks 1–3 years.
+- Siemens Software Developer - Train IT (Pune, ₹15 LPA): embedded C++ on Linux and a finished degree. Not checked: super.money Software Engineer I (Bengaluru), likely asks for experience.
 - Mente Consultancies ML intern: says students still studying should not apply.
 - Mannlöwe Junior Engineer Interns (Pune): SAP/ERP consulting, wants a finished degree. Farmvaidya AI Agri Voice AI Intern: support/analysis work, no pay stated.
 - Not software: marketing, testing, DevOps, cyber security, iOS (Chinese posting), Shopify and the unpaid MERN internship.
