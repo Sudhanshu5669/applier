@@ -578,6 +578,13 @@ General:
 - Hard cap: 10 applications to the same company per 24 h (the whole `q=insiderone` list is one company, "insiderOne AI"). The 11th shows a toast and the button sticks on "Applying..."; do not retry, wait ~5 h. Pick the roles to spend the 10 on.
 - Skills the role "screens for" can be left unproved: the application goes in with "2 of 4 steps done"; proving a skill is a separate 10-minute live challenge.
 - Iframe automation (same-origin hidden frames) does not submit; use real page navigation.
+- (2026-12-16) On the real job page, a JS `click()` on the visible "Apply with verified profile" button, a ~2.5 s wait, then
+  `click()` on the dialog's "Confirm & apply" works; the buttons read "Application received" ~5 s later. Read the dialog's
+  Name line first to check the account.
+- Search `q=` matches titles and company names, not locations (`q=jaipur` finds only titles with "Jaipur"). To list a
+  company's roles in one city, fetch `/jobs?q=<company>&page=1..N` and grep the HTML for `-at-<company>-<city>-` slugs
+  (~7 s a page; run it in a second tab so navigation doesn't kill it, and keep results in localStorage).
+- `/app/pipeline` lists every application with "Applied today/yesterday": use it to count against the 10-per-24 h cap.
 
 ## Akamai Oracle (`fa-extu-saasfaprod1`, CX_1, 2026-12-15)
 - Same flow as other Oracle boards: email + terms, then (returning email) "Confirm Your Identity": last name, then a 6-digit email code the person types. Section 1 is one page: old resume attached from the earlier profile (Remove Resume, then `file_upload` on the "Upload Resume" input), contact and address prefilled, 3 questions (conflicts free text, sanctions Yes/No buttons that need a coordinate click, ever worked at Akamai list), Experience entry needed (Add Experience), Skills required (prefilled), typed-name e-signature, Submit. My Applications then lists it as "Under Consideration".

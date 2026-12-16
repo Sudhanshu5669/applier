@@ -1214,3 +1214,6 @@ Scan: PayPal SWE and Qualcomm Associate Engineer added to Live (they were missin
 - Scan: 1 new (Snowflake Cloud DevOps Engineer, Abhinav only; Live row 419), Akamai Software Engineer 4756 (row 401) set Closed; Amazon SDE I 10580013 and a Bosch embedded role were already closed. Review list: Bosch Android Mobile App Developer and AWS DevOps Support rejected.
 - Inbox: 11 threads from the queries, all already handled; no updates, no prep notes. Digest not sent (nothing new for Sudhanshu). Hackathons/news and web_checks skipped (evening run).
 - Detached HEAD possible: push with `git push origin HEAD:main`.
+
+## 2026-12-16 /apply on insiderOne, Jaipur roles (Sudhanshu's machine)
+- insiderOne AI lists 37 roles in Jaipur. 10 applied today (the 10-per-24 h cap), 2 were already in, 8 tech roles wait for the next window, 17 non-SDE roles held. Board notes (city search, JS apply flow, pipeline page) in boards.md.
