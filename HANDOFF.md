@@ -1208,3 +1208,9 @@ Scan: PayPal SWE and Qualcomm Associate Engineer added to Live (they were missin
 - Inbox: 27 threads already handled; 2 new (HackerRank RL Gym registration, Naukri marketing) marked handled, no events. No prep notes. Digest sent (2 priority hackathons, 5 hackathons; news: searches gave only aggregator/old items, none picked).
 - web_checks: UBS (no results), Walmart (nothing listed), Zycus AI Intern (Mumbai, still open) rotated; Goldman 500, Yamaha 503, Uber redirected. Yamaha WebSearch: only old listings.
 - Applied lists via temporary TEXTJOIN formulas in Changelog!H1:H2 (cleared). Detached HEAD: push with `git push origin HEAD:main`.
+
+## 2026-12-16 (18:00 IST watcher run) - Workday Cloudflare-blocked
+- Workday PAUSED after 1 request (Cloudflare challenge at curl; 66 boards skipped, not rerun); Microsoft HTTP 429, Thoughtworks Greenhouse 404 (stale slug). 68 errors.
+- Scan: 1 new (Snowflake Cloud DevOps Engineer, Abhinav only; Live row 419), Akamai Software Engineer 4756 (row 401) set Closed; Amazon SDE I 10580013 and a Bosch embedded role were already closed. Review list: Bosch Android Mobile App Developer and AWS DevOps Support rejected.
+- Inbox: 11 threads from the queries, all already handled; no updates, no prep notes. Digest not sent (nothing new for Sudhanshu). Hackathons/news and web_checks skipped (evening run).
+- Detached HEAD possible: push with `git push origin HEAD:main`.

@@ -1392,8 +1392,9 @@
    "abhinav": "1 year"
   },
   "last_seen": "2026-12-16",
-  "status": "open",
-  "first_seen": "2026-10-16"
+  "status": "closed",
+  "first_seen": "2026-10-16",
+  "closed_on": "2026-12-16"
  },
  "amazon:10580011": {
   "id": "amazon:10580011",
@@ -2323,8 +2324,9 @@
   "company": "Bosch",
   "fits": {},
   "last_seen": "2026-10-16",
-  "status": "open",
-  "first_seen": "2026-10-16"
+  "status": "closed",
+  "first_seen": "2026-10-16",
+  "closed_on": "2026-12-16"
  },
  "wd:cisco:2026139": {
   "id": "wd:cisco:2026139",
@@ -6797,7 +6799,25 @@
    "abhinav": "6+ months experience, Python/Go SE"
   },
   "last_seen": "2026-12-16",
+  "status": "closed",
+  "first_seen": "2026-12-15",
+  "closed_on": "2026-12-16"
+ },
+ "ashby:snowflake:41d2a8ca-5bcc-4e83-9076-f5cf7473da67": {
+  "id": "ashby:snowflake:41d2a8ca-5bcc-4e83-9076-f5cf7473da67",
+  "title": "Cloud DevOps Engineer",
+  "location": "IN-Pune (India)",
+  "url": "https://jobs.ashbyhq.com/snowflake/41d2a8ca-5bcc-4e83-9076-f5cf7473da67",
+  "posted": "2026-12-16",
+  "kind": "FullTime",
+  "type": "fulltime",
+  "company_id": "snowflake",
+  "company": "Snowflake",
+  "fits": {
+   "abhinav": "1 year"
+  },
+  "last_seen": "2026-12-16",
   "status": "open",
-  "first_seen": "2026-12-15"
+  "first_seen": "2026-12-16"
  }
 }

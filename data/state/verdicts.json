@@ -8062,5 +8062,41 @@
 "ohcm:oracle:353364|2027": [
 "unclear",
 "no experience level stated"
+],
+"ashby:snowflake:41d2a8ca-5bcc-4e83-9076-f5cf7473da67|2027": [
+"ok",
+"1 year"
+],
+"amazon:10499857|2027": [
+"reject",
+"asks for 3+ years"
+],
+"ohcm:amex:26015006|2027": [
+"reject",
+"asks for 3+ years"
+],
+"gh:gleanwork:4536272005|2027": [
+"reject",
+"asks for 2+ years"
+],
+"sr:aristanetworks:744000167377969|2027": [
+"reject",
+"asks for 10+ years"
+],
+"sr:boschgroup:744000167360549|2027": [
+"reject",
+"asks for 6+ years"
+],
+"sr:boschgroup:744000167360509|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:boschgroup:744000167359649|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:boschgroup:744000167359359|2027": [
+"reject",
+"asks for 3+ years"
 ]
 }
