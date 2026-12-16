@@ -1220,3 +1220,9 @@ Scan: PayPal SWE and Qualcomm Associate Engineer added to Live (they were missin
 - Later the same evening: insiderOne-wide run over the India Software + AI/ML lists (1,453 roles). 29 more applications at the three
   companies that hire on insiderOne directly (HyperQuark, TISH Labs, Priberry; each capped at 10 a day). Other companies route to Unstop
   or their own sites; most of those need a finished degree. Board notes updated.
+
+## 2026-12-16 (evening) LinkedIn Easy Apply by city (Sudhanshu's machine)
+- Jaipur, then Gurgaon/NCR, then remote India: 11 Easy Apply applications sent, about 40 postings read and skipped (years asked, unpaid,
+  finished degree required, a ₹5k stipend shown only inside the form). Details in the private apply log.
+- City searches in LinkedIn's new jobs UI need the city in the keywords (old location and experience filters are dropped); bulk-fetching
+  posting pages got HTTP 429. Both are in boards.md.

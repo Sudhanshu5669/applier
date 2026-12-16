@@ -619,5 +619,18 @@ General:
 - Read a posting's pay, years and degree lines with JS on `main.innerText` after "About the job" (filter lines by stipend, INR, year,
   degree, bachelor, experience). Postings that say "Stipend is 8k", "unpaid first 3 months" or "students currently pursuing should not
   apply" turn up often; check before opening the form. The question page of the form can also reveal a low stipend.
+- (2026-12-16 evening) `/jobs/search/?location=...&f_E=...` now redirects to `/jobs/search-results/` and drops the location and
+  experience filters. Put the city in the keywords instead ("software developer fresher jobs in Jaipur"); the page then shows
+  "Jaipur (25 mi)". `f_AL=true` (Easy Apply) survives. Cards are `[componentkey="job-card-component-ref-<jobId>"]`.
+- Easy Apply pre-fills answers from earlier forms, and they can be wrong for this person: VISUTI got "React years 1" and
+  "Bachelor's completed Yes". Read every question page; the corrected answer is then saved for later forms.
+- Do not bulk-fetch `/jobs-guest/jobs/api/jobPosting/<id>`: ~40 parallel requests gave HTTP 429 and then job pages
+  showed a browser error page for a while. Read postings one page view at a time.
+- After that throttle, job pages served a CSP without `unsafe-eval`, so helper scripts stored in localStorage and run through
+  `new AsyncFunction(...)` stopped working. Send the reading code inline in each javascript call instead.
+- Some postings only show pay inside the form ("comfortable with a stipend of Rs. 5000/- in hand?"). Read every question page
+  before Review; closing the dialog asks Save/Discard: pick Discard to send nothing.
+- Short forms (one page with contact info + resume + Follow, then "Submit application") have no Review step: scroll to the
+  bottom and untick Follow before submitting.
 - Easy Apply keywords that returned real software roles: "software engineer intern", "backend developer intern", "software developer
   fresher", "AI engineer intern". After those four the results were already applied to or off-profile.
