@@ -2319,6 +2319,18 @@
     "detail": "",
     "emailed": false,
     "prepped": false
+   },
+   "manual-micro1-ai-interview": {
+    "thread": "",
+    "date": "2026-12-16",
+    "company": "micro1",
+    "role": "Software Engineer - Backend (contractor)",
+    "job_id": null,
+    "stage": "interview",
+    "due": "2026-12-17 19:03",
+    "detail": "AI interview, about 30 min, camera, microphone and screen share; link was emailed to him",
+    "emailed": false,
+    "prepped": false
    }
   },
   "checked": "2026-12-16"
