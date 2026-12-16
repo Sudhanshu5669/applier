@@ -3159,5 +3159,20 @@
   "verdict": "reject",
   "why": "Bosch embedded/DevOps/automotive, outside SDE rules",
   "date": "2026-12-15"
+ },
+ "ohcm:oracle:353801": {
+  "verdict": "reject",
+  "why": "Application Solution Developer 2 = IC2+, experienced",
+  "date": "2026-12-16"
+ },
+ "ohcm:oracle:353353": {
+  "verdict": "reject",
+  "why": "Software Developer 3 = IC3, experienced",
+  "date": "2026-12-16"
+ },
+ "ohcm:oracle:353364": {
+  "verdict": "reject",
+  "why": "Software Developer 3 = IC3, experienced",
+  "date": "2026-12-16"
  }
 }

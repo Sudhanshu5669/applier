@@ -1201,3 +1201,10 @@ Scan: PayPal SWE and Qualcomm Associate Engineer added to Live (they were missin
 - `APPLY_LIST.md` has a new "16 Dec sweep" section. Note that file is tracked in git (unlike `me/`).
 - New LinkedIn notes in `.claude/skills/apply/boards.md` (number fields, off-screen card refs, saved resume copy).
 - LinkedIn's Easy Apply results for software intern roles are exhausted for the past week; the next round should use company career pages or Wellfound.
+
+## 2026-12-16 (08:00 IST watcher run) - Workday Cloudflare-blocked
+- **Workday blocked**: curl hit a Cloudflare challenge on the first request and Workday paused for the whole run (66 boards skipped; not rerun). Other boards read; microsoft HTTP 429, thoughtworks Greenhouse 404 (board gone, fix or remove its `ats`).
+- Scan: 0 new, 2 closed (PayPal Software Engineer - Back End / - Backend, Live rows 416-417 set Closed). 3 Oracle review roles rejected (IC2/IC3, 3+ yrs).
+- Inbox: 27 threads already handled; 2 new (HackerRank RL Gym registration, Naukri marketing) marked handled, no events. No prep notes. Digest sent (2 priority hackathons, 5 hackathons; news: searches gave only aggregator/old items, none picked).
+- web_checks: UBS (no results), Walmart (nothing listed), Zycus AI Intern (Mumbai, still open) rotated; Goldman 500, Yamaha 503, Uber redirected. Yamaha WebSearch: only old listings.
+- Applied lists via temporary TEXTJOIN formulas in Changelog!H1:H2 (cleared). Detached HEAD: push with `git push origin HEAD:main`.
