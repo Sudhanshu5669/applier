@@ -1217,3 +1217,6 @@ Scan: PayPal SWE and Qualcomm Associate Engineer added to Live (they were missin
 
 ## 2026-12-16 /apply on insiderOne, Jaipur roles (Sudhanshu's machine)
 - insiderOne AI lists 37 roles in Jaipur. 10 applied today (the 10-per-24 h cap), 2 were already in, 8 tech roles wait for the next window, 17 non-SDE roles held. Board notes (city search, JS apply flow, pipeline page) in boards.md.
+- Later the same evening: insiderOne-wide run over the India Software + AI/ML lists (1,453 roles). 29 more applications at the three
+  companies that hire on insiderOne directly (HyperQuark, TISH Labs, Priberry; each capped at 10 a day). Other companies route to Unstop
+  or their own sites; most of those need a finished degree. Board notes updated.

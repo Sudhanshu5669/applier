@@ -585,6 +585,16 @@ General:
   company's roles in one city, fetch `/jobs?q=<company>&page=1..N` and grep the HTML for `-at-<company>-<city>-` slugs
   (~7 s a page; run it in a second tab so navigation doesn't kill it, and keep results in localStorage).
 - `/app/pipeline` lists every application with "Applied today/yesterday": use it to count against the 10-per-24 h cap.
+- The cap is per company and rolling: yesterday's applications count. When it hits, a toast "You have sent 10 applications to
+  <Company> in the last..." appears bottom-right and the review dialog stays open (no "Application received").
+- The review dialog can take a few seconds to fill in; wait until it shows the Name line and "Confirm & apply" before clicking.
+  Slugs can redirect (e.g. "...-labs-r-<uuid>"): compare the uuid, not the whole path.
+- Whole-site lists: `/jobs/for/software/in/india?page=N` (42 pages) and `/jobs/for/ai-ml/in/india?page=N` (20). The server HTML of
+  a job page has Pay, Experience, "Via Unstop" and the outbound link, so `fetch` + DOMParser reads 100 pages in about a minute.
+- Only companies "Hiring on insiderOne" take the verified-profile apply (2026-12-16: insiderOne AI, HyperQuark, Priberry, TISH Labs).
+  Everything else is "Apply on <Company>" via Unstop or the company site. Clicking it opens a dialog that saves the role to the
+  insiderOne board as "applied" even though nothing was sent; the real link is in that dialog.
+- Unstop "Apply" on an external listing opens the employer's site in a new tab and records a registration on Unstop.
 
 ## Akamai Oracle (`fa-extu-saasfaprod1`, CX_1, 2026-12-15)
 - Same flow as other Oracle boards: email + terms, then (returning email) "Confirm Your Identity": last name, then a 6-digit email code the person types. Section 1 is one page: old resume attached from the earlier profile (Remove Resume, then `file_upload` on the "Upload Resume" input), contact and address prefilled, 3 questions (conflicts free text, sanctions Yes/No buttons that need a coordinate click, ever worked at Akamai list), Experience entry needed (Add Experience), Skills required (prefilled), typed-name e-signature, Submit. My Applications then lists it as "Under Consideration".
