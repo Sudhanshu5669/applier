@@ -8098,5 +8098,17 @@
 "sr:boschgroup:744000167359359|2027": [
 "reject",
 "asks for 3+ years"
+],
+"amazon:10628486|2027": [
+"reject",
+"asks for 3+ years"
+],
+"amazon:10631343|2027": [
+"reject",
+"asks for 3+ years"
+],
+"ef:netapp.com:137073|2027": [
+"unclear",
+"no experience level stated"
 ]
 }

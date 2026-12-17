@@ -181,7 +181,8 @@
    "1a26f9c06ef2308c": "1a26f9c06ef2308c",
    "1a26ecbc179aa455": "1a26ecbc179aa455",
    "1a27a35965a047d4": "1a27a35965a047d4",
-   "1a27b2edf5d0a44a": "1a27b2edf5d0a44a"
+   "1a27b2edf5d0a44a": "1a27b2edf5d0a44a",
+   "1a27fbc4ed03160a": "1a27fbc4ed03160a"
   },
   "messages": {
    "1a18325c5b27d4ed": {
@@ -2329,10 +2330,22 @@
     "stage": "interview",
     "due": "2026-12-17 19:03",
     "detail": "AI interview, about 30 min, camera, microphone and screen share; link was emailed to him",
-    "emailed": false,
+    "emailed": true,
+    "prepped": true
+   },
+   "1a27fbc4ed03160a": {
+    "thread": "1a27fbc4ed03160a",
+    "date": "2026-12-16",
+    "company": "Digitals AI Inc",
+    "role": "Generative AI Engineer - Freshers 2026/27",
+    "job_id": null,
+    "stage": "applied",
+    "due": null,
+    "detail": "",
+    "emailed": true,
     "prepped": false
    }
   },
-  "checked": "2026-12-16"
+  "checked": "2026-12-17"
  }
 }

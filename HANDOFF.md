@@ -1226,3 +1226,9 @@ Scan: PayPal SWE and Qualcomm Associate Engineer added to Live (they were missin
   finished degree required, a ₹5k stipend shown only inside the form). Details in the private apply log.
 - City searches in LinkedIn's new jobs UI need the city in the keywords (old location and experience filters are dropped); bulk-fetching
   posting pages got HTTP 429. Both are in boards.md.
+
+## 2026-12-17 (08:00 IST watcher run) - Workday Cloudflare-blocked again
+- Workday PAUSED after 1 request (Cloudflare challenge at curl; 66 boards skipped, not rerun). Other errors: microsoft HTTP 429, jpmorgan HTTP 302, thoughtworks Greenhouse 404 (stale slug).
+- Scan: 1 new (Oracle Application Solution Developer 1 ohcm:oracle:352828, Bengaluru, fits Sudhanshu + Abhinav; reviewed ok; already in Live), 0 closed. NetApp IT Infrastructure rejected. No Sheet rows needed.
+- Inbox: Digitals AI Inc application confirmed (not in Sheet); 11 other threads already handled. Prep note: micro1 AI interview 17 Dec 19:03 IST. Digest sent (interview card, 1 confirmation, 5 hackathons; news: only aggregator/old results). web_checks not rotated.
+- Applied lists via temporary TEXTJOIN formulas in Changelog!H1:H2 (cleared). Detached HEAD: push with `git push origin HEAD:main`.
