@@ -5586,8 +5586,9 @@
    "abhinav": "no experience level stated"
   },
   "last_seen": "2026-12-17",
-  "status": "open",
-  "first_seen": "2026-11-26"
+  "status": "closed",
+  "first_seen": "2026-11-26",
+  "closed_on": "2026-12-17"
  },
  "wd:nvidia:JR2028991": {
   "id": "wd:nvidia:JR2028991",
@@ -6761,8 +6762,9 @@
    "abhinav": "no experience level stated"
   },
   "last_seen": "2026-12-17",
-  "status": "open",
-  "first_seen": "2026-12-15"
+  "status": "closed",
+  "first_seen": "2026-12-15",
+  "closed_on": "2026-12-17"
  },
  "ohcm:amex:26016777": {
   "id": "ohcm:amex:26016777",
@@ -6816,7 +6818,45 @@
    "abhinav": "1 year"
   },
   "last_seen": "2026-12-17",
+  "status": "closed",
+  "first_seen": "2026-12-16",
+  "closed_on": "2026-12-17"
+ },
+ "ef:qualcomm.com:3099889": {
+  "id": "ef:qualcomm.com:3099889",
+  "title": "Engineer",
+  "location": "Hyderabad, Telangāna, India",
+  "url": "https://careers.qualcomm.com/careers/job/446722343492",
+  "posted": "2026-12-17",
+  "kind": "",
+  "_ref": 446722343492,
+  "type": "fulltime",
+  "company_id": "qualcomm",
+  "company": "Qualcomm",
+  "fits": {
+   "abhinav": "1 year"
+  },
+  "last_seen": "2026-12-17",
   "status": "open",
-  "first_seen": "2026-12-16"
+  "first_seen": "2026-12-17"
+ },
+ "ef:paypal.com:R0139495": {
+  "id": "ef:paypal.com:R0139495",
+  "title": "Software Engineer, iOS",
+  "location": "Bangalore, Karnataka, India / Chennai, Tamil Nadu, India",
+  "url": "https://paypal.eightfold.ai/careers/job/274923921767",
+  "posted": "2026-12-17",
+  "kind": "",
+  "_ref": 274923921767,
+  "type": "fulltime",
+  "company_id": "paypal",
+  "company": "PayPal",
+  "fits": {
+   "sudhanshu": "1 year",
+   "abhinav": "1 year"
+  },
+  "last_seen": "2026-12-17",
+  "status": "open",
+  "first_seen": "2026-12-17"
  }
 }

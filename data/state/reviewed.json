@@ -3194,5 +3194,10 @@
   "verdict": "ok",
   "why": "Oracle IC1-style, close supervision, no years asked",
   "date": "2026-12-17"
+ },
+ "gh:purestorage:8476128": {
+  "verdict": "reject",
+  "why": "DevOps/SRE platform role, senior scope",
+  "date": "2026-12-17"
  }
 }

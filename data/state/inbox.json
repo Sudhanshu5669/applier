@@ -182,7 +182,9 @@
    "1a26ecbc179aa455": "1a26ecbc179aa455",
    "1a27a35965a047d4": "1a27a35965a047d4",
    "1a27b2edf5d0a44a": "1a27b2edf5d0a44a",
-   "1a27fbc4ed03160a": "1a27fbc4ed03160a"
+   "1a27fbc4ed03160a": "1a27fbc4ed03160a",
+   "1a279bdf3c37dea8": "1a279bdf3c37dea8",
+   "1a279bb92af74f05": "1a279bb92af74f05"
   },
   "messages": {
    "1a18325c5b27d4ed": {
@@ -2342,6 +2344,18 @@
     "stage": "applied",
     "due": null,
     "detail": "",
+    "emailed": true,
+    "prepped": false
+   },
+   "1a279bdf3c37dea8": {
+    "thread": "1a279bdf3c37dea8",
+    "date": "2026-12-15",
+    "company": "Akamai",
+    "role": "Software Engineer",
+    "job_id": "ohcm:akamai:4756",
+    "stage": "applied",
+    "due": null,
+    "detail": "application received",
     "emailed": true,
     "prepped": false
    }

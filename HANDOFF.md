@@ -1232,3 +1232,9 @@ Scan: PayPal SWE and Qualcomm Associate Engineer added to Live (they were missin
 - Scan: 1 new (Oracle Application Solution Developer 1 ohcm:oracle:352828, Bengaluru, fits Sudhanshu + Abhinav; reviewed ok; already in Live), 0 closed. NetApp IT Infrastructure rejected. No Sheet rows needed.
 - Inbox: Digitals AI Inc application confirmed (not in Sheet); 11 other threads already handled. Prep note: micro1 AI interview 17 Dec 19:03 IST. Digest sent (interview card, 1 confirmation, 5 hackathons; news: only aggregator/old results). web_checks not rotated.
 - Applied lists via temporary TEXTJOIN formulas in Changelog!H1:H2 (cleared). Detached HEAD: push with `git push origin HEAD:main`.
+
+## 2026-12-17 (18:00 IST watcher run) - Workday Cloudflare-blocked
+- Workday PAUSED (Cloudflare challenge at curl; 66 boards skipped, not rerun). Other errors: jpmorgan HTTP 302, thoughtworks Greenhouse 404 (stale slug). 68 errors in all.
+- Scan: 2 new (PayPal Software Engineer, iOS fits Sudhanshu + Abhinav, Qualcomm Engineer Abhinav only; Live rows 420-421), 3 set Closed (Rubrik UI Winter Intern 362, Qualcomm Associate Engineer 403, Snowflake Cloud DevOps 419). Pure Storage Devops Engineer rejected. 5 Changelog rows.
+- Inbox: Akamai SE 4756 confirmed (Live S401 = Applied 15 Dec); 4 other threads handled, no events. No prep notes. Digest sent (micro1 interview card, PayPal, 1 confirmation, 4 hackathons; news: only aggregator/old results). Hackathons were picked although this was the evening run, because the run fired at 12:32 UTC.
+- Applied lists via temporary TEXTJOIN formulas in Changelog!H1:H4 (cleared). Detached HEAD possible: push with `git push origin HEAD:main`.
