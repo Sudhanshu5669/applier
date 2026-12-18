@@ -8134,5 +8134,13 @@
 "ef:qualcomm.com:3100443|2027": [
 "reject",
 "asks for 2+ years"
+],
+"ohcm:amex:26017692|2027": [
+"unclear",
+"no experience level stated"
+],
+"ef:paypal.com:R0139730|2027": [
+"reject",
+"asks for 3+ years"
 ]
 }

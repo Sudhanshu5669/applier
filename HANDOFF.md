@@ -1238,3 +1238,9 @@ Scan: PayPal SWE and Qualcomm Associate Engineer added to Live (they were missin
 - Scan: 2 new (PayPal Software Engineer, iOS fits Sudhanshu + Abhinav, Qualcomm Engineer Abhinav only; Live rows 420-421), 3 set Closed (Rubrik UI Winter Intern 362, Qualcomm Associate Engineer 403, Snowflake Cloud DevOps 419). Pure Storage Devops Engineer rejected. 5 Changelog rows.
 - Inbox: Akamai SE 4756 confirmed (Live S401 = Applied 15 Dec); 4 other threads handled, no events. No prep notes. Digest sent (micro1 interview card, PayPal, 1 confirmation, 4 hackathons; news: only aggregator/old results). Hackathons were picked although this was the evening run, because the run fired at 12:32 UTC.
 - Applied lists via temporary TEXTJOIN formulas in Changelog!H1:H4 (cleared). Detached HEAD possible: push with `git push origin HEAD:main`.
+
+## 2026-12-18 (08:00 IST watcher run) - Workday Cloudflare-blocked
+- Workday PAUSED (Cloudflare challenge at curl; 66 boards skipped, not rerun). Other errors: rippling HTTP 403, jpmorgan HTTP 302, amd URLError, thoughtworks Greenhouse 404 (stale slug). 70 errors in all.
+- Scan: 1 new (Amex AI Engineer I ohcm:amex:26017692, fits Sudhanshu + Abhinav; Live row 422, Changelog row appended), 0 closed, review list empty.
+- Inbox: 3 threads (Digitals AI, HackerRank RL Gym, Naukri marketing), all already handled; no updates, no prep notes. Digest sent (Amex, 4 Unstop hackathons, 1 news: Business Today layoffs piece). web_checks not rotated (skipped).
+- Applied-ids file built by hand from known applied rows (Hevo x2, ION, Graviton, Qualcomm 3094028, Cisco 2027309/2026331). Detached HEAD: push with `git push origin HEAD:main`.
