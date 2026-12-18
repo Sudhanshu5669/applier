@@ -99,7 +99,10 @@ and `references/sheets.md` before the first Sheet call.
    (Flipkart GRiD, HackOn with Amazon, Walmart Sparkathon, Razorpay AI Buildathon; `source: "Calendar"`,
    already `priority`, with `why` and `when` filled in: pass them through unchanged). Entries with `"priority": true` (hosts in
    the member's `priority_event_hosts`; Sudhanshu: HackerRank) are always kept: copy them into
-   `extras.json` unchanged (including `priority`, `starts`, `live`, `reminder`) with a one-line `why`;
+   `extras.json` unchanged (including `source`, `prize`, `priority`, `starts`, `live`, `reminder`) with a one-line `why`;
+   every event, priority or not, must keep `source` (Unstop, Devpost...) and `prize` exactly as `events.py`
+   printed them: the email shows both on each card (an empty `prize` prints "not published on the listing", so never
+   fill one in from memory; if you find the prize on the event's page, put that figure in and say where in `why`);
    `digest.py` puts them in a "Priority hackathons" section at the top and in the subject. Of the
    rest, pick at most 6 that fit the member's `focus` in
    `team.toml` (online first; skip quizzes, design-only, hardware, women-only unless the member

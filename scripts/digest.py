@@ -69,6 +69,33 @@ def event_when(ev):
     return f"closes {inbox.short_day(dd)}" if dd else ""
 
 
+SOURCE_NAMES = {"lablab": "lablab.ai", "devpost": "Devpost", "devfolio": "Devfolio", "unstop": "Unstop",
+                "hackerrank": "HackerRank", "hackerearth": "HackerEarth", "luma": "Luma", "calendar": "Calendar"}
+
+
+def ev_source(ev):
+    """Where the hackathon is listed (Unstop, Devpost...): the event's source, else from its key or link."""
+    if ev.get("source"):
+        return ev["source"]
+    k = (ev.get("key") or "").split(":")[0].lower()
+    if k in SOURCE_NAMES:
+        return SOURCE_NAMES[k]
+    host = (urllib.parse.urlparse(ev.get("url") or "").hostname or "").lower()
+    for dom, name in (("unstop", "Unstop"), ("devpost", "Devpost"), ("devfolio", "Devfolio"), ("lablab", "lablab.ai"),
+                      ("hackerrank", "HackerRank"), ("hackerearth", "HackerEarth"), ("lu.ma", "Luma"), ("luma.com", "Luma")):
+        if dom in host:
+            return name
+    return host.removeprefix("www.")
+
+
+def ev_prize(ev):
+    """The prize line; says so when the listing doesn't publish one."""
+    prize = (ev.get("prize") or "").strip()
+    if prize:
+        return prize
+    return "check the page" if ev.get("calendar") else "not published on the listing"
+
+
 def short_company(name):
     """'Meraki Labs (Nurix, Fermi)' -> 'Meraki Labs'."""
     return re.sub(r"\s*\(.*?\)", "", name).strip() or name
@@ -178,8 +205,9 @@ def text_body(m, n, stats, sections, names, tier, sheet, x):
     if x["pevents"]:
         lines += ["PRIORITY HACKATHONS: sign up now, challenges may stay hidden until you have", "-" * 40]
         for ev in x["pevents"]:
-            lines += [f"{'STARTS SOON: ' if ev.get('reminder') else ''}{ev['name']} ({ev.get('host') or ''})",
-                      f"   {' · '.join(f for f in (ev.get('mode'), event_when(ev), ev.get('prize')) if f)}",
+            lines += [f"{'STARTS SOON: ' if ev.get('reminder') else ''}[{ev_source(ev)}] {ev['name']} ({ev.get('host') or ''})",
+                      f"   {' · '.join(f for f in (ev.get('mode'), event_when(ev)) if f)}",
+                      f"   Prize: {ev_prize(ev)}",
                       f"   {ev.get('why', '')}", f"   {ev['url']}", ""]
     for p in x["prep"]:
         lines += [f"HOW TO PREPARE: {p['company']}, {p['role']} ({STAGE_WORD.get(p.get('stage'), '')})", "-" * 40]
@@ -210,9 +238,9 @@ def text_body(m, n, stats, sections, names, tier, sheet, x):
     if x["oevents"]:
         lines += ["HACKATHONS AND EVENTS", "-" * 40]
         for ev in x["oevents"]:
-            facts = " · ".join(f for f in (ev.get("mode"), f"closes {inbox.short_day(ev['deadline'])}" if ev.get("deadline") else "",
-                                           ev.get("prize")) if f)
-            lines += [f"{ev['name']} ({ev.get('host') or ''})", f"   {facts}", f"   {ev.get('why', '')}", f"   {ev['url']}", ""]
+            facts = " · ".join(f for f in (ev.get("mode"), f"closes {inbox.short_day(ev['deadline'])}" if ev.get("deadline") else "") if f)
+            lines += [f"[{ev_source(ev)}] {ev['name']} ({ev.get('host') or ''})", f"   {facts}", f"   Prize: {ev_prize(ev)}",
+                      f"   {ev.get('why', '')}", f"   {ev['url']}", ""]
     if x["news"]:
         lines += ["WORTH KNOWING", "-" * 40]
         for nw in x["news"]:
@@ -274,11 +302,12 @@ def html_body(m, n, stats, sections, names, tier, sheet, x, headline, preview):
     if x["pevents"]:
         cards = []
         for ev in x["pevents"]:
-            facts = " &middot; ".join(e(f) for f in (ev.get("mode"), event_when(ev), ev.get("prize")) if f)
+            facts = " &middot; ".join(e(f) for f in (ev.get("mode"), event_when(ev)) if f)
             cards.append(f"""<div style="padding:10px 0;border-top:1px solid #e1bee7">
-<div style="font-size:12px;color:#7b1fa2;font-weight:600;text-transform:uppercase">{'Starts soon &middot; ' if ev.get('reminder') else ''}{e(ev.get('host') or '')}</div>
+<div style="font-size:12px;color:#7b1fa2;font-weight:600;text-transform:uppercase">{'Starts soon &middot; ' if ev.get('reminder') else ''}{e(ev_source(ev))} &middot; {e(ev.get('host') or '')}</div>
 <div style="font-size:16px;font-weight:600;margin:2px 0 4px"><a href="{e(ev['url'])}" style="color:#202124;text-decoration:none">{e(ev['name'])}</a></div>
-<div style="font-size:13px;color:#5f6368;margin-bottom:6px">{facts}</div>
+<div style="font-size:13px;color:#5f6368;margin-bottom:4px">{facts}</div>
+<div style="font-size:13px;color:#202124;margin-bottom:6px"><b>Prize:</b> {e(ev_prize(ev))}</div>
 <div style="font-size:13px;color:#3c4043;line-height:1.5;margin-bottom:8px">{e(ev.get('why', ''))}</div>
 <a href="{e(ev['url'])}" style="padding:6px 14px;background:#7b1fa2;color:#fff;border-radius:6px;font-size:13px;font-weight:600;text-decoration:none">Open and sign up</a></div>""")
         body.append(f"""<tr><td style="padding:16px 0 0"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#f3e5f5;border-radius:8px"><tr><td style="padding:14px 16px">
@@ -326,11 +355,11 @@ def html_body(m, n, stats, sections, names, tier, sheet, x, headline, preview):
     if x["oevents"]:
         body.append(heading("Hackathons and events", "Open for registration, online or in India", len(x["oevents"])))
         for ev in x["oevents"]:
-            facts = " &middot; ".join(e(f) for f in (ev.get("mode"), f"closes {inbox.short_day(ev['deadline'])}" if ev.get("deadline") else "",
-                                                    ev.get("prize")) if f)
-            body.append(box(f"""<div style="font-size:12px;color:#5f6368;font-weight:600;text-transform:uppercase">{e(ev.get('host') or '')}</div>
+            facts = " &middot; ".join(e(f) for f in (ev.get("mode"), f"closes {inbox.short_day(ev['deadline'])}" if ev.get("deadline") else "") if f)
+            body.append(box(f"""<div style="font-size:12px;color:#5f6368;font-weight:600;text-transform:uppercase">{e(ev_source(ev))} &middot; {e(ev.get('host') or '')}</div>
 <div style="font-size:15px;font-weight:600;margin:2px 0 4px"><a href="{e(ev['url'])}" style="color:#202124;text-decoration:none">{e(ev['name'])}</a></div>
-<div style="font-size:13px;color:#5f6368;margin-bottom:6px">{facts}</div>
+<div style="font-size:13px;color:#5f6368;margin-bottom:4px">{facts}</div>
+<div style="font-size:13px;color:#202124;margin-bottom:6px"><b>Prize:</b> {e(ev_prize(ev))}</div>
 <div style="font-size:13px;color:#3c4043;line-height:1.5;margin-bottom:6px">{e(ev.get('why', ''))}</div>{link(ev['url'], 'Details →')}""", accent="#7b1fa2"))
     if x["news"]:
         body.append(heading("Worth knowing", "Hiring news and programmes for your batch"))

@@ -51,6 +51,62 @@ def day(iso):
     return (iso or "")[:10]
 
 
+CURRENCY = {"INR": "₹", "USD": "$", "EUR": "€", "GBP": "£"}
+
+
+def money(n, code="INR"):
+    """12500 -> '₹12,500'; Indian digit grouping (₹1,50,000) for rupees."""
+    n = int(round(float(n)))
+    s = str(abs(n))
+    if code == "INR" and len(s) > 3:
+        head, tail = s[:-3], s[-3:]
+        parts = []
+        while len(head) > 2:
+            parts.insert(0, head[-2:])
+            head = head[:-2]
+        s = ",".join(([head] if head else []) + parts + [tail])
+    else:
+        s = f"{n:,}"
+    return f"{CURRENCY.get(code, code + ' ')}{s}"
+
+
+def unstop_prize(prizes):
+    """Top prizes with their cash, e.g. 'First Place ₹11,000 · Second Place ₹7,000 · +3 more'.
+    Falls back to the 'others' text (vouchers, goodies, internship offers) when no cash is listed."""
+    parts = []
+    for p in prizes or []:
+        rank = (p.get("rank") or "").strip()
+        if p.get("cash"):
+            parts.append(f"{rank} {money(p['cash'], p.get('currencyCode') or 'INR')}".strip()
+                         + (f" {p['cash_postfix']}" if p.get("cash_postfix") else ""))
+        elif text(p.get("others"), 70):
+            parts.append(f"{rank}: {text(p['others'], 70)}".strip(": "))
+        elif p.get("pre_placement_internship") or p.get("pre_placement_opportunity"):
+            parts.append(f"{rank}: internship/PPO".strip(": "))
+    extra = f" · +{len(parts) - 3} more" if len(parts) > 3 else ""
+    return " · ".join(parts[:3]) + extra
+
+
+def devfolio_prize(prizes):
+    """Devfolio lists prize names, sometimes with the amount in the name or description."""
+    seen, parts = set(), []
+    for p in prizes or []:
+        name, desc = text(p.get("name"), 60), text(p.get("desc"), 80)
+        if not name or name in seen:
+            continue
+        seen.add(name)
+        has_money = re.search(r"[₹$€£]|\b(?:inr|usd|rs\.?|lakh|credits?)\b", f"{name} {desc}", re.I)
+        parts.append(name if not desc or not has_money or re.search(r"[₹$€£]", name) else f"{name}: {desc}")
+    if not parts:
+        return ""
+    amounts = any(re.search(r"[₹$€£]", x) for x in parts)
+    extra = f" · +{len(parts) - 3} more" if len(parts) > 3 else ""
+    out = " · ".join(parts[:3])
+    if len(out) > 170:
+        out = out[:169].rsplit(" ", 1)[0] + "…"
+    return out + extra + ("" if amounts else " (amount not stated)")
+
+
 def unjson(s):
     try:
         return json.loads(f'"{s}"')
@@ -94,7 +150,8 @@ def devpost():
                         "host": h.get("organization_name") or "", "url": h["url"], "mode": where,
                         "starts": "", "deadline": period_end(h.get("submission_period_dates", "")),
                         "left": h.get("time_left_to_submission", ""),
-                        "prize": text(h.get("prize_amount", ""), 40),
+                        "prize": (text(h.get("prize_amount", ""), 40).replace("$ ", "$") + " in prizes")
+                                 if h.get("prize_amount") else "",
                         "themes": [t["name"] for t in h.get("themes", [])],
                         "about": f"{h.get('registrations_count', 0)} registered"})
     return out
@@ -113,7 +170,8 @@ def devfolio():
                     "host": h.get("hosted_by") or "", "url": s.get("site") or f"https://{s.get('subdomain') or h['slug']}.devfolio.co",
                     "mode": "Online" if h.get("is_online") else ", ".join(x for x in (h.get("city"), h.get("state")) if x),
                     "starts": day(h.get("starts_at")), "deadline": day(s.get("reg_ends_at") or h.get("ends_at")),
-                    "prize": "", "themes": [t.get("name", "") for t in h.get("themes") or [] if isinstance(t, dict)],
+                    "prize": devfolio_prize(h.get("prizes")),
+                    "themes": [t.get("name", "") for t in h.get("themes") or [] if isinstance(t, dict)],
                     "about": text(h.get("tagline") or h.get("desc"))})
     return out
 
@@ -129,11 +187,11 @@ def unstop():
             reg = (h.get("regnRequirements") or {}).get("end_regn_dt")
             addr = h.get("address_with_country_logo") or {}
             mode = "Online" if h.get("region") == "online" else (addr.get("city") or "Offline")
-            prize = ((h.get("prizes") or [{}])[0] or {}).get("rank", "")
+            prize = unstop_prize(h.get("prizes"))
             out.append({"key": f"unstop:{h['id']}", "source": "Unstop", "name": h["title"],
                         "host": (h.get("organisation") or {}).get("name", "").strip(), "url": h.get("seo_url"),
                         "mode": mode, "starts": "", "deadline": day(reg or h.get("end_date")),
-                        "prize": text(prize, 60) + (" · entry fee" if h.get("isPaid") else ""),
+                        "prize": text(prize, 140) + (" · entry fee" if h.get("isPaid") else ""),
                         "themes": [w.get("name", "") for w in h.get("workfunction") or []],
                         "about": f"{h.get('registerCount', 0)} registered"})
     return out
