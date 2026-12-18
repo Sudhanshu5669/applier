@@ -8099,48 +8099,248 @@
 "reject",
 "asks for 3+ years"
 ],
-"amazon:10628486|2027": [
-"reject",
-"asks for 3+ years"
+"wd:nvidia:JR2031871|2027": [
+"unclear",
+"asks for 4+ years but says it can be waived"
 ],
-"amazon:10631343|2027": [
-"reject",
-"asks for 3+ years"
-],
-"ef:netapp.com:137073|2027": [
+"wd:adobe:R174197|2027": [
 "unclear",
 "no experience level stated"
 ],
-"amazon:10615126|2027": [
+"wd:visa:REF090671W|2027": [
 "reject",
 "asks for 3+ years"
 ],
-"gh:purestorage:8476128|2027": [
-"unclear",
-"no experience level stated"
+"wd:mastercard:R-294983|2027": [
+"reject",
+"asks for 3+ years"
 ],
-"ef:paypal.com:R0139495|2027": [
-"ok",
-"1 year"
+"wd:ms:PT-JR047780|2027": [
+"reject",
+"asks for 5+ years"
 ],
-"ef:qualcomm.com:3099889|2027": [
-"ok",
-"1 year"
-],
-"ef:qualcomm.com:3100445|2027": [
+"wd:cisco:2033530|2027": [
 "reject",
 "asks for 2+ years"
 ],
-"ef:qualcomm.com:3100443|2027": [
+"wd:cisco:2026385|2027": [
 "reject",
-"asks for 2+ years"
+"asks for 4+ years"
 ],
-"ohcm:amex:26017692|2027": [
+"wd:cisco:2030976|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:cisco:2031093|2027": [
+"reject",
+"asks for 3+ years"
+],
+"wd:cisco:2032995|2027": [
 "unclear",
 "no experience level stated"
 ],
-"ef:paypal.com:R0139730|2027": [
+"wd:cisco:2034686|2027": [
 "reject",
 "asks for 3+ years"
+],
+"wd:cisco:2031495|2027": [
+"unclear",
+"asks for 6+ years but says it can be waived"
+],
+"wd:cisco:2031494|2027": [
+"unclear",
+"asks for 4+ years but says it can be waived"
+],
+"wd:intel:JR0289817|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:target:R0000482679|2027": [
+"unclear",
+"asks for 4+ years but says it can be waived"
+],
+"wd:db:R0458585|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:hpe:1211898|2027": [
+"ok",
+"0-2 years"
+],
+"wd:hpe:1212153|2027": [
+"reject",
+"asks for 7+ years"
+],
+"wd:hpe:1218335|2027": [
+"unclear",
+"asks for 2+ years but says it can be waived"
+],
+"wd:hpe:1219785|2027": [
+"unclear",
+"asks for 3+ years but says it can be waived"
+],
+"wd:hpe:1218296|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:hpe:1218880|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:hpe:1219939|2027": [
+"reject",
+"asks for 3+ years"
+],
+"wd:hpe:1219946|2027": [
+"reject",
+"asks for 3+ years"
+],
+"wd:redhat:R-061139|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:redhat:R-061138|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:philips:591664|2027": [
+"reject",
+"asks for 6+ years"
+],
+"wd:philips:591688|2027": [
+"reject",
+"asks for 6+ years"
+],
+"wd:spgi:333072|2027": [
+"reject",
+"asks for 4+ years"
+],
+"wd:spgi:333313|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:spgi:332720|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:amat:R2631904|2027": [
+"reject",
+"asks for 6+ years"
+],
+"wd:amat:R2635682|2027": [
+"reject",
+"asks for 3+ years"
+],
+"wd:amat:R2635683|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:kla:2637738|2027": [
+"ok",
+"0 years"
+],
+"wd:kla:2644376|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:ptc:JR113124|2027": [
+"unclear",
+"asks for 3+ years but says it can be waived"
+],
+"wd:ptc:JR113284|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:ptc:JR113285|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:zebra:JR104145|2027": [
+"ok",
+"1 year"
+],
+"wd:zebra:JR104311|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:zebra:JR104310|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:zebra:JR104304|2027": [
+"reject",
+"asks for 8+ years"
+],
+"wd:zebra:JR104307|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:zebra:JR104306|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:thomsonreuters:JREQ199610|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:lowes:JR-02712230|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:hp:3170491|2027": [
+"reject",
+"asks for 8+ years"
+],
+"wd:micron:JR119806|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:motorolasolutions:R71772|2027": [
+"reject",
+"asks for 7+ years"
+],
+"wd:motorolasolutions:R71769|2027": [
+"reject",
+"asks for 7+ years"
+],
+"wd:motorolasolutions:R69256|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:boeing:JR2026529970|2027": [
+"reject",
+"asks for 4+ years"
+],
+"wd:statestreet:R-801729|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:citi:261012954|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:citi:261000406|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:citi:261006744|2027": [
+"reject",
+"asks for 4+ years"
+],
+"wd:citi:261009609|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:citi:261013611|2027": [
+"unclear",
+"asks for 4+ years but says it can be waived"
+],
+"wd:citi:261014237|2027": [
+"unclear",
+"asks for 4+ years but says it can be waived"
+],
+"wd:citi:261010457|2027": [
+"reject",
+"asks for 5+ years"
 ]
 }

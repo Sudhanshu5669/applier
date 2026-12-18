@@ -41,7 +41,7 @@
  },
  "ef:qualcomm.com:3088862": {
   "verdict": "ok",
-  "why": "1\u20133 years",
+  "why": "1–3 years",
   "date": "2026-10-16"
  },
  "ef:microsoft.com:200062074": {
@@ -201,7 +201,7 @@
  },
  "gh:observeai:5432596008": {
   "verdict": "ok",
-  "why": "1\u20135 years",
+  "why": "1–5 years",
   "date": "2026-10-16"
  },
  "sr:interviewbit:108121718": {
@@ -231,7 +231,7 @@
  },
  "lever:mindtickle:d62b36db-b088-48c7-a606-4ed458e30208": {
   "verdict": "ok",
-  "why": "1\u20133 years",
+  "why": "1–3 years",
   "date": "2026-10-16"
  },
  "sr:unacademy:743999672726735": {
@@ -301,7 +301,7 @@
  },
  "ashby:Meraki-Labs:958edd0a-edca-4da9-b65e-2aac4c6564fe": {
   "verdict": "ok",
-  "why": "1\u20135 years; internships and projects count",
+  "why": "1–5 years; internships and projects count",
   "date": "2026-10-16"
  },
  "ashby:Meraki-Labs:a4cf68d9-40c1-43f8-84cd-7ec262fc1bd6": {
@@ -3199,5 +3199,115 @@
   "verdict": "reject",
   "why": "DevOps/SRE platform role, senior scope",
   "date": "2026-12-17"
+ },
+ "wd:cisco:2032995": {
+  "verdict": "reject",
+  "why": "up to 3 years of production experience (Meraki full stack)",
+  "date": "2026-12-18"
+ },
+ "wd:cisco:2031495": {
+  "verdict": "reject",
+  "why": "6+ years, leads design and mentors",
+  "date": "2026-12-18"
+ },
+ "wd:cisco:2031494": {
+  "verdict": "reject",
+  "why": "4+ years, lead design reviews",
+  "date": "2026-12-18"
+ },
+ "wd:cisco:2028059": {
+  "verdict": "reject",
+  "why": "security/access management engineer, mentoring",
+  "date": "2026-12-18"
+ },
+ "wd:adobe:R174197": {
+  "verdict": "reject",
+  "why": "10+ years full stack",
+  "date": "2026-12-18"
+ },
+ "wd:target:R0000482679": {
+  "verdict": "reject",
+  "why": "1+ years software development",
+  "date": "2026-12-18"
+ },
+ "wd:db:R0458585": {
+  "verdict": "reject",
+  "why": "AVP grade data pipeline role",
+  "date": "2026-12-18"
+ },
+ "wd:hpe:1217587": {
+  "verdict": "reject",
+  "why": "network security, mentors engineers",
+  "date": "2026-12-18"
+ },
+ "wd:hpe:1218335": {
+  "verdict": "reject",
+  "why": "typically 2-4 years",
+  "date": "2026-12-18"
+ },
+ "wd:hpe:1219785": {
+  "verdict": "reject",
+  "why": "3+ years AI/ML production, typically 2-4 years",
+  "date": "2026-12-18"
+ },
+ "wd:spgi:333313": {
+  "verdict": "reject",
+  "why": "client-facing Capital IQ support, not software",
+  "date": "2026-12-18"
+ },
+ "wd:spgi:332720": {
+  "verdict": "reject",
+  "why": "network security engineer",
+  "date": "2026-12-18"
+ },
+ "wd:amat:R2635683": {
+  "verdict": "reject",
+  "why": "semiconductor ML/data science, Databricks/Spark",
+  "date": "2026-12-18"
+ },
+ "wd:ptc:JR113124": {
+  "verdict": "reject",
+  "why": "Senior Engineer cloud automation, 3 years",
+  "date": "2026-12-18"
+ },
+ "wd:zebra:JR104307": {
+  "verdict": "reject",
+  "why": "8+ years Android",
+  "date": "2026-12-18"
+ },
+ "wd:zebra:JR104306": {
+  "verdict": "reject",
+  "why": "8+ years Android",
+  "date": "2026-12-18"
+ },
+ "wd:thomsonreuters:JREQ199610": {
+  "verdict": "reject",
+  "why": "3-5 years experience",
+  "date": "2026-12-18"
+ },
+ "wd:nvidia:JR2031871": {
+  "verdict": "reject",
+  "why": "4+ years (M.Tech 2+)",
+  "date": "2026-12-18"
+ },
+ "wd:ptc:JR113284": {
+  "verdict": "ok",
+  "why": "no years stated; asks for production experience, 'with guidance from senior engineers'; check before applying",
+  "date": "2026-12-18"
+ },
+ "wd:ptc:JR113285": {
+  "verdict": "ok",
+  "why": "same posting as JR113284 (second requisition)",
+  "date": "2026-12-18"
+ },
+ "wd:citi:261013611": {
+  "verdict": "reject",
+  "why": "4-8 years, 3+ years Java",
+  "date": "2026-12-18"
+ },
+ "wd:citi:261014237": {
+  "verdict": "reject",
+  "why": "4+ years, senior programmer analyst",
+  "date": "2026-12-18"
  }
 }

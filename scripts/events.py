@@ -87,6 +87,16 @@ def unstop_prize(prizes):
     return " · ".join(parts[:3]) + extra
 
 
+def details_prize(details):
+    """When a listing's structured prize list is empty, the rules often say it in the description:
+    'Prize: An internship opportunity ...', 'Prizes: ...', 'Rewards: ...'. Take that sentence only."""
+    t = text(details, 20000)
+    m = re.search(r"\b(?:Prizes?|Rewards?|Prize pool)\s*[:\-–]\s*(.+?)(?:(?<=[.!])\s+(?=[A-Z])|$)", t)
+    if not m:
+        return ""
+    return text(m.group(1), 140)
+
+
 def devfolio_prize(prizes):
     """Devfolio lists prize names, sometimes with the amount in the name or description."""
     seen, parts = set(), []
@@ -187,7 +197,7 @@ def unstop():
             reg = (h.get("regnRequirements") or {}).get("end_regn_dt")
             addr = h.get("address_with_country_logo") or {}
             mode = "Online" if h.get("region") == "online" else (addr.get("city") or "Offline")
-            prize = unstop_prize(h.get("prizes"))
+            prize = unstop_prize(h.get("prizes")) or details_prize(h.get("details"))
             out.append({"key": f"unstop:{h['id']}", "source": "Unstop", "name": h["title"],
                         "host": (h.get("organisation") or {}).get("name", "").strip(), "url": h.get("seo_url"),
                         "mode": mode, "starts": "", "deadline": day(reg or h.get("end_date")),
