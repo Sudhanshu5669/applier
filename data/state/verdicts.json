@@ -8342,5 +8342,65 @@
 "wd:citi:261010457|2027": [
 "reject",
 "asks for 5+ years"
+],
+"amazon:10628486|2027": [
+"reject",
+"asks for 3+ years"
+],
+"amazon:10631343|2027": [
+"reject",
+"asks for 3+ years"
+],
+"amazon:10615126|2027": [
+"reject",
+"asks for 3+ years"
+],
+"ohcm:amex:26018335|2027": [
+"unclear",
+"no experience level stated"
+],
+"ohcm:amex:26017692|2027": [
+"unclear",
+"no experience level stated"
+],
+"ibm:149979|2027": [
+"unclear",
+"no experience level stated"
+],
+"ef:paypal.com:R0139495|2027": [
+"ok",
+"1 year"
+],
+"ef:paypal.com:R0139730|2027": [
+"reject",
+"asks for 3+ years"
+],
+"sr:boschgroup:744000167808616|2027": [
+"reject",
+"asks for 7+ years"
+],
+"ef:paypal.com:R0139513|2027": [
+"ok",
+"1 year"
+],
+"ef:netapp.com:137544|2027": [
+"ok",
+"1 year"
+],
+"ef:qualcomm.com:3100445|2027": [
+"reject",
+"asks for 2+ years"
+],
+"ef:qualcomm.com:3100443|2027": [
+"reject",
+"asks for 2+ years"
+],
+"ef:qualcomm.com:3099889|2027": [
+"ok",
+"1 year"
+],
+"ef:qualcomm.com:3100515|2027": [
+"unclear",
+"asks for 4+ years yet also says 'Fresh graduates'"
 ]
 }
