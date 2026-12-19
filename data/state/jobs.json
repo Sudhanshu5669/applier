@@ -6593,8 +6593,9 @@
    "abhinav": "1 year"
   },
   "last_seen": "2026-12-19",
-  "status": "open",
-  "first_seen": "2026-12-10"
+  "status": "closed",
+  "first_seen": "2026-12-10",
+  "closed_on": "2026-12-19"
  },
  "google:142947946210435782": {
   "id": "google:142947946210435782",

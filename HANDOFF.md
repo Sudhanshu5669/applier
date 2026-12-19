@@ -1256,3 +1256,8 @@ Scan: PayPal SWE and Qualcomm Associate Engineer added to Live (they were missin
 - Scan: 2 new (Oracle Application Solution Developer 1 ohcm:oracle:352828, Rubrik CPD Winter Intern gh:rubrik:8166537; both fit Sudhanshu + Abhinav and were already in Live). 0 closed, review list empty. No Sheet rows needed.
 - Inbox: 4 threads, only a HackerRank Orchestrate thank-you read (ignored); Digitals AI Workable application confirmation (16 Dec, not in Sheet) already seen. No prep notes. Digest sent (3 roles, 3 hackathons; news: only aggregator results, none picked). web_checks not rotated.
 - Applied-ids built with a temporary TEXTJOIN formula in Changelog!H1:H2 (cleared).
+
+## 2026-12-19 (18:00 IST watcher run) - Workday Cloudflare-blocked
+- Workday PAUSED (Cloudflare challenge at curl; 66 boards skipped, not rerun). Other errors: microsoft HTTP 429, rippling HTTP 403, amd URLError, thoughtworks Greenhouse 404 (stale slug). 70 errors in all.
+- Scan: 0 new, 1 closed (PayPal Software Engineer, Android R0139456, Live row 410 set Closed, Changelog row added). Review list empty.
+- Inbox: 2 threads (HackerRank Orchestrate thank-you, Digitals AI confirmation), both already handled; no updates, no prep notes. Digest not sent: its 5 roles were all already applied (Rubrik CPD intern, ION, Graviton, Cisco 2027309, Hevo). Hackathons/news and web_checks skipped (evening run).
