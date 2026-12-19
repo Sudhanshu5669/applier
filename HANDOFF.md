@@ -1250,3 +1250,9 @@ Scan: PayPal SWE and Qualcomm Associate Engineer added to Live (they were missin
 - Scan: 8 new, 4 added to the Sheet (Live rows 431-433: Amex Data Engineer I (Abhinav), NetApp SE, PayPal SE; Backup row 11: IBM Associate System Engineer (Abhinav)); the other 4 were already in Live. 4 gone (Hevo Associate SDE Intern row 24 set Closed; Rubrik UI Winter Intern, Qualcomm Associate Engineer, Snowflake DevOps already Closed). Qualcomm IP Physical Design rejected. 5 Changelog rows.
 - Inbox: 3 threads from the queries, all already handled; no updates, no prep notes. Digest sent (7 roles). Hackathons/news skipped (evening run); web_checks not rotated.
 - Applied-by list via temporary TEXTJOIN formulas in Changelog!H1:H2 (cleared). Detached HEAD: push with `git push origin HEAD:main`.
+
+## 2026-12-19 (08:00 IST watcher run) - Workday blocked by Cloudflare
+- **Workday PAUSED**: Cloudflare challenge on curl after 2 requests; 66 Workday boards not scanned (70 errors in all, none from other boards). Second scan.py skipped on purpose.
+- Scan: 2 new (Oracle Application Solution Developer 1 ohcm:oracle:352828, Rubrik CPD Winter Intern gh:rubrik:8166537; both fit Sudhanshu + Abhinav and were already in Live). 0 closed, review list empty. No Sheet rows needed.
+- Inbox: 4 threads, only a HackerRank Orchestrate thank-you read (ignored); Digitals AI Workable application confirmation (16 Dec, not in Sheet) already seen. No prep notes. Digest sent (3 roles, 3 hackathons; news: only aggregator results, none picked). web_checks not rotated.
+- Applied-ids built with a temporary TEXTJOIN formula in Changelog!H1:H2 (cleared).
