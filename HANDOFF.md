@@ -1261,3 +1261,9 @@ Scan: PayPal SWE and Qualcomm Associate Engineer added to Live (they were missin
 - Workday PAUSED (Cloudflare challenge at curl; 66 boards skipped, not rerun). Other errors: microsoft HTTP 429, rippling HTTP 403, amd URLError, thoughtworks Greenhouse 404 (stale slug). 70 errors in all.
 - Scan: 0 new, 1 closed (PayPal Software Engineer, Android R0139456, Live row 410 set Closed, Changelog row added). Review list empty.
 - Inbox: 2 threads (HackerRank Orchestrate thank-you, Digitals AI confirmation), both already handled; no updates, no prep notes. Digest not sent: its 5 roles were all already applied (Rubrik CPD intern, ION, Graviton, Cisco 2027309, Hevo). Hackathons/news and web_checks skipped (evening run).
+
+## 2026-12-20 (08:00 IST watcher run) - Workday Cloudflare-blocked
+- Workday PAUSED (Cloudflare challenge at curl; 66 boards skipped, not rerun). Other errors: rippling HTTP 403, amd URLError, thoughtworks Greenhouse 404 (stale slug). 69 errors in all.
+- Scan: 1 new (PayPal Software Engineer, Android R0139456, reopened; Live row 410 set back to Open). Review list empty.
+- Inbox: AI Accountant (Workable) Intern-Engineering application confirmed (not in Sheet); other threads handled. No prep notes. Digest sent (1 confirmation, 5 hackathons; news: only aggregator results, none picked). web_checks not rotated (skipped).
+- Applied-ids via temporary TEXTJOIN in Changelog!H1 (cleared).
