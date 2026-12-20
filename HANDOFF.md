@@ -1267,3 +1267,7 @@ Scan: PayPal SWE and Qualcomm Associate Engineer added to Live (they were missin
 - Scan: 1 new (PayPal Software Engineer, Android R0139456, reopened; Live row 410 set back to Open). Review list empty.
 - Inbox: AI Accountant (Workable) Intern-Engineering application confirmed (not in Sheet); other threads handled. No prep notes. Digest sent (1 confirmation, 5 hackathons; news: only aggregator results, none picked). web_checks not rotated (skipped).
 - Applied-ids via temporary TEXTJOIN in Changelog!H1 (cleared).
+
+## 2026-12-20 (18:00 IST watcher run) - Workday blocked by Cloudflare
+- **Workday paused after 1 curl request ("Cloudflare challenge (curl)")**: all 66 Workday boards skipped; also Rippling HTTP 403, AMD URLError, Thoughtworks Greenhouse 404 (board gone, fix or remove). Second scan.py not run on purpose. Scan: 0 new, 0 closed, review list empty. No Sheet changes.
+- Inbox: 2 threads (Workable "AI Accountant" intern confirmation, HackerRank Orchestrate thanks), triage passed neither; nothing recorded. No prep notes. Digest skipped: without a reliable applied list it lists 5 roles all already applied in the Sheet. Hackathons/news and web_checks skipped (evening run).
