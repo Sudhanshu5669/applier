@@ -1,26 +1,6 @@
 {
  "date": "2026-12-20",
- "new": [
-  {
-   "id": "ef:paypal.com:R0139456",
-   "title": "Software Engineer, Android",
-   "location": "Bangalore, Karnataka, India / Chennai, Tamil Nadu, India",
-   "url": "https://paypal.eightfold.ai/careers/job/274923892411",
-   "posted": "2026-12-10",
-   "kind": "",
-   "_ref": 274923892411,
-   "type": "fulltime",
-   "company_id": "paypal",
-   "company": "PayPal",
-   "fits": {
-    "sudhanshu": "1 year",
-    "abhinav": "1 year"
-   },
-   "last_seen": "2026-12-20",
-   "status": "open",
-   "first_seen": "2026-12-10"
-  }
- ],
+ "new": [],
  "closed": [],
  "open": [
   {
@@ -79,68 +59,13 @@
    "first_seen": "2026-10-16"
   },
   {
-   "id": "ef:qualcomm.com:3098178",
-   "title": "Engineer",
+   "id": "ef:qualcomm.com:3097117",
+   "title": "WLAN- Engineer",
    "location": "Bangalore, India",
-   "url": "https://careers.qualcomm.com/careers/job/446721997186",
-   "posted": "2026-12-15",
+   "url": "https://careers.qualcomm.com/careers/job/446721334036",
+   "posted": "2026-09-30",
    "kind": "",
-   "_ref": 446721997186,
-   "type": "fulltime",
-   "company_id": "qualcomm",
-   "company": "Qualcomm",
-   "fits": {
-    "abhinav": "Associate Engineer, bachelor's only, works under supervision"
-   },
-   "last_seen": "2026-12-20",
-   "status": "open",
-   "first_seen": "2026-11-12"
-  },
-  {
-   "id": "ef:qualcomm.com:3098518",
-   "title": "CPU Software Engineer",
-   "location": "Bangalore, India",
-   "url": "https://careers.qualcomm.com/careers/job/446722234783",
-   "posted": "2026-11-24",
-   "kind": "",
-   "_ref": 446722234783,
-   "type": "fulltime",
-   "company_id": "qualcomm",
-   "company": "Qualcomm",
-   "fits": {
-    "sudhanshu": "1 year",
-    "abhinav": "1 year"
-   },
-   "last_seen": "2026-12-20",
-   "status": "open",
-   "first_seen": "2026-11-20"
-  },
-  {
-   "id": "ef:qualcomm.com:3100267",
-   "title": "Camera Firmware Engineer",
-   "location": "Hyderabad, Telangāna, India",
-   "url": "https://careers.qualcomm.com/careers/job/446722458331",
-   "posted": "2026-12-07",
-   "kind": "",
-   "_ref": 446722458331,
-   "type": "fulltime",
-   "company_id": "qualcomm",
-   "company": "Qualcomm",
-   "fits": {
-    "abhinav": "0-2 years"
-   },
-   "last_seen": "2026-12-20",
-   "status": "open",
-   "first_seen": "2026-12-07"
-  },
-  {
-   "id": "ef:qualcomm.com:3099889",
-   "title": "Engineer",
-   "location": "Hyderabad, Telangāna, India",
-   "url": "https://careers.qualcomm.com/careers/job/446722343492",
-   "posted": "2026-12-17",
-   "kind": "",
-   "_ref": 446722343492,
+   "_ref": 446721334036,
    "type": "fulltime",
    "company_id": "qualcomm",
    "company": "Qualcomm",
@@ -149,98 +74,7 @@
    },
    "last_seen": "2026-12-20",
    "status": "open",
-   "first_seen": "2026-12-18"
-  },
-  {
-   "id": "ef:qualcomm.com:3099399",
-   "title": "DSP Systems Engineer",
-   "location": "Hyderabad, Telangāna, India",
-   "url": "https://careers.qualcomm.com/careers/job/446722206529",
-   "posted": "2026-11-26",
-   "kind": "",
-   "_ref": 446722206529,
-   "type": "fulltime",
-   "company_id": "qualcomm",
-   "company": "Qualcomm",
-   "fits": {
-    "abhinav": "New grads"
-   },
-   "last_seen": "2026-12-20",
-   "status": "open",
-   "first_seen": "2026-11-26"
-  },
-  {
-   "id": "ef:qualcomm.com:3094022",
-   "title": "2027 Campus Hire_Engineer_SW",
-   "location": "Hyderabad, Telangāna, India",
-   "url": "https://careers.qualcomm.com/careers/job/446719783573",
-   "posted": "2026-09-09",
-   "kind": "",
-   "_ref": 446719783573,
-   "type": "fulltime",
-   "company_id": "qualcomm",
-   "company": "Qualcomm",
-   "fits": {
-    "sudhanshu": "no experience level stated",
-    "abhinav": "no experience level stated"
-   },
-   "last_seen": "2026-12-20",
-   "status": "open",
-   "first_seen": "2026-10-16"
-  },
-  {
-   "id": "ef:qualcomm.com:3095910",
-   "title": "Camera Firmware Engineer",
-   "location": "Hyderabad, Telangāna, India",
-   "url": "https://careers.qualcomm.com/careers/job/446720858537",
-   "posted": "2026-12-01",
-   "kind": "",
-   "_ref": 446720858537,
-   "type": "fulltime",
-   "company_id": "qualcomm",
-   "company": "Qualcomm",
-   "fits": {
-    "abhinav": "1 year"
-   },
-   "last_seen": "2026-12-20",
-   "status": "open",
-   "first_seen": "2026-10-16"
-  },
-  {
-   "id": "ef:qualcomm.com:3096628",
-   "title": "Automotive Display Software Engineer",
-   "location": "Bangalore, India",
-   "url": "https://careers.qualcomm.com/careers/job/446721164775",
-   "posted": "2026-10-23",
-   "kind": "",
-   "_ref": 446721164775,
-   "type": "fulltime",
-   "company_id": "qualcomm",
-   "company": "Qualcomm",
-   "fits": {
-    "abhinav": "1 year"
-   },
-   "last_seen": "2026-12-20",
-   "status": "open",
-   "first_seen": "2026-10-23"
-  },
-  {
-   "id": "ef:qualcomm.com:3099872",
-   "title": "Associate Engineer",
-   "location": "Bangalore, India",
-   "url": "https://careers.qualcomm.com/careers/job/446722449458",
-   "posted": "2026-12-03",
-   "kind": "",
-   "_ref": 446722449458,
-   "type": "fulltime",
-   "company_id": "qualcomm",
-   "company": "Qualcomm",
-   "fits": {
-    "abhinav": "0 to 2 years"
-   },
-   "last_seen": "2026-12-20",
-   "status": "open",
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-10-15"
   },
   {
    "id": "ef:qualcomm.com:3097329",
@@ -261,13 +95,31 @@
    "first_seen": "2026-10-15"
   },
   {
-   "id": "ef:qualcomm.com:3097117",
-   "title": "WLAN- Engineer",
+   "id": "ef:qualcomm.com:3099872",
+   "title": "Associate Engineer",
    "location": "Bangalore, India",
-   "url": "https://careers.qualcomm.com/careers/job/446721334036",
-   "posted": "2026-09-30",
+   "url": "https://careers.qualcomm.com/careers/job/446722449458",
+   "posted": "2026-12-03",
    "kind": "",
-   "_ref": 446721334036,
+   "_ref": 446722449458,
+   "type": "fulltime",
+   "company_id": "qualcomm",
+   "company": "Qualcomm",
+   "fits": {
+    "abhinav": "0 to 2 years"
+   },
+   "last_seen": "2026-12-20",
+   "status": "open",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "id": "ef:qualcomm.com:3100448",
+   "title": "Engineer -  Audio DSP",
+   "location": "Hyderabad, Telangāna, India",
+   "url": "https://careers.qualcomm.com/careers/job/446722629747",
+   "posted": "2026-12-14",
+   "kind": "",
+   "_ref": 446722629747,
    "type": "fulltime",
    "company_id": "qualcomm",
    "company": "Qualcomm",
@@ -276,7 +128,7 @@
    },
    "last_seen": "2026-12-20",
    "status": "open",
-   "first_seen": "2026-10-15"
+   "first_seen": "2026-12-14"
   },
   {
    "id": "ef:qualcomm.com:3098955",
@@ -351,13 +203,105 @@
    "first_seen": "2026-10-30"
   },
   {
-   "id": "ef:qualcomm.com:3100448",
-   "title": "Engineer -  Audio DSP",
+   "id": "ef:qualcomm.com:3094022",
+   "title": "2027 Campus Hire_Engineer_SW",
    "location": "Hyderabad, Telangāna, India",
-   "url": "https://careers.qualcomm.com/careers/job/446722629747",
-   "posted": "2026-12-14",
+   "url": "https://careers.qualcomm.com/careers/job/446719783573",
+   "posted": "2026-09-09",
    "kind": "",
-   "_ref": 446722629747,
+   "_ref": 446719783573,
+   "type": "fulltime",
+   "company_id": "qualcomm",
+   "company": "Qualcomm",
+   "fits": {
+    "sudhanshu": "no experience level stated",
+    "abhinav": "no experience level stated"
+   },
+   "last_seen": "2026-12-20",
+   "status": "open",
+   "first_seen": "2026-10-16"
+  },
+  {
+   "id": "ef:qualcomm.com:3100267",
+   "title": "Camera Firmware Engineer",
+   "location": "Hyderabad, Telangāna, India",
+   "url": "https://careers.qualcomm.com/careers/job/446722458331",
+   "posted": "2026-12-07",
+   "kind": "",
+   "_ref": 446722458331,
+   "type": "fulltime",
+   "company_id": "qualcomm",
+   "company": "Qualcomm",
+   "fits": {
+    "abhinav": "0-2 years"
+   },
+   "last_seen": "2026-12-20",
+   "status": "open",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "id": "ef:qualcomm.com:3098178",
+   "title": "Engineer",
+   "location": "Bangalore, India",
+   "url": "https://careers.qualcomm.com/careers/job/446721997186",
+   "posted": "2026-12-15",
+   "kind": "",
+   "_ref": 446721997186,
+   "type": "fulltime",
+   "company_id": "qualcomm",
+   "company": "Qualcomm",
+   "fits": {
+    "abhinav": "Associate Engineer, bachelor's only, works under supervision"
+   },
+   "last_seen": "2026-12-20",
+   "status": "open",
+   "first_seen": "2026-11-12"
+  },
+  {
+   "id": "ef:qualcomm.com:3098518",
+   "title": "CPU Software Engineer",
+   "location": "Bangalore, India",
+   "url": "https://careers.qualcomm.com/careers/job/446722234783",
+   "posted": "2026-11-24",
+   "kind": "",
+   "_ref": 446722234783,
+   "type": "fulltime",
+   "company_id": "qualcomm",
+   "company": "Qualcomm",
+   "fits": {
+    "sudhanshu": "1 year",
+    "abhinav": "1 year"
+   },
+   "last_seen": "2026-12-20",
+   "status": "open",
+   "first_seen": "2026-11-20"
+  },
+  {
+   "id": "ef:qualcomm.com:3099399",
+   "title": "DSP Systems Engineer",
+   "location": "Hyderabad, Telangāna, India",
+   "url": "https://careers.qualcomm.com/careers/job/446722206529",
+   "posted": "2026-11-26",
+   "kind": "",
+   "_ref": 446722206529,
+   "type": "fulltime",
+   "company_id": "qualcomm",
+   "company": "Qualcomm",
+   "fits": {
+    "abhinav": "New grads"
+   },
+   "last_seen": "2026-12-20",
+   "status": "open",
+   "first_seen": "2026-11-26"
+  },
+  {
+   "id": "ef:qualcomm.com:3099889",
+   "title": "Engineer",
+   "location": "Hyderabad, Telangāna, India",
+   "url": "https://careers.qualcomm.com/careers/job/446722343492",
+   "posted": "2026-12-17",
+   "kind": "",
+   "_ref": 446722343492,
    "type": "fulltime",
    "company_id": "qualcomm",
    "company": "Qualcomm",
@@ -366,7 +310,43 @@
    },
    "last_seen": "2026-12-20",
    "status": "open",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-18"
+  },
+  {
+   "id": "ef:qualcomm.com:3096628",
+   "title": "Automotive Display Software Engineer",
+   "location": "Bangalore, India",
+   "url": "https://careers.qualcomm.com/careers/job/446721164775",
+   "posted": "2026-10-23",
+   "kind": "",
+   "_ref": 446721164775,
+   "type": "fulltime",
+   "company_id": "qualcomm",
+   "company": "Qualcomm",
+   "fits": {
+    "abhinav": "1 year"
+   },
+   "last_seen": "2026-12-20",
+   "status": "open",
+   "first_seen": "2026-10-23"
+  },
+  {
+   "id": "ef:qualcomm.com:3095910",
+   "title": "Camera Firmware Engineer",
+   "location": "Hyderabad, Telangāna, India",
+   "url": "https://careers.qualcomm.com/careers/job/446720858537",
+   "posted": "2026-12-01",
+   "kind": "",
+   "_ref": 446720858537,
+   "type": "fulltime",
+   "company_id": "qualcomm",
+   "company": "Qualcomm",
+   "fits": {
+    "abhinav": "1 year"
+   },
+   "last_seen": "2026-12-20",
+   "status": "open",
+   "first_seen": "2026-10-16"
   },
   {
    "id": "ef:microsoft.com:200050103",
@@ -499,25 +479,6 @@
    "first_seen": "2026-11-21"
   },
   {
-   "id": "ef:paypal.com:R0139513",
-   "title": "Software Engineer",
-   "location": "Bangalore, Karnataka, India",
-   "url": "https://paypal.eightfold.ai/careers/job/274923982879",
-   "posted": "2026-12-18",
-   "kind": "",
-   "_ref": 274923982879,
-   "type": "fulltime",
-   "company_id": "paypal",
-   "company": "PayPal",
-   "fits": {
-    "sudhanshu": "1 year",
-    "abhinav": "1 year"
-   },
-   "last_seen": "2026-12-20",
-   "status": "open",
-   "first_seen": "2026-12-18"
-  },
-  {
    "id": "ef:paypal.com:R0139456",
    "title": "Software Engineer, Android",
    "location": "Bangalore, Karnataka, India / Chennai, Tamil Nadu, India",
@@ -535,6 +496,25 @@
    "last_seen": "2026-12-20",
    "status": "open",
    "first_seen": "2026-12-10"
+  },
+  {
+   "id": "ef:paypal.com:R0139513",
+   "title": "Software Engineer",
+   "location": "Bangalore, Karnataka, India",
+   "url": "https://paypal.eightfold.ai/careers/job/274923982879",
+   "posted": "2026-12-18",
+   "kind": "",
+   "_ref": 274923982879,
+   "type": "fulltime",
+   "company_id": "paypal",
+   "company": "PayPal",
+   "fits": {
+    "sudhanshu": "1 year",
+    "abhinav": "1 year"
+   },
+   "last_seen": "2026-12-20",
+   "status": "open",
+   "first_seen": "2026-12-18"
   },
   {
    "id": "ohcm:oracle:352828",
