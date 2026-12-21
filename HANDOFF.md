@@ -1271,3 +1271,8 @@ Scan: PayPal SWE and Qualcomm Associate Engineer added to Live (they were missin
 ## 2026-12-20 (18:00 IST watcher run) - Workday blocked by Cloudflare
 - **Workday paused after 1 curl request ("Cloudflare challenge (curl)")**: all 66 Workday boards skipped; also Rippling HTTP 403, AMD URLError, Thoughtworks Greenhouse 404 (board gone, fix or remove). Second scan.py not run on purpose. Scan: 0 new, 0 closed, review list empty. No Sheet changes.
 - Inbox: 2 threads (Workable "AI Accountant" intern confirmation, HackerRank Orchestrate thanks), triage passed neither; nothing recorded. No prep notes. Digest skipped: without a reliable applied list it lists 5 roles all already applied in the Sheet. Hackathons/news and web_checks skipped (evening run).
+
+## 2026-12-21 (08:00 IST watcher run) - Workday Cloudflare-blocked
+- Workday PAUSED (Cloudflare challenge at curl; 66 boards skipped, not rerun). Other errors: rippling HTTP 403, amd URLError, thoughtworks Greenhouse 404 (stale slug). 69 errors in all. Scan: 0 new, 0 closed, review list empty. No Sheet rows needed.
+- Inbox: Amex SWE I 26015127 rejected (Live S289 = "Rejected 21 Dec"); Wellfound confirmations ThreeArrow and Dobbe AI (not in Sheet); HackerRank year-in-review ignored. No prep notes. Digest sent (1 rejection, 2 confirmations, 3 hackathons; news: only aggregator/old results, none picked). Yamaha: WebSearch found only old listings. web_checks not rotated.
+- Applied lists via temporary TEXTJOIN formulas in Changelog!H1:H3 (to be cleared).

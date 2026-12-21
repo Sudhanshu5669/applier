@@ -186,7 +186,11 @@
    "1a279bdf3c37dea8": "1a279bdf3c37dea8",
    "1a279bb92af74f05": "1a279bb92af74f05",
    "1a2897067e22e19e": "1a2897067e22e19e",
-   "1a28fc540ea3414d": "1a28fc540ea3414d"
+   "1a28fc540ea3414d": "1a28fc540ea3414d",
+   "1a294653688b5689": "1a294653688b5689",
+   "1a29581c8bc04deb": "1a29581c8bc04deb",
+   "1a29486ecedab6be": "1a29486ecedab6be",
+   "1a294863467593cf": "1a294863467593cf"
   },
   "messages": {
    "1a18325c5b27d4ed": {
@@ -2372,8 +2376,56 @@
     "detail": "",
     "emailed": true,
     "prepped": false
+   },
+   "1a294653688b5689": {
+    "thread": "1a294653688b5689",
+    "date": "2026-12-20",
+    "company": "HackerRank",
+    "role": null,
+    "job_id": null,
+    "stage": "ignore",
+    "due": null,
+    "detail": "year-in-review marketing",
+    "emailed": false,
+    "prepped": false
+   },
+   "1a29581c8bc04deb": {
+    "thread": "1a29581c8bc04deb",
+    "date": "2026-12-21",
+    "company": "American Express",
+    "role": "Software Engineer I 26015127",
+    "job_id": "ohcm:amex:26015127",
+    "stage": "rejected",
+    "due": null,
+    "detail": "not moving forward",
+    "emailed": true,
+    "prepped": false
+   },
+   "1a29486ecedab6be": {
+    "thread": "1a29486ecedab6be",
+    "date": "2026-12-20",
+    "company": "ThreeArrow",
+    "role": "AI and Automation Intern",
+    "job_id": null,
+    "stage": "applied",
+    "due": null,
+    "detail": "via Wellfound",
+    "emailed": true,
+    "prepped": false
+   },
+   "1a294863467593cf": {
+    "thread": "1a294863467593cf",
+    "date": "2026-12-20",
+    "company": "Dobbe AI",
+    "role": "AI Engineer Intern (Full-Stack + Agentic AI)",
+    "job_id": null,
+    "stage": "applied",
+    "due": null,
+    "detail": "via Wellfound",
+    "emailed": true,
+    "prepped": false
    }
   },
-  "checked": "2026-12-20"
+  "checked": "2026-12-21"
  }
 }
