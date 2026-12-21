@@ -3,7 +3,8 @@
 
     python3 scripts/events.py --member sudhanshu > events.json
 
-Reads HackerRank, HackerEarth, Luma, lablab.ai, Devpost, Devfolio and Unstop (stdlib only), plus
+Reads HackerRank, HackerEarth, Luma, lablab.ai, Devpost, Devfolio, Unstop and the BharatCode Build League
+page (a priority entry whenever its headline changes, i.e. a new round) (stdlib only), plus
 data/event_calendar.json: annual hiring hackathons that get one priority reminder a year. Keeps events that are online or
 in India, still taking registrations or submissions for at least a day, and not emailed to this
 member before (data/state/events_seen.json, written by `digest.py --sent`). Prints a JSON list,
@@ -265,6 +266,23 @@ def luma():
     return list(out.values())
 
 
+def bharatcode():
+    """BharatCode Build League: runs in rounds with no feed or dates, so watch the page's headline.
+    A new headline (e.g. "Round 1 results" -> a Round 2 announcement) is a new key, so it is listed again."""
+    page = get("https://bharatcode.ai/hackathon")
+    m = re.search(r"<h1[^>]*>(.*?)</h1>", page, re.S)
+    if not m:
+        raise ValueError("no headline on bharatcode.ai/hackathon (page layout changed?)")
+    head = text(m.group(1), 120)
+    slug = re.sub(r"[^a-z0-9]+", "-", head.lower()).strip("-")
+    return [{"key": f"bharatcode:{slug}", "source": "BharatCode", "name": f"BharatCode: {head}",
+             "host": "BharatCode", "url": "https://bharatcode.ai/hackathon", "mode": "Check the page",
+             "starts": "", "deadline": "", "prize": "₹10,000 first prize (reported on the page)", "themes": [],
+             "about": "Build a working project, publish it on GitHub; judged on GitHub stars, site votes and judges. "
+                      "The page's headline changed, so check whether a new round is open.",
+             "priority": True}]
+
+
 def calendar_reminders(events, today):
     """One priority reminder per year for each recurring hiring hackathon whose window is open now,
     unless a scanned listing already covers it."""
@@ -294,7 +312,8 @@ def main():
     soon = time.strftime("%Y-%m-%d", time.gmtime(time.time() + 86400))
     events, errors = [], []
     for name, fn in (("HackerRank", hackerrank), ("HackerEarth", hackerearth), ("Luma", luma),
-                     ("lablab.ai", lablab), ("Devpost", devpost), ("Devfolio", devfolio), ("Unstop", unstop)):
+                     ("lablab.ai", lablab), ("Devpost", devpost), ("Devfolio", devfolio), ("Unstop", unstop),
+                     ("BharatCode", bharatcode)):
         try:
             events += fn()
         except Exception as e:  # one site down shouldn't stop the others
