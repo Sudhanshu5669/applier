@@ -2985,8 +2985,9 @@
    "abhinav": "New grad"
   },
   "last_seen": "2026-12-21",
-  "status": "open",
-  "first_seen": "2026-10-28"
+  "status": "closed",
+  "first_seen": "2026-10-28",
+  "closed_on": "2026-12-21"
  },
  "google:101488204921610950": {
   "id": "google:101488204921610950",
@@ -6240,16 +6241,17 @@
  },
  "ef:qualcomm.com:3099872": {
   "id": "ef:qualcomm.com:3099872",
-  "title": "Associate Engineer",
+  "title": "Associate Agentic Application Developer",
   "location": "Bangalore, India",
   "url": "https://careers.qualcomm.com/careers/job/446722449458",
-  "posted": "2026-12-03",
+  "posted": "2026-12-21",
   "kind": "",
   "_ref": 446722449458,
   "type": "fulltime",
   "company_id": "qualcomm",
   "company": "Qualcomm",
   "fits": {
+   "sudhanshu": "0 to 2 years",
    "abhinav": "0 to 2 years"
   },
   "last_seen": "2026-12-21",
@@ -6292,8 +6294,9 @@
    "abhinav": "Oracle IC1-style, close supervision, no years asked"
   },
   "last_seen": "2026-12-21",
-  "status": "open",
-  "first_seen": "2026-12-05"
+  "status": "closed",
+  "first_seen": "2026-12-05",
+  "closed_on": "2026-12-21"
  },
  "ef:qualcomm.com:3100267": {
   "id": "ef:qualcomm.com:3100267",
@@ -6611,8 +6614,9 @@
    "abhinav": "1 year"
   },
   "last_seen": "2026-12-21",
-  "status": "open",
-  "first_seen": "2026-12-11"
+  "status": "closed",
+  "first_seen": "2026-12-11",
+  "closed_on": "2026-12-21"
  },
  "wd:nvidia:JR2031433": {
   "id": "wd:nvidia:JR2031433",
@@ -7100,7 +7104,59 @@
    "abhinav": "no experience level stated"
   },
   "last_seen": "2026-12-21",
+  "status": "closed",
+  "first_seen": "2026-12-18",
+  "closed_on": "2026-12-21"
+ },
+ "amazon:10634023": {
+  "id": "amazon:10634023",
+  "title": "System Development Engineer, Amazon Global Logistics",
+  "location": "Hyderabad, Telangana, IND",
+  "url": "https://www.amazon.jobs/en/jobs/10634023/system-development-engineer-amazon-global-logistics",
+  "posted": "December 21, 2026",
+  "kind": "full-time",
+  "type": "fulltime",
+  "company_id": "amazon",
+  "company": "Amazon",
+  "fits": {
+   "abhinav": "1 year"
+  },
+  "last_seen": "2026-12-21",
   "status": "open",
-  "first_seen": "2026-12-18"
+  "first_seen": "2026-12-21"
+ },
+ "amazon:10634024": {
+  "id": "amazon:10634024",
+  "title": "System Development Engineer, Amazon Global Logistics",
+  "location": "Hyderabad, Telangana, IND",
+  "url": "https://www.amazon.jobs/en/jobs/10634024/system-development-engineer-amazon-global-logistics",
+  "posted": "December 21, 2026",
+  "kind": "full-time",
+  "type": "fulltime",
+  "company_id": "amazon",
+  "company": "Amazon",
+  "fits": {
+   "abhinav": "1 year"
+  },
+  "last_seen": "2026-12-21",
+  "status": "open",
+  "first_seen": "2026-12-21"
+ },
+ "amazon:10634025": {
+  "id": "amazon:10634025",
+  "title": "System Development Engineer, Amazon Global Logistics",
+  "location": "Hyderabad, Telangana, IND",
+  "url": "https://www.amazon.jobs/en/jobs/10634025/system-development-engineer-amazon-global-logistics",
+  "posted": "December 21, 2026",
+  "kind": "full-time",
+  "type": "fulltime",
+  "company_id": "amazon",
+  "company": "Amazon",
+  "fits": {
+   "abhinav": "1 year"
+  },
+  "last_seen": "2026-12-21",
+  "status": "open",
+  "first_seen": "2026-12-21"
  }
 }

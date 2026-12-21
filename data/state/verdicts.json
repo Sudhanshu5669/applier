@@ -8414,5 +8414,37 @@
 "lever:Sprinto:87917894-f1b7-4921-93aa-d28129783a63|2027": [
 "reject",
 "asks for 2+ years"
+],
+"amazon:10634023|2027": [
+"ok",
+"1 year"
+],
+"amazon:10634024|2027": [
+"ok",
+"1 year"
+],
+"amazon:10634025|2027": [
+"ok",
+"1 year"
+],
+"lever:Sprinto:83ef80b1-c6ef-40fa-960c-0939fbab72de|2027": [
+"unclear",
+"no experience level stated"
+],
+"ohcm:amex:26018337|2027": [
+"reject",
+"asks for 3+ years"
+],
+"sr:ixigo:744000168169259|2027": [
+"unclear",
+"asks for 2+ years but says it can be waived"
+],
+"sr:boschgroup:744000168217989|2027": [
+"reject",
+"asks for 3+ years"
+],
+"ef:qualcomm.com:3100513|2027": [
+"unclear",
+"no experience level stated"
 ]
 }

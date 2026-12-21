@@ -41,7 +41,7 @@
  },
  "ef:qualcomm.com:3088862": {
   "verdict": "ok",
-  "why": "1\u20133 years",
+  "why": "1–3 years",
   "date": "2026-10-16"
  },
  "ef:microsoft.com:200062074": {
@@ -201,7 +201,7 @@
  },
  "gh:observeai:5432596008": {
   "verdict": "ok",
-  "why": "1\u20135 years",
+  "why": "1–5 years",
   "date": "2026-10-16"
  },
  "sr:interviewbit:108121718": {
@@ -231,7 +231,7 @@
  },
  "lever:mindtickle:d62b36db-b088-48c7-a606-4ed458e30208": {
   "verdict": "ok",
-  "why": "1\u20133 years",
+  "why": "1–3 years",
   "date": "2026-10-16"
  },
  "sr:unacademy:743999672726735": {
@@ -301,7 +301,7 @@
  },
  "ashby:Meraki-Labs:958edd0a-edca-4da9-b65e-2aac4c6564fe": {
   "verdict": "ok",
-  "why": "1\u20135 years; internships and projects count",
+  "why": "1–5 years; internships and projects count",
   "date": "2026-10-16"
  },
  "ashby:Meraki-Labs:a4cf68d9-40c1-43f8-84cd-7ec262fc1bd6": {
@@ -3314,5 +3314,20 @@
   "verdict": "reject",
   "why": "IP physical design (hardware), not SDE",
   "date": "2026-12-18"
+ },
+ "ef:qualcomm.com:3100513": {
+  "verdict": "reject",
+  "why": "GPU kernel driver / embedded, no entry signal",
+  "date": "2026-12-21"
+ },
+ "lever:Sprinto:83ef80b1-c6ef-40fa-960c-0939fbab72de": {
+  "verdict": "reject",
+  "why": "customer-facing forward deployment, post-sales",
+  "date": "2026-12-21"
+ },
+ "sr:ixigo:744000168169259": {
+  "verdict": "reject",
+  "why": "2-3 years backend experience",
+  "date": "2026-12-21"
  }
 }

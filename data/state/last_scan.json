@@ -1,7 +1,137 @@
 {
  "date": "2026-12-21",
- "new": [],
- "closed": [],
+ "new": [
+  {
+   "id": "amazon:10634023",
+   "title": "System Development Engineer, Amazon Global Logistics",
+   "location": "Hyderabad, Telangana, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10634023/system-development-engineer-amazon-global-logistics",
+   "posted": "December 21, 2026",
+   "kind": "full-time",
+   "type": "fulltime",
+   "company_id": "amazon",
+   "company": "Amazon",
+   "fits": {
+    "abhinav": "1 year"
+   },
+   "last_seen": "2026-12-21",
+   "status": "open",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "amazon:10634024",
+   "title": "System Development Engineer, Amazon Global Logistics",
+   "location": "Hyderabad, Telangana, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10634024/system-development-engineer-amazon-global-logistics",
+   "posted": "December 21, 2026",
+   "kind": "full-time",
+   "type": "fulltime",
+   "company_id": "amazon",
+   "company": "Amazon",
+   "fits": {
+    "abhinav": "1 year"
+   },
+   "last_seen": "2026-12-21",
+   "status": "open",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "amazon:10634025",
+   "title": "System Development Engineer, Amazon Global Logistics",
+   "location": "Hyderabad, Telangana, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10634025/system-development-engineer-amazon-global-logistics",
+   "posted": "December 21, 2026",
+   "kind": "full-time",
+   "type": "fulltime",
+   "company_id": "amazon",
+   "company": "Amazon",
+   "fits": {
+    "abhinav": "1 year"
+   },
+   "last_seen": "2026-12-21",
+   "status": "open",
+   "first_seen": "2026-12-21"
+  }
+ ],
+ "closed": [
+  {
+   "id": "gh:stripe:8130876",
+   "title": "Software Engineer, New Grad",
+   "location": "Bangalore",
+   "url": "https://stripe.com/jobs/search?gh_jid=8130876",
+   "posted": "2026-12-15",
+   "kind": "",
+   "type": "fulltime",
+   "company_id": "stripe",
+   "company": "Stripe",
+   "fits": {
+    "sudhanshu": "New grad",
+    "abhinav": "New grad"
+   },
+   "last_seen": "2026-12-21",
+   "status": "closed",
+   "first_seen": "2026-10-28",
+   "closed_on": "2026-12-21"
+  },
+  {
+   "id": "ohcm:oracle:352828",
+   "title": "Application Solution Developer 1",
+   "location": "BENGALURU, KARNATAKA, India",
+   "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352828",
+   "posted": "2026-12-16",
+   "kind": "",
+   "_ref": "352828",
+   "type": "fulltime",
+   "company_id": "oracle",
+   "company": "Oracle",
+   "fits": {
+    "sudhanshu": "Oracle IC1-style, close supervision, no years asked",
+    "abhinav": "Oracle IC1-style, close supervision, no years asked"
+   },
+   "last_seen": "2026-12-21",
+   "status": "closed",
+   "first_seen": "2026-12-05",
+   "closed_on": "2026-12-21"
+  },
+  {
+   "id": "google:142947946210435782",
+   "title": "Software Engineer, Security/Privacy",
+   "location": "Hyderabad, Telangana, India",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/142947946210435782-software-engineer-security-privacy",
+   "posted": "2026-12-11",
+   "kind": "",
+   "early": true,
+   "type": "fulltime",
+   "company_id": "google",
+   "company": "Google",
+   "fits": {
+    "abhinav": "1 year"
+   },
+   "last_seen": "2026-12-21",
+   "status": "closed",
+   "first_seen": "2026-12-11",
+   "closed_on": "2026-12-21"
+  },
+  {
+   "id": "ibm:149979",
+   "title": "Associate System Engineer",
+   "location": "Bangalore, IN",
+   "url": "https://careers.ibm.com/careers/JobDetail?jobId=149979",
+   "posted": "",
+   "kind": "",
+   "early": true,
+   "type": "fulltime",
+   "company_id": "ibm",
+   "company": "IBM",
+   "fits": {
+    "abhinav": "no experience level stated"
+   },
+   "last_seen": "2026-12-21",
+   "status": "closed",
+   "first_seen": "2026-12-18",
+   "closed_on": "2026-12-21"
+  }
+ ],
  "open": [
   {
    "id": "gh:rubrik:8166537",
@@ -59,6 +189,42 @@
    "first_seen": "2026-10-16"
   },
   {
+   "id": "ef:qualcomm.com:3098386",
+   "title": "Associate Engineer - WLAN Firmware",
+   "location": "Bangalore, India",
+   "url": "https://careers.qualcomm.com/careers/job/446721778413",
+   "posted": "2026-10-30",
+   "kind": "",
+   "_ref": 446721778413,
+   "type": "fulltime",
+   "company_id": "qualcomm",
+   "company": "Qualcomm",
+   "fits": {
+    "abhinav": "no experience level stated"
+   },
+   "last_seen": "2026-12-21",
+   "status": "open",
+   "first_seen": "2026-10-30"
+  },
+  {
+   "id": "ef:qualcomm.com:3088862",
+   "title": "Engineer - Linker Developer",
+   "location": "Hyderabad, Telangāna, India",
+   "url": "https://careers.qualcomm.com/careers/job/446717801058",
+   "posted": "2026-07-08",
+   "kind": "",
+   "_ref": 446717801058,
+   "type": "fulltime",
+   "company_id": "qualcomm",
+   "company": "Qualcomm",
+   "fits": {
+    "abhinav": "1–3 years"
+   },
+   "last_seen": "2026-12-21",
+   "status": "open",
+   "first_seen": "2026-10-16"
+  },
+  {
    "id": "ef:qualcomm.com:3097329",
    "title": "2027 Campus Hire_ System Engineer",
    "location": "Bangalore, India",
@@ -66,6 +232,24 @@
    "posted": "2026-09-30",
    "kind": "",
    "_ref": 446721334828,
+   "type": "fulltime",
+   "company_id": "qualcomm",
+   "company": "Qualcomm",
+   "fits": {
+    "abhinav": "1 year"
+   },
+   "last_seen": "2026-12-21",
+   "status": "open",
+   "first_seen": "2026-10-15"
+  },
+  {
+   "id": "ef:qualcomm.com:3086600",
+   "title": "Engineer - AI Orchestration (Windows)",
+   "location": "Bangalore, India",
+   "url": "https://careers.qualcomm.com/careers/job/446717035100",
+   "posted": "2026-03-03",
+   "kind": "",
+   "_ref": 446717035100,
    "type": "fulltime",
    "company_id": "qualcomm",
    "company": "Qualcomm",
@@ -95,60 +279,6 @@
    "first_seen": "2026-10-15"
   },
   {
-   "id": "ef:qualcomm.com:3099399",
-   "title": "DSP Systems Engineer",
-   "location": "Hyderabad, Telangāna, India",
-   "url": "https://careers.qualcomm.com/careers/job/446722206529",
-   "posted": "2026-11-26",
-   "kind": "",
-   "_ref": 446722206529,
-   "type": "fulltime",
-   "company_id": "qualcomm",
-   "company": "Qualcomm",
-   "fits": {
-    "abhinav": "New grads"
-   },
-   "last_seen": "2026-12-21",
-   "status": "open",
-   "first_seen": "2026-11-26"
-  },
-  {
-   "id": "ef:qualcomm.com:3088862",
-   "title": "Engineer - Linker Developer",
-   "location": "Hyderabad, Telangāna, India",
-   "url": "https://careers.qualcomm.com/careers/job/446717801058",
-   "posted": "2026-07-08",
-   "kind": "",
-   "_ref": 446717801058,
-   "type": "fulltime",
-   "company_id": "qualcomm",
-   "company": "Qualcomm",
-   "fits": {
-    "abhinav": "1–3 years"
-   },
-   "last_seen": "2026-12-21",
-   "status": "open",
-   "first_seen": "2026-10-16"
-  },
-  {
-   "id": "ef:qualcomm.com:3098386",
-   "title": "Associate Engineer - WLAN Firmware",
-   "location": "Bangalore, India",
-   "url": "https://careers.qualcomm.com/careers/job/446721778413",
-   "posted": "2026-10-30",
-   "kind": "",
-   "_ref": 446721778413,
-   "type": "fulltime",
-   "company_id": "qualcomm",
-   "company": "Qualcomm",
-   "fits": {
-    "abhinav": "no experience level stated"
-   },
-   "last_seen": "2026-12-21",
-   "status": "open",
-   "first_seen": "2026-10-30"
-  },
-  {
    "id": "ef:qualcomm.com:3098955",
    "title": "Engineer",
    "location": "Hyderabad, Telangāna, India",
@@ -167,43 +297,6 @@
    "first_seen": "2026-11-13"
   },
   {
-   "id": "ef:qualcomm.com:3094022",
-   "title": "2027 Campus Hire_Engineer_SW",
-   "location": "Hyderabad, Telangāna, India",
-   "url": "https://careers.qualcomm.com/careers/job/446719783573",
-   "posted": "2026-09-09",
-   "kind": "",
-   "_ref": 446719783573,
-   "type": "fulltime",
-   "company_id": "qualcomm",
-   "company": "Qualcomm",
-   "fits": {
-    "sudhanshu": "no experience level stated",
-    "abhinav": "no experience level stated"
-   },
-   "last_seen": "2026-12-21",
-   "status": "open",
-   "first_seen": "2026-10-16"
-  },
-  {
-   "id": "ef:qualcomm.com:3100448",
-   "title": "Engineer -  Audio DSP",
-   "location": "Hyderabad, Telangāna, India",
-   "url": "https://careers.qualcomm.com/careers/job/446722629747",
-   "posted": "2026-12-14",
-   "kind": "",
-   "_ref": 446722629747,
-   "type": "fulltime",
-   "company_id": "qualcomm",
-   "company": "Qualcomm",
-   "fits": {
-    "abhinav": "1 year"
-   },
-   "last_seen": "2026-12-21",
-   "status": "open",
-   "first_seen": "2026-12-14"
-  },
-  {
    "id": "ef:qualcomm.com:3098178",
    "title": "Engineer",
    "location": "Bangalore, India",
@@ -220,6 +313,24 @@
    "last_seen": "2026-12-21",
    "status": "open",
    "first_seen": "2026-11-12"
+  },
+  {
+   "id": "ef:qualcomm.com:3099399",
+   "title": "DSP Systems Engineer",
+   "location": "Hyderabad, Telangāna, India",
+   "url": "https://careers.qualcomm.com/careers/job/446722206529",
+   "posted": "2026-11-26",
+   "kind": "",
+   "_ref": 446722206529,
+   "type": "fulltime",
+   "company_id": "qualcomm",
+   "company": "Qualcomm",
+   "fits": {
+    "abhinav": "New grads"
+   },
+   "last_seen": "2026-12-21",
+   "status": "open",
+   "first_seen": "2026-11-26"
   },
   {
    "id": "ef:qualcomm.com:3098518",
@@ -241,13 +352,13 @@
    "first_seen": "2026-11-20"
   },
   {
-   "id": "ef:qualcomm.com:3086600",
-   "title": "Engineer - AI Orchestration (Windows)",
-   "location": "Bangalore, India",
-   "url": "https://careers.qualcomm.com/careers/job/446717035100",
-   "posted": "2026-03-03",
+   "id": "ef:qualcomm.com:3095910",
+   "title": "Camera Firmware Engineer",
+   "location": "Hyderabad, Telangāna, India",
+   "url": "https://careers.qualcomm.com/careers/job/446720858537",
+   "posted": "2026-12-01",
    "kind": "",
-   "_ref": 446717035100,
+   "_ref": 446720858537,
    "type": "fulltime",
    "company_id": "qualcomm",
    "company": "Qualcomm",
@@ -256,7 +367,25 @@
    },
    "last_seen": "2026-12-21",
    "status": "open",
-   "first_seen": "2026-10-15"
+   "first_seen": "2026-10-16"
+  },
+  {
+   "id": "ef:qualcomm.com:3096628",
+   "title": "Automotive Display Software Engineer",
+   "location": "Bangalore, India",
+   "url": "https://careers.qualcomm.com/careers/job/446721164775",
+   "posted": "2026-10-23",
+   "kind": "",
+   "_ref": 446721164775,
+   "type": "fulltime",
+   "company_id": "qualcomm",
+   "company": "Qualcomm",
+   "fits": {
+    "abhinav": "1 year"
+   },
+   "last_seen": "2026-12-21",
+   "status": "open",
+   "first_seen": "2026-10-23"
   },
   {
    "id": "ef:qualcomm.com:3099889",
@@ -295,13 +424,13 @@
    "first_seen": "2026-12-07"
   },
   {
-   "id": "ef:qualcomm.com:3096628",
-   "title": "Automotive Display Software Engineer",
-   "location": "Bangalore, India",
-   "url": "https://careers.qualcomm.com/careers/job/446721164775",
-   "posted": "2026-10-23",
+   "id": "ef:qualcomm.com:3100448",
+   "title": "Engineer -  Audio DSP",
+   "location": "Hyderabad, Telangāna, India",
+   "url": "https://careers.qualcomm.com/careers/job/446722629747",
+   "posted": "2026-12-14",
    "kind": "",
-   "_ref": 446721164775,
+   "_ref": 446722629747,
    "type": "fulltime",
    "company_id": "qualcomm",
    "company": "Qualcomm",
@@ -310,21 +439,22 @@
    },
    "last_seen": "2026-12-21",
    "status": "open",
-   "first_seen": "2026-10-23"
+   "first_seen": "2026-12-14"
   },
   {
-   "id": "ef:qualcomm.com:3095910",
-   "title": "Camera Firmware Engineer",
+   "id": "ef:qualcomm.com:3094022",
+   "title": "2027 Campus Hire_Engineer_SW",
    "location": "Hyderabad, Telangāna, India",
-   "url": "https://careers.qualcomm.com/careers/job/446720858537",
-   "posted": "2026-12-01",
+   "url": "https://careers.qualcomm.com/careers/job/446719783573",
+   "posted": "2026-09-09",
    "kind": "",
-   "_ref": 446720858537,
+   "_ref": 446719783573,
    "type": "fulltime",
    "company_id": "qualcomm",
    "company": "Qualcomm",
    "fits": {
-    "abhinav": "1 year"
+    "sudhanshu": "no experience level stated",
+    "abhinav": "no experience level stated"
    },
    "last_seen": "2026-12-21",
    "status": "open",
@@ -332,77 +462,22 @@
   },
   {
    "id": "ef:qualcomm.com:3099872",
-   "title": "Associate Engineer",
+   "title": "Associate Agentic Application Developer",
    "location": "Bangalore, India",
    "url": "https://careers.qualcomm.com/careers/job/446722449458",
-   "posted": "2026-12-03",
+   "posted": "2026-12-21",
    "kind": "",
    "_ref": 446722449458,
    "type": "fulltime",
    "company_id": "qualcomm",
    "company": "Qualcomm",
    "fits": {
+    "sudhanshu": "0 to 2 years",
     "abhinav": "0 to 2 years"
    },
    "last_seen": "2026-12-21",
    "status": "open",
    "first_seen": "2026-12-03"
-  },
-  {
-   "id": "ef:microsoft.com:200050103",
-   "title": "Software Engineer",
-   "location": "India, Telangana, Hyderabad",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393556978214",
-   "posted": "2026-12-10",
-   "kind": "",
-   "_ref": 1970393556978214,
-   "type": "fulltime",
-   "company_id": "microsoft",
-   "company": "Microsoft",
-   "fits": {
-    "sudhanshu": "early-career engineer",
-    "abhinav": "early-career engineer"
-   },
-   "last_seen": "2026-12-21",
-   "status": "open",
-   "first_seen": "2026-10-16"
-  },
-  {
-   "id": "ef:microsoft.com:200064597",
-   "title": "Software Engineering",
-   "location": "India, Multiple Locations, Multiple Locations",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557050388",
-   "posted": "2026-10-29",
-   "kind": "",
-   "_ref": 1970393557050388,
-   "type": "fulltime",
-   "company_id": "microsoft",
-   "company": "Microsoft",
-   "fits": {
-    "sudhanshu": "SWE, learn-under-guidance, 1+ yr preferred only",
-    "abhinav": "SWE, learn-under-guidance, 1+ yr preferred only"
-   },
-   "last_seen": "2026-12-21",
-   "status": "open",
-   "first_seen": "2026-10-29"
-  },
-  {
-   "id": "gh:stripe:8130876",
-   "title": "Software Engineer, New Grad",
-   "location": "Bangalore",
-   "url": "https://stripe.com/jobs/search?gh_jid=8130876",
-   "posted": "2026-12-15",
-   "kind": "",
-   "type": "fulltime",
-   "company_id": "stripe",
-   "company": "Stripe",
-   "fits": {
-    "sudhanshu": "New grad",
-    "abhinav": "New grad"
-   },
-   "last_seen": "2026-12-21",
-   "status": "open",
-   "first_seen": "2026-10-28"
   },
   {
    "id": "gh:alphagrepsecurities:7266949002",
@@ -441,25 +516,6 @@
    "first_seen": "2026-12-15"
   },
   {
-   "id": "ef:paypal.com:R0139149",
-   "title": "Machine Learning Engineer, Fraud (Crypto & Debit Card)",
-   "location": "Bangalore, Karnataka, India / Chennai, Tamil Nadu, India",
-   "url": "https://paypal.eightfold.ai/careers/job/274923516746",
-   "posted": "2026-11-20",
-   "kind": "",
-   "_ref": 274923516746,
-   "type": "fulltime",
-   "company_id": "paypal",
-   "company": "PayPal",
-   "fits": {
-    "sudhanshu": "1 year",
-    "abhinav": "1 year"
-   },
-   "last_seen": "2026-12-21",
-   "status": "open",
-   "first_seen": "2026-11-21"
-  },
-  {
    "id": "ef:paypal.com:R0139495",
    "title": "Software Engineer, iOS",
    "location": "Bangalore, Karnataka, India / Chennai, Tamil Nadu, India",
@@ -479,13 +535,13 @@
    "first_seen": "2026-12-18"
   },
   {
-   "id": "ef:paypal.com:R0139513",
-   "title": "Software Engineer",
-   "location": "Bangalore, Karnataka, India",
-   "url": "https://paypal.eightfold.ai/careers/job/274923982879",
-   "posted": "2026-12-18",
+   "id": "ef:paypal.com:R0139149",
+   "title": "Machine Learning Engineer, Fraud (Crypto & Debit Card)",
+   "location": "Bangalore, Karnataka, India / Chennai, Tamil Nadu, India",
+   "url": "https://paypal.eightfold.ai/careers/job/274923516746",
+   "posted": "2026-11-20",
    "kind": "",
-   "_ref": 274923982879,
+   "_ref": 274923516746,
    "type": "fulltime",
    "company_id": "paypal",
    "company": "PayPal",
@@ -495,7 +551,7 @@
    },
    "last_seen": "2026-12-21",
    "status": "open",
-   "first_seen": "2026-12-18"
+   "first_seen": "2026-11-21"
   },
   {
    "id": "ef:paypal.com:R0139456",
@@ -517,23 +573,23 @@
    "first_seen": "2026-12-10"
   },
   {
-   "id": "ohcm:oracle:352828",
-   "title": "Application Solution Developer 1",
-   "location": "BENGALURU, KARNATAKA, India",
-   "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352828",
-   "posted": "2026-12-16",
+   "id": "ef:paypal.com:R0139513",
+   "title": "Software Engineer",
+   "location": "Bangalore, Karnataka, India",
+   "url": "https://paypal.eightfold.ai/careers/job/274923982879",
+   "posted": "2026-12-18",
    "kind": "",
-   "_ref": "352828",
+   "_ref": 274923982879,
    "type": "fulltime",
-   "company_id": "oracle",
-   "company": "Oracle",
+   "company_id": "paypal",
+   "company": "PayPal",
    "fits": {
-    "sudhanshu": "Oracle IC1-style, close supervision, no years asked",
-    "abhinav": "Oracle IC1-style, close supervision, no years asked"
+    "sudhanshu": "1 year",
+    "abhinav": "1 year"
    },
    "last_seen": "2026-12-21",
    "status": "open",
-   "first_seen": "2026-12-05"
+   "first_seen": "2026-12-18"
   },
   {
    "id": "ohcm:oracle:352946",
@@ -663,24 +719,6 @@
    "first_seen": "2026-11-25"
   },
   {
-   "id": "google:142947946210435782",
-   "title": "Software Engineer, Security/Privacy",
-   "location": "Hyderabad, Telangana, India",
-   "url": "https://www.google.com/about/careers/applications/jobs/results/142947946210435782-software-engineer-security-privacy",
-   "posted": "2026-12-11",
-   "kind": "",
-   "early": true,
-   "type": "fulltime",
-   "company_id": "google",
-   "company": "Google",
-   "fits": {
-    "abhinav": "1 year"
-   },
-   "last_seen": "2026-12-21",
-   "status": "open",
-   "first_seen": "2026-12-11"
-  },
-  {
    "id": "amazon:10623018",
    "title": "Software Dev Engineer I, Amazon University Talent Acquisition",
    "location": "Bengaluru, Karnataka, IND",
@@ -715,6 +753,57 @@
    "last_seen": "2026-12-21",
    "status": "open",
    "first_seen": "2026-11-25"
+  },
+  {
+   "id": "amazon:10634023",
+   "title": "System Development Engineer, Amazon Global Logistics",
+   "location": "Hyderabad, Telangana, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10634023/system-development-engineer-amazon-global-logistics",
+   "posted": "December 21, 2026",
+   "kind": "full-time",
+   "type": "fulltime",
+   "company_id": "amazon",
+   "company": "Amazon",
+   "fits": {
+    "abhinav": "1 year"
+   },
+   "last_seen": "2026-12-21",
+   "status": "open",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "amazon:10634024",
+   "title": "System Development Engineer, Amazon Global Logistics",
+   "location": "Hyderabad, Telangana, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10634024/system-development-engineer-amazon-global-logistics",
+   "posted": "December 21, 2026",
+   "kind": "full-time",
+   "type": "fulltime",
+   "company_id": "amazon",
+   "company": "Amazon",
+   "fits": {
+    "abhinav": "1 year"
+   },
+   "last_seen": "2026-12-21",
+   "status": "open",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "amazon:10634025",
+   "title": "System Development Engineer, Amazon Global Logistics",
+   "location": "Hyderabad, Telangana, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10634025/system-development-engineer-amazon-global-logistics",
+   "posted": "December 21, 2026",
+   "kind": "full-time",
+   "type": "fulltime",
+   "company_id": "amazon",
+   "company": "Amazon",
+   "fits": {
+    "abhinav": "1 year"
+   },
+   "last_seen": "2026-12-21",
+   "status": "open",
+   "first_seen": "2026-12-21"
   },
   {
    "id": "amazon:10616535",
@@ -985,24 +1074,6 @@
    "first_seen": "2026-12-18"
   },
   {
-   "id": "ibm:149979",
-   "title": "Associate System Engineer",
-   "location": "Bangalore, IN",
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=149979",
-   "posted": "",
-   "kind": "",
-   "early": true,
-   "type": "fulltime",
-   "company_id": "ibm",
-   "company": "IBM",
-   "fits": {
-    "abhinav": "no experience level stated"
-   },
-   "last_seen": "2026-12-21",
-   "status": "open",
-   "first_seen": "2026-12-18"
-  },
-  {
    "id": "ashby:plane:188f905e-3f6f-4569-9a32-d8ec48dfe656",
    "title": "Software Engineer, Backend (Node.js)",
    "location": "India",
@@ -1110,9 +1181,42 @@
    "first_seen": "2026-10-16"
   }
  ],
- "review": [],
+ "review": [
+  {
+   "id": "ef:qualcomm.com:3100513",
+   "title": "Engineer Graphics SW kernel developer",
+   "location": "Hyderabad, Telangāna, India",
+   "url": "https://careers.qualcomm.com/careers/job/446722664421",
+   "posted": "2026-12-21",
+   "kind": "",
+   "_ref": 446722664421,
+   "company_id": "qualcomm",
+   "company": "Qualcomm"
+  },
+  {
+   "id": "lever:Sprinto:83ef80b1-c6ef-40fa-960c-0939fbab72de",
+   "title": "Forward Deployment Engineer",
+   "location": "Bengaluru",
+   "url": "https://jobs.lever.co/Sprinto/83ef80b1-c6ef-40fa-960c-0939fbab72de",
+   "posted": "2026-12-21",
+   "kind": "Remote",
+   "company_id": "sprinto",
+   "company": "Sprinto"
+  },
+  {
+   "id": "sr:ixigo:744000168169259",
+   "title": "Backend Engineer (Java / .NET)",
+   "location": "Bangalore, India",
+   "url": "https://jobs.smartrecruiters.com/ixigo/744000168169259",
+   "posted": "2026-12-21",
+   "kind": "Full-time",
+   "company_id": "ixigo",
+   "company": "ixigo"
+  }
+ ],
  "errors": {
   "nvidia": "Cloudflare challenge (curl): Workday paused for the rest of this run https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs",
+  "microsoft": "HTTP 429 https://apply.careers.microsoft.com/api/pcsx/search?domain=microsoft.com&query=associate&location=India&start=0",
   "rippling": "HTTP 403 https://ats.rippling.com/api/v2/board/rippling/jobs?page=0",
   "adobe": "Cloudflare challenge (curl): Workday paused for the rest of this run https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs",
   "salesforce": "Cloudflare challenge (curl): Workday paused for the rest of this run https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/jobs",
