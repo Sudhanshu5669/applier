@@ -1281,3 +1281,8 @@ Scan: PayPal SWE and Qualcomm Associate Engineer added to Live (they were missin
 - Workday PAUSED after 1 curl request (Cloudflare challenge); 66 boards skipped, not rerun. Other errors: microsoft HTTP 429, rippling HTTP 403, amd URLError, thoughtworks Greenhouse 404 (stale slug). 70 errors in all.
 - Scan: 3 new (Amazon System Development Engineer, Global Logistics x3, Abhinav only; Live rows 434-436), 4 gone (Stripe New Grad row 395, Oracle Application Solution Developer 1 row 394, Google SWE Security/Privacy row 411 set Closed; IBM Associate System Engineer has no row). Review list: Qualcomm GPU kernel driver, Sprinto Forward Deployment, ixigo Backend (2-3 yrs) rejected.
 - Inbox: 6 threads, all already handled, no updates; no prep notes. Digest sent (1 role: Qualcomm Associate Agentic Application Developer; the other 5 roles were already applied, excluded by hand). Hackathons/news and web_checks skipped (evening run).
+
+## 2026-12-21 (Naukri applying, Sudhanshu's machine)
+- Applied via Naukri (Pune, remote, Bengaluru, Mumbai, Gurugram, Noida searched; experience=0): 4 applications (Inquis Research Labs, Sataware Technologies, Amlgo Labs via its own careers form, Ivy Homes). About 12 skipped or held: most fresher listings want a finished degree, a 2022-2026 batch, or sit below the pay floors.
+- Board notes for Naukri added to `.claude/skills/apply/boards.md`: chat-style apply panel, type-then-Save (Enter can send a truncated answer), `fetch()` of job pages is blocked, "Apply on company site" opens the employer's form in a new tab.
+- Naukri profile filled to about half; DOB, class X/XII and languages still needed from the person.

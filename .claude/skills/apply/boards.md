@@ -634,3 +634,10 @@ General:
   bottom and untick Follow before submitting.
 - Easy Apply keywords that returned real software roles: "software engineer intern", "backend developer intern", "software developer
   fresher", "AI engineer intern". After those four the results were already applied to or off-profile.
+
+## Naukri (naukri.com, Naukri Campus profile)
+- Job pages load in the SPA; `fetch()` of a job URL from the page returns a bot-check stub, so open each posting (navigate) and read `[class*="dang-inner-html"]` for the description. Search result cards: `.srp-jobtuple-wrapper` with `a.title`, `.comp-name`, `.exp-wrap`, `.sal-wrap`, `.loc-wrap`. The javascript tool refuses output containing URL query strings.
+- Search URLs that work: `/software-engineer-jobs-in-pune?experience=0&jobAge=7`, remote: `/software-engineer-jobs?experience=0&wfhType=2&jobAge=7`. "0-3 Yrs" is only the range's lower bound; read the posting. Most fresher listings want a finished degree, a 2022-2026 pass-out year, or are consultancies; very few pass the 0-year/not-yet-graduated rules.
+- Apply button opens a recruiter chat panel on the right: single-choice questions (tick one, then Save) and free-text questions. Free-text answers: type the whole text, then click Save (do not press Enter mid-typing: Enter sent a 99-character prefix once). Opinion/curiosity questions have a "Skip this question" link. The pencil beside an answer reopens that question. Success page title is "Apply Confirmation".
+- Applying uses the resume stored on the profile (Resume section, "Update resume"), not a per-job upload.
+- Profile form "All about you" (name, gender, DOB, hometown) cannot be saved until DOB is filled.
