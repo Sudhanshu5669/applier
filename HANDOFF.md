@@ -1300,4 +1300,4 @@ Scan: PayPal SWE and Qualcomm Associate Engineer added to Live (they were missin
 - Applied lists read from the Live tab saved to a file and filtered with Python (no helper formulas needed). Detached HEAD: push with `git push origin HEAD:main`.
 
 ## 2026-12-22 /apply (Sudhanshu's machine)
-- 1 applied: PayPal Machine Learning, AI Intern R0139940 (Eightfold), from a link; the scanner had no row for it. Eightfold PayPal form notes added to boards.md (India block, phone code list, Today button).
+- 1 applied: PayPal Machine Learning, AI Intern R0139940 (Eightfold), from a link; Live row 444 (added by the 18:00 watcher after the submit) marked Applied by = Sudhanshu. Eightfold PayPal form notes added to boards.md (India block, phone code list, Today button).
