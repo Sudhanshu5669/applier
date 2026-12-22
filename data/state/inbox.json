@@ -190,7 +190,8 @@
    "1a294653688b5689": "1a294653688b5689",
    "1a29581c8bc04deb": "1a29581c8bc04deb",
    "1a29486ecedab6be": "1a29486ecedab6be",
-   "1a294863467593cf": "1a294863467593cf"
+   "1a294863467593cf": "1a294863467593cf",
+   "1a29b184112cc2cf": "1a29b184112cc2cf"
   },
   "messages": {
    "1a18325c5b27d4ed": {
@@ -2424,8 +2425,20 @@
     "detail": "via Wellfound",
     "emailed": true,
     "prepped": false
+   },
+   "1a29b184112cc2cf": {
+    "thread": "1a29b184112cc2cf",
+    "date": "2026-12-22",
+    "company": "Inquis Research Labs",
+    "role": "Forward Deployed Software Engineer",
+    "job_id": null,
+    "stage": "applied",
+    "due": null,
+    "detail": "Naukri application confirmation",
+    "emailed": true,
+    "prepped": false
    }
   },
-  "checked": "2026-12-21"
+  "checked": "2026-12-22"
  }
 }

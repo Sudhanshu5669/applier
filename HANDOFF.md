@@ -1286,3 +1286,9 @@ Scan: PayPal SWE and Qualcomm Associate Engineer added to Live (they were missin
 - Applied via Naukri (Pune, remote, Bengaluru, Mumbai, Gurugram, Noida searched; experience=0): 4 applications (Inquis Research Labs, Sataware Technologies, Amlgo Labs via its own careers form, Ivy Homes). About 12 skipped or held: most fresher listings want a finished degree, a 2022-2026 batch, or sit below the pay floors.
 - Board notes for Naukri added to `.claude/skills/apply/boards.md`: chat-style apply panel, type-then-Save (Enter can send a truncated answer), `fetch()` of job pages is blocked, "Apply on company site" opens the employer's form in a new tab.
 - Naukri profile filled to about half; DOB, class X/XII and languages still needed from the person.
+
+## 2026-12-22 (08:00 IST watcher run) - Workday worked
+- **Workday scan worked**: 66 boards, 376 requests via curl, no Cloudflare pause (the first scan took ~45 min in the background). Errors: rippling HTTP 403, amd URLError, thoughtworks Greenhouse 404 (stale slug). Second scan.py cheap.
+- Scan: 3 new (Philips Apprentice Software Intern and Motorola AI Native Experience Design Intern fit Sudhanshu + Abhinav; Zebra Data engineer 1 already in Sheet) plus Visa SW Engineer (6-24 months) approved from review; Live rows 437-439 added. 10 set Closed (Live rows 208, 284, 290, 299, 346, 358, 423, 425, 430, 432), 13 Changelog rows. Review list: 16 rejected (NVIDIA x3, Cisco x4, Target x2, HPE x3, Morgan Stanley, Bosch, Motorola designer, State Street), Visa ok.
+- Inbox: Naukri applications (Inquis Research Labs) recorded as applied; Amex SWE I rejection, Wellfound x2, HackerRank and Workable mails already handled. No prep notes. Digest sent (3 roles, 1 confirmation, 1 priority hackathon BharatCode, 6 hackathons; news: only aggregator/old results). Yamaha: WebSearch found only old listings. web_checks not rotated.
+- Applied lists via temporary TEXTJOIN formulas in Changelog!H1:H2 (cleared).
