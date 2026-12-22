@@ -8602,5 +8602,29 @@
 "wd:citi:261014111|2027": [
 "reject",
 "asks for 3+ years"
+],
+"amazon:10634198|2027": [
+"reject",
+"asks for 5+ years"
+],
+"amazon:10632080|2027": [
+"reject",
+"asks for 3+ years"
+],
+"sr:TheNielsenCompany:3743990017579186|2027": [
+"reject",
+"asks for 3+ years"
+],
+"ef:paypal.com:R0139940|2027": [
+"unclear",
+"no experience level stated"
+],
+"ef:paypal.com:R0139912|2027": [
+"unclear",
+"no experience level stated"
+],
+"ef:paypal.com:R0139595|2027": [
+"ok",
+"1 year"
 ]
 }
