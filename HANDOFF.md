@@ -1298,3 +1298,6 @@ Scan: PayPal SWE and Qualcomm Associate Engineer added to Live (they were missin
 - Scan: 3 new (PayPal ML/AI Intern and Software Engineer Back End fit Sudhanshu + Abhinav; PayPal Cyber Security Intern Abhinav only); 5 gone. Sheet: Live rows 440-445 added (those 3 plus 3 Cisco roles from 8 Dec that had no row: Cloud Engineer x2, Software Engineer 2032521), 6 set Closed (rows 59, 85, 86, 372, 398, 433), 12 Changelog rows. Review list empty.
 - Inbox: 7 threads, 1 new (Naukri marketing alert, handled); no updates, no prep notes. Digest sent (2 PayPal roles). Hackathons/news and web_checks skipped (evening run).
 - Applied lists read from the Live tab saved to a file and filtered with Python (no helper formulas needed). Detached HEAD: push with `git push origin HEAD:main`.
+
+## 2026-12-22 /apply (Sudhanshu's machine)
+- 1 applied: PayPal Machine Learning, AI Intern R0139940 (Eightfold), from a link; the scanner had no row for it. Eightfold PayPal form notes added to boards.md (India block, phone code list, Today button).

@@ -641,3 +641,9 @@ General:
 - Apply button opens a recruiter chat panel on the right: single-choice questions (tick one, then Save) and free-text questions. Free-text answers: type the whole text, then click Save (do not press Enter mid-typing: Enter sent a 99-character prefix once). Opinion/curiosity questions have a "Skip this question" link. The pencil beside an answer reopens that question. Success page title is "Apply Confirmation".
 - Applying uses the resume stored on the profile (Resume section, "Update resume"), not a per-job upload.
 - Profile form "All about you" (name, gender, DOB, hometown) cannot be saved until DOB is filled.
+
+## PayPal Eightfold (2026-12-22, ML/AI Intern R0139940)
+- `/careers/apply?pid=<id>` is one long page, no sign-in. Upload the resume to the hidden file input first; the "Data Privacy Agreement" popup then needs "I Agree" (needed to process the application). The parse fills first/last name and email but not the phone (type 10 digits in the top Phone box).
+- Picking Country = India reveals Legal Name (Given/Family required, Local names optional), Address Line 1, City, Postal Code, then Country Phone Code (typing "India" lists British Indian Ocean Territory first: click "India (+91)"), Phone Device Type (Landline/Mobile) and a second Phone Number box (10 digits, no code).
+- Dropdown options open below the box: Yes/No sit about +47 and +91 px under it. Gender has Female/Male/Non binary/Not declared; the disability radio has "I DON'T WISH TO ANSWER (India)". Declaration date: the picker's "Today" button. Two required boxes at the end (privacy statement, NDA). Submit greys out ~10 s, then `/careers/apply/success` shows "Thank you for your application".
+- Screenshots mask the values typed into name/address fields; read them back with `javascript_tool` only as lengths, or trust `form_input`.
