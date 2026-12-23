@@ -8670,5 +8670,17 @@
 "wd:ebay:R0078098|2027": [
 "reject",
 "asks for 4+ years"
+],
+"google:88935756050899654|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:TheNielsenCompany:3743990017600916|2027": [
+"unclear",
+"no experience level stated"
+],
+"sr:boschgroup:744000168678530|2027": [
+"reject",
+"asks for 3+ years"
 ]
 }

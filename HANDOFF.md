@@ -1307,3 +1307,9 @@ Scan: PayPal SWE and Qualcomm Associate Engineer added to Live (they were missin
 - Scan: 1 new (PayPal Software Engineer R0139731, Chennai, fits Sudhanshu + Abhinav; Live row 446), 3 gone (Cisco Data Engineer row 371, Cisco Software Engineer row 386, Philips Apprentice Software Intern row 438 set Closed). Review list: S&P Software Engineer (needs Impact Graduate rotation), Lowe's Software Engineer (2+ yrs), Equifax Data Engineer (2+ yrs) rejected.
 - Inbox: Wellfound confirmations Neubizz, Save8, ExtraCompass recorded (not in Sheet); HackerRank Orchestrate Feb'27 and Naukri marketing ignored; Amex rejection and others already handled. No prep notes. Digest sent (1 role, 3 confirmations, 1 priority hackathon Orchestrate Feb'27, 4 hackathons, 1 news: Business Today layoffs roundup). Yamaha: WebSearch found only old listings. web_checks not rotated (WebFetch unavailable).
 - Applied-by list via temporary TEXTJOIN formulas in Changelog!H1:H2 (cleared).
+
+## 2026-12-23 (18:00 IST watcher run) - Workday paused by Cloudflare
+- **Workday PAUSED**: curl hit a Cloudflare challenge after 53 requests; 57 Workday boards skipped (rest of the run not retried on purpose). Other errors: Rippling HTTP 403, AMD URLError, Thoughtworks Greenhouse 404 (board gone; fix or remove its `ats`).
+- Scan: 2 new (Google Data and AI Engineer added to Live row 447, fits Sudhanshu + Abhinav; IBM Associate System Engineer already in Backup), 2 closed (PayPal ML Engineer Fraud row 328, PayPal Software Engineer Android row 410 set Closed). Nielsen Android Engineer MTS 2/3 rejected. Second scan.py skipped.
+- Inbox: 12 threads, 1 new (Naukri marketing, handled); no status changes, no prep notes. Digest sent (Google role). Hackathons/news and web_checks skipped (evening run).
+- Applied-ids built with a temporary TEXTJOIN formula in Changelog!H1:H2 (cleared). Detached HEAD: push with `git push origin HEAD:main`.
