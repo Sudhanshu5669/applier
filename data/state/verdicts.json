@@ -8626,5 +8626,49 @@
 "ef:paypal.com:R0139595|2027": [
 "ok",
 "1 year"
+],
+"wd:intel:JR0290143|2027": [
+"reject",
+"asks for 5+ years"
+],
+"amazon:10635427|2027": [
+"reject",
+"asks for 3+ years"
+],
+"amazon:10635429|2027": [
+"reject",
+"asks for 3+ years"
+],
+"wd:intel:JR0290144|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:intel:JR0290225|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:spgi:333144|2027": [
+"unclear",
+"no experience level stated"
+],
+"ef:paypal.com:R0139731|2027": [
+"ok",
+"1 year"
+],
+"wd:spgi:333283|2027": [
+"reject",
+"asks for 3+ years"
+],
+"wd:equifax:J00180141|2027": [
+"unclear",
+"asks for 2+ years but says it can be waived"
+],
+"wd:lowes:JR-02733400|2027": [
+"unclear",
+"asks for 2+ years but says it can be waived"
+],
+"wd:ebay:R0078098|2027": [
+"reject",
+"asks for 4+ years"
 ]
 }

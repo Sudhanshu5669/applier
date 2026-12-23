@@ -3414,5 +3414,20 @@
   "verdict": "reject",
   "why": "SME data and cloud",
   "date": "2026-12-22"
+ },
+ "wd:spgi:333144": {
+  "verdict": "reject",
+  "why": "needs completed Impact Graduate rotation, grade 08",
+  "date": "2026-12-23"
+ },
+ "wd:lowes:JR-02733400": {
+  "verdict": "reject",
+  "why": "2+ yrs required",
+  "date": "2026-12-23"
+ },
+ "wd:equifax:J00180141": {
+  "verdict": "reject",
+  "why": "2+ yrs required",
+  "date": "2026-12-23"
  }
 }

@@ -192,7 +192,12 @@
    "1a29486ecedab6be": "1a29486ecedab6be",
    "1a294863467593cf": "1a294863467593cf",
    "1a29b184112cc2cf": "1a29b184112cc2cf",
-   "1a29ce2d873116e1": "1a29ce2d873116e1"
+   "1a29ce2d873116e1": "1a29ce2d873116e1",
+   "1a29e5083ee33fbd": "1a29e5083ee33fbd",
+   "1a29f612af40eba4": "1a29f612af40eba4",
+   "1a29fe776d05df14": "1a29fe776d05df14",
+   "1a29fe6b5e5dac9b": "1a29fe6b5e5dac9b",
+   "1a29fe3da0d74b9a": "1a29fe3da0d74b9a"
   },
   "messages": {
    "1a18325c5b27d4ed": {
@@ -2438,8 +2443,68 @@
     "detail": "Naukri application confirmation",
     "emailed": true,
     "prepped": false
+   },
+   "1a29fe776d05df14": {
+    "thread": "1a29fe776d05df14",
+    "date": "2026-12-23",
+    "company": "Neubizz",
+    "role": "Software Engineer (0-4 years)",
+    "job_id": null,
+    "stage": "applied",
+    "due": null,
+    "detail": "Wellfound application",
+    "emailed": true,
+    "prepped": false
+   },
+   "1a29fe6b5e5dac9b": {
+    "thread": "1a29fe6b5e5dac9b",
+    "date": "2026-12-23",
+    "company": "Save8",
+    "role": "AI Engineer",
+    "job_id": null,
+    "stage": "applied",
+    "due": null,
+    "detail": "Wellfound application",
+    "emailed": true,
+    "prepped": false
+   },
+   "1a29fe3da0d74b9a": {
+    "thread": "1a29fe3da0d74b9a",
+    "date": "2026-12-23",
+    "company": "ExtraCompass",
+    "role": "AI Engineering Intern - Generative AI & Intelligent Automation",
+    "job_id": null,
+    "stage": "applied",
+    "due": null,
+    "detail": "Wellfound application",
+    "emailed": true,
+    "prepped": false
+   },
+   "1a29e5083ee33fbd": {
+    "thread": "1a29e5083ee33fbd",
+    "date": "2026-12-22",
+    "company": "HackerRank",
+    "role": null,
+    "job_id": null,
+    "stage": "ignore",
+    "due": null,
+    "detail": "marketing",
+    "emailed": false,
+    "prepped": false
+   },
+   "1a29f612af40eba4": {
+    "thread": "1a29f612af40eba4",
+    "date": "2026-12-23",
+    "company": "Naukri",
+    "role": null,
+    "job_id": null,
+    "stage": "ignore",
+    "due": null,
+    "detail": "marketing",
+    "emailed": false,
+    "prepped": false
    }
   },
-  "checked": "2026-12-22"
+  "checked": "2026-12-23"
  }
 }
