@@ -198,7 +198,9 @@
    "1a29fe776d05df14": "1a29fe776d05df14",
    "1a29fe6b5e5dac9b": "1a29fe6b5e5dac9b",
    "1a29fe3da0d74b9a": "1a29fe3da0d74b9a",
-   "1a2a20b0d4f14fbd": "1a2a20b0d4f14fbd"
+   "1a2a20b0d4f14fbd": "1a2a20b0d4f14fbd",
+   "1a2a50f1bb7fc4fc": "1a2a50f1bb7fc4fc",
+   "1a2a1b85e764be8a": "1a2a1b85e764be8a"
   },
   "messages": {
    "1a18325c5b27d4ed": {
@@ -2504,8 +2506,32 @@
     "detail": "marketing",
     "emailed": false,
     "prepped": false
+   },
+   "1a2a1b85e764be8a": {
+    "thread": "1a2a1b85e764be8a",
+    "date": "2026-12-23",
+    "company": "Stripe",
+    "role": "Software Engineer, Intern",
+    "job_id": "gh:stripe:8031833",
+    "stage": "rejected",
+    "due": null,
+    "detail": "declined after review",
+    "emailed": true,
+    "prepped": false
+   },
+   "1a2a50f1bb7fc4fc": {
+    "thread": "1a2a50f1bb7fc4fc",
+    "date": "2026-12-24",
+    "company": "Naukri",
+    "role": "7 applications sent 23 Dec",
+    "job_id": null,
+    "stage": "other",
+    "due": null,
+    "detail": "Naukri applications digest",
+    "emailed": false,
+    "prepped": false
    }
   },
-  "checked": "2026-12-23"
+  "checked": "2026-12-24"
  }
 }

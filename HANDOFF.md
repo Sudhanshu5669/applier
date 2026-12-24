@@ -1313,3 +1313,9 @@ Scan: PayPal SWE and Qualcomm Associate Engineer added to Live (they were missin
 - Scan: 2 new (Google Data and AI Engineer added to Live row 447, fits Sudhanshu + Abhinav; IBM Associate System Engineer already in Backup), 2 closed (PayPal ML Engineer Fraud row 328, PayPal Software Engineer Android row 410 set Closed). Nielsen Android Engineer MTS 2/3 rejected. Second scan.py skipped.
 - Inbox: 12 threads, 1 new (Naukri marketing, handled); no status changes, no prep notes. Digest sent (Google role). Hackathons/news and web_checks skipped (evening run).
 - Applied-ids built with a temporary TEXTJOIN formula in Changelog!H1:H2 (cleared). Detached HEAD: push with `git push origin HEAD:main`.
+
+## 2026-12-24 (08:00 IST watcher run) - Workday worked
+- **Workday scan worked**: 66 boards, 348 requests via curl, no pause (first scan ~38 min in the background). Other errors: Rippling HTTP 403, AMD URLError, Thoughtworks Greenhouse 404 (stale slug); Microsoft 429 and JPMorgan 302 on the rescan.
+- Scan: 2 new (Google API Management Engineer, Abhinav only; PayPal Software Engineer R0139641 fits Sudhanshu + Abhinav; Live rows 448-449), 6 set Closed (Cisco SE row 345, Amex Data Engineer I 402, Amex AI Engineer I 422, PTC Python x2 426-427, PayPal Back End 445), 7 Changelog rows. Review list: 9 rejected (Cisco security x2, Intel ServiceNow, eBay physical security, BlackRock x2, State Street, Citi Java x2).
+- Inbox: Stripe SE Intern rejected (Live S7 = "Rejected 23 Dec"); Naukri digest recorded as other; rest already handled. No prep notes. Digest sent (1 role, Stripe rejection, 1 online hackathon; other Devfolio picks were in-person college events, dropped; news: only aggregator/old results). Yamaha: WebSearch found only old listings. web_checks not rotated.
+- Slip fixed: I cleared Live!H1 (Location header) by mistake and restored it right away. Applied lists via temporary TEXTJOIN in Changelog!H1:H2 (cleared).

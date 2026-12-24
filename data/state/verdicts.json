@@ -8682,5 +8682,69 @@
 "sr:boschgroup:744000168678530|2027": [
 "reject",
 "asks for 3+ years"
+],
+"google:137868421533442758|2027": [
+"unclear",
+"no experience level stated"
+],
+"ef:paypal.com:R0139641|2027": [
+"ok",
+"1 year"
+],
+"wd:cisco:2033063|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:cisco:2033062|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:intel:JR0290379|2027": [
+"reject",
+"asks for 8+ years"
+],
+"wd:intel:JR0290337|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:intel:JR0290378|2027": [
+"unclear",
+"asks for 10+ years but says it can be waived"
+],
+"wd:ebay:R0077741|2027": [
+"unclear",
+"asks for 8+ years but says it can be waived"
+],
+"wd:blackrock:R267635|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:blackrock:R267637|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:statestreet:R-801499|2027": [
+"reject",
+"asks for 11+ years"
+],
+"wd:statestreet:R-801556|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:citi:261000884|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:citi:261016736|2027": [
+"unclear",
+"asks for 4+ years but says it can be waived"
+],
+"wd:citi:261016737|2027": [
+"unclear",
+"asks for 4+ years but says it can be waived"
+],
+"ef:qualcomm.com:3100698|2027": [
+"reject",
+"asks for 5+ years"
 ]
 }

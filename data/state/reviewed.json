@@ -41,7 +41,7 @@
  },
  "ef:qualcomm.com:3088862": {
   "verdict": "ok",
-  "why": "1–3 years",
+  "why": "1\u20133 years",
   "date": "2026-10-16"
  },
  "ef:microsoft.com:200062074": {
@@ -201,7 +201,7 @@
  },
  "gh:observeai:5432596008": {
   "verdict": "ok",
-  "why": "1–5 years",
+  "why": "1\u20135 years",
   "date": "2026-10-16"
  },
  "sr:interviewbit:108121718": {
@@ -231,7 +231,7 @@
  },
  "lever:mindtickle:d62b36db-b088-48c7-a606-4ed458e30208": {
   "verdict": "ok",
-  "why": "1–3 years",
+  "why": "1\u20133 years",
   "date": "2026-10-16"
  },
  "sr:unacademy:743999672726735": {
@@ -301,7 +301,7 @@
  },
  "ashby:Meraki-Labs:958edd0a-edca-4da9-b65e-2aac4c6564fe": {
   "verdict": "ok",
-  "why": "1–5 years; internships and projects count",
+  "why": "1\u20135 years; internships and projects count",
   "date": "2026-10-16"
  },
  "ashby:Meraki-Labs:a4cf68d9-40c1-43f8-84cd-7ec262fc1bd6": {
@@ -3434,5 +3434,50 @@
   "verdict": "reject",
   "why": "MTS 2/3, senior engineering depth, no entry signal",
   "date": "2026-12-23"
+ },
+ "wd:cisco:2033063": {
+  "verdict": "reject",
+  "why": "security title",
+  "date": "2026-12-24"
+ },
+ "wd:cisco:2033062": {
+  "verdict": "reject",
+  "why": "security title",
+  "date": "2026-12-24"
+ },
+ "wd:intel:JR0290378": {
+  "verdict": "reject",
+  "why": "ServiceNow enterprise app, not SDE",
+  "date": "2026-12-24"
+ },
+ "wd:ebay:R0077741": {
+  "verdict": "reject",
+  "why": "physical security",
+  "date": "2026-12-24"
+ },
+ "wd:blackrock:R267635": {
+  "verdict": "reject",
+  "why": "demonstrated platform-engineering experience, no entry signal",
+  "date": "2026-12-24"
+ },
+ "wd:blackrock:R267637": {
+  "verdict": "reject",
+  "why": "optimization/quant experience required, no entry signal",
+  "date": "2026-12-24"
+ },
+ "wd:statestreet:R-801556": {
+  "verdict": "reject",
+  "why": "data engineer officer grade",
+  "date": "2026-12-24"
+ },
+ "wd:citi:261016736": {
+  "verdict": "reject",
+  "why": "4+ yrs",
+  "date": "2026-12-24"
+ },
+ "wd:citi:261016737": {
+  "verdict": "reject",
+  "why": "4+ yrs Java",
+  "date": "2026-12-24"
  }
 }
