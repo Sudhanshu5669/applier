@@ -200,7 +200,9 @@
    "1a29fe3da0d74b9a": "1a29fe3da0d74b9a",
    "1a2a20b0d4f14fbd": "1a2a20b0d4f14fbd",
    "1a2a50f1bb7fc4fc": "1a2a50f1bb7fc4fc",
-   "1a2a1b85e764be8a": "1a2a1b85e764be8a"
+   "1a2a1b85e764be8a": "1a2a1b85e764be8a",
+   "1a2a6bbec7bf3413": "1a2a6bbec7bf3413",
+   "1a2a695c059c367c": "1a2a695c059c367c"
   },
   "messages": {
    "1a18325c5b27d4ed": {
@@ -2529,6 +2531,30 @@
     "due": null,
     "detail": "Naukri applications digest",
     "emailed": false,
+    "prepped": false
+   },
+   "1a2a6bbec7bf3413": {
+    "thread": "1a2a6bbec7bf3413",
+    "date": "2026-12-24",
+    "company": "Rubrik",
+    "role": "Software Engineer (UI) - Winter Intern",
+    "job_id": "gh:rubrik:8413157",
+    "stage": "rejected",
+    "due": null,
+    "detail": "decision email",
+    "emailed": true,
+    "prepped": false
+   },
+   "1a2a695c059c367c": {
+    "thread": "1a2a695c059c367c",
+    "date": "2026-12-24",
+    "company": "Mastercard",
+    "role": "Software Engineer I",
+    "job_id": "wd:mastercard:R-294544",
+    "stage": "closed",
+    "due": null,
+    "detail": "role filled",
+    "emailed": true,
     "prepped": false
    }
   },
