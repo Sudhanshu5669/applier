@@ -8750,5 +8750,25 @@
 "sr:ixigo:744000168853789|2027": [
 "reject",
 "asks for 2+ years"
+],
+"wd:cisco:2015029|2027": [
+"reject",
+"asks for 2+ years"
+],
+"wd:cisco:2034672|2027": [
+"ok",
+"1 year"
+],
+"wd:cisco:2034667|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:fmr:2139972|2027": [
+"reject",
+"asks for 3+ years"
+],
+"wd:citi:26998653|2027": [
+"reject",
+"asks for 5+ years"
 ]
 }
