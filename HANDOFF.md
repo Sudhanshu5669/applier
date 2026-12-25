@@ -1336,3 +1336,9 @@ Scan: PayPal SWE and Qualcomm Associate Engineer added to Live (they were missin
   Cisco Software Engineer 2034672 (Live 451; 1-4 years with a bachelor's). 1 reopened: Mastercard Software Engineer R-290463 (Live 166, closed
   since 21 Oct). 0 closed. 3 Changelog rows.
 - No inbox, digest or web checks. `last_scan.json` holds Workday results only until the next full scan.
+
+## 2026-12-25 (08:00 IST watcher run) - Workday worked
+- **Workday scan worked**: 66 boards, 326 requests via curl, no pause (~37 min in the background; log is empty until it ends). Errors: Rippling HTTP 403, JPMorgan HTTP 302, AMD URLError, Thoughtworks Greenhouse 404 (stale slug).
+- Scan: 0 new, 2 gone (Mastercard Software Engineer R-290463 Live 166 and Motorola AI Native Experience Design Intern Live 437 set Closed). Review list: Microsoft Software Engineering IC4 rejected (4+ yrs). No rows added.
+- Inbox: 11 threads, all already handled, no updates; no prep notes. Digest sent (2 Cisco roles, 2 hackathons: Honda SOZO, CrackleHacks). News: only aggregator/old results, none picked. Yamaha: WebSearch found only old listings. web_checks not rotated.
+- Applied-by list read from the saved Live read (E and N columns) with Python.

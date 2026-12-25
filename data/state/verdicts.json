@@ -8770,5 +8770,17 @@
 "wd:citi:26998653|2027": [
 "reject",
 "asks for 5+ years"
+],
+"amazon:10615120|2027": [
+"reject",
+"asks for 3+ years"
+],
+"ohcm:oracle:354696|2027": [
+"reject",
+"asks for 6+ years"
+],
+"ef:microsoft.com:200071085|2027": [
+"unclear",
+"asks for 8+ years but says it can be waived"
 ]
 }
