@@ -1342,3 +1342,8 @@ Scan: PayPal SWE and Qualcomm Associate Engineer added to Live (they were missin
 - Scan: 0 new, 2 gone (Mastercard Software Engineer R-290463 Live 166 and Motorola AI Native Experience Design Intern Live 437 set Closed). Review list: Microsoft Software Engineering IC4 rejected (4+ yrs). No rows added.
 - Inbox: 11 threads, all already handled, no updates; no prep notes. Digest sent (2 Cisco roles, 2 hackathons: Honda SOZO, CrackleHacks). News: only aggregator/old results, none picked. Yamaha: WebSearch found only old listings. web_checks not rotated.
 - Applied-by list read from the saved Live read (E and N columns) with Python.
+
+## 2026-12-25 (18:00 IST watcher run) - Workday paused by Cloudflare
+- **Workday PAUSED after 12 curl requests (Cloudflare challenge)**; 66 Workday boards skipped, not rerun. Other errors: Microsoft HTTP 429, Rippling HTTP 403, JPMorgan HTTP 302, AMD URLError, Thoughtworks Greenhouse 404 (stale slug).
+- Scan: 0 new, 2 closed (Amex Data Engineer I Live 431 and PayPal Software Engineer R0139641 Live 449 set Closed, 2 Changelog rows). Review list empty.
+- Inbox: 11 threads, all already handled; no updates, no prep notes. Digest not sent: its 5 roles (Rubrik CPD intern, ION, Graviton, Cisco 2027309, Hevo) are all already applied. Hackathons/news and web_checks skipped (evening run).

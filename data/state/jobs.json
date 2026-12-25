@@ -7070,8 +7070,9 @@
    "abhinav": "no experience level stated"
   },
   "last_seen": "2026-12-25",
-  "status": "open",
-  "first_seen": "2026-12-18"
+  "status": "closed",
+  "first_seen": "2026-12-18",
+  "closed_on": "2026-12-25"
  },
  "ohcm:amex:26017692": {
   "id": "ohcm:amex:26017692",
@@ -7353,8 +7354,9 @@
    "abhinav": "1 year"
   },
   "last_seen": "2026-12-25",
-  "status": "open",
-  "first_seen": "2026-12-24"
+  "status": "closed",
+  "first_seen": "2026-12-24",
+  "closed_on": "2026-12-25"
  },
  "google:137868421533442758": {
   "id": "google:137868421533442758",
