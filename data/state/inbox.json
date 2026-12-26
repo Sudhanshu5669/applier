@@ -202,7 +202,8 @@
    "1a2a50f1bb7fc4fc": "1a2a50f1bb7fc4fc",
    "1a2a1b85e764be8a": "1a2a1b85e764be8a",
    "1a2a6bbec7bf3413": "1a2a6bbec7bf3413",
-   "1a2a695c059c367c": "1a2a695c059c367c"
+   "1a2a695c059c367c": "1a2a695c059c367c",
+   "1a2abe5bfc6da7d1": "1a2abe5bfc6da7d1"
   },
   "messages": {
    "1a18325c5b27d4ed": {
@@ -2556,8 +2557,20 @@
     "detail": "role filled",
     "emailed": true,
     "prepped": false
+   },
+   "1a2abe5bfc6da7d1": {
+    "thread": "1a2abe5bfc6da7d1",
+    "date": "2026-12-25",
+    "company": "Stripe",
+    "role": "Software Engineer, New Grad",
+    "job_id": null,
+    "stage": "rejected",
+    "due": null,
+    "detail": "",
+    "emailed": true,
+    "prepped": false
    }
   },
-  "checked": "2026-12-24"
+  "checked": "2026-12-26"
  }
 }

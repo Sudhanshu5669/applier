@@ -1347,3 +1347,8 @@ Scan: PayPal SWE and Qualcomm Associate Engineer added to Live (they were missin
 - **Workday PAUSED after 12 curl requests (Cloudflare challenge)**; 66 Workday boards skipped, not rerun. Other errors: Microsoft HTTP 429, Rippling HTTP 403, JPMorgan HTTP 302, AMD URLError, Thoughtworks Greenhouse 404 (stale slug).
 - Scan: 0 new, 2 closed (Amex Data Engineer I Live 431 and PayPal Software Engineer R0139641 Live 449 set Closed, 2 Changelog rows). Review list empty.
 - Inbox: 11 threads, all already handled; no updates, no prep notes. Digest not sent: its 5 roles (Rubrik CPD intern, ION, Graviton, Cisco 2027309, Hevo) are all already applied. Hackathons/news and web_checks skipped (evening run).
+
+## 2026-12-26 (08:00 IST watcher run) - Workday worked
+- **Workday scan worked**: 66 boards, 326 requests via curl, no pause (~37 min in the background). Errors: Rippling HTTP 403, JPMorgan HTTP 302, AMD URLError, Thoughtworks Greenhouse 404 (stale slug).
+- Scan: 1 new (PayPal Software Engineer R0139641 reopened; Live row 449 set Open, 1 Changelog row), 0 closed, review list empty. No rows added. Second scan.py skipped.
+- Inbox: Stripe Software Engineer, New Grad rejected 25 Dec (no Sheet row; recorded); other 12 threads already handled or marketing. No prep notes. Digest sent (Stripe decision, 3 hackathons: India AI Fest 2027, NeuroAI, Learn AR with SPECS). News: only aggregator/old results, none picked. web_checks not rotated.
