@@ -1367,3 +1367,8 @@ Scan: PayPal SWE and Qualcomm Associate Engineer added to Live (they were missin
 - **Workday PAUSED (Cloudflare challenge)**; Workday boards skipped, not rerun. Other errors: Microsoft HTTP 429, Enterpret HTTP 429, Rippling HTTP 403, AMD URLError, Thoughtworks Greenhouse 404 (stale slug). 61 errors in all.
 - Scan: 0 new, 0 closed, review list empty; no Sheet changes needed. Second scan.py skipped on purpose.
 - Inbox: 4 threads (Rubrik and Mastercard rejections, Naukri x2), all already handled; no prep notes. Digest not sent (nothing new). Hackathons/news and web_checks skipped (evening run).
+
+## 2026-12-27
+- Placement drive search: Bank of America's India campus roles are on Workday site `lateral-ba_continuum` (tenant `ghr`),
+  but `data/companies.json` scans `Lateral-US`, and its careers link 404s. Not yet changed.
+- /apply: 1 BofA campus application submitted; BofA Workday form notes added to boards.md. Capgemini Exceller 2027 closed 26 Dec.

@@ -647,3 +647,8 @@ General:
 - Picking Country = India reveals Legal Name (Given/Family required, Local names optional), Address Line 1, City, Postal Code, then Country Phone Code (typing "India" lists British Indian Ocean Territory first: click "India (+91)"), Phone Device Type (Landline/Mobile) and a second Phone Number box (10 digits, no code).
 - Dropdown options open below the box: Yes/No sit about +47 and +91 px under it. Gender has Female/Male/Non binary/Not declared; the disability radio has "I DON'T WISH TO ANSWER (India)". Declaration date: the picker's "Today" button. Two required boxes at the end (privacy statement, NDA). Submit greys out ~10 s, then `/careers/apply/success` shows "Thank you for your application".
 - Screenshots mask the values typed into name/address fields; read them back with `javascript_tool` only as lengths, or trust `form_input`.
+
+## Bank of America (`ghr.wd1.myworkdayjobs.com/lateral-ba_continuum`, 2026-12-27)
+- `<job url>/apply/applyManually` shows Create Account (account needed). 5 steps; success popup "Application Submitted".
+- Step 2: Language is required (Fluent/Intermediate/Basic). Step 3: 13 dropdowns, preferred-location checkboxes,
+  two MM/DD/YYYY start dates (need the exact day), salary textareas and the candidate's father's full name.
