@@ -652,3 +652,11 @@ General:
 - `<job url>/apply/applyManually` shows Create Account (account needed). 5 steps; success popup "Application Submitted".
 - Step 2: Language is required (Fluent/Intermediate/Basic). Step 3: 13 dropdowns, preferred-location checkboxes,
   two MM/DD/YYYY start dates (need the exact day), salary textareas and the candidate's father's full name.
+
+## Wellfound and insiderOne bulk notes (2026-12-28)
+- Wellfound listings: fetch `/role/l/<role>/india?page=N` from a wellfound.com tab and read `__NEXT_DATA__` (`apolloState`,
+  `JobListingSearchResult:*` has compensation, yearsExperienceMin, slug; `JobListing:<id>` on a job page has the description).
+  The listed minimum years often understates the text. Apply is a one-box note dialog.
+- insiderOne: navigate to the job page, then one script that waits for "Apply with verified profile", clicks it, waits for
+  "Confirm & apply", clicks and checks for "Application received" (~15 s a role; navigate + script pairs batch well).
+  The job page has no `<main>`. City listings in another city are still remote; read the pay card.

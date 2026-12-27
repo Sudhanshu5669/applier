@@ -1375,3 +1375,7 @@ Scan: PayPal SWE and Qualcomm Associate Engineer added to Live (they were missin
 - Fixed: `bank-of-america` now scans Workday site `lateral-ba_continuum` (dry run: 1 match, "Software Engineer",
   Mumbai + 5 locations). The next scan adds its row; when it does, add `Sudhanshu` to `Applied by` (applied 27 Dec).
 - Source note: jobsnet.in 2027-batch cards are often stale (3 of 3 checked on 27 Dec were closed); open the company page before suggesting one.
+
+## 2026-12-28 night /apply run (one member's machine)
+- 42 applications (40 insiderOne verified-profile, 2 Wellfound), none from the Sheet, so no Sheet cells changed.
+- Board notes for Wellfound listing data and insiderOne batch apply added to `boards.md`.
