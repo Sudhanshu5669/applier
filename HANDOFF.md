@@ -1372,3 +1372,5 @@ Scan: PayPal SWE and Qualcomm Associate Engineer added to Live (they were missin
 - Placement drive search: Bank of America's India campus roles are on Workday site `lateral-ba_continuum` (tenant `ghr`),
   but `data/companies.json` scans `Lateral-US`, and its careers link 404s. Not yet changed.
 - /apply: 1 BofA campus application submitted; BofA Workday form notes added to boards.md. Capgemini Exceller 2027 closed 26 Dec.
+- Fixed: `bank-of-america` now scans Workday site `lateral-ba_continuum` (dry run: 1 match, "Software Engineer",
+  Mumbai + 5 locations). The next scan adds its row; when it does, add `Sudhanshu` to `Applied by` (applied 27 Dec).
