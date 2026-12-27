@@ -1357,3 +1357,8 @@ Scan: PayPal SWE and Qualcomm Associate Engineer added to Live (they were missin
 - **Workday PAUSED after 54 curl requests (Cloudflare challenge)**; remaining Workday boards skipped, not rerun. Other errors: Rippling HTTP 403, JPMorgan HTTP 302, AMD URLError, Thoughtworks Greenhouse 404 (stale slug). 60 errors in all.
 - Scan: 0 new, 0 closed, review list empty; no Sheet changes needed. Second scan.py skipped.
 - Inbox: 6 threads (Rubrik and Mastercard rejections, Stripe x2, Naukri x2), all already handled; no prep notes. Digest not sent (nothing new). Hackathons/news and web_checks skipped (evening run).
+
+## 2026-12-27 (08:00 IST watcher run) - Workday worked
+- **Workday scan worked**: 66 boards, 326 requests via curl, no pause (~35 min in the background). Errors: Rippling HTTP 403, JPMorgan HTTP 302, AMD URLError, Thoughtworks Greenhouse 404 (stale slug).
+- Scan: 0 new, 0 closed, review list empty; no Sheet changes needed.
+- Inbox: 4 threads (Rubrik and Mastercard rejections, Naukri x2), all already handled; no prep notes. Digest sent (1 hackathon: Hack The New Year 2027; the 5 role candidates were all already applied, so excluded via an applied-ids file). News: only aggregator results, none picked. Yamaha: WebSearch found only old listings. web_checks not rotated.
