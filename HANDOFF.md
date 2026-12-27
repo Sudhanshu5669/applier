@@ -1377,5 +1377,5 @@ Scan: PayPal SWE and Qualcomm Associate Engineer added to Live (they were missin
 - Source note: jobsnet.in 2027-batch cards are often stale (3 of 3 checked on 27 Dec were closed); open the company page before suggesting one.
 
 ## 2026-12-28 night /apply run (one member's machine)
-- 42 applications (40 insiderOne verified-profile, 2 Wellfound), none from the Sheet, so no Sheet cells changed.
+- 43 applications (40 insiderOne verified-profile, 2 Wellfound, 1 Internshala), none from the Sheet, so no Sheet cells changed.
 - Board notes for Wellfound listing data and insiderOne batch apply added to `boards.md`.
