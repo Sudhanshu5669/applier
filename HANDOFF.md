@@ -1374,3 +1374,4 @@ Scan: PayPal SWE and Qualcomm Associate Engineer added to Live (they were missin
 - /apply: 1 BofA campus application submitted; BofA Workday form notes added to boards.md. Capgemini Exceller 2027 closed 26 Dec.
 - Fixed: `bank-of-america` now scans Workday site `lateral-ba_continuum` (dry run: 1 match, "Software Engineer",
   Mumbai + 5 locations). The next scan adds its row; when it does, add `Sudhanshu` to `Applied by` (applied 27 Dec).
+- Source note: jobsnet.in 2027-batch cards are often stale (3 of 3 checked on 27 Dec were closed); open the company page before suggesting one.
