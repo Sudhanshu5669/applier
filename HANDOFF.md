@@ -1390,3 +1390,6 @@ Scan: PayPal SWE and Qualcomm Associate Engineer added to Live (they were missin
 - Scan: 2 new (Oracle Application Software Engineer 1, ohcm:oracle:354416, fits Sudhanshu + Abhinav, priority company: Live row 453; IBM Associate System Engineer 151132, Abhinav only: Backup row 12), 2 closed (Netradyne Database Engineer Live 178 and IBM 149979 Backup 11 set Closed, 4 Changelog rows). Review list empty. Second scan.py skipped.
 - Inbox: 2 threads (Naukri marketing recorded, Antino confirmation already handled); no updates, no prep notes. Digest sent (Oracle priority role). Hackathons/news and web_checks skipped (evening run).
 - Bank of America row 452 (wd:ghr:26045561): E452 still looked empty in the Applied-by read; Sudhanshu applied 27 Dec, cell not touched by the cloud run.
+
+## 2026-12-28 /apply on a single link
+- 1 application submitted (Ashby, a role not on the Sheet).
