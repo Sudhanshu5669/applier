@@ -1538,8 +1538,9 @@
    "abhinav": "1 year"
   },
   "last_seen": "2026-12-28",
-  "status": "open",
-  "first_seen": "2026-10-16"
+  "status": "closed",
+  "first_seen": "2026-10-16",
+  "closed_on": "2026-12-28"
  },
  "wd:spgi:329638": {
   "id": "wd:spgi:329638",
@@ -5795,7 +5796,7 @@
   "title": "Power Architecture Engineer",
   "location": "India Bengaluru (India, Bengaluru)",
   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/Power-Architecture-Engineer_JR2030662",
-  "posted": "Posted 30 Days Ago",
+  "posted": "Posted 30+ Days Ago",
   "kind": "",
   "_ref": "/job/India-Bengaluru/Power-Architecture-Engineer_JR2030662",
   "type": "fulltime",
@@ -6638,7 +6639,7 @@
   "title": "Power Architecture Engineer",
   "location": "India Bengaluru (India, Bengaluru)",
   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/Power-Architecture-Engineer_JR2031433-1",
-  "posted": "Posted 16 Days Ago",
+  "posted": "Posted 17 Days Ago",
   "kind": "",
   "_ref": "/job/India-Bengaluru/Power-Architecture-Engineer_JR2031433-1",
   "type": "fulltime",
@@ -7129,8 +7130,9 @@
    "abhinav": "no experience level stated"
   },
   "last_seen": "2026-12-28",
-  "status": "open",
-  "first_seen": "2026-12-18"
+  "status": "closed",
+  "first_seen": "2026-12-18",
+  "closed_on": "2026-12-28"
  },
  "amazon:10634023": {
   "id": "amazon:10634023",
@@ -7427,6 +7429,43 @@
   "fits": {
    "sudhanshu": "Final year students",
    "abhinav": "Final year students"
+  },
+  "last_seen": "2026-12-28",
+  "status": "open",
+  "first_seen": "2026-12-28"
+ },
+ "ohcm:oracle:354416": {
+  "id": "ohcm:oracle:354416",
+  "title": "Application Software Engineer 1",
+  "location": "India / BENGALURU, KARNATAKA, India",
+  "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354416",
+  "posted": "2026-12-28",
+  "kind": "",
+  "_ref": "354416",
+  "type": "fulltime",
+  "company_id": "oracle",
+  "company": "Oracle",
+  "fits": {
+   "sudhanshu": "no experience level stated",
+   "abhinav": "no experience level stated"
+  },
+  "last_seen": "2026-12-28",
+  "status": "open",
+  "first_seen": "2026-12-28"
+ },
+ "ibm:151132": {
+  "id": "ibm:151132",
+  "title": "Associate System Engineer",
+  "location": "Bangalore, IN",
+  "url": "https://careers.ibm.com/careers/JobDetail?jobId=151132",
+  "posted": "",
+  "kind": "",
+  "early": true,
+  "type": "fulltime",
+  "company_id": "ibm",
+  "company": "IBM",
+  "fits": {
+   "abhinav": "no experience level stated"
   },
   "last_seen": "2026-12-28",
   "status": "open",

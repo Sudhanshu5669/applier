@@ -8794,5 +8794,25 @@
 "wd:ghr:26028840|2027": [
 "reject",
 "asks for 3+ years"
+],
+"ashby:sarvam:ea60e03a-dc05-4fe3-818e-f94f98404e19|2027": [
+"reject",
+"asks for 4+ years"
+],
+"amazon:10615119|2027": [
+"reject",
+"asks for 3+ years"
+],
+"ibm:151132|2027": [
+"unclear",
+"no experience level stated"
+],
+"ohcm:oracle:354416|2027": [
+"unclear",
+"no experience level stated"
+],
+"ef:qualcomm.com:3100727|2027": [
+"reject",
+"asks for 3+ years"
 ]
 }
