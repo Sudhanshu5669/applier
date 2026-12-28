@@ -660,3 +660,5 @@ General:
 - insiderOne: navigate to the job page, then one script that waits for "Apply with verified profile", clicks it, waits for
   "Confirm & apply", clicks and checks for "Application received" (~15 s a role; navigate + script pairs batch well).
   The job page has no `<main>`. City listings in another city are still remote; read the pay card.
+- Naukri apply chat: typed answers show cut off at about 100-150 characters; keep each under 100.
+- SKT AI Labs careers: needs an account at least 7 days old, and the form declares no automated applications; leave it to the person.
