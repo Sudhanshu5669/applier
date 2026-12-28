@@ -203,7 +203,8 @@
    "1a2a1b85e764be8a": "1a2a1b85e764be8a",
    "1a2a6bbec7bf3413": "1a2a6bbec7bf3413",
    "1a2a695c059c367c": "1a2a695c059c367c",
-   "1a2abe5bfc6da7d1": "1a2abe5bfc6da7d1"
+   "1a2abe5bfc6da7d1": "1a2abe5bfc6da7d1",
+   "1a2b9565dd989771": "1a2b9565dd989771"
   },
   "messages": {
    "1a18325c5b27d4ed": {
@@ -2569,8 +2570,20 @@
     "detail": "",
     "emailed": true,
     "prepped": false
+   },
+   "1a2b9565dd989771": {
+    "thread": "1a2b9565dd989771",
+    "date": "2026-12-28",
+    "company": "Antino",
+    "role": "Product Backend Engineer",
+    "job_id": null,
+    "stage": "applied",
+    "due": null,
+    "detail": "Wellfound application confirmation",
+    "emailed": true,
+    "prepped": false
    }
   },
-  "checked": "2026-12-26"
+  "checked": "2026-12-28"
  }
 }

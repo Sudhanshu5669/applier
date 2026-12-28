@@ -8782,5 +8782,17 @@
 "ef:microsoft.com:200071085|2027": [
 "unclear",
 "asks for 8+ years but says it can be waived"
+],
+"wd:ghr:26042899|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:ghr:26045561|2027": [
+"ok",
+"Final year students"
+],
+"wd:ghr:26028840|2027": [
+"reject",
+"asks for 3+ years"
 ]
 }

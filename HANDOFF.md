@@ -1379,3 +1379,8 @@ Scan: PayPal SWE and Qualcomm Associate Engineer added to Live (they were missin
 ## 2026-12-28 night /apply run (one member's machine)
 - 43 applications (40 insiderOne verified-profile, 2 Wellfound, 1 Internshala), none from the Sheet, so no Sheet cells changed.
 - Board notes for Wellfound listing data and insiderOne batch apply added to `boards.md`.
+
+## 2026-12-28 (08:00 IST watcher run) - Workday paused by Cloudflare
+- **Workday PAUSED after 236 curl requests (Cloudflare challenge)**; remaining Workday boards skipped, not rerun. Other errors: Rippling HTTP 403, JPMorgan HTTP 302, AMD URLError, Thoughtworks Greenhouse 404 (stale slug). 18 errors in all.
+- Scan: 1 new (Bank of America Software Engineer, wd:ghr:26045561, fits Sudhanshu + Abhinav; Live row 452 + 1 Changelog row). **Sudhanshu applied to it on 27 Dec, but the cloud run never edits Applied by, so cell E452 is still empty: add `Sudhanshu`.** 0 closed, review list empty.
+- Inbox: Antino (Wellfound) application confirmed, recorded (not in Sheet); Rubrik and Mastercard rejections and Naukri mails already handled. No prep notes. Digest sent (1 confirmation, 6 hackathons); the 6 role candidates were all already applied, excluded via an applied-ids file. News: only aggregator/old results. Yamaha: WebSearch found only old listings. web_checks not rotated.
