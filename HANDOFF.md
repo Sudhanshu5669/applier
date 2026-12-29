@@ -1413,5 +1413,5 @@ Scan: PayPal SWE and Qualcomm Associate Engineer added to Live (they were missin
 - Inbox: HackerRank Orchestrate badge mail (marketing) recorded as ignore; Interview Kickstart, Naukri, Wellfound/Antino mails already handled. No prep notes. Digest not sent: its 5 roles are all already applied. Hackathons/news and web_checks skipped (evening run).
 
 ## 2026-12-30 night /apply-run (one member's machine)
-- 45 applications (40 insiderOne verified-profile, 3 LinkedIn Easy Apply, 2 Internshala), none from the Sheet, so no Sheet cells changed.
+- 46 applications (40 insiderOne verified-profile, 3 LinkedIn Easy Apply, 2 Internshala, 1 Wellfound), none from the Sheet, so no Sheet cells changed.
 - New insiderOne / LinkedIn / Internshala notes in `boards.md`.
