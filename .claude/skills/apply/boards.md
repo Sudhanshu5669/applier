@@ -668,3 +668,10 @@ General:
 - LinkedIn `/jobs/view/<id>/apply/` still needs the Easy Apply button clicked. "Apply on company website" roles are external.
 - Internshala: a saved custom resume is offered on the form; `/student/applications` confirms what was sent.
 - Wellfound refuses applications when the profile location is outside the job's allowed list.
+
+## Notes from 2026-12-30
+- insiderOne: a helper saved once in localStorage (wait for the button, click, confirm, check "Application received") run with
+  `await new Function(localStorage.fn)()` after each navigate sends a role in ~15 s; batch 7-10 pairs per call. "unconfirmed"
+  usually works on a second visit. `/jobs?q=<company>&page=1..4` lists that company's roles.
+- LinkedIn: a one-page Easy Apply form has its Submit where "Next" sits on multi-page forms: screenshot before clicking.
+- Internshala: "Custom resume" comes pre-filled with the last file used; check its name, remove and upload if it is old.

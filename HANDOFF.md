@@ -1411,3 +1411,7 @@ Scan: PayPal SWE and Qualcomm Associate Engineer added to Live (they were missin
 - **Workday PAUSED (Cloudflare challenge)**; Workday boards skipped, not rerun. Other errors: Microsoft HTTP 429, Rippling HTTP 403, AMD URLError, Thoughtworks Greenhouse 404 (stale slug). 56 errors in all.
 - Scan: 4 new (Amex Analyst-Data Science (Gen AI) 26018044 and Qualcomm Associate Engineer 3099800, both Abhinav only: Live rows 455-456; Salesforce MTS Backend JR350272 reopened, Live row 206 set Open; IBM Associate System Engineer 151132 reopened, Backup row 12 set Open; 4 Changelog rows). 0 closed, review list empty.
 - Inbox: HackerRank Orchestrate badge mail (marketing) recorded as ignore; Interview Kickstart, Naukri, Wellfound/Antino mails already handled. No prep notes. Digest not sent: its 5 roles are all already applied. Hackathons/news and web_checks skipped (evening run).
+
+## 2026-12-30 night /apply-run (one member's machine)
+- 45 applications (40 insiderOne verified-profile, 3 LinkedIn Easy Apply, 2 Internshala), none from the Sheet, so no Sheet cells changed.
+- New insiderOne / LinkedIn / Internshala notes in `boards.md`.
