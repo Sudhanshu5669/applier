@@ -8814,5 +8814,37 @@
 "ef:qualcomm.com:3100727|2027": [
 "reject",
 "asks for 3+ years"
+],
+"gh:harnessinc:5338764007|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:hpe:1220172|2027": [
+"unclear",
+"asks for 2+ years but says it can be waived"
+],
+"wd:hpe:1219525|2027": [
+"reject",
+"asks for 5+ years"
+],
+"wd:hpe:1219035|2027": [
+"unclear",
+"asks for 2+ years but says it can be waived"
+],
+"wd:kla:2644973|2027": [
+"ok",
+"0 years"
+],
+"wd:thomsonreuters:JREQ207012|2027": [
+"reject",
+"asks for 3+ years"
+],
+"wd:ebay:R0077831|2027": [
+"unclear",
+"asks for 10+ years but says it can be waived"
+],
+"wd:citi:261017015|2027": [
+"reject",
+"asks for 5+ years"
 ]
 }

@@ -205,7 +205,10 @@
    "1a2a695c059c367c": "1a2a695c059c367c",
    "1a2abe5bfc6da7d1": "1a2abe5bfc6da7d1",
    "1a2b9565dd989771": "1a2b9565dd989771",
-   "1a2bb23e9005b8b9": "1a2bb23e9005b8b9"
+   "1a2bb23e9005b8b9": "1a2bb23e9005b8b9",
+   "1a2bd584b52ca0c2": "1a2bd584b52ca0c2",
+   "1a2beeb4bdb15bc9": "1a2beeb4bdb15bc9",
+   "1a2bd09ed39857c2": "1a2bd09ed39857c2"
   },
   "messages": {
    "1a18325c5b27d4ed": {
@@ -2583,8 +2586,44 @@
     "detail": "Wellfound application confirmation",
     "emailed": true,
     "prepped": false
+   },
+   "1a2bd584b52ca0c2": {
+    "thread": "1a2bd584b52ca0c2",
+    "date": "2026-12-28",
+    "company": "Interview Kickstart",
+    "role": "Intern - Agentic AI",
+    "job_id": null,
+    "stage": "applied",
+    "due": null,
+    "detail": "",
+    "emailed": true,
+    "prepped": false
+   },
+   "1a2beeb4bdb15bc9": {
+    "thread": "1a2beeb4bdb15bc9",
+    "date": "2026-12-29",
+    "company": "Shades Of Web",
+    "role": "Junior AI Engineer",
+    "job_id": null,
+    "stage": "applied",
+    "due": null,
+    "detail": "",
+    "emailed": true,
+    "prepped": false
+   },
+   "1a2bd09ed39857c2": {
+    "thread": "1a2bd09ed39857c2",
+    "date": "2026-12-28",
+    "company": "Internshala",
+    "role": null,
+    "job_id": null,
+    "stage": "ignore",
+    "due": null,
+    "detail": "",
+    "emailed": false,
+    "prepped": false
    }
   },
-  "checked": "2026-12-28"
+  "checked": "2026-12-29"
  }
 }

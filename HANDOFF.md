@@ -1393,3 +1393,8 @@ Scan: PayPal SWE and Qualcomm Associate Engineer added to Live (they were missin
 
 ## 2026-12-28 /apply on a single link
 - 1 application submitted (Ashby, a role not on the Sheet).
+
+## 2026-12-29 (08:00 IST watcher run) - Workday worked
+- **Workday scan worked**: 66 boards, 336 requests via curl, no pause (~45 min in the background). Errors: Rippling HTTP 403, Enterpret Greenhouse 404 (stale slug), AMD URLError, Thoughtworks Greenhouse 404 (stale slug).
+- Scan: 1 new (KLA Engineer, Software & Systems, wd:kla:2644973, fits Sudhanshu + Abhinav; Live row 454), 4 gone (PayPal Software Engineer R0139731 row 446 and R0139641 row 449, Bank of America Software Engineer row 452 (Sudhanshu applied 27 Dec; E452 still unmarked, cloud run never edits Applied by) and IBM 151132 Backup row 12 set Closed; 5 Changelog rows). Review list: Harness FDE (US), HPE Software Developer and Cloud/SDN (2-4 yrs), eBay MTS2 Platform Security rejected.
+- Inbox: Interview Kickstart (Intern - Agentic AI) and Shades Of Web (Junior AI Engineer, via Naukri) applications recorded (not in Sheet); Antino, Stripe and Naukri mails already handled. No prep notes. Digest sent (KLA, 2 confirmations, 4 hackathons, 1 news). Yamaha: WebSearch found only old listings. web_checks not rotated.
