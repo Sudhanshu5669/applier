@@ -208,7 +208,8 @@
    "1a2bb23e9005b8b9": "1a2bb23e9005b8b9",
    "1a2bd584b52ca0c2": "1a2bd584b52ca0c2",
    "1a2beeb4bdb15bc9": "1a2beeb4bdb15bc9",
-   "1a2bd09ed39857c2": "1a2bd09ed39857c2"
+   "1a2bd09ed39857c2": "1a2bd09ed39857c2",
+   "1a2bfb4e2ee44508": "1a2bfb4e2ee44508"
   },
   "messages": {
    "1a18325c5b27d4ed": {
@@ -2615,6 +2616,18 @@
     "thread": "1a2bd09ed39857c2",
     "date": "2026-12-28",
     "company": "Internshala",
+    "role": null,
+    "job_id": null,
+    "stage": "ignore",
+    "due": null,
+    "detail": "",
+    "emailed": false,
+    "prepped": false
+   },
+   "1a2bfb4e2ee44508": {
+    "thread": "1a2bfb4e2ee44508",
+    "date": "2026-12-29",
+    "company": "HackerRank",
     "role": null,
     "job_id": null,
     "stage": "ignore",

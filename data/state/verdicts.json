@@ -8846,5 +8846,13 @@
 "wd:citi:261017015|2027": [
 "reject",
 "asks for 5+ years"
+],
+"ohcm:amex:26018044|2027": [
+"ok",
+"0 years"
+],
+"ef:qualcomm.com:3099800|2027": [
+"unclear",
+"no experience level stated"
 ]
 }

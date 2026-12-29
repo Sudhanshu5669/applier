@@ -1406,3 +1406,8 @@ Scan: PayPal SWE and Qualcomm Associate Engineer added to Live (they were missin
 - New skill `/apply-run [minutes]`: timed application run (Sheet first, then drives, startups, boards).
 - 12 applications sent (LinkedIn Easy Apply and Internshala). One member asked that Oracle be left for a referral.
 - Unstop had no open software placement drive worth applying to tonight.
+
+## 2026-12-29 (18:00 IST watcher run) - Workday paused by Cloudflare
+- **Workday PAUSED (Cloudflare challenge)**; Workday boards skipped, not rerun. Other errors: Microsoft HTTP 429, Rippling HTTP 403, AMD URLError, Thoughtworks Greenhouse 404 (stale slug). 56 errors in all.
+- Scan: 4 new (Amex Analyst-Data Science (Gen AI) 26018044 and Qualcomm Associate Engineer 3099800, both Abhinav only: Live rows 455-456; Salesforce MTS Backend JR350272 reopened, Live row 206 set Open; IBM Associate System Engineer 151132 reopened, Backup row 12 set Open; 4 Changelog rows). 0 closed, review list empty.
+- Inbox: HackerRank Orchestrate badge mail (marketing) recorded as ignore; Interview Kickstart, Naukri, Wellfound/Antino mails already handled. No prep notes. Digest not sent: its 5 roles are all already applied. Hackathons/news and web_checks skipped (evening run).
