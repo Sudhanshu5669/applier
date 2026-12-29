@@ -44,7 +44,7 @@ exists, `me/NOTES.md` (this machine's person: resume queue, personal rules).
 | `.claude/skills/apply/boards.md` | How each job board's application form behaves (for `/apply`) |
 | `.claude/skills/referrals/linkedin.md` | How LinkedIn's pages behave (for `/referrals`) |
 
-Commands (skills): `/scan-jobs`, `/tailor-resume`, `/apply`, `/referrals`, `/onboard`, `/discover`,
+Commands (skills): `/scan-jobs`, `/tailor-resume`, `/apply`, `/apply-run [minutes]`, `/referrals`, `/onboard`, `/discover`,
 plus the evidence/matching set from the former Applier-2 (below): `/onboard-evidence`, `/capture-linkedin`,
 `/match`, `/insights`, `/tailor`, `/parse-jds`, `/log`.
 

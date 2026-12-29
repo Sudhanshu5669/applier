@@ -81,7 +81,7 @@ def ev_source(ev):
     if k in SOURCE_NAMES:
         return SOURCE_NAMES[k]
     host = (urllib.parse.urlparse(ev.get("url") or "").hostname or "").lower()
-    for dom, name in (("unstop", "Unstop"), ("devpost", "Devpost"), ("devfolio", "Devfolio"), ("lablab", "lablab.ai"),
+    for dom, name in (("unstop", "Unstop"), ("devpost", "Devpost"), ("devfolio", "Devfolio"), ("lablab", "lablab.ai"), ("starfieldlabs", "lablab.ai"),
                       ("hackerrank", "HackerRank"), ("hackerearth", "HackerEarth"), ("lu.ma", "Luma"), ("luma.com", "Luma")):
         if dom in host:
             return name

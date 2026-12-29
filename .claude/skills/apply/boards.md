@@ -662,3 +662,9 @@ General:
   The job page has no `<main>`. City listings in another city are still remote; read the pay card.
 - Naukri apply chat: typed answers show cut off at about 100-150 characters; keep each under 100.
 - SKT AI Labs careers: needs an account at least 7 days old, and the form declares no automated applications; leave it to the person.
+
+## Notes from 2026-12-29 (LinkedIn, Internshala)
+- LinkedIn CTC fields can be numbers only: a value with "LPA" shows "Invalid input"; the bare number passes.
+- LinkedIn `/jobs/view/<id>/apply/` still needs the Easy Apply button clicked. "Apply on company website" roles are external.
+- Internshala: a saved custom resume is offered on the form; `/student/applications` confirms what was sent.
+- Wellfound refuses applications when the profile location is outside the job's allowed list.

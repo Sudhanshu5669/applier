@@ -43,7 +43,7 @@ def get(url, data=None):
 
 
 def text(s, n=220):
-    s = html.unescape(re.sub(r"<[^>]+>", " ", (s or "").replace("\\n", " ")))  # lablab double-escapes newlines
+    s = html.unescape(re.sub(r"<[^>]+>", " ", (s or "").replace("\\n", " ")))  # some listings double-escape newlines
     s = re.sub(r"\s+", " ", s).strip()
     return s if len(s) <= n else s[:n - 1].rsplit(" ", 1)[0] + "…"
 
@@ -118,13 +118,6 @@ def devfolio_prize(prizes):
     return out + extra + ("" if amounts else " (amount not stated)")
 
 
-def unjson(s):
-    try:
-        return json.loads(f'"{s}"')
-    except ValueError:
-        return s
-
-
 def period_end(s):
     """Devpost's 'Aug 26 - Oct 30, 2026' or 'Oct 01 - 30, 2026' -> '2026-10-30'."""
     m = re.search(r"(?:([A-Za-z]{3})\w* )?(\d{1,2}), (\d{4})\s*$", s or "")
@@ -135,16 +128,30 @@ def period_end(s):
 
 
 def lablab():
-    page = get("https://lablab.ai/ai-hackathons").replace('\\"', '"')
-    out = []
-    for m in re.finditer(r'\{"id":"\w+","name":"((?:[^"\\]|\\.)*)","orderIndex".*?"description":"((?:[^"\\]|\\.)*)"'
-                         r'.*?"endAt":"([^"]+)","startAt":"([^"]+)".*?"slug":"([^"]+)"', page):
-        name, desc, end, start, slug = m.groups()
-        out.append({"key": f"lablab:{slug}", "source": "lablab.ai", "name": unjson(name), "host": "lablab.ai",
-                    "url": f"https://lablab.ai/ai-hackathons/{slug}", "mode": "Online",
-                    "starts": day(start), "deadline": day(end), "prize": "", "themes": ["AI"],
-                    "about": text(unjson(desc))})
-    return list({e["key"]: e for e in out}.values())
+    """lablab.ai is now Starfield Labs: the list page marks past cards "Ended"; dates are in each event page's JSON-LD."""
+    base = "https://starfieldlabs.ai/ai-hackathons"
+    parts = re.split(r'<a [^>]*?href="/ai-hackathons/([a-z0-9-]+)"', get(base))
+    if len(parts) < 3:
+        raise ValueError("no event cards on the list page (layout changed?)")
+    out = {}
+    for slug, seg in zip(parts[1::2], parts[2::2]):
+        words = [html.unescape(t).strip() for t in re.split(r"<[^>]+>", seg[seg.find(">") + 1:])]
+        words = [w for w in words if w]
+        if not words or "Ended" in words:
+            continue
+        url = f"{base}/{slug}"
+        ev = {}
+        for block in re.findall(r'<script[^>]*ld\+json[^>]*>(.*?)</script>', get(url), re.S):
+            d = json.loads(block)
+            if d.get("@type") == "Event":
+                ev = d
+        i = words.index("Top prize") + 1 if "Top prize" in words else 0
+        out[slug] = {"key": f"lablab:{slug}", "source": "lablab.ai", "name": words[0], "host": "lablab.ai",
+                     "url": url, "mode": "Online", "starts": day(ev.get("startDate")),
+                     "deadline": day(ev.get("endDate")), "prize": words[i] if 0 < i < len(words) else "",
+                     "themes": ["AI"], "about": text(ev.get("description") or (words[1] if len(words) > 1 else ""))}
+        time.sleep(1)
+    return list(out.values())
 
 
 def devpost():
