@@ -675,3 +675,13 @@ General:
   usually works on a second visit. `/jobs?q=<company>&page=1..4` lists that company's roles.
 - LinkedIn: a one-page Easy Apply form has its Submit where "Next" sits on multi-page forms: screenshot before clicking.
 - Internshala: "Custom resume" comes pre-filled with the last file used; check its name, remove and upload if it is old.
+
+## Instahyre bulk and LinkedIn screening (2026-12-30)
+- Instahyre: `/api/v1/candidate_opportunities/job_search?company_size=0&job_type=0&years=0&offset=N&limit=30` (also `skills=`,
+  `job_functions=10`) lists jobs; `is_sourced` = "company site" link only (the button then reads "Applied" but nothing is
+  sent: do not count it). "Apply now" is one click; success shows "Application sent!". Fetch job pages first and drop
+  1+ year and degree lines before visiting.
+- Internshala: a form with no questions submits with `#submit`; `/student/applications` confirms. Return forms with
+  written questions for hand review.
+- LinkedIn: postings often write years in Unicode bold digits; run `innerText.normalize('NFKC')` before matching.
+  Closing a half-filled Easy Apply offers Save, which keeps a draft for the person.

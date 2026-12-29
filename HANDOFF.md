@@ -1415,3 +1415,7 @@ Scan: PayPal SWE and Qualcomm Associate Engineer added to Live (they were missin
 ## 2026-12-30 night /apply-run (one member's machine)
 - 46 applications (40 insiderOne verified-profile, 3 LinkedIn Easy Apply, 2 Internshala, 1 Wellfound), none from the Sheet, so no Sheet cells changed.
 - New insiderOne / LinkedIn / Internshala notes in `boards.md`.
+
+## 2026-12-30 /apply-run 2 (01:28-01:53, one member)
+24 applications (Instahyre 13, Internshala 6, Wellfound 4, LinkedIn 1). No Sheet rows touched.
+Instahyre's years=0 search is the fastest source found; details in boards.md.
