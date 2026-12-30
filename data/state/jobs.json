@@ -6764,10 +6764,9 @@
    "sudhanshu": "1 year",
    "abhinav": "1 year"
   },
-  "last_seen": "2026-12-29",
-  "status": "closed",
-  "first_seen": "2026-12-15",
-  "closed_on": "2026-12-30"
+  "last_seen": "2026-12-30",
+  "status": "open",
+  "first_seen": "2026-12-15"
  },
  "ef:qualcomm.com:3100260": {
   "id": "ef:qualcomm.com:3100260",
@@ -7530,5 +7529,24 @@
   "last_seen": "2026-12-30",
   "status": "open",
   "first_seen": "2026-12-29"
+ },
+ "ef:paypal.com:R0139728": {
+  "id": "ef:paypal.com:R0139728",
+  "title": "Software Engineer - Fullstack",
+  "location": "Chennai, Tamil Nadu, India",
+  "url": "https://paypal.eightfold.ai/careers/job/274923957927",
+  "posted": "2026-12-30",
+  "kind": "",
+  "_ref": 274923957927,
+  "type": "fulltime",
+  "company_id": "paypal",
+  "company": "PayPal",
+  "fits": {
+   "sudhanshu": "1 year",
+   "abhinav": "1 year"
+  },
+  "last_seen": "2026-12-30",
+  "status": "open",
+  "first_seen": "2026-12-30"
  }
 }

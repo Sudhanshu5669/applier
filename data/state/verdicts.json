@@ -8858,5 +8858,25 @@
 "wd:intel:JR0290481|2027": [
 "reject",
 "asks for 2+ years"
+],
+"gh:zscaler:5321995007|2027": [
+"reject",
+"asks for 3+ years"
+],
+"amazon:10639065|2027": [
+"reject",
+"asks for 3+ years"
+],
+"ef:paypal.com:R0139728|2027": [
+"ok",
+"1 year"
+],
+"ef:paypal.com:R0138466|2027": [
+"reject",
+"asks for 2+ years"
+],
+"ef:microsoft.com:200071030|2027": [
+"reject",
+"asks for 2+ years"
 ]
 }

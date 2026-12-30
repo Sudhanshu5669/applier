@@ -1424,3 +1424,8 @@ Instahyre's years=0 search is the fastest source found; details in boards.md.
 - **Workday PAUSED (Cloudflare challenge)**; Workday boards skipped, not rerun. Other errors: Rippling HTTP 403, AMD URLError, Thoughtworks Greenhouse 404 (stale slug). 54 errors in all. Second scan.py skipped.
 - Scan: 0 new, 3 gone (Salesforce MTS Backend JR350272 Live 206, PayPal Software Engineer, iOS R0139494 Live 418 and IBM Associate System Engineer 151132 Backup 12 set Closed; 3 Changelog rows). Review list empty.
 - Inbox: Wellfound confirmations for TechOrCoffee, Commenda, Manufex and a Naukri apply ack (Beta Consulting) recorded (not in Sheet); no tests or interviews, no prep notes. Digest sent (4 confirmations, 6 hackathons); its 5 role candidates were all already applied. News: only aggregator/old results, none picked. Yamaha: WebSearch found only old listings. web_checks not rotated.
+
+## 2026-12-30 (18:00 IST watcher run) - Workday paused by Cloudflare
+- **Workday PAUSED after 9 curl requests (Cloudflare challenge)**; Workday boards skipped, not rerun. Other errors: Rippling HTTP 403, AMD URLError, Thoughtworks Greenhouse 404 (stale slug). 69 errors in all. Second scan.py skipped.
+- Scan: 2 new (PayPal Software Engineer - Fullstack R0139728, Chennai, fits Sudhanshu + Abhinav: Live row 457 + 1 Changelog row; PayPal Software Engineer, iOS R0139494 reopened, Live row 418 set Open), 0 closed, review list empty.
+- Inbox: 10 threads, all already handled, no updates, no prep notes. Digest sent (PayPal Fullstack only; 5 other candidates excluded as already applied by checking their Applied by cells). Hackathons/news and web_checks skipped (evening run).
