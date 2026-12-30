@@ -209,7 +209,12 @@
    "1a2bd584b52ca0c2": "1a2bd584b52ca0c2",
    "1a2beeb4bdb15bc9": "1a2beeb4bdb15bc9",
    "1a2bd09ed39857c2": "1a2bd09ed39857c2",
-   "1a2bfb4e2ee44508": "1a2bfb4e2ee44508"
+   "1a2bfb4e2ee44508": "1a2bfb4e2ee44508",
+   "1a2c424869f8c15b": "1a2c424869f8c15b",
+   "1a2c35bd079cc9cb": "1a2c35bd079cc9cb",
+   "1a2c37837875844d": "1a2c37837875844d",
+   "1a2c37795f242753": "1a2c37795f242753",
+   "1a2c3776481c52e8": "1a2c3776481c52e8"
   },
   "messages": {
    "1a18325c5b27d4ed": {
@@ -2635,8 +2640,68 @@
     "detail": "",
     "emailed": false,
     "prepped": false
+   },
+   "1a2c424869f8c15b": {
+    "thread": "1a2c424869f8c15b",
+    "date": "2026-12-30",
+    "company": "Beta Consulting",
+    "role": null,
+    "job_id": null,
+    "stage": "applied",
+    "due": null,
+    "detail": "",
+    "emailed": true,
+    "prepped": false
+   },
+   "1a2c35bd079cc9cb": {
+    "thread": "1a2c35bd079cc9cb",
+    "date": "2026-12-30",
+    "company": "Wellfound",
+    "role": null,
+    "job_id": null,
+    "stage": "ignore",
+    "due": null,
+    "detail": "",
+    "emailed": false,
+    "prepped": false
+   },
+   "1a2c37837875844d": {
+    "thread": "1a2c37837875844d",
+    "date": "2026-12-30",
+    "company": "TechOrCoffee",
+    "role": "Full Stack Web Developer",
+    "job_id": null,
+    "stage": "applied",
+    "due": null,
+    "detail": "",
+    "emailed": true,
+    "prepped": false
+   },
+   "1a2c37795f242753": {
+    "thread": "1a2c37795f242753",
+    "date": "2026-12-30",
+    "company": "Commenda",
+    "role": "Software Engineer – Product",
+    "job_id": null,
+    "stage": "applied",
+    "due": null,
+    "detail": "",
+    "emailed": true,
+    "prepped": false
+   },
+   "1a2c3776481c52e8": {
+    "thread": "1a2c3776481c52e8",
+    "date": "2026-12-30",
+    "company": "Manufex",
+    "role": "Software Engineer, ManufexOS",
+    "job_id": null,
+    "stage": "applied",
+    "due": null,
+    "detail": "",
+    "emailed": true,
+    "prepped": false
    }
   },
-  "checked": "2026-12-29"
+  "checked": "2026-12-30"
  }
 }

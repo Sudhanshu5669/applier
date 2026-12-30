@@ -1419,3 +1419,8 @@ Scan: PayPal SWE and Qualcomm Associate Engineer added to Live (they were missin
 ## 2026-12-30 /apply-run 2 (01:28-01:53, one member)
 24 applications (Instahyre 13, Internshala 6, Wellfound 4, LinkedIn 1). No Sheet rows touched.
 Instahyre's years=0 search is the fastest source found; details in boards.md.
+
+## 2026-12-30 (08:00 IST watcher run) - Workday paused by Cloudflare
+- **Workday PAUSED (Cloudflare challenge)**; Workday boards skipped, not rerun. Other errors: Rippling HTTP 403, AMD URLError, Thoughtworks Greenhouse 404 (stale slug). 54 errors in all. Second scan.py skipped.
+- Scan: 0 new, 3 gone (Salesforce MTS Backend JR350272 Live 206, PayPal Software Engineer, iOS R0139494 Live 418 and IBM Associate System Engineer 151132 Backup 12 set Closed; 3 Changelog rows). Review list empty.
+- Inbox: Wellfound confirmations for TechOrCoffee, Commenda, Manufex and a Naukri apply ack (Beta Consulting) recorded (not in Sheet); no tests or interviews, no prep notes. Digest sent (4 confirmations, 6 hackathons); its 5 role candidates were all already applied. News: only aggregator/old results, none picked. Yamaha: WebSearch found only old listings. web_checks not rotated.
