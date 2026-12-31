@@ -3509,5 +3509,20 @@
   "verdict": "reject",
   "why": "MTS2 platform security, senior",
   "date": "2026-12-29"
+ },
+ "wd:cisco:2034327": {
+  "verdict": "reject",
+  "why": "Bachelors + 7 yrs",
+  "date": "2026-12-31"
+ },
+ "wd:cisco:2033877": {
+  "verdict": "reject",
+  "why": "proven prior delivery in specific program, no entry signal",
+  "date": "2026-12-31"
+ },
+ "wd:cisco:2033880": {
+  "verdict": "reject",
+  "why": "proven prior delivery in specific program, no entry signal",
+  "date": "2026-12-31"
  }
 }

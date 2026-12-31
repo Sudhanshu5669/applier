@@ -8878,5 +8878,17 @@
 "ef:microsoft.com:200071030|2027": [
 "reject",
 "asks for 2+ years"
+],
+"wd:cisco:2034327|2027": [
+"unclear",
+"asks for 7+ years but says it can be waived"
+],
+"wd:cisco:2033877|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:cisco:2033880|2027": [
+"unclear",
+"no experience level stated"
 ]
 }

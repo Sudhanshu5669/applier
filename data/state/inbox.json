@@ -214,7 +214,8 @@
    "1a2c35bd079cc9cb": "1a2c35bd079cc9cb",
    "1a2c37837875844d": "1a2c37837875844d",
    "1a2c37795f242753": "1a2c37795f242753",
-   "1a2c3776481c52e8": "1a2c3776481c52e8"
+   "1a2c3776481c52e8": "1a2c3776481c52e8",
+   "1a2c7d4d6c14569b": "1a2c7d4d6c14569b"
   },
   "messages": {
    "1a18325c5b27d4ed": {
@@ -2700,8 +2701,20 @@
     "detail": "",
     "emailed": true,
     "prepped": false
+   },
+   "1a2c7d4d6c14569b": {
+    "thread": "1a2c7d4d6c14569b",
+    "date": "2026-12-30",
+    "company": "Naukri",
+    "role": null,
+    "job_id": null,
+    "stage": "ignore",
+    "due": null,
+    "detail": "marketing",
+    "emailed": false,
+    "prepped": false
    }
   },
-  "checked": "2026-12-30"
+  "checked": "2026-12-31"
  }
 }
