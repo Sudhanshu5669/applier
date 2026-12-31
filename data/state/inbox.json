@@ -215,7 +215,8 @@
    "1a2c37837875844d": "1a2c37837875844d",
    "1a2c37795f242753": "1a2c37795f242753",
    "1a2c3776481c52e8": "1a2c3776481c52e8",
-   "1a2c7d4d6c14569b": "1a2c7d4d6c14569b"
+   "1a2c7d4d6c14569b": "1a2c7d4d6c14569b",
+   "1a2ca7b3cdf0e954": "1a2ca7b3cdf0e954"
   },
   "messages": {
    "1a18325c5b27d4ed": {
@@ -2712,6 +2713,18 @@
     "due": null,
     "detail": "marketing",
     "emailed": false,
+    "prepped": false
+   },
+   "1a2ca7b3cdf0e954": {
+    "thread": "1a2ca7b3cdf0e954",
+    "date": "2026-12-31",
+    "company": "Mastercard",
+    "role": "Software Engineer",
+    "job_id": null,
+    "stage": "closed",
+    "due": null,
+    "detail": "role closed",
+    "emailed": true,
     "prepped": false
    }
   },

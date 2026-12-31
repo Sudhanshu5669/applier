@@ -1434,3 +1434,8 @@ Instahyre's years=0 search is the fastest source found; details in boards.md.
 - **Workday PAUSED after 77 curl requests (Cloudflare challenge)**; Workday boards skipped, not rerun. Other errors: Rippling HTTP 403, AMD URLError, Thoughtworks Greenhouse 404 (stale slug). 55 errors in all. Second scan.py skipped.
 - Scan: 0 new, 3 gone (PayPal Software Engineer, iOS R0139495 Live 420, ML/AI Intern R0139940 Live 444 and Cyber Security Intern R0139912 Live 443 set Closed; 3 Changelog rows). Review list: Cisco Data Engineer (7 yrs) and 2 Cisco Software Engineer AI/ML (proven prior delivery) rejected.
 - Inbox: 11 threads; only a Naukri marketing mail was new (ignored); Wellfound, Naukri apply acks, Interview Kickstart, HackerRank badge already handled. No tests or interviews, no prep notes. Digest sent (4 hackathons). News: only aggregator/old results, none picked. Yamaha: WebSearch found only old listings. web_checks not rotated.
+
+## 2026-12-31 (18:00 IST watcher run) - Workday paused by Cloudflare
+- **Workday PAUSED (Cloudflare challenge)**; Workday boards skipped, not rerun. Other errors: Rippling HTTP 403, AMD URLError, Thoughtworks Greenhouse 404 (stale slug). 69 errors in all. Second scan.py skipped.
+- Scan: 0 new, 3 gone (Hevo Associate SDE Live 308, PayPal Software Engineer, iOS R0139494 Live 418 and Oracle Application Software Engineer 1 Live 453 set Closed; 3 Changelog rows). Review list empty.
+- Inbox: 11 threads; Mastercard Software Engineer position closed (recorded, job_id null, Status cells unchanged); Naukri, Wellfound, Interview Kickstart, HackerRank mails already known or marketing. No tests or interviews, no prep notes. Digest sent (1 decision). Hackathons/news and web_checks skipped (evening run).

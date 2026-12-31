@@ -4698,8 +4698,9 @@
    "abhinav": "Freshers"
   },
   "last_seen": "2026-12-31",
-  "status": "open",
-  "first_seen": "2026-11-18"
+  "status": "closed",
+  "first_seen": "2026-11-18",
+  "closed_on": "2026-12-31"
  },
  "gh:commvault:5455201008": {
   "id": "gh:commvault:5455201008",
@@ -6765,8 +6766,9 @@
    "abhinav": "1 year"
   },
   "last_seen": "2026-12-31",
-  "status": "open",
-  "first_seen": "2026-12-15"
+  "status": "closed",
+  "first_seen": "2026-12-15",
+  "closed_on": "2026-12-31"
  },
  "ef:qualcomm.com:3100260": {
   "id": "ef:qualcomm.com:3100260",
@@ -7456,8 +7458,9 @@
    "abhinav": "no experience level stated"
   },
   "last_seen": "2026-12-31",
-  "status": "open",
-  "first_seen": "2026-12-28"
+  "status": "closed",
+  "first_seen": "2026-12-28",
+  "closed_on": "2026-12-31"
  },
  "ibm:151132": {
   "id": "ibm:151132",
