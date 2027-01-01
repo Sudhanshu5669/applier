@@ -3529,5 +3529,10 @@
   "verdict": "reject",
   "why": "Salesforce developer, 3-5 yrs",
   "date": "2027-01-01"
+ },
+ "wd:nvidia:JR2032156": {
+  "verdict": "reject",
+  "why": "5+ years, factory/diagnostics lead",
+  "date": "2027-01-01"
  }
 }

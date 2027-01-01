@@ -217,7 +217,10 @@
    "1a2c3776481c52e8": "1a2c3776481c52e8",
    "1a2c7d4d6c14569b": "1a2c7d4d6c14569b",
    "1a2ca7b3cdf0e954": "1a2ca7b3cdf0e954",
-   "1a2ce55191409e3f": "1a2ce55191409e3f"
+   "1a2ce55191409e3f": "1a2ce55191409e3f",
+   "1a2cf8eaf3b44781": "1a2cf8eaf3b44781",
+   "1a2cf9aa77e7776c": "1a2cf9aa77e7776c",
+   "1a2cf6de3ca4e495": "1a2cf6de3ca4e495"
   },
   "messages": {
    "1a18325c5b27d4ed": {
@@ -2738,6 +2741,42 @@
     "due": null,
     "detail": "Naukri apply ack",
     "emailed": true,
+    "prepped": false
+   },
+   "1a2cf8eaf3b44781": {
+    "thread": "1a2cf8eaf3b44781",
+    "date": "2027-01-01",
+    "company": "Philips",
+    "role": "Intern - Software developer",
+    "job_id": "wd:philips:594774",
+    "stage": "applied",
+    "due": null,
+    "detail": "",
+    "emailed": true,
+    "prepped": false
+   },
+   "1a2cf9aa77e7776c": {
+    "thread": "1a2cf9aa77e7776c",
+    "date": "2027-01-01",
+    "company": "Naukri",
+    "role": null,
+    "job_id": null,
+    "stage": "ignore",
+    "due": null,
+    "detail": "",
+    "emailed": false,
+    "prepped": false
+   },
+   "1a2cf6de3ca4e495": {
+    "thread": "1a2cf6de3ca4e495",
+    "date": "2027-01-01",
+    "company": "Unstop",
+    "role": null,
+    "job_id": null,
+    "stage": "ignore",
+    "due": null,
+    "detail": "",
+    "emailed": false,
     "prepped": false
    }
   },

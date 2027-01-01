@@ -6644,7 +6644,7 @@
   "title": "Power Architecture Engineer",
   "location": "India Bengaluru (India, Bengaluru)",
   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/Power-Architecture-Engineer_JR2031433-1",
-  "posted": "Posted 20 Days Ago",
+  "posted": "Posted 21 Days Ago",
   "kind": "",
   "_ref": "/job/India-Bengaluru/Power-Architecture-Engineer_JR2031433-1",
   "type": "fulltime",
@@ -7634,6 +7634,24 @@
   "fits": {
    "sudhanshu": "no experience level stated",
    "abhinav": "no experience level stated"
+  },
+  "last_seen": "2027-01-01",
+  "status": "open",
+  "first_seen": "2027-01-01"
+ },
+ "ef:qualcomm.com:3100583": {
+  "id": "ef:qualcomm.com:3100583",
+  "title": "Engineer- Modem Test",
+  "location": "Hyderabad, Telangāna, India",
+  "url": "https://careers.qualcomm.com/careers/job/446722673429",
+  "posted": "2026-12-15",
+  "kind": "",
+  "_ref": 446722673429,
+  "type": "fulltime",
+  "company_id": "qualcomm",
+  "company": "Qualcomm",
+  "fits": {
+   "abhinav": "1 year"
   },
   "last_seen": "2027-01-01",
   "status": "open",
