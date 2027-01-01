@@ -3524,5 +3524,10 @@
   "verdict": "reject",
   "why": "proven prior delivery in specific program, no entry signal",
   "date": "2026-12-31"
+ },
+ "wd:lseg:R0125692": {
+  "verdict": "reject",
+  "why": "Salesforce developer, 3-5 yrs",
+  "date": "2027-01-01"
  }
 }

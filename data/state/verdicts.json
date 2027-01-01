@@ -8894,5 +8894,41 @@
 "amazon:10619095|2027": [
 "reject",
 "asks for 3+ years"
+],
+"wd:nvidia:JR2032156|2027": [
+"unclear",
+"asks for 5+ years but says it can be waived"
+],
+"wd:intel:JR0290381|2027": [
+"unclear",
+"asks for 8+ years but says it can be waived"
+],
+"wd:db:R0420945|2027": [
+"reject",
+"asks for 6+ years"
+],
+"wd:philips:594774|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:lseg:R0126100|2027": [
+"ok",
+"1 year"
+],
+"wd:lseg:R0125692|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:equifax:J00180778|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:equifax:J00180782|2027": [
+"unclear",
+"no experience level stated"
+],
+"wd:broadcom:R028473|2027": [
+"unclear",
+"asks for 8+ years but says it can be waived"
 ]
 }
