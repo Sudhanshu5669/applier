@@ -1451,3 +1451,9 @@ Instahyre's years=0 search is the fastest source found; details in boards.md.
 - Scan: 1 new (Qualcomm Engineer- Modem Test, Abhinav only: Live row 458 + 1 Changelog row), 0 closed. Review list: NVIDIA Platform Software Engineer - Factory (5+ yrs) rejected.
 - Inbox: Philips Intern - Software developer 594774 application confirmed (Live S463 = Applied 1 Jan); Mastercard closed, HackerRank badge, Naukri and Wellfound mails already handled or marketing; Unstop hackathon registration ignored. No tests or interviews, no prep notes. Digest sent (Equifax SE I; Philips confirmation). Hackathons/news and web_checks skipped (evening run).
 - Applied-ids built with temporary TEXTJOIN formulas in Changelog!H1:H2 (cleared). Detached HEAD: push with `git push origin HEAD:main`.
+
+## 2027-01-02 (08:00 IST watcher run) - Workday scan worked again
+- Workday scanned fully (66 boards, 310 curl requests, no Cloudflare pause); ~30 min scan. Other errors: Microsoft HTTP 429 (first scan only), Rippling HTTP 403, AMD URLError, Thoughtworks Greenhouse 404 (stale slug). Second scan clean.
+- Scan: 0 new, 1 gone (Philips Intern - Software developer 594774, Live row 463 set Closed; 1 Changelog row). Review list: Intel Data Quality and Governance and Broadcom R&D Engineer Software (System Test) rejected.
+- Inbox: Naukri 31-job bulk apply ack (1 Jan) recorded, not in Sheet; Philips, Mastercard, HackerRank, Wellfound mails already handled. No tests or interviews, no prep notes. Digest sent (1 confirmation, 4 hackathons). News: only aggregator results, none picked. Yamaha: WebSearch found only old listings. web_checks not rotated.
+- Applied-ids built with temporary TEXTJOIN formulas in Changelog!H1:H2 (cleared). Detached HEAD: push with `git push origin HEAD:main`.

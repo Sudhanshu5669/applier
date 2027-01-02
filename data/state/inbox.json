@@ -220,7 +220,8 @@
    "1a2ce55191409e3f": "1a2ce55191409e3f",
    "1a2cf8eaf3b44781": "1a2cf8eaf3b44781",
    "1a2cf9aa77e7776c": "1a2cf9aa77e7776c",
-   "1a2cf6de3ca4e495": "1a2cf6de3ca4e495"
+   "1a2cf6de3ca4e495": "1a2cf6de3ca4e495",
+   "1a2d36f771102cfd": "1a2d36f771102cfd"
   },
   "messages": {
    "1a18325c5b27d4ed": {
@@ -2778,8 +2779,20 @@
     "detail": "",
     "emailed": false,
     "prepped": false
+   },
+   "1a2d36f771102cfd": {
+    "thread": "1a2d36f771102cfd",
+    "date": "2027-01-02",
+    "company": "Naukri (31 applications)",
+    "role": "Java Developer and others (bulk apply)",
+    "job_id": null,
+    "stage": "applied",
+    "due": null,
+    "detail": "Naukri bulk apply acknowledgement, 1 Jan",
+    "emailed": true,
+    "prepped": false
    }
   },
-  "checked": "2027-01-01"
+  "checked": "2027-01-02"
  }
 }
