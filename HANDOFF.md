@@ -1457,3 +1457,9 @@ Instahyre's years=0 search is the fastest source found; details in boards.md.
 - Scan: 0 new, 1 gone (Philips Intern - Software developer 594774, Live row 463 set Closed; 1 Changelog row). Review list: Intel Data Quality and Governance and Broadcom R&D Engineer Software (System Test) rejected.
 - Inbox: Naukri 31-job bulk apply ack (1 Jan) recorded, not in Sheet; Philips, Mastercard, HackerRank, Wellfound mails already handled. No tests or interviews, no prep notes. Digest sent (1 confirmation, 4 hackathons). News: only aggregator results, none picked. Yamaha: WebSearch found only old listings. web_checks not rotated.
 - Applied-ids built with temporary TEXTJOIN formulas in Changelog!H1:H2 (cleared). Detached HEAD: push with `git push origin HEAD:main`.
+
+## 2027-01-02 (18:00 IST watcher run) - Workday paused by Cloudflare
+- **Workday PAUSED after 43 curl requests (Cloudflare challenge)**; remaining Workday boards skipped, not rerun. Other errors: Microsoft HTTP 429, Rippling HTTP 403, AMD URLError, Thoughtworks and Enterpret Greenhouse 404 (stale slugs). 62 errors in all. Second scan.py skipped.
+- Scan: 0 new, 0 closed, review list empty. No Sheet rows to add.
+- Inbox: Lyzr (Senior Core Platform Engineer) and Drivetrain (Engineering Intern) application confirmations recorded, not in Sheet; Philips, Mastercard, Naukri, Unstop mails already handled or marketing. No tests or interviews, no prep notes. Digest sent (2 confirmations). Hackathons/news and web_checks skipped (evening run).
+- Applied-ids built with temporary TEXTJOIN formulas in Changelog!H1:H2 (cleared). Detached HEAD: push with `git push origin HEAD:main`.

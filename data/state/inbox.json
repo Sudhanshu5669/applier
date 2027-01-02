@@ -221,7 +221,9 @@
    "1a2cf8eaf3b44781": "1a2cf8eaf3b44781",
    "1a2cf9aa77e7776c": "1a2cf9aa77e7776c",
    "1a2cf6de3ca4e495": "1a2cf6de3ca4e495",
-   "1a2d36f771102cfd": "1a2d36f771102cfd"
+   "1a2d36f771102cfd": "1a2d36f771102cfd",
+   "1a2d5d3abd35b8d2": "1a2d5d3abd35b8d2",
+   "1a2d5d31cb4d2b55": "1a2d5d31cb4d2b55"
   },
   "messages": {
    "1a18325c5b27d4ed": {
@@ -2789,6 +2791,30 @@
     "stage": "applied",
     "due": null,
     "detail": "Naukri bulk apply acknowledgement, 1 Jan",
+    "emailed": true,
+    "prepped": false
+   },
+   "1a2d5d3abd35b8d2": {
+    "thread": "1a2d5d3abd35b8d2",
+    "date": "2027-01-02",
+    "company": "Lyzr",
+    "role": "Senior Core Platform Engineer",
+    "job_id": null,
+    "stage": "applied",
+    "due": null,
+    "detail": "",
+    "emailed": true,
+    "prepped": false
+   },
+   "1a2d5d31cb4d2b55": {
+    "thread": "1a2d5d31cb4d2b55",
+    "date": "2027-01-02",
+    "company": "Drivetrain",
+    "role": "Engineering Intern - Gen AI for FP&A Platform",
+    "job_id": null,
+    "stage": "applied",
+    "due": null,
+    "detail": "",
     "emailed": true,
     "prepped": false
    }
